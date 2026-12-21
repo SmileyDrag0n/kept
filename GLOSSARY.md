@@ -18,7 +18,7 @@ the strings come from. Translated from English, not from Ukrainian.
 - Short: nothing cut with "…" at 375 px. Prefer the shorter natural wording.
 - **ё always** where it belongs: ещё, всё, счёт, удалён, перемещён, сохранён, учёт, отчёт,
   её, своё, приём, объём, расчёт, найдёт, пойдёт.
-- Units (#509): кВт·ч, мм, см, м, л, кг, дюйм(а/ов), миля/мили/миль, «миль на галлон».
+- Units (#509): кВт-ч (a hyphen: Kept's tests allow no middle dot), мм, см, м, л, кг, дюйм(а/ов), миля/мили/миль, «миль на галлон».
 - Plurals: `one` / `few` / `many` / `other`, all four, always. `one` also covers 21, 31, 101,
   so it carries `#`; exactly one as a word goes in `=1`. `other` is the fraction form, same as
   `few` for nouns: «1,5 вещи», «2,5 раза».
@@ -301,7 +301,7 @@ the strings come from. Translated from English, not from Ukrainian.
 | passphrase | **фраза-пароль** | «фразу-пароль», «фразой-паролем», «Фразы-пароли». Batch 07 review. |
 | fill (fuel log entry) / charge / station | **заправка** / зарядка / **АЗС** | Station is АЗС so «заправка» stays the event. Confirmed in batch 07 review. |
 | consumption / Full / Partial | расход / «Полный бак» / «Неполная» | Batch 07. |
-| fuel units | л, гал, кВт·ч, л/100 км, миль/гал, миль/кВт·ч | Batch 07. |
+| fuel units | л, гал, кВт-ч, л/100 км, миль/гал, миль/кВт-ч | Batch 07. |
 | the tour / tip / chapter | **экскурсия** / подсказка / глава | Got it → «Понятно»; Show me → «Показать». Batch 08. |
 | Needs you (home group) | «Ждёт вас» | Batch 08. |
 | map Pins / Arrange / Floors | метки / расстановка / этажи | Batch 08. |

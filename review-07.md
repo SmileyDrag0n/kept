@@ -215,9 +215,9 @@ Edit `tr-07.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 07 && node .tmp/
 | 208 | {amount}/{unit} | {amount}/{unit} | components/fuel/fuel-summary.tsx |
 | 209 | {price} per {unit} | {price} за {unit} | components/fuel/fuel-tab.tsx |
 | 210 | {v} {u} an hour | {v} {u} в час | components/fuel/labels.tsx |
-| 211 | {v} kWh/100 km | {v} кВт·ч/100 км | components/fuel/labels.tsx |
+| 211 | {v} kWh/100 km | {v} кВт-ч/100 км | components/fuel/labels.tsx |
 | 212 | {v} L/100 km | {v} л/100 км | components/fuel/labels.tsx |
-| 213 | {v} mi/kWh | {v} миль/кВт·ч | components/fuel/labels.tsx |
+| 213 | {v} mi/kWh | {v} миль/кВт-ч | components/fuel/labels.tsx |
 | 214 | {v} mpg | {v} миль/гал | components/fuel/labels.tsx |
 | 215 | ≈ {amount} | ≈ {amount} | components/fuel/fuel-summary.tsx |
 | 216 | A missed fill-up breaks the count. Consumption shows again after two full fills with odometer readings. | Пропущенная заправка сбивает расчёт. Расход снова появится после двух полных заправок с показаниями одометра. | components/fuel/labels.tsx |
@@ -249,7 +249,7 @@ Edit `tr-07.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 07 && node .tmp/
 | 242 | gal | гал | components/fuel/labels.tsx |
 | 243 | I missed a fill-up before this one | До этой была пропущена заправка | components/fuel/log-fuel-sheet.tsx |
 | 244 | Its odometer reading goes with it. You can undo this. | Её показание одометра удаляется вместе с ней. Это можно отменить. | components/fuel/fuel-tab.tsx |
-| 245 | kWh | кВт·ч | components/fuel/labels.tsx |
+| 245 | kWh | кВт-ч | components/fuel/labels.tsx |
 | 246 | L | л | components/fuel/labels.tsx |
 | 247 | Latest: | Последнее: | components/fuel/fuel-summary.tsx |
 | 248 | Litres | Литры | components/fuel/labels.tsx |

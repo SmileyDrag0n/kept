@@ -13,8 +13,8 @@ Expected red until the catalogue is translated: `ru-plurals.test.ts`, `separator
 label maker lines), `check-i18n-extract.test.mjs` (ru: every msgstr written), `check-i18n` in
 `pnpm lint`.
 
-**Open:** «кВт·ч» fails `separator.test.ts` and `catalogue-words.test.ts`, which allow no middle dot
-in any catalogue. Ukrainian writes «кВт-год». Decide on «кВт-ч» or ask upstream for an exception.
+**Units:** kWh is «кВт-ч», with a hyphen (decided 2026-12-22). `separator.test.ts` and
+`catalogue-words.test.ts` allow no middle dot in any catalogue; Ukrainian writes «кВт-год».
 
 ## Russian text owed after the glossary (each its own commit, reviewed)
 
@@ -198,8 +198,8 @@ Review change: passphrase → «фраза-пароль». Vendors «Прода�
 - Export: passphrase → «парольная фраза»; Include secrets → «Включить секреты»; with the
   inventory PDF → «с PDF-описью».
 - **Fuel**: fill → «заправка», charge → «зарядка», station → «АЗС», consumption → «расход»,
-  Full / Partial → «Полный бак» / «Неполная»; units л, гал, кВт·ч, л/100 км, миль/гал,
-  миль/кВт·ч.
+  Full / Partial → «Полный бак» / «Неполная»; units л, гал, кВт-ч, л/100 км, миль/гал,
+  миль/кВт-ч.
 - "I missed a fill-up before this one" → «До этой была пропущена заправка» (no gendered «я
   пропустил»); "Shared with {name}, by {by}" → «Доступно: {name}, от {by}».
 
