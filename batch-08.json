@@ -1,0 +1,2098 @@
+{
+ "batch": "08",
+ "areas": [
+  "src/components/hints",
+  "src/components/history"
+ ],
+ "messages": [
+  {
+   "key": "{0, plural, one {The tour added # item to your library.} other {The tour added # items to your library.}}",
+   "msgid": "{0, plural, one {The tour added # item to your library.} other {The tour added # items to your library.}}",
+   "notes": [
+    "placeholder {0}: ids.length"
+   ],
+   "files": [
+    "src/components/hints/tour-keep.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Мандрівка додала # елемент у вашу колекцію.} few {Мандрівка додала # елементи у вашу колекцію.} many {Мандрівка додала # елементів у вашу колекцію.} other {Мандрівка додала # елементи у вашу колекцію.}}"
+  },
+  {
+   "key": "{done} of {total}",
+   "msgid": "{done} of {total}",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/reports/claim-pack.tsx",
+    "src/components/reports/progress.tsx"
+   ]
+  },
+  {
+   "key": "{failures, plural, one {# added item couldn't be removed. Check your connection and try Discard again, or Keep it.} other {# added items couldn't be removed. Check your connection and try Discard again, or Keep them.}}",
+   "msgid": "{failures, plural, one {# added item couldn't be removed. Check your connection and try Discard again, or Keep it.} other {# added items couldn't be removed. Check your connection and try Discard again, or Keep them.}}",
+   "files": [
+    "src/components/hints/tour-keep.tsx"
+   ],
+   "ukStructure": "{failures, plural, one {# доданий елемент не вдалося вилучити. Перевірте з’єднання і спробуйте «Відхилити» ще раз або залиште його.} few {# додані елементи не вдалося вилучити. Перевірте з’єднання і спробуйте «Відхилити» ще раз або залиште їх.} many {# доданих елементів не вдалося вилучити. Перевірте з’єднання і спробуйте «Відхилити» ще раз або залиште їх.} other {# додані елементи не вдалося вилучити. Перевірте з’єднання і спробуйте «Відхилити» ще раз або залиште їх.}}"
+  },
+  {
+   "key": "3D or plan",
+   "msgid": "3D or plan",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "A kit remembers what should be in it. Its parts say where each one is: in the kit, elsewhere, or with someone.",
+   "msgid": "A kit remembers what should be in it. Its parts say where each one is: in the kit, elsewhere, or with someone.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "A whole room",
+   "msgid": "A whole room",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Actions",
+   "msgid": "Actions",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/search/palette.tsx",
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Add a box and print its label. Scan it at the other end to unpack.",
+   "msgid": "Add a box and print its label. Scan it at the other end to unpack.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Add a car, a motorbike or a generator.",
+   "msgid": "Add a car, a motorbike or a generator.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Add a file",
+   "msgid": "Add a file",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/things/paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Add a thing, a box or a room to this location.",
+   "msgid": "Add a thing, a box or a room to this location.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Add a vehicle",
+   "msgid": "Add a vehicle",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/vehicles/list.tsx"
+   ]
+  },
+  {
+   "key": "Add here",
+   "msgid": "Add here",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/places/add-here-sheet.tsx"
+   ]
+  },
+  {
+   "key": "AI wasn't sure of these. Confirm or reject each one: nothing is saved until you accept.",
+   "msgid": "AI wasn't sure of these. Confirm or reject each one: nothing is saved until you accept.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Arrange",
+   "msgid": "Arrange",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/map/floor-plan/notices.tsx",
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Basics",
+   "msgid": "Basics",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Capture & Inbox",
+   "msgid": "Capture & Inbox",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Chapter {c} of {n}",
+   "msgid": "Chapter {c} of {n}",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Check what Kept read, fix anything wrong, then tap Accept.",
+   "msgid": "Check what Kept read, fix anything wrong, then tap Accept.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Choose how reminders reach you: in Kept, by email, push or a channel.",
+   "msgid": "Choose how reminders reach you: in Kept, by email, push or a channel.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Choose what reaches you, and how: in Kept, by email, push or a channel.",
+   "msgid": "Choose what reaches you, and how: in Kept, by email, push or a channel.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "schedule action\u0004Complete",
+   "context": "schedule action",
+   "msgid": "Complete",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/notifications/notification-row.tsx",
+    "src/components/schedules/complete-sheet.tsx",
+    "src/components/schedules/schedule-row.tsx"
+   ]
+  },
+  {
+   "key": "Count checks what's there. Pack into and Move to put everything you scan in one box or place.",
+   "msgid": "Count checks what's there. Pack into and Move to put everything you scan in one box or place.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Count, pack or move",
+   "msgid": "Count, pack or move",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Counts lists each count and box check: what was found, what was missing, and what changed since the last one.",
+   "msgid": "Counts lists each count and box check: what was found, what was missing, and what changed since the last one.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Details, paperwork, history and the rest, each in its own tab. Tap a photo to see it full screen.",
+   "msgid": "Details, paperwork, history and the rest, each in its own tab. Tap a photo to see it full screen.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Download a location or all your data, with its photos and documents.",
+   "msgid": "Download a location or all your data, with its photos and documents.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Draw rooms and add a floor. Drag a room to move it, with everything in it.",
+   "msgid": "Draw rooms and add a floor. Drag a room to move it, with everything in it.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Drop the file here, or choose it. Nothing is saved until you check it.",
+   "msgid": "Drop the file here, or choose it. Nothing is saved until you check it.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Each home, garage or office you keep. Open one to see what's in it.",
+   "msgid": "Each home, garage or office you keep. Open one to see what's in it.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Each vehicle with its last reading and what's due next.",
+   "msgid": "Each vehicle with its last reading and what's due next.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Every count is kept",
+   "msgid": "Every count is kept",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Every fill or charge, with what it cost and how far it went.",
+   "msgid": "Every fill or charge, with what it cost and how far it went.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Every location you're in. Open one to change who's in it and what it tracks.",
+   "msgid": "Every location you're in. Open one to change who's in it and what it tracks.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Every move, open or done. Tap one to see its boxes.",
+   "msgid": "Every move, open or done. Tap one to see its boxes.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Every other section: your modules, Activity, Trash, Settings and Help.",
+   "msgid": "Every other section: your modules, Activity, Trash, Settings and Help.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Every schedule, soonest first. Overdue ones lead.",
+   "msgid": "Every schedule, soonest first. Overdue ones lead.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Every section, one click away. A module shows here once it's on in one of your locations.",
+   "msgid": "Every section, one click away. A module shows here once it's on in one of your locations.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Every service with what it cost. Tap one to open all of it, with its invoice.",
+   "msgid": "Every service with what it cost. Tap one to open all of it, with its invoice.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Everything in this location. Tap a thing to open it.",
+   "msgid": "Everything in this location. Tap a thing to open it.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Everything lent out or borrowed: who has it and when it's due back.",
+   "msgid": "Everything lent out or borrowed: who has it and when it's due back.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Expiring",
+   "msgid": "Expiring",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/home/attention.tsx",
+    "src/components/notifications/centre.tsx",
+    "src/components/notifications/route-error.tsx",
+    "src/routes/_app/expiring.tsx",
+    "src/routes/_app/paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Finish shows what was found and what's missing. Missing things stay as they are unless you choose.",
+   "msgid": "Finish shows what was found and what's missing. Missing things stay as they are unless you choose.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Floors",
+   "msgid": "Floors",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Floors, rooms, boxes and things as a graph. Pick one for its card, pick it again to go in.",
+   "msgid": "Floors, rooms, boxes and things as a graph. Pick one for its card, pick it again to go in.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Got it",
+   "msgid": "Got it",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/home/install-sheet.tsx",
+    "src/components/whats-new-card.tsx"
+   ]
+  },
+  {
+   "key": "Graph & 3D map",
+   "msgid": "Graph & 3D map",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Graph, in 2D or 3D",
+   "msgid": "Graph, in 2D or 3D",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Import",
+   "msgid": "Import",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/on-demand-route-error.tsx",
+    "src/components/settings-tabs.tsx",
+    "src/components/vehicles/lubelogger-import.tsx",
+    "src/components/vehicles/words.tsx",
+    "src/routes/_app/settings.import.tsx"
+   ]
+  },
+  {
+   "key": "Import & export",
+   "msgid": "Import & export",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Invite",
+   "msgid": "Invite",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/home/checklist.tsx",
+    "src/components/import/kept-choices.tsx",
+    "src/routes/_app/index.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx",
+    "src/routes/invite.tsx"
+   ]
+  },
+  {
+   "key": "Invite someone by link or email, and pick their role.",
+   "msgid": "Invite someone by link or email, and pick their role.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Its sections",
+   "msgid": "Its sections",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Keep leaves everything where it is. Discard removes only what the tour added: a thing goes to Trash for 30 days, a sample move is deleted. Your activity history stays either way.",
+   "msgid": "Keep leaves everything where it is. Discard removes only what the tour added: a thing goes to Trash for 30 days, a sample move is deleted. Your activity history stays either way.",
+   "files": [
+    "src/components/hints/tour-keep.tsx"
+   ]
+  },
+  {
+   "key": "Keep what you added?",
+   "msgid": "Keep what you added?",
+   "files": [
+    "src/components/hints/tour-keep.tsx"
+   ]
+  },
+  {
+   "key": "List, Grid, Graph or Map",
+   "msgid": "List, Grid, Graph or Map",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "List, Grid, Graph, Table or Map",
+   "msgid": "List, Grid, Graph, Table or Map",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Loans",
+   "msgid": "Loans",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/lending/thing-loans.tsx",
+    "src/components/things/thing-screen.tsx",
+    "src/routes/_app/expiring.tsx",
+    "src/routes/_app/lending.tsx"
+   ]
+  },
+  {
+   "key": "Log a reading, a service or fuel from here.",
+   "msgid": "Log a reading, a service or fuel from here.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Log it",
+   "msgid": "Log it",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Mark returned",
+   "msgid": "Mark returned",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/lending/loan-row.tsx",
+    "src/components/lending/person-loans.tsx",
+    "src/components/lending/return-sheet.tsx",
+    "src/components/lending/thing-loans.tsx",
+    "src/components/notifications/notification-row.tsx",
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Mark what's running low, lent out or due, on the map.",
+   "msgid": "Mark what's running low, lent out or due, on the map.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Move it, lend it, print its label or move it to the Trash.",
+   "msgid": "Move it, lend it, print its label or move it to the Trash.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Name the move and say where it's going.",
+   "msgid": "Name the move and say where it's going.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Needs you",
+   "msgid": "Needs you",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/home/attention.tsx"
+   ]
+  },
+  {
+   "key": "New schedule",
+   "msgid": "New schedule",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/schedules/schedule-sheet.tsx",
+    "src/components/things/schedules-section.tsx",
+    "src/routes/_app/schedules.tsx"
+   ]
+  },
+  {
+   "key": "Next",
+   "msgid": "Next",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/import/archive-run.tsx",
+    "src/components/import/stepper.tsx",
+    "src/components/inbox/keymap.ts",
+    "src/components/paperless/picker.tsx",
+    "src/components/whats-new-card.tsx",
+    "src/routes/_app/locations.new.tsx"
+   ]
+  },
+  {
+   "key": "Next: {chapter}",
+   "msgid": "Next: {chapter}",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Nothing changes until you finish",
+   "msgid": "Nothing changes until you finish",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Now stick one on and scan it",
+   "msgid": "Now stick one on and scan it",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "One chapter per section. Tap one to start there.",
+   "msgid": "One chapter per section. Tap one to start there.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Open a claim when it breaks under warranty, and follow the repair.",
+   "msgid": "Open a claim when it breaks under warranty, and follow the repair.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Pack",
+   "msgid": "Pack",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Packed, on the way and unpacked, counted.",
+   "msgid": "Packed, on the way and unpacked, counted.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Paperwork & warranties",
+   "msgid": "Paperwork & warranties",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Pick a floor, or All for the whole building.",
+   "msgid": "Pick a floor, or All for the whole building.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Pick a place, or scan its label. A box counts its contents; a room the places inside it.",
+   "msgid": "Pick a place, or scan its label. A box counts its contents; a room the places inside it.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Pick how this location is shown. Graph shows what's inside what; Map draws it floor by floor.",
+   "msgid": "Pick how this location is shown. Graph shows what's inside what; Map draws it floor by floor.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Pick how this location is shown. Table, on a wide screen, works like a spreadsheet.",
+   "msgid": "Pick how this location is shown. Table, on a wide screen, works like a spreadsheet.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Pick what it is, then add the file to the thing it belongs to.",
+   "msgid": "Pick what it is, then add the file to the thing it belongs to.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Pick what you're capturing",
+   "msgid": "Pick what you're capturing",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Pick where it comes from: a spreadsheet, Homebox or another Kept.",
+   "msgid": "Pick where it comes from: a spreadsheet, Homebox or another Kept.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Pins",
+   "msgid": "Pins",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/graph/graph-view.tsx",
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Point at a Kept label",
+   "msgid": "Point at a Kept label",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Point the camera at a label to open what it's on. A blank one can go on a thing or place you have.",
+   "msgid": "Point the camera at a label to open what it's on. A blank one can go on a thing or place you have.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Previous",
+   "msgid": "Previous",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/inbox/keymap.ts",
+    "src/components/paperless/picker.tsx"
+   ]
+  },
+  {
+   "key": "Print a sheet for everything still without a label, or a blank sheet to name later.",
+   "msgid": "Print a sheet for everything still without a label, or a blank sheet to name later.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Print labels",
+   "msgid": "Print labels",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/moving/move-screen.tsx",
+    "src/components/things/selection-bar.tsx",
+    "src/routes/_app/labels.tsx",
+    "src/routes/_app/loc.$id.tsx"
+   ]
+  },
+  {
+   "key": "Receipts, manuals and warranty cards from every thing and room.",
+   "msgid": "Receipts, manuals and warranty cards from every thing and room.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Reminders",
+   "msgid": "Reminders",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/lib/labels.ts",
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "Review",
+   "msgid": "Review",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/history/labels.ts",
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Sample: Cordless drill",
+   "msgid": "Sample: Cordless drill",
+   "files": [
+    "src/components/hints/tour.ts"
+   ]
+  },
+  {
+   "key": "Sample: Move",
+   "msgid": "Sample: Move",
+   "files": [
+    "src/components/hints/tour.ts"
+   ]
+  },
+  {
+   "key": "Save a search with its filters, and open it again in one tap.",
+   "msgid": "Save a search with its filters, and open it again in one tap.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Scan",
+   "msgid": "Scan",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/scan-button.tsx",
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "Scan a label",
+   "msgid": "Scan a label",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/home/shortcuts.tsx",
+    "src/components/things/pickers.tsx"
+   ]
+  },
+  {
+   "key": "Scan many at once",
+   "msgid": "Scan many at once",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Scanning",
+   "msgid": "Scanning",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Schedules & reminders",
+   "msgid": "Schedules & reminders",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Search & labels",
+   "msgid": "Search & labels",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Select several",
+   "msgid": "Select several",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Select things in a list to move them, print their labels or move them to the Trash.",
+   "msgid": "Select things in a list to move them, print their labels or move them to the Trash.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Services",
+   "msgid": "Services",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/vehicles/lubelogger-import.tsx",
+    "src/components/vehicles/recent-services.tsx",
+    "src/components/vehicles/services-tab.tsx",
+    "src/components/vehicles/vehicle-tabs.tsx"
+   ]
+  },
+  {
+   "key": "Set something to repeat: every few months, or by the odometer.",
+   "msgid": "Set something to repeat: every few months, or by the odometer.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Settings & sharing",
+   "msgid": "Settings & sharing",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Show me",
+   "msgid": "Show me",
+   "files": [
+    "src/components/hints/show-me.tsx"
+   ]
+  },
+  {
+   "key": "Start a move",
+   "msgid": "Start a move",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/moving/moves-screen.tsx"
+   ]
+  },
+  {
+   "key": "step {done} of {total}",
+   "msgid": "step {done} of {total}",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Stop here",
+   "msgid": "Stop here",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Suggested values wait for you",
+   "msgid": "Suggested values wait for you",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Switch between what you captured and what everyone in your locations did.",
+   "msgid": "Switch between what you captured and what everyone in your locations did.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Take a photo, or pick one with Gallery. It waits in your Inbox.",
+   "msgid": "Take a photo, or pick one with Gallery. It waits in your Inbox.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Take the photo",
+   "msgid": "Take the photo",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Tap Complete when it's done. The next date moves on.",
+   "msgid": "Tap Complete when it's done. The next date moves on.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Tap Lend to hand it to someone and set when it's due back.",
+   "msgid": "Tap Lend to hand it to someone and set when it's due back.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Tap Mark returned when it comes back.",
+   "msgid": "Tap Mark returned when it comes back.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Tap Scan and point the camera at a Kept label. What it's on opens.",
+   "msgid": "Tap Scan and point the camera at a Kept label. What it's on opens.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Tap Scan on Home and point the camera at a label: what it belongs to opens, with what's inside. A label keeps its code for good, so a lost one reprints the same.",
+   "msgid": "Tap Scan on Home and point the camera at a label: what it belongs to opens, with what's inside. A label keeps its code for good, so a lost one reprints the same.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Tap Scan, then Start a session to count, pack or move many labels in one walk.",
+   "msgid": "Tap Scan, then Start a session to count, pack or move many labels in one walk.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "The file",
+   "msgid": "The file",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "The place it's in. Tap to go back there.",
+   "msgid": "The place it's in. Tap to go back there.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "The tour",
+   "msgid": "The tour",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "Thing, receipt, label or reading. Switch any time; the camera stays open.",
+   "msgid": "Thing, receipt, label or reading. Switch any time; the camera stays open.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Thing, receipt, label, reading or room. Pick one before the photo.",
+   "msgid": "Thing, receipt, label, reading or room. Pick one before the photo.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Things & places",
+   "msgid": "Things & places",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Turn modules on or off here: lending, vehicles, schedules and the rest.",
+   "msgid": "Turn modules on or off here: lending, vehicles, schedules and the rest.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Turn the map in 3D, or look straight down at the plan.",
+   "msgid": "Turn the map in 3D, or look straight down at the plan.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Type part of a name, a brand, a serial or a short ID. Each result says where it is.",
+   "msgid": "Type part of a name, a brand, a serial or a short ID. Each result says where it is.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Type part of a name, a brand, a serial or a short ID. Filters narrow it down.",
+   "msgid": "Type part of a name, a brand, a serial or a short ID. Filters narrow it down.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Up to five photos of a room. AI lists what's in them as drafts, skipping what Kept already has.",
+   "msgid": "Up to five photos of a room. AI lists what's in them as drafts, skipping what Kept already has.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Vehicles & fuel",
+   "msgid": "Vehicles & fuel",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "What it belongs to opens, with what's inside. A worn label, or no camera? Type the code instead.",
+   "msgid": "What it belongs to opens, with what's inside. A worn label, or no camera? Type the code instead.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "What runs out soon: warranties, insurance, a passport.",
+   "msgid": "What runs out soon: warranties, insurance, a passport.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "What to track",
+   "msgid": "What to track",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/import/archive-run.tsx",
+    "src/components/import/track-step.tsx",
+    "src/components/location-settings.tsx",
+    "src/components/preset-picker.tsx",
+    "src/routes/_app/loc.$id.tsx",
+    "src/routes/_app/settings.location.$id.track.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "What you're capturing",
+   "msgid": "What you're capturing",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "What's due",
+   "msgid": "What's due",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "What's due, lent out or running low, counted. Tap a tile for its list.",
+   "msgid": "What's due, lent out or running low, counted. Tap a tile for its list.",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "What's here",
+   "msgid": "What's here",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Where it is",
+   "msgid": "Where it is",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/components/scan/barcode-sheet.tsx",
+    "src/components/scan/claim-sheet.tsx",
+    "src/components/things/create-sheet.tsx",
+    "src/components/things/header.tsx"
+   ]
+  },
+  {
+   "key": "Where the boxes are",
+   "msgid": "Where the boxes are",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Your locations",
+   "msgid": "Your locations",
+   "files": [
+    "src/components/hints/hint-copy.ts",
+    "src/routes/_app/lending.tsx",
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Your moves",
+   "msgid": "Your moves",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Yours or everyone's",
+   "msgid": "Yours or everyone's",
+   "files": [
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "{count, plural, one {# thing taken out first} other {# things taken out first}}",
+   "msgid": "{count, plural, one {# thing taken out first} other {# things taken out first}}",
+   "files": [
+    "src/components/history/labels.ts"
+   ],
+   "ukStructure": "{count, plural, one {# річ спершу вийнято} few {# речі спершу вийнято} many {# речей спершу вийнято} other {# речі спершу вийнято}}"
+  },
+  {
+   "key": "{count, plural, one {# thing} other {# things}}",
+   "msgid": "{count, plural, one {# thing} other {# things}}",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/tags/tag-page.tsx",
+    "src/graph/words.ts"
+   ],
+   "ukStructure": "{count, plural, one {# річ} few {# речі} many {# речей} other {# речі}}"
+  },
+  {
+   "key": "{count, plural, one {Added # room from a floor plan} other {Added # rooms from a floor plan}}",
+   "msgid": "{count, plural, one {Added # room from a floor plan} other {Added # rooms from a floor plan}}",
+   "files": [
+    "src/components/history/labels.ts"
+   ],
+   "ukStructure": "{count, plural, one {Додано # кімнату з плану поверху} few {Додано # кімнати з плану поверху} many {Додано # кімнат з плану поверху} other {Додано # кімнати з плану поверху}}"
+  },
+  {
+   "key": "{count, plural, one {Arranged the map: # change} other {Arranged the map: # changes}}",
+   "msgid": "{count, plural, one {Arranged the map: # change} other {Arranged the map: # changes}}",
+   "files": [
+    "src/components/history/labels.ts"
+   ],
+   "ukStructure": "{count, plural, one {Упорядковано карту: # зміна} few {Упорядковано карту: # зміни} many {Упорядковано карту: # змін} other {Упорядковано карту: # зміни}}"
+  },
+  {
+   "key": "{count, plural, one {Lent {name} to {person}} other {Lent {name} to {person}, # things}}",
+   "msgid": "{count, plural, one {Lent {name} to {person}} other {Lent {name} to {person}, # things}}",
+   "files": [
+    "src/components/history/labels.ts"
+   ],
+   "ukStructure": "{count, plural, =1 {Позичено {name} для {person}} one {Позичено {name} для {person}, # річ} few {Позичено {name} для {person}, # речі} many {Позичено {name} для {person}, # речей} other {Позичено {name} для {person}, # речей}}"
+  },
+  {
+   "key": "{count, plural, one {Made # blank label} other {Made # blank labels}}",
+   "msgid": "{count, plural, one {Made # blank label} other {Made # blank labels}}",
+   "files": [
+    "src/components/history/labels.ts"
+   ],
+   "ukStructure": "{count, plural, one {Створено # порожню етикетку} few {Створено # порожні етикетки} many {Створено # порожніх етикеток} other {Створено # порожні етикетки}}"
+  },
+  {
+   "key": "{count, plural, one {Made labels for # place} other {Made labels for # places}}",
+   "msgid": "{count, plural, one {Made labels for # place} other {Made labels for # places}}",
+   "files": [
+    "src/components/history/labels.ts"
+   ],
+   "ukStructure": "{count, plural, one {Створено етикетки для # місця} few {Створено етикетки для # місць} many {Створено етикетки для # місць} other {Створено етикетки для # місць}}"
+  },
+  {
+   "key": "{count, plural, one {Made labels for # thing} other {Made labels for # things}}",
+   "msgid": "{count, plural, one {Made labels for # thing} other {Made labels for # things}}",
+   "files": [
+    "src/components/history/labels.ts"
+   ],
+   "ukStructure": "{count, plural, one {Створено етикетки для # речі} few {Створено етикетки для # речей} many {Створено етикетки для # речей} other {Створено етикетки для # речей}}"
+  },
+  {
+   "key": "{count, plural, one {Moved # thing to {name}} other {Moved # things to {name}}}",
+   "msgid": "{count, plural, one {Moved # thing to {name}} other {Moved # things to {name}}}",
+   "files": [
+    "src/components/history/labels.ts"
+   ],
+   "ukStructure": "{count, plural, one {Переміщено # річ у {name}} few {Переміщено # речі в {name}} many {Переміщено # речей у {name}} other {Переміщено # речі в {name}}}"
+  },
+  {
+   "key": "{count, plural, one {Packed # thing into {name}} other {Packed # things into {name}}}",
+   "msgid": "{count, plural, one {Packed # thing into {name}} other {Packed # things into {name}}}",
+   "files": [
+    "src/components/history/labels.ts"
+   ],
+   "ukStructure": "{count, plural, one {Розкладено # річ у {name}} few {Розкладено # речі в {name}} many {Розкладено # речей у {name}} other {Розкладено # речі в {name}}}"
+  },
+  {
+   "key": "{count, plural, one {Packed # thing into boxes} other {Packed # things into boxes}}",
+   "msgid": "{count, plural, one {Packed # thing into boxes} other {Packed # things into boxes}}",
+   "files": [
+    "src/components/history/labels.ts"
+   ],
+   "ukStructure": "{count, plural, one {Розкладено # річ по коробках} few {Розкладено # речі по коробках} many {Розкладено # речей по коробках} other {Розкладено # речі по коробках}}"
+  },
+  {
+   "key": "{count, plural, one {With # thing inside} other {With # things inside}}",
+   "msgid": "{count, plural, one {With # thing inside} other {With # things inside}}",
+   "files": [
+    "src/components/history/labels.ts"
+   ],
+   "ukStructure": "{count, plural, one {із # річчю всередині} few {із # речами всередині} many {із # речами всередині} other {із # речами всередині}}"
+  },
+  {
+   "key": "{name} is no longer a kit",
+   "msgid": "{name} is no longer a kit",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "a brand",
+   "msgid": "a brand",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "a field",
+   "msgid": "a field",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "A former member",
+   "msgid": "A former member",
+   "files": [
+    "src/components/history/timeline.tsx"
+   ]
+  },
+  {
+   "key": "a person",
+   "msgid": "a person",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "a place",
+   "msgid": "a place",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "a place kind",
+   "msgid": "a place kind",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "a tag",
+   "msgid": "a tag",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "a thing",
+   "msgid": "a thing",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "a type",
+   "msgid": "a type",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "a vendor",
+   "msgid": "a vendor",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Acquired from",
+   "msgid": "Acquired from",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Active",
+   "msgid": "Active",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/sharelinks/words.tsx"
+   ]
+  },
+  {
+   "key": "Added {name}",
+   "msgid": "Added {name}",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/registries/field-sheet.tsx",
+    "src/components/templates/place-template-list.tsx",
+    "src/components/templates/template-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Added a notification channel",
+   "msgid": "Added a notification channel",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Added a passkey",
+   "msgid": "Added a passkey",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Added a photo to {name}",
+   "msgid": "Added a photo to {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Added a room to a condition report",
+   "msgid": "Added a room to a condition report",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Added a template",
+   "msgid": "Added a template",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Added to a move as a box",
+   "msgid": "Added to a move as a box",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Address",
+   "msgid": "Address",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/notifications/settings/channels.tsx",
+    "src/components/registries/registry-edit-sheet.tsx",
+    "src/components/registries/registry-page.tsx"
+   ]
+  },
+  {
+   "key": "Appraisal",
+   "msgid": "Appraisal",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "Arranged the map",
+   "msgid": "Arranged the map",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Asked to delete the account",
+   "msgid": "Asked to delete the account",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Attached a file to {name}",
+   "msgid": "Attached a file to {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Backup made",
+   "msgid": "Backup made",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Backup settings changed",
+   "msgid": "Backup settings changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Backup started by hand",
+   "msgid": "Backup started by hand",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Backup target tested",
+   "msgid": "Backup target tested",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Borrowed from {person}",
+   "msgid": "Borrowed from {person}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Bought on",
+   "msgid": "Bought on",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/things/create-sheet.tsx",
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Box",
+   "msgid": "Box",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/moving/box-screen.tsx",
+    "src/components/moving/sheets.tsx",
+    "src/components/sharelinks/words.tsx"
+   ]
+  },
+  {
+   "key": "Box unpacked",
+   "msgid": "Box unpacked",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Brand added",
+   "msgid": "Brand added",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Brand changed",
+   "msgid": "Brand changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Brand deleted",
+   "msgid": "Brand deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Brand logo changed",
+   "msgid": "Brand logo changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Brand logo removed",
+   "msgid": "Brand logo removed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Brand merged",
+   "msgid": "Brand merged",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Broken",
+   "msgid": "Broken",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Brought back a tip",
+   "msgid": "Brought back a tip",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Brought back an inbox item",
+   "msgid": "Brought back an inbox item",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Burglary",
+   "msgid": "Burglary",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/incidents/labels.ts"
+   ]
+  },
+  {
+   "key": "Came back damaged from {person}",
+   "msgid": "Came back damaged from {person}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Came back from {person}",
+   "msgid": "Came back from {person}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Came back from {person}, {condition}",
+   "msgid": "Came back from {person}, {condition}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Can't undo: {who} changed {field} since",
+   "msgid": "Can't undo: {who} changed {field} since",
+   "files": [
+    "src/components/history/undo.ts"
+   ]
+  },
+  {
+   "key": "Can't undo: {who} changed it since",
+   "msgid": "Can't undo: {who} changed it since",
+   "files": [
+    "src/components/history/undo.ts"
+   ]
+  },
+  {
+   "key": "Can't undo: gear has been placed in the rack since",
+   "msgid": "Can't undo: gear has been placed in the rack since",
+   "files": [
+    "src/components/history/undo.ts"
+   ]
+  },
+  {
+   "key": "Can't undo: gear sits above U{top} now",
+   "msgid": "Can't undo: gear sits above U{top} now",
+   "files": [
+    "src/components/history/undo.ts"
+   ]
+  },
+  {
+   "key": "Can't undo: it changed since",
+   "msgid": "Can't undo: it changed since",
+   "files": [
+    "src/components/history/undo.ts"
+   ]
+  },
+  {
+   "key": "Can't undo: it's more than 7 days old",
+   "msgid": "Can't undo: it's more than 7 days old",
+   "files": [
+    "src/components/history/undo.ts"
+   ]
+  },
+  {
+   "key": "Cancelled an export",
+   "msgid": "Cancelled an export",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Cancelled an import",
+   "msgid": "Cancelled an import",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Cancelled the account deletion",
+   "msgid": "Cancelled the account deletion",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Captured {name} from a photo",
+   "msgid": "Captured {name} from a photo",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Captured a receipt",
+   "msgid": "Captured a receipt",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed a claim’s status",
+   "msgid": "Changed a claim’s status",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed a condition report",
+   "msgid": "Changed a condition report",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed a file on {name}",
+   "msgid": "Changed a file on {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed a room in a condition report",
+   "msgid": "Changed a room in a condition report",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed a template",
+   "msgid": "Changed a template",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed an access token",
+   "msgid": "Changed an access token",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed an import’s choices",
+   "msgid": "Changed an import’s choices",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed how {name} numbers its codes",
+   "msgid": "Changed how {name} numbers its codes",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed how a list shows",
+   "msgid": "Changed how a list shows",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed notification settings",
+   "msgid": "Changed notification settings",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed notifications on a device",
+   "msgid": "Changed notifications on a device",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed preferences",
+   "msgid": "Changed preferences",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed several inbox items at once",
+   "msgid": "Changed several inbox items at once",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed the account email",
+   "msgid": "Changed the account email",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed the codes of {name}",
+   "msgid": "Changed the codes of {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed the floor of {name}: {from} → {to}",
+   "msgid": "Changed the floor of {name}: {from} → {to}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed the hand-over",
+   "msgid": "Changed the hand-over",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed the kind of {name}: {from} → {to}",
+   "msgid": "Changed the kind of {name}: {from} → {to}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed the mailbox",
+   "msgid": "Changed the mailbox",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed the parts of {name}",
+   "msgid": "Changed the parts of {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed the photo shown",
+   "msgid": "Changed the photo shown",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed the shape of {name}: {from} → {to}",
+   "msgid": "Changed the shape of {name}: {from} → {to}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed the status of {name}",
+   "msgid": "Changed the status of {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed the type of {name}",
+   "msgid": "Changed the type of {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed when guest access ends",
+   "msgid": "Changed when guest access ends",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed which notifications arrive",
+   "msgid": "Changed which notifications arrive",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "changed, value not recorded",
+   "msgid": "changed, value not recorded",
+   "files": [
+    "src/components/history/timeline.tsx"
+   ]
+  },
+  {
+   "key": "Changes to this place show here, newest first.",
+   "msgid": "Changes to this place show here, newest first.",
+   "files": [
+    "src/components/history/timeline.tsx"
+   ]
+  },
+  {
+   "key": "Changes to this thing show here, newest first.",
+   "msgid": "Changes to this thing show here, newest first.",
+   "files": [
+    "src/components/history/timeline.tsx"
+   ]
+  },
+  {
+   "key": "Checked an import",
+   "msgid": "Checked an import",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Checked for updates",
+   "msgid": "Checked for updates",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Checked what is in {name}",
+   "msgid": "Checked what is in {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Choices",
+   "msgid": "Choices",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/registries/convert-field-sheet.household.tsx",
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Chose where an import goes",
+   "msgid": "Chose where an import goes",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Claim changed",
+   "msgid": "Claim changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Claim contact",
+   "msgid": "Claim contact",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Claim deleted",
+   "msgid": "Claim deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Confirmed",
+   "msgid": "Confirmed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Confirmed a receipt",
+   "msgid": "Confirmed a receipt",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Connected to Homebox",
+   "msgid": "Connected to Homebox",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/import/inspect-step.tsx"
+   ]
+  },
+  {
+   "key": "Contact details changed",
+   "msgid": "Contact details changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Container",
+   "msgid": "Container",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/registries/labels.ts",
+    "src/graph/words.ts"
+   ]
+  },
+  {
+   "key": "Counted {name}: {found}",
+   "msgid": "Counted {name}: {found}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Counted {name}: {found} of {expected}",
+   "msgid": "Counted {name}: {found} of {expected}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Counted from",
+   "msgid": "Counted from",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Counted from the reading",
+   "msgid": "Counted from the reading",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Covered",
+   "msgid": "Covered",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Cropped a photo",
+   "msgid": "Cropped a photo",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Days of notice",
+   "msgid": "Days of notice",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Dealt with an inbox item",
+   "msgid": "Dealt with an inbox item",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Default warranty (months)",
+   "msgid": "Default warranty (months)",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Deleted {name} for good",
+   "msgid": "Deleted {name} for good",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/routes/_app/trash.tsx"
+   ]
+  },
+  {
+   "key": "Deleted a condition report",
+   "msgid": "Deleted a condition report",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Deleted a template",
+   "msgid": "Deleted a template",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Description",
+   "msgid": "Description",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Destroyed",
+   "msgid": "Destroyed",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Direction",
+   "msgid": "Direction",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/routes/_app/lending.tsx"
+   ]
+  },
+  {
+   "key": "Discarded a draft",
+   "msgid": "Discarded a draft",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Discarded a failed job",
+   "msgid": "Discarded a failed job",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Discarded a floor plan",
+   "msgid": "Discarded a floor plan",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Dismissed a tip",
+   "msgid": "Dismissed a tip",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Disposed of",
+   "msgid": "Disposed of",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Document added",
+   "msgid": "Document added",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Document changed",
+   "msgid": "Document changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Document deleted",
+   "msgid": "Document deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Document renewed",
+   "msgid": "Document renewed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Done on",
+   "msgid": "Done on",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/schedules/complete-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Downloaded an export",
+   "msgid": "Downloaded an export",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  }
+ ]
+}

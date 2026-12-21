@@ -1,0 +1,2035 @@
+{
+ "batch": "11",
+ "areas": [
+  "src/components/import"
+ ],
+ "messages": [
+  {
+   "key": "Adding search words",
+   "msgid": "Adding search words",
+   "files": [
+    "src/components/import/enrich-offer.tsx"
+   ]
+  },
+  {
+   "key": "Adjust mapping",
+   "msgid": "Adjust mapping",
+   "files": [
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "All {rows} rows are done. Rows that were skipped in the check were left out; cells kept as text are in each thing's notes.",
+   "msgid": "All {rows} rows are done. Rows that were skipped in the check were left out; cells kept as text are in each thing's notes.",
+   "files": [
+    "src/components/import/progress-step.tsx"
+   ]
+  },
+  {
+   "key": "Already imported by an earlier import, so it's skipped.",
+   "msgid": "Already imported by an earlier import, so it's skipped.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Also for <0>{personal}</0>",
+   "msgid": "Also for <0>{personal}</0>",
+   "files": [
+    "src/components/import/track-step.tsx"
+   ]
+  },
+  {
+   "key": "Also where a row goes when its place isn't made.",
+   "msgid": "Also where a row goes when its place isn't made.",
+   "files": [
+    "src/components/import/choices-step.tsx"
+   ]
+  },
+  {
+   "key": "An import takes at most {limit} rows. Split the file and import each part.",
+   "msgid": "An import takes at most {limit} rows. Split the file and import each part.",
+   "files": [
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "An old label's code (from another app)",
+   "msgid": "An old label's code (from another app)",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "And what the backup uses",
+   "msgid": "And what the backup uses",
+   "files": [
+    "src/components/import/track-step.tsx"
+   ]
+  },
+  {
+   "key": "API key",
+   "msgid": "API key",
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ]
+  },
+  {
+   "key": "Archived in Homebox, left out.",
+   "msgid": "Archived in Homebox, left out.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Archived items",
+   "msgid": "Archived items",
+   "files": [
+    "src/components/import/choices-step.tsx",
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Archived items aren't imported, sold ones included.",
+   "msgid": "Archived items aren't imported, sold ones included.",
+   "files": [
+    "src/components/import/choices-step.tsx"
+   ]
+  },
+  {
+   "key": "As boxes",
+   "msgid": "As boxes",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "As places",
+   "msgid": "As places",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "As the type's field is written in Settings → Account → Types, like warranty_months.",
+   "msgid": "As the type's field is written in Settings → Account → Types, like warranty_months.",
+   "files": [
+    "src/components/import/mapping-step.tsx"
+   ]
+  },
+  {
+   "key": "At most {max} characters.",
+   "msgid": "At most {max} characters.",
+   "files": [
+    "src/components/import/target-step.tsx",
+    "src/components/sheet/labels.ts",
+    "src/components/things/edit-form.tsx"
+   ]
+  },
+  {
+   "key": "by status",
+   "msgid": "by status",
+   "files": [
+    "src/components/import/entity-report.tsx",
+    "src/components/moving/moves-screen.tsx"
+   ]
+  },
+  {
+   "key": "Cancel the import",
+   "msgid": "Cancel the import",
+   "files": [
+    "src/components/import/archive-run.tsx",
+    "src/components/import/progress-step.tsx",
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "Cancel the import?",
+   "msgid": "Cancel the import?",
+   "files": [
+    "src/components/import/archive-run.tsx",
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "Changed",
+   "msgid": "Changed",
+   "files": [
+    "src/components/import/entity-report.tsx",
+    "src/components/labels/label-setup.tsx",
+    "src/components/places/contents-list.tsx",
+    "src/components/sheet/labels.ts"
+   ]
+  },
+  {
+   "key": "Check the address: it starts with http:// or https://.",
+   "msgid": "Check the address: it starts with http:// or https://.",
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ]
+  },
+  {
+   "key": "Check the import",
+   "msgid": "Check the import",
+   "files": [
+    "src/components/import/archive-run.tsx",
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "Check the import first, then import.",
+   "msgid": "Check the import first, then import.",
+   "files": [
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "Checking it on this device{0}{percent}%",
+   "msgid": "Checking it on this device{0}{percent}%",
+   "notes": [
+    "placeholder {0}: f.sep"
+   ],
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "Checking the file",
+   "msgid": "Checking the file",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "Choose a CSV file",
+   "msgid": "Choose a CSV file",
+   "files": [
+    "src/components/import/upload-step.tsx",
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "Choose a CSV file, or drop one here. It's read on this device first; nothing is imported until you've checked it.",
+   "msgid": "Choose a CSV file, or drop one here. It's read on this device first; nothing is imported until you've checked it.",
+   "files": [
+    "src/components/import/upload-step.tsx"
+   ]
+  },
+  {
+   "key": "Choose all",
+   "msgid": "Choose all",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Choose another file",
+   "msgid": "Choose another file",
+   "files": [
+    "src/components/import/archive-run.tsx",
+    "src/components/import/archive-step.tsx",
+    "src/map/floor-plan/notices.tsx"
+   ]
+  },
+  {
+   "key": "Choose none",
+   "msgid": "Choose none",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Choose the .zip file",
+   "msgid": "Choose the .zip file",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "Choose the .zip file the export made.",
+   "msgid": "Choose the .zip file the export made.",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "Choose the file",
+   "msgid": "Choose the file",
+   "files": [
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "Choose the file again",
+   "msgid": "Choose the file again",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "Choose the location first.",
+   "msgid": "Choose the location first.",
+   "files": [
+    "src/components/import/upload-step.tsx"
+   ]
+  },
+  {
+   "key": "Choose where to import it first.",
+   "msgid": "Choose where to import it first.",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "Choose which column is the name: every thing needs one.",
+   "msgid": "Choose which column is the name: every thing needs one.",
+   "files": [
+    "src/components/import/mapping-step.tsx"
+   ]
+  },
+  {
+   "key": "Chosen",
+   "msgid": "Chosen",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Column",
+   "msgid": "Column",
+   "files": [
+    "src/components/import/report-step.tsx"
+   ]
+  },
+  {
+   "key": "Column {n}",
+   "msgid": "Column {n}",
+   "files": [
+    "src/components/import/upload-step.tsx"
+   ]
+  },
+  {
+   "key": "Columns",
+   "msgid": "Columns",
+   "files": [
+    "src/components/import/mapping-step.tsx",
+    "src/components/labels/sheet-editor.tsx",
+    "src/components/sheet/bulk.tsx",
+    "src/components/sheet/sheet-view.tsx"
+   ]
+  },
+  {
+   "key": "Comes in, with a note",
+   "msgid": "Comes in, with a note",
+   "files": [
+    "src/components/import/entity-report.tsx"
+   ]
+  },
+  {
+   "key": "Coming from an older Homebox",
+   "msgid": "Coming from an older Homebox",
+   "files": [
+    "src/components/import/mapping-step.tsx"
+   ]
+  },
+  {
+   "key": "Connect",
+   "msgid": "Connect",
+   "files": [
+    "src/components/import/inspect-step.tsx",
+    "src/components/mailin/mailbox-settings.tsx",
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Connect to Homebox (optional)",
+   "msgid": "Connect to Homebox (optional)",
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't connect",
+   "msgid": "Couldn't connect",
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ]
+  },
+  {
+   "key": "Counted one by one in Kept; Homebox's quantity is kept in the notes.",
+   "msgid": "Counted one by one in Kept; Homebox's quantity is kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Custom fields",
+   "msgid": "Custom fields",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "date",
+   "msgid": "date",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Dates are written as",
+   "msgid": "Dates are written as",
+   "files": [
+    "src/components/import/choices-step.tsx"
+   ]
+  },
+  {
+   "key": "Dates: written the same way all through the file, like 2026-10-29 or 29/10/2026.",
+   "msgid": "Dates: written the same way all through the file, like 2026-10-29 or 29/10/2026.",
+   "files": [
+    "src/components/import/csv-help.tsx"
+   ]
+  },
+  {
+   "key": "Doesn't match this location's format rule ({rule}); kept in the notes.",
+   "msgid": "Doesn't match this location's format rule ({rule}); kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Don't import",
+   "msgid": "Don't import",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Download a sample CSV",
+   "msgid": "Download a sample CSV",
+   "files": [
+    "src/components/import/csv-help.tsx"
+   ]
+  },
+  {
+   "key": "Email",
+   "msgid": "Email",
+   "files": [
+    "src/components/import/inspect-step.tsx",
+    "src/components/notifications/settings/channels.tsx",
+    "src/components/notifications/settings/kinds.tsx",
+    "src/components/registries/contact-card.tsx",
+    "src/routes/gallery.tsx",
+    "src/routes/invite.tsx",
+    "src/routes/setup.tsx"
+   ]
+  },
+  {
+   "key": "Email and password",
+   "msgid": "Email and password",
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ]
+  },
+  {
+   "key": "Empty in every row",
+   "msgid": "Empty in every row",
+   "files": [
+    "src/components/import/mapping-step.tsx"
+   ]
+  },
+  {
+   "key": "Enter the passphrase chosen when it was exported to import them too. Without it, everything else is imported.",
+   "msgid": "Enter the passphrase chosen when it was exported to import them too. Without it, everything else is imported.",
+   "files": [
+    "src/components/import/kept-choices.tsx"
+   ]
+  },
+  {
+   "key": "Everything maps as it is: nothing needs a look.",
+   "msgid": "Everything maps as it is: nothing needs a look.",
+   "files": [
+    "src/components/import/entity-report.tsx"
+   ]
+  },
+  {
+   "key": "exported {0}",
+   "msgid": "exported {0}",
+   "notes": [
+    "placeholder {0}: f.day(collection.exportedAt)"
+   ],
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ]
+  },
+  {
+   "key": "Field key",
+   "msgid": "Field key",
+   "files": [
+    "src/components/import/mapping-step.tsx"
+   ]
+  },
+  {
+   "key": "For rows whose currency column is empty.",
+   "msgid": "For rows whose currency column is empty.",
+   "files": [
+    "src/components/import/choices-step.tsx"
+   ]
+  },
+  {
+   "key": "From the connection to Homebox. Choosing another relabels the amounts; it doesn't convert them.",
+   "msgid": "From the connection to Homebox. Choosing another relabels the amounts; it doesn't convert them.",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Give the new location a name.",
+   "msgid": "Give the new location a name.",
+   "files": [
+    "src/components/import/target-step.tsx"
+   ]
+  },
+  {
+   "key": "Give the new type a name (at most {max} characters).",
+   "msgid": "Give the new type a name (at most {max} characters).",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Homebox address",
+   "msgid": "Homebox address",
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ]
+  },
+  {
+   "key": "Homebox didn't accept that. Check the address and the sign-in details.",
+   "msgid": "Homebox didn't accept that. Check the address and the sign-in details.",
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ]
+  },
+  {
+   "key": "Homebox keeps numbers whole, so any decimals were already lost there.",
+   "msgid": "Homebox keeps numbers whole, so any decimals were already lost there.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Homebox types",
+   "msgid": "Homebox types",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Homebox v0.26.1 or newer (v0.27.0 recommended): Collection → Tools → Backup & Restore → Create Backup → Download. Older than v0.26: import its spreadsheet export, or update a copy of Homebox first.",
+   "msgid": "Homebox v0.26.1 or newer (v0.27.0 recommended): Collection → Tools → Backup & Restore → Create Backup → Download. Older than v0.26: import its spreadsheet export, or update a copy of Homebox first.",
+   "files": [
+    "src/components/import/source-step.tsx"
+   ]
+  },
+  {
+   "key": "Homebox's currency, <0>{fromConnection}</0>, isn't turned on in Kept. An instance admin can turn it on in Admin → Currencies.",
+   "msgid": "Homebox's currency, <0>{fromConnection}</0>, isn't turned on in Kept. An instance admin can turn it on in Admin → Currencies.",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Homebox's export has no currency. Choosing one relabels the amounts; it doesn't convert them.",
+   "msgid": "Homebox's export has no currency. Choosing one relabels the amounts; it doesn't convert them.",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Homebox's types are matched to Kept's by name, and its custom fields are added to their types. The check shows what that does before anything is imported.",
+   "msgid": "Homebox's types are matched to Kept's by name, and its custom fields are added to their types. The check shows what that does before anything is imported.",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "How importing works",
+   "msgid": "How importing works",
+   "files": [
+    "src/components/import/csv-help.tsx"
+   ]
+  },
+  {
+   "key": "If Homebox says \"Topic has been Shutdown\"",
+   "msgid": "If Homebox says \"Topic has been Shutdown\"",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "Import a Homebox export instead",
+   "msgid": "Import a Homebox export instead",
+   "files": [
+    "src/components/import/mapping-step.tsx"
+   ]
+  },
+  {
+   "key": "Import another file",
+   "msgid": "Import another file",
+   "files": [
+    "src/components/import/progress-step.tsx"
+   ]
+  },
+  {
+   "key": "Import cancelled",
+   "msgid": "Import cancelled",
+   "files": [
+    "src/components/import/archive-run.tsx",
+    "src/components/import/progress-step.tsx"
+   ]
+  },
+  {
+   "key": "Import from",
+   "msgid": "Import from",
+   "files": [
+    "src/components/import/source-step.tsx"
+   ]
+  },
+  {
+   "key": "Import into",
+   "msgid": "Import into",
+   "files": [
+    "src/components/import/upload-step.tsx"
+   ]
+  },
+  {
+   "key": "Import it as a spreadsheet",
+   "msgid": "Import it as a spreadsheet",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "Import something else",
+   "msgid": "Import something else",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "Imported",
+   "msgid": "Imported",
+   "files": [
+    "src/components/import/archive-run.tsx",
+    "src/components/import/upload-step.tsx"
+   ]
+  },
+  {
+   "key": "Imported into {locationName}",
+   "msgid": "Imported into {locationName}",
+   "files": [
+    "src/components/import/progress-step.tsx"
+   ]
+  },
+  {
+   "key": "Imported into <0>{name}</0>",
+   "msgid": "Imported into <0>{name}</0>",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "Imported rows",
+   "msgid": "Imported rows",
+   "files": [
+    "src/components/import/progress-step.tsx"
+   ]
+  },
+  {
+   "key": "Imported, with a note",
+   "msgid": "Imported, with a note",
+   "files": [
+    "src/components/import/entity-report.tsx"
+   ]
+  },
+  {
+   "key": "Importing",
+   "msgid": "Importing",
+   "files": [
+    "src/components/import/upload-step.tsx"
+   ]
+  },
+  {
+   "key": "Importing adds things to a location, so it's for its owners and admins. Ask one of them, or import into a location of your own.",
+   "msgid": "Importing adds things to a location, so it's for its owners and admins. Ask one of them, or import into a location of your own.",
+   "files": [
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "Importing into {locationName}",
+   "msgid": "Importing into {locationName}",
+   "files": [
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "Importing into <0>{name}</0>",
+   "msgid": "Importing into <0>{name}</0>",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "Importing…",
+   "msgid": "Importing…",
+   "files": [
+    "src/components/import/archive-run.tsx",
+    "src/components/import/progress-step.tsx"
+   ]
+  },
+  {
+   "key": "In any of Kept's languages. Off, the type is kept in the notes.",
+   "msgid": "In any of Kept's languages. Off, the type is kept in the notes.",
+   "files": [
+    "src/components/import/choices-step.tsx"
+   ]
+  },
+  {
+   "key": "In Homebox, open Collection → Tools → Backup & Restore and choose Create Backup. When the backup is listed, Download it: that .zip is the file.",
+   "msgid": "In Homebox, open Collection → Tools → Backup & Restore and choose Create Backup. When the backup is listed, Download it: that .zip is the file.",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "It has no manifest.json, so it isn't an export from Homebox v0.26.1 or newer. A Homebox older than v0.26 can't make one: update a copy of it to v0.27.0 and export again, or import its spreadsheet (CSV) export instead.",
+   "msgid": "It has no manifest.json, so it isn't an export from Homebox v0.26.1 or newer. A Homebox older than v0.26 can't make one: update a copy of it to v0.27.0 and export again, or import its spreadsheet (CSV) export instead.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "It hasn't moved for a while. What it already imported stays.",
+   "msgid": "It hasn't moved for a while. What it already imported stays.",
+   "files": [
+    "src/components/import/progress-step.tsx"
+   ]
+  },
+  {
+   "key": "It holds a link to somewhere outside the archive.",
+   "msgid": "It holds a link to somewhere outside the archive.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "It holds encrypted secrets",
+   "msgid": "It holds encrypted secrets",
+   "files": [
+    "src/components/import/kept-choices.tsx"
+   ]
+  },
+  {
+   "key": "It holds more than {n} files.",
+   "msgid": "It holds more than {n} files.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "It holds other items, so it came in as a box.",
+   "msgid": "It holds other items, so it came in as a box.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "It holds other items, so it comes in as a box.",
+   "msgid": "It holds other items, so it comes in as a box.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "It isn't an export Kept can read. Export it again and try once more.",
+   "msgid": "It isn't an export Kept can read. Export it again and try once more.",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "It runs in the background; the things gain their words over the next minutes.",
+   "msgid": "It runs in the background; the things gain their words over the next minutes.",
+   "files": [
+    "src/components/import/enrich-offer.tsx"
+   ]
+  },
+  {
+   "key": "It stopped after {rows} rows. What it imported before stopping stays in {locationName}.",
+   "msgid": "It stopped after {rows} rows. What it imported before stopping stays in {locationName}.",
+   "files": [
+    "src/components/import/progress-step.tsx"
+   ]
+  },
+  {
+   "key": "It stops after the rows it's working on. Things it already imported stay; import the file again later and those rows are skipped.",
+   "msgid": "It stops after the rows it's working on. Things it already imported stay; import the file again later and those rows are skipped.",
+   "files": [
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "It stops after what it's working on. What it already imported stays; import the same export again later and that is skipped.",
+   "msgid": "It stops after what it's working on. What it already imported stays; import the same export again later and that is skipped.",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "It was imported before Kept read Homebox the way it does now. Choose what to put right; one Undo takes it all back.",
+   "msgid": "It was imported before Kept read Homebox the way it does now. Choose what to put right; one Undo takes it all back.",
+   "files": [
+    "src/components/import/repair.tsx"
+   ]
+  },
+  {
+   "key": "It's from a newer version than this Kept reads. Update Kept, then import it.",
+   "msgid": "It's from a newer version than this Kept reads. Update Kept, then import it.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "It's incomplete: the download or the copy stopped before the end.",
+   "msgid": "It's incomplete: the download or the copy stopped before the end.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "It's larger than {gb} GB.",
+   "msgid": "It's larger than {gb} GB.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "It's protected with a ZIP password, which Kept can't open. Export it again without one.",
+   "msgid": "It's protected with a ZIP password, which Kept can't open. Export it again without one.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Item",
+   "msgid": "Item",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Items with quantity 0",
+   "msgid": "Items with quantity 0",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Its description isn't kept: places in Kept have no notes.",
+   "msgid": "Its description isn't kept: places in Kept have no notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Its tags aren't kept: in Kept only things have tags.",
+   "msgid": "Its tags aren't kept: in Kept only things have tags.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Its timezone and currency are this device's; change them later in Location settings.",
+   "msgid": "Its timezone and currency are this device's; change them later in Location settings.",
+   "files": [
+    "src/components/import/target-step.tsx"
+   ]
+  },
+  {
+   "key": "Keep 0 or archive",
+   "msgid": "Keep 0 or archive",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Keep importing",
+   "msgid": "Keep importing",
+   "files": [
+    "src/components/import/archive-run.tsx",
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "Keep in notes",
+   "msgid": "Keep in notes",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Keep uploading",
+   "msgid": "Keep uploading",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "Kept can't hold this record yet; its text is kept in the thing's notes.",
+   "msgid": "Kept can't hold this record yet; its text is kept in the thing's notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Kept can't read this archive",
+   "msgid": "Kept can't read this archive",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "Kept has no icon like Homebox's; the type's own icon is used.",
+   "msgid": "Kept has no icon like Homebox's; the type's own icon is used.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Kept reads its asset IDs, so old Homebox labels still scan, and its archived and sold items, warranties and insured column. A spreadsheet can't carry photos, files, maintenance or items inside items: for those, update a copy of Homebox to v0.26.1 or newer (v0.27.0 recommended) and import its export ZIP.",
+   "msgid": "Kept reads its asset IDs, so old Homebox labels still scan, and its archived and sold items, warranties and insured column. A spreadsheet can't carry photos, files, maintenance or items inside items: for those, update a copy of Homebox to v0.26.1 or newer (v0.27.0 recommended) and import its export ZIP.",
+   "files": [
+    "src/components/import/mapping-step.tsx"
+   ]
+  },
+  {
+   "key": "Kept type for {name}",
+   "msgid": "Kept type for {name}",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Leave out",
+   "msgid": "Leave out",
+   "files": [
+    "src/components/import/choices-step.tsx",
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Leave out Homebox's starter places and tags",
+   "msgid": "Leave out Homebox's starter places and tags",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Left out: no item has a value for it.",
+   "msgid": "Left out: no item has a value for it.",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Locations that look like boxes",
+   "msgid": "Locations that look like boxes",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Longer than {max} characters; kept in the notes.",
+   "msgid": "Longer than {max} characters; kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Longer than a brand name can be ({max} characters); kept in the notes.",
+   "msgid": "Longer than a brand name can be ({max} characters); kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Longer than a shop name can be ({max} characters); kept in the notes.",
+   "msgid": "Longer than a shop name can be ({max} characters); kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Lowercase letters, digits and _, starting with a letter.",
+   "msgid": "Lowercase letters, digits and _, starting with a letter.",
+   "files": [
+    "src/components/import/mapping-step.tsx"
+   ]
+  },
+  {
+   "key": "Made in your account, with its own Unplaced area.",
+   "msgid": "Made in your account, with its own Unplaced area.",
+   "files": [
+    "src/components/import/target-step.tsx"
+   ]
+  },
+  {
+   "key": "Make the places the file names that don't exist yet",
+   "msgid": "Make the places the file names that don't exist yet",
+   "files": [
+    "src/components/import/choices-step.tsx"
+   ]
+  },
+  {
+   "key": "Manual link",
+   "msgid": "Manual link",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Mapped",
+   "msgid": "Mapped",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Match the columns",
+   "msgid": "Match the columns",
+   "files": [
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "Match the type column to your types by name",
+   "msgid": "Match the type column to your types by name",
+   "files": [
+    "src/components/import/choices-step.tsx"
+   ]
+  },
+  {
+   "key": "Money is turned off in this location; kept in the notes.",
+   "msgid": "Money is turned off in this location; kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Name of the new type",
+   "msgid": "Name of the new type",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Needs a connection. Choose the file again when you're back online.",
+   "msgid": "Needs a connection. Choose the file again when you're back online.",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "Needs a look",
+   "msgid": "Needs a look",
+   "files": [
+    "src/components/import/entity-report.tsx",
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "New type \"{typeName}\"",
+   "msgid": "New type \"{typeName}\"",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "New type…",
+   "msgid": "New type…",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "No column is a currency, so every price is in this one.",
+   "msgid": "No column is a currency, so every price is in this one.",
+   "files": [
+    "src/components/import/choices-step.tsx"
+   ]
+  },
+  {
+   "key": "No column is a place, so every row goes here.",
+   "msgid": "No column is a place, so every row goes here.",
+   "files": [
+    "src/components/import/choices-step.tsx"
+   ]
+  },
+  {
+   "key": "No name, so it's skipped.",
+   "msgid": "No name, so it's skipped.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "No such place, and new places aren't made; it goes to the default place.",
+   "msgid": "No such place, and new places aren't made; it goes to the default place.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "No type",
+   "msgid": "No type",
+   "files": [
+    "src/components/import/homebox-choices.tsx",
+    "src/components/places/contents-list.tsx",
+    "src/components/sharelinks/shared-view.tsx",
+    "src/components/sheet/sheet-view.tsx",
+    "src/components/tags/tag-page.tsx",
+    "src/components/things/names.ts"
+   ]
+  },
+  {
+   "key": "No type has this name; kept in the notes.",
+   "msgid": "No type has this name; kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "No type keeps things as they are, without a type's fields. A new type is made with the name you give it.",
+   "msgid": "No type keeps things as they are, without a type's fields. A new type is made with the name you give it.",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Nobody is invited by the import: invite each person yourself, with their email.",
+   "msgid": "Nobody is invited by the import: invite each person yourself, with their email.",
+   "files": [
+    "src/components/import/kept-choices.tsx"
+   ]
+  },
+  {
+   "key": "Not a condition Kept knows; kept in the notes.",
+   "msgid": "Not a condition Kept knows; kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Not a currency turned on in Kept; the price is kept in the notes.",
+   "msgid": "Not a currency turned on in Kept; the price is kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Not a date written as {format}; kept in the notes.",
+   "msgid": "Not a date written as {format}; kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Not a field of this row's type; kept in the notes.",
+   "msgid": "Not a field of this row's type; kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Not a price; kept in the notes.",
+   "msgid": "Not a price; kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Not a quantity; kept in the notes.",
+   "msgid": "Not a quantity; kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Not a value this field can hold; kept in the notes.",
+   "msgid": "Not a value this field can hold; kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Not a web link (http or https); kept in the notes.",
+   "msgid": "Not a web link (http or https); kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Not added as a tag (too long, or too many tags); kept in the notes.",
+   "msgid": "Not added as a tag (too long, or too many tags); kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Not added as another name (too long, or too many); kept in the notes.",
+   "msgid": "Not added as another name (too long, or too many); kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Not checked",
+   "msgid": "Not checked",
+   "files": [
+    "src/components/import/upload-step.tsx"
+   ]
+  },
+  {
+   "key": "Not imported: a file type Kept doesn't keep.",
+   "msgid": "Not imported: a file type Kept doesn't keep.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Not something Kept reads from an export; ignored.",
+   "msgid": "Not something Kept reads from an export; ignored.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Nothing has been imported yet. To import this file later, choose it again.",
+   "msgid": "Nothing has been imported yet. To import this file later, choose it again.",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "Nothing to import",
+   "msgid": "Nothing to import",
+   "files": [
+    "src/components/import/archive-run.tsx",
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "Nothing was imported",
+   "msgid": "Nothing was imported",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "Nothing was imported, and no location was made.",
+   "msgid": "Nothing was imported, and no location was made.",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "Notifiers are never imported: their addresses can hold passwords.",
+   "msgid": "Notifiers are never imported: their addresses can hold passwords.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "number",
+   "msgid": "number",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "One Homebox collection",
+   "msgid": "One Homebox collection",
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ]
+  },
+  {
+   "key": "One of Homebox's starter places or tags, empty and unused, left out.",
+   "msgid": "One of Homebox's starter places or tags, empty and unused, left out.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "One of its data files is too large to read.",
+   "msgid": "One of its data files is too large to read.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "One of its file names points outside the archive.",
+   "msgid": "One of its file names points outside the archive.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "One of its files unpacks to far more than its size, the way a booby-trapped archive does.",
+   "msgid": "One of its files unpacks to far more than its size, the way a booby-trapped archive does.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "One thing per row, with a header row naming the columns.",
+   "msgid": "One thing per row, with a header row naming the columns.",
+   "files": [
+    "src/components/import/source-step.tsx"
+   ]
+  },
+  {
+   "key": "One with a sale still ends sold.",
+   "msgid": "One with a sale still ends sold.",
+   "files": [
+    "src/components/import/choices-step.tsx"
+   ]
+  },
+  {
+   "key": "Only a consumable can have quantity 0; kept in the notes.",
+   "msgid": "Only a consumable can have quantity 0; kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Only owners and admins can import",
+   "msgid": "Only owners and admins can import",
+   "files": [
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "Only owners and admins can import into a location.",
+   "msgid": "Only owners and admins can import into a location.",
+   "files": [
+    "src/components/import/upload-step.tsx"
+   ]
+  },
+  {
+   "key": "Only owners and admins of this location can import into it.",
+   "msgid": "Only owners and admins of this location can import into it.",
+   "files": [
+    "src/components/import/archive-run.tsx",
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "Only the empty ones: <0>{seededList}</0>.",
+   "msgid": "Only the empty ones: <0>{seededList}</0>.",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Open {locationName}",
+   "msgid": "Open {locationName}",
+   "files": [
+    "src/components/import/progress-step.tsx"
+   ]
+  },
+  {
+   "key": "Open the location",
+   "msgid": "Open the location",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "Open the map",
+   "msgid": "Open the map",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "Open the secrets",
+   "msgid": "Open the secrets",
+   "files": [
+    "src/components/import/kept-choices.tsx"
+   ]
+  },
+  {
+   "key": "Opening them needs HTTPS. Over plain HTTP everything else is imported without them; to bring them over too, import this file at Kept’s HTTPS address.",
+   "msgid": "Opening them needs HTTPS. Over plain HTTP everything else is imported without them; to bring them over too, import this file at Kept’s HTTPS address.",
+   "files": [
+    "src/components/import/kept-choices.tsx"
+   ]
+  },
+  {
+   "key": "Partly as text",
+   "msgid": "Partly as text",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Password",
+   "msgid": "Password",
+   "files": [
+    "src/components/import/inspect-step.tsx",
+    "src/components/mailin/mailbox-settings.tsx",
+    "src/routes/gallery.tsx",
+    "src/routes/invite.tsx",
+    "src/routes/setup.tsx",
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "People to invite",
+   "msgid": "People to invite",
+   "files": [
+    "src/components/import/kept-choices.tsx"
+   ]
+  },
+  {
+   "key": "Place (a path like Garage > Shelf A)",
+   "msgid": "Place (a path like Garage > Shelf A)",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Place: from the top down, separated by >, like Garage > Shelf A. Another separator can be chosen.",
+   "msgid": "Place: from the top down, separated by >, like Garage > Shelf A. Another separator can be chosen.",
+   "files": [
+    "src/components/import/csv-help.tsx"
+   ]
+  },
+  {
+   "key": "Prices are in",
+   "msgid": "Prices are in",
+   "files": [
+    "src/components/import/choices-step.tsx",
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "prices in <0>{0}</0>",
+   "msgid": "prices in <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: collection.currency"
+   ],
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ]
+  },
+  {
+   "key": "Prices: a number, without the currency sign.",
+   "msgid": "Prices: a number, without the currency sign.",
+   "files": [
+    "src/components/import/csv-help.tsx"
+   ]
+  },
+  {
+   "key": "Purchase date",
+   "msgid": "Purchase date",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Quantity 0 in Homebox, kept: its type is one you run out of.",
+   "msgid": "Quantity 0 in Homebox, kept: its type is one you run out of.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Quantity 0 in Homebox, left out.",
+   "msgid": "Quantity 0 in Homebox, left out.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Quantity 0 in Homebox; it came in archived.",
+   "msgid": "Quantity 0 in Homebox; it came in archived.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Quantity 0 in Homebox; it came in as 1.",
+   "msgid": "Quantity 0 in Homebox; it came in as 1.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Quantity 0 in Homebox; it comes in archived.",
+   "msgid": "Quantity 0 in Homebox; it comes in archived.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Quantity 0 in Homebox; it comes in as 1.",
+   "msgid": "Quantity 0 in Homebox; it comes in as 1.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Read by the Homebox preset",
+   "msgid": "Read by the Homebox preset",
+   "files": [
+    "src/components/import/mapping-step.tsx"
+   ]
+  },
+  {
+   "key": "Reading the archive…",
+   "msgid": "Reading the archive…",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "Reads the version, the collection's currency and its members. Used once, never stored.",
+   "msgid": "Reads the version, the collection's currency and its members. Used once, never stored.",
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ]
+  },
+  {
+   "key": "Recent imports here",
+   "msgid": "Recent imports here",
+   "files": [
+    "src/components/import/upload-step.tsx"
+   ]
+  },
+  {
+   "key": "Rename <0>{0}</0> to <1>{to}</1>",
+   "msgid": "Rename <0>{0}</0> to <1>{to}</1>",
+   "notes": [
+    "placeholder {0}: y.name"
+   ],
+   "files": [
+    "src/components/import/repair.tsx"
+   ]
+  },
+  {
+   "key": "Repair",
+   "msgid": "Repair",
+   "files": [
+    "src/components/import/repair.tsx"
+   ]
+  },
+  {
+   "key": "Repair this import",
+   "msgid": "Repair this import",
+   "files": [
+    "src/components/import/repair.tsx"
+   ]
+  },
+  {
+   "key": "Repaired the import",
+   "msgid": "Repaired the import",
+   "files": [
+    "src/components/import/repair.tsx"
+   ]
+  },
+  {
+   "key": "Restart Homebox and export again: v0.26 exports once each time it starts. v0.27.0 doesn't have this limit.",
+   "msgid": "Restart Homebox and export again: v0.26 exports once each time it starts. v0.27.0 doesn't have this limit.",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "Resume to carry on from row {done}",
+   "msgid": "Resume to carry on from row {done}",
+   "files": [
+    "src/components/import/progress-step.tsx"
+   ]
+  },
+  {
+   "key": "Resume to carry on where it stopped",
+   "msgid": "Resume to carry on where it stopped",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "Row {row}, {column}, is longer than {limitCell} characters. Shorten it and try again.",
+   "msgid": "Row {row}, {column}, is longer than {limitCell} characters. Shorten it and try again.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Row {rowNo}",
+   "msgid": "Row {rowNo}",
+   "files": [
+    "src/components/import/report-step.tsx"
+   ]
+  },
+  {
+   "key": "Row ID (so a re-import skips it)",
+   "msgid": "Row ID (so a re-import skips it)",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Row number, column or reason",
+   "msgid": "Row number, column or reason",
+   "files": [
+    "src/components/import/report-step.tsx"
+   ]
+  },
+  {
+   "key": "Rows",
+   "msgid": "Rows",
+   "files": [
+    "src/components/import/report-step.tsx",
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Rows without a place go to",
+   "msgid": "Rows without a place go to",
+   "files": [
+    "src/components/import/choices-step.tsx"
+   ]
+  },
+  {
+   "key": "Search {locationName}",
+   "msgid": "Search {locationName}",
+   "files": [
+    "src/components/import/progress-step.tsx"
+   ]
+  },
+  {
+   "key": "Search Homebox types",
+   "msgid": "Search Homebox types",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Search rows",
+   "msgid": "Search rows",
+   "files": [
+    "src/components/import/report-step.tsx"
+   ]
+  },
+  {
+   "key": "Search the report",
+   "msgid": "Search the report",
+   "files": [
+    "src/components/import/entity-report.tsx"
+   ]
+  },
+  {
+   "key": "Secret fields aren't imported; add it on the thing.",
+   "msgid": "Secret fields aren't imported; add it on the thing.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "See what was imported",
+   "msgid": "See what was imported",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "Set to 1",
+   "msgid": "Set to 1",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Sign in with",
+   "msgid": "Sign in with",
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ]
+  },
+  {
+   "key": "Skip",
+   "msgid": "Skip",
+   "files": [
+    "src/components/import/inspect-step.tsx",
+    "src/components/places/unplaced-sort.tsx",
+    "src/components/things/create-sheet.tsx",
+    "src/routes/_app/locations.new.tsx"
+   ]
+  },
+  {
+   "key": "Skipped",
+   "msgid": "Skipped",
+   "files": [
+    "src/components/import/entity-report.tsx",
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Someone changed this import in the meantime. It has been reloaded; check it and try again.",
+   "msgid": "Someone changed this import in the meantime. It has been reloaded; check it and try again.",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "Start again",
+   "msgid": "Start again",
+   "files": [
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "Start with what you need; turn anything else on later in Location settings → What to track. Turning something off never deletes anything.",
+   "msgid": "Start with what you need; turn anything else on later in Location settings → What to track. Turning something off never deletes anything.",
+   "files": [
+    "src/components/import/track-step.tsx"
+   ]
+  },
+  {
+   "key": "Still yours, put away, as in Homebox's archive. One with a sale ends sold instead.",
+   "msgid": "Still yours, put away, as in Homebox's archive. One with a sale ends sold instead.",
+   "files": [
+    "src/components/import/choices-step.tsx"
+   ]
+  },
+  {
+   "key": "Stop and leave",
+   "msgid": "Stop and leave",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "Stop the upload?",
+   "msgid": "Stop the upload?",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "Tags and other names: separated by commas.",
+   "msgid": "Tags and other names: separated by commas.",
+   "files": [
+    "src/components/import/csv-help.tsx"
+   ]
+  },
+  {
+   "key": "text",
+   "msgid": "text",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "That address is on a private network. An instance admin can allow private addresses in Admin → Settings.",
+   "msgid": "That address is on a private network. An instance admin can allow private addresses in Admin → Settings.",
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ]
+  },
+  {
+   "key": "That passphrase doesn't open this export's secrets.",
+   "msgid": "That passphrase doesn't open this export's secrets.",
+   "files": [
+    "src/components/import/kept-choices.tsx"
+   ]
+  },
+  {
+   "key": "The check reads every row the way the import will, and changes nothing. It shows what would be added, what would be kept as text, and what would be skipped.",
+   "msgid": "The check reads every row the way the import will, and changes nothing. It shows what would be added, what would be kept as text, and what would be skipped.",
+   "files": [
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "The check reads the whole export the way the import will, and changes nothing. It shows what would be added, which printed labels keep their codes, and what can't come across.",
+   "msgid": "The check reads the whole export the way the import will, and changes nothing. It shows what would be added, which printed labels keep their codes, and what can't come across.",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "The columns Kept reads",
+   "msgid": "The columns Kept reads",
+   "files": [
+    "src/components/import/csv-help.tsx"
+   ]
+  },
+  {
+   "key": "The date is in the future; kept in the notes.",
+   "msgid": "The date is in the future; kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "The dates in the file read more than one way (is 03/04 the 3rd of April or the 4th of March?). Check this one.",
+   "msgid": "The dates in the file read more than one way (is 03/04 the 3rd of April or the 4th of March?). Check this one.",
+   "files": [
+    "src/components/import/choices-step.tsx"
+   ]
+  },
+  {
+   "key": "The file changed while it was being sent. Choose it again.",
+   "msgid": "The file changed while it was being sent. Choose it again.",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "The file didn't arrive whole, so nothing was imported. Choose it again.",
+   "msgid": "The file didn't arrive whole, so nothing was imported. Choose it again.",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "The file has no rows.",
+   "msgid": "The file has no rows.",
+   "files": [
+    "src/components/import/report-step.tsx"
+   ]
+  },
+  {
+   "key": "The file is larger than Kept takes, so it's left out.",
+   "msgid": "The file is larger than Kept takes, so it's left out.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "The file isn't in the archive, so it's left out.",
+   "msgid": "The file isn't in the archive, so it's left out.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "The first row names the columns, in any of Kept's languages. Kept matches the names it knows, and you choose the rest in the next step. Only a name is needed.",
+   "msgid": "The first row names the columns, in any of Kept's languages. Kept matches the names it knows, and you choose the rest in the next step. Only a name is needed.",
+   "files": [
+    "src/components/import/csv-help.tsx"
+   ]
+  },
+  {
+   "key": "The Homebox collection <0>{0}</0>",
+   "msgid": "The Homebox collection <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: collection.name"
+   ],
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ]
+  },
+  {
+   "key": "The Homebox export",
+   "msgid": "The Homebox export",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "The import stopped",
+   "msgid": "The import stopped",
+   "files": [
+    "src/components/import/archive-run.tsx",
+    "src/components/import/progress-step.tsx"
+   ]
+  },
+  {
+   "key": "The Kept export",
+   "msgid": "The Kept export",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "The location's currency ({locationCurrency})",
+   "msgid": "The location's currency ({locationCurrency})",
+   "files": [
+    "src/components/import/choices-step.tsx"
+   ]
+  },
+  {
+   "key": "The name is longer than {max} characters, so it's skipped.",
+   "msgid": "The name is longer than {max} characters, so it's skipped.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "The notes are cut to {max} characters.",
+   "msgid": "The notes are cut to {max} characters.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "The passphrase opened them. They stay encrypted until the import writes them.",
+   "msgid": "The passphrase opened them. They stay encrypted until the import writes them.",
+   "files": [
+    "src/components/import/kept-choices.tsx"
+   ]
+  },
+  {
+   "key": "The place column separates places with",
+   "msgid": "The place column separates places with",
+   "files": [
+    "src/components/import/choices-step.tsx"
+   ]
+  },
+  {
+   "key": "The purchase is incomplete; kept in the notes.",
+   "msgid": "The purchase is incomplete; kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "The row has no type, so it has no fields; kept in the notes.",
+   "msgid": "The row has no type, so it has no fields; kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "The same as row {row}, so it's skipped.",
+   "msgid": "The same as row {row}, so it's skipped.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "The secrets will be imported",
+   "msgid": "The secrets will be imported",
+   "files": [
+    "src/components/import/kept-choices.tsx"
+   ]
+  },
+  {
+   "key": "The upload didn't finish",
+   "msgid": "The upload didn't finish",
+   "files": [
+    "src/components/import/archive-run.tsx",
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "These look like boxes",
+   "msgid": "These look like boxes",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "They aren't imported. What's inside one comes in, in its place.",
+   "msgid": "They aren't imported. What's inside one comes in, in its place.",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "They come in as 1, and the notes say \"Quantity in Homebox: 0\".",
+   "msgid": "They come in as 1, and the notes say \"Quantity in Homebox: 0\".",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "This archive is too large to import.",
+   "msgid": "This archive is too large to import.",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "This code is already on something else, so it isn't added.",
+   "msgid": "This code is already on something else, so it isn't added.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "This currency isn't turned on in Kept; the prices are kept in the notes.",
+   "msgid": "This currency isn't turned on in Kept; the prices are kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "This file can't be imported",
+   "msgid": "This file can't be imported",
+   "files": [
+    "src/components/import/archive-step.tsx",
+    "src/components/import/upload-step.tsx"
+   ]
+  },
+  {
+   "key": "This file can't be read any more. Choose it again.",
+   "msgid": "This file can't be read any more. Choose it again.",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "This file can't be read as CSV. Save it from your spreadsheet as CSV (UTF-8) and try again.",
+   "msgid": "This file can't be read as CSV. Save it from your spreadsheet as CSV (UTF-8) and try again.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "This file has {columns} columns; an import takes at most {limitColumns}.",
+   "msgid": "This file has {columns} columns; an import takes at most {limitColumns}.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "This file has {rows} rows; an import takes at most {limitRows}. Split it into smaller files.",
+   "msgid": "This file has {rows} rows; an import takes at most {limitRows}. Split it into smaller files.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "This file has no rows under its header row.",
+   "msgid": "This file has no rows under its header row.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "This file is {bytes}; an import takes at most {gb} GB.",
+   "msgid": "This file is {bytes}; an import takes at most {gb} GB.",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2055 @@
+{
+ "batch": "05",
+ "areas": [
+  "src/components/capture",
+  "src/components/charts",
+  "src/components/claims",
+  "src/components/codes",
+  "src/components/condition"
+ ],
+ "messages": [
+  {
+   "key": "Find a place",
+   "msgid": "Find a place",
+   "files": [
+    "src/components/capture/place-chip.tsx",
+    "src/components/filters/registry.tsx"
+   ]
+  },
+  {
+   "key": "Finding things with a meter…",
+   "msgid": "Finding things with a meter…",
+   "files": [
+    "src/components/capture/reading-target.tsx"
+   ]
+  },
+  {
+   "key": "Finding where you are…",
+   "msgid": "Finding where you are…",
+   "files": [
+    "src/components/capture/place-chip.tsx",
+    "src/components/location-position.tsx"
+   ]
+  },
+  {
+   "key": "Five photos at most. Send these, then take the next wall.",
+   "msgid": "Five photos at most. Send these, then take the next wall.",
+   "files": [
+    "src/components/capture/capture-screen.tsx"
+   ]
+  },
+  {
+   "key": "From the label, tap to change",
+   "msgid": "From the label, tap to change",
+   "files": [
+    "src/components/capture/place-chip.tsx"
+   ]
+  },
+  {
+   "key": "from this phone, as of last sync {asOf}",
+   "msgid": "from this phone, as of last sync {asOf}",
+   "files": [
+    "src/components/capture/recognised.tsx"
+   ]
+  },
+  {
+   "key": "Gallery",
+   "msgid": "Gallery",
+   "files": [
+    "src/components/capture/gallery-import.tsx"
+   ]
+  },
+  {
+   "key": "Hold steady, fill the frame, original kept",
+   "msgid": "Hold steady, fill the frame, original kept",
+   "files": [
+    "src/components/capture/capture-screen.tsx"
+   ]
+  },
+  {
+   "key": "How to allow it",
+   "msgid": "How to allow it",
+   "files": [
+    "src/components/capture/file-fallback.tsx"
+   ]
+  },
+  {
+   "key": "In Try Kept no AI runs: every room photo gives the same sample results.",
+   "msgid": "In Try Kept no AI runs: every room photo gives the same sample results.",
+   "files": [
+    "src/components/capture/room-tray.tsx"
+   ]
+  },
+  {
+   "key": "In your own Kept, Capture opens the camera here. Photos you pick stay in this tab.",
+   "msgid": "In your own Kept, Capture opens the camera here. Photos you pick stay in this tab.",
+   "files": [
+    "src/components/capture/file-fallback.tsx"
+   ]
+  },
+  {
+   "key": "iPhone: Settings › Safari › Camera › Allow, then reopen Kept.",
+   "msgid": "iPhone: Settings › Safari › Camera › Allow, then reopen Kept.",
+   "files": [
+    "src/components/capture/file-fallback.tsx"
+   ]
+  },
+  {
+   "key": "Keep",
+   "msgid": "Keep",
+   "files": [
+    "src/components/capture/shared-sheet.tsx",
+    "src/components/hints/tour-keep.tsx",
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "Keep as",
+   "msgid": "Keep as",
+   "files": [
+    "src/components/capture/shared-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Keep capturing",
+   "msgid": "Keep capturing",
+   "files": [
+    "src/components/capture/summary.tsx"
+   ]
+  },
+  {
+   "key": "Kept can't use the camera",
+   "msgid": "Kept can't use the camera",
+   "files": [
+    "src/components/capture/file-fallback.tsx"
+   ]
+  },
+  {
+   "key": "Kept label in view",
+   "msgid": "Kept label in view",
+   "files": [
+    "src/components/capture/recognised.tsx"
+   ]
+  },
+  {
+   "key": "Kept lists what is in it in your Inbox.",
+   "msgid": "Kept lists what is in it in your Inbox.",
+   "files": [
+    "src/components/capture/capture-screen.tsx"
+   ]
+  },
+  {
+   "key": "Kept takes photos and PDFs. Share those, or use Gallery.",
+   "msgid": "Kept takes photos and PDFs. Share those, or use Gallery.",
+   "files": [
+    "src/components/capture/share-arrival.tsx"
+   ]
+  },
+  {
+   "key": "Kept wasn't ready to receive files on this device yet. It is now: go back to the other app and share again.",
+   "msgid": "Kept wasn't ready to receive files on this device yet. It is now: go back to the other app and share again.",
+   "files": [
+    "src/components/capture/share-arrival.tsx"
+   ]
+  },
+  {
+   "key": "Label",
+   "msgid": "Label",
+   "files": [
+    "src/components/capture/mode-strip.tsx",
+    "src/components/notifications/settings/channels.tsx",
+    "src/components/scan/label-link.tsx",
+    "src/components/scan/outcome-sheet.tsx",
+    "src/components/things/action-menu.tsx",
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Label photos go on <0>{0}</0>",
+   "msgid": "Label photos go on <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: labelThing.name"
+   ],
+   "files": [
+    "src/components/capture/capture-screen.tsx"
+   ]
+  },
+  {
+   "key": "Last place, tap to change",
+   "msgid": "Last place, tap to change",
+   "files": [
+    "src/components/capture/place-chip.tsx"
+   ]
+  },
+  {
+   "key": "Last saved: {lastName}, ID pending",
+   "msgid": "Last saved: {lastName}, ID pending",
+   "files": [
+    "src/components/capture/capture-screen.tsx"
+   ]
+  },
+  {
+   "key": "Location access is off for Kept in this browser's settings.",
+   "msgid": "Location access is off for Kept in this browser's settings.",
+   "files": [
+    "src/components/capture/place-chip.tsx",
+    "src/components/location-position.tsx"
+   ]
+  },
+  {
+   "key": "Meters",
+   "msgid": "Meters",
+   "files": [
+    "src/components/capture/reading-target.tsx",
+    "src/components/things/thing-screen.tsx"
+   ]
+  },
+  {
+   "key": "Name (optional)",
+   "msgid": "Name (optional)",
+   "files": [
+    "src/components/capture/name-field.tsx",
+    "src/components/documents/document-sheets.tsx"
+   ]
+  },
+  {
+   "key": "Nearby, tap to change",
+   "msgid": "Nearby, tap to change",
+   "files": [
+    "src/components/capture/place-chip.tsx"
+   ]
+  },
+  {
+   "key": "Needs a connection. The rest were taken back.",
+   "msgid": "Needs a connection. The rest were taken back.",
+   "files": [
+    "src/components/capture/capture-screen.tsx"
+   ]
+  },
+  {
+   "key": "No AI provider that reads photos is set up. Ask your instance admin.",
+   "msgid": "No AI provider that reads photos is set up. Ask your instance admin.",
+   "files": [
+    "src/components/capture/room-tray.tsx",
+    "src/map/floor-plan/notices.tsx"
+   ]
+  },
+  {
+   "key": "No AI runs in this demo",
+   "msgid": "No AI runs in this demo",
+   "files": [
+    "src/components/capture/room-tray.tsx"
+   ]
+  },
+  {
+   "key": "None of your locations is nearby.",
+   "msgid": "None of your locations is nearby.",
+   "files": [
+    "src/components/capture/place-chip.tsx"
+   ]
+  },
+  {
+   "key": "Not available on this device.",
+   "msgid": "Not available on this device.",
+   "files": [
+    "src/components/capture/place-chip.tsx",
+    "src/components/location-position.tsx"
+   ]
+  },
+  {
+   "key": "Not now",
+   "msgid": "Not now",
+   "files": [
+    "src/components/capture/recognised.tsx",
+    "src/components/things/conflict-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Not on this phone. Kept checks it when you open it online.",
+   "msgid": "Not on this phone. Kept checks it when you open it online.",
+   "files": [
+    "src/components/capture/recognised.tsx"
+   ]
+  },
+  {
+   "key": "Note (optional)",
+   "msgid": "Note (optional)",
+   "files": [
+    "src/components/capture/name-field.tsx",
+    "src/components/readings/log-reading-sheet.tsx",
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "Nothing here has a meter yet",
+   "msgid": "Nothing here has a meter yet",
+   "files": [
+    "src/components/capture/reading-target.tsx"
+   ]
+  },
+  {
+   "key": "Nothing on this phone yet. Open Kept once while online to bring your places.",
+   "msgid": "Nothing on this phone yet. Open Kept once while online to bring your places.",
+   "files": [
+    "src/components/capture/capture-screen.tsx"
+   ]
+  },
+  {
+   "key": "Nothing to keep from that share",
+   "msgid": "Nothing to keep from that share",
+   "files": [
+    "src/components/capture/share-arrival.tsx"
+   ]
+  },
+  {
+   "key": "Offline, {queue}",
+   "msgid": "Offline, {queue}",
+   "files": [
+    "src/components/capture/counter.tsx",
+    "src/components/sync-status.tsx"
+   ]
+  },
+  {
+   "key": "On iPhone, Kept uploads only while it's open. Keep it open when you're back in signal.",
+   "msgid": "On iPhone, Kept uploads only while it's open. Keep it open when you're back in signal.",
+   "files": [
+    "src/components/capture/summary.tsx"
+   ]
+  },
+  {
+   "key": "Only things with a meter, tap to change",
+   "msgid": "Only things with a meter, tap to change",
+   "files": [
+    "src/components/capture/reading-target.tsx"
+   ]
+  },
+  {
+   "key": "Open",
+   "msgid": "Open",
+   "files": [
+    "src/components/capture/recognised.tsx",
+    "src/components/delete-account.tsx",
+    "src/components/device/kept-extras.tsx",
+    "src/components/home/insights-teaser.tsx",
+    "src/components/lending/borrow-sheet.tsx",
+    "src/components/notifications/notification-row.tsx",
+    "src/components/paperwork/rows.tsx",
+    "src/components/places/add-here-sheet.tsx",
+    "src/components/scan/outcome-sheet.tsx",
+    "src/components/things/paperwork.tsx",
+    "src/components/things/split-sheet.tsx",
+    "src/components/vehicles/overview.tsx",
+    "src/graph/card.tsx",
+    "src/routes/_app/admin.alerts.tsx",
+    "src/routes/_app/help.tsx",
+    "src/routes/_app/settings.connections.tsx",
+    "src/routes/_app/settings.index.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Open {name}",
+   "msgid": "Open {name}",
+   "files": [
+    "src/components/capture/recognised.tsx",
+    "src/components/inbox/claim-item.tsx",
+    "src/components/scan/outcome-sheet.tsx",
+    "src/routes/invite.tsx"
+   ]
+  },
+  {
+   "key": "Open Kept once, then share again",
+   "msgid": "Open Kept once, then share again",
+   "files": [
+    "src/components/capture/share-arrival.tsx"
+   ]
+  },
+  {
+   "key": "Paused: the AI budget is used up until {0}.",
+   "msgid": "Paused: the AI budget is used up until {0}.",
+   "notes": [
+    "placeholder {0}: fmt.dateTime(ai.until)",
+    "placeholder {0}: fmt.dateTime(block.until)",
+    "placeholder {0}: fmt.dateTime(plan.read.pausedUntil)"
+   ],
+   "files": [
+    "src/components/capture/room-tray.tsx",
+    "src/map/floor-plan/notices.tsx"
+   ]
+  },
+  {
+   "key": "Paused: the AI budget is used up.",
+   "msgid": "Paused: the AI budget is used up.",
+   "files": [
+    "src/components/capture/room-tray.tsx",
+    "src/map/floor-plan/notices.tsx"
+   ]
+  },
+  {
+   "key": "Photos of this room",
+   "msgid": "Photos of this room",
+   "files": [
+    "src/components/capture/room-tray.tsx"
+   ]
+  },
+  {
+   "key": "Photos still save; naming waits.",
+   "msgid": "Photos still save; naming waits.",
+   "files": [
+    "src/components/capture/capture-screen.tsx",
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Reading ({unit}), optional",
+   "msgid": "Reading ({unit}), optional",
+   "files": [
+    "src/components/capture/reading-target.tsx"
+   ]
+  },
+  {
+   "key": "Reading {meter} of {name}. Change",
+   "msgid": "Reading {meter} of {name}. Change",
+   "files": [
+    "src/components/capture/reading-target.tsx"
+   ]
+  },
+  {
+   "key": "Reading, optional",
+   "msgid": "Reading, optional",
+   "files": [
+    "src/components/capture/reading-target.tsx"
+   ]
+  },
+  {
+   "key": "Remove photo {0}",
+   "msgid": "Remove photo {0}",
+   "notes": [
+    "placeholder {0}: fmt.num(i + 1)"
+   ],
+   "files": [
+    "src/components/capture/room-tray.tsx",
+    "src/components/things/photo-edit.tsx"
+   ]
+  },
+  {
+   "key": "Room",
+   "msgid": "Room",
+   "files": [
+    "src/components/capture/mode-strip.tsx",
+    "src/components/moving/move-screen.tsx",
+    "src/components/places/labels.ts",
+    "src/map/floor-plan/panel.tsx",
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Room photos",
+   "msgid": "Room photos",
+   "files": [
+    "src/components/capture/room-tray.tsx",
+    "src/components/inbox/labels.ts",
+    "src/components/inbox/room-review.tsx",
+    "src/routes/_app/settings.location.$id.general.tsx"
+   ]
+  },
+  {
+   "key": "Room sent",
+   "msgid": "Room sent",
+   "files": [
+    "src/components/capture/capture-screen.tsx"
+   ]
+  },
+  {
+   "key": "Rooms",
+   "msgid": "Rooms",
+   "files": [
+    "src/components/capture/room-grid.tsx",
+    "src/components/condition/report-screen.tsx",
+    "src/components/inbox/labels.ts",
+    "src/graph/graph-view.tsx"
+   ]
+  },
+  {
+   "key": "Share the files into Kept again.",
+   "msgid": "Share the files into Kept again.",
+   "files": [
+    "src/components/capture/share-arrival.tsx"
+   ]
+  },
+  {
+   "key": "Shared files",
+   "msgid": "Shared files",
+   "files": [
+    "src/components/capture/shared-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Shared into Kept",
+   "msgid": "Shared into Kept",
+   "files": [
+    "src/components/capture/shared-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Stand in the doorway; one photo per wall.",
+   "msgid": "Stand in the doorway; one photo per wall.",
+   "files": [
+    "src/components/capture/room-tray.tsx"
+   ]
+  },
+  {
+   "key": "Start the camera",
+   "msgid": "Start the camera",
+   "files": [
+    "src/components/capture/capture-screen.tsx"
+   ]
+  },
+  {
+   "key": "Suggest where I am",
+   "msgid": "Suggest where I am",
+   "files": [
+    "src/components/capture/place-chip.tsx"
+   ]
+  },
+  {
+   "key": "Synced",
+   "msgid": "Synced",
+   "files": [
+    "src/components/capture/summary.tsx",
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Take a photo",
+   "msgid": "Take a photo",
+   "files": [
+    "src/components/capture/capture-screen.tsx",
+    "src/components/capture/file-fallback.tsx",
+    "src/components/places/cover.tsx",
+    "src/map/floor-plan/start-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Take a photo first",
+   "msgid": "Take a photo first",
+   "files": [
+    "src/components/capture/photo-to-this.tsx"
+   ]
+  },
+  {
+   "key": "Take photo: add to {name}",
+   "msgid": "Take photo: add to {name}",
+   "files": [
+    "src/components/capture/shutter.tsx"
+   ]
+  },
+  {
+   "key": "Take photo: add to this thing",
+   "msgid": "Take photo: add to this thing",
+   "files": [
+    "src/components/capture/shutter.tsx"
+   ]
+  },
+  {
+   "key": "Take photo: another page of this receipt",
+   "msgid": "Take photo: another page of this receipt",
+   "files": [
+    "src/components/capture/shutter.tsx"
+   ]
+  },
+  {
+   "key": "Take photo: label",
+   "msgid": "Take photo: label",
+   "files": [
+    "src/components/capture/shutter.tsx"
+   ]
+  },
+  {
+   "key": "Take photo: new thing",
+   "msgid": "Take photo: new thing",
+   "files": [
+    "src/components/capture/shutter.tsx"
+   ]
+  },
+  {
+   "key": "Take photo: reading",
+   "msgid": "Take photo: reading",
+   "files": [
+    "src/components/capture/shutter.tsx"
+   ]
+  },
+  {
+   "key": "Take photo: receipt",
+   "msgid": "Take photo: receipt",
+   "files": [
+    "src/components/capture/shutter.tsx"
+   ]
+  },
+  {
+   "key": "Take photo: room",
+   "msgid": "Take photo: room",
+   "files": [
+    "src/components/capture/shutter.tsx"
+   ]
+  },
+  {
+   "key": "Take up to {0} photos of the room.",
+   "msgid": "Take up to {0} photos of the room.",
+   "notes": [
+    "placeholder {0}: fmt.num(ROOM_LIMITS.photos)"
+   ],
+   "files": [
+    "src/components/capture/room-tray.tsx"
+   ]
+  },
+  {
+   "key": "Tap to change",
+   "msgid": "Tap to change",
+   "files": [
+    "src/components/capture/place-chip.tsx"
+   ]
+  },
+  {
+   "key": "That share has expired",
+   "msgid": "That share has expired",
+   "files": [
+    "src/components/capture/share-arrival.tsx"
+   ]
+  },
+  {
+   "key": "The camera is off in this demo",
+   "msgid": "The camera is off in this demo",
+   "files": [
+    "src/components/capture/file-fallback.tsx"
+   ]
+  },
+  {
+   "key": "The camera needs a secure (HTTPS) address, and this page doesn't have one. Your admin can put Kept on HTTPS.",
+   "msgid": "The camera needs a secure (HTTPS) address, and this page doesn't have one. Your admin can put Kept on HTTPS.",
+   "files": [
+    "src/components/capture/file-fallback.tsx",
+    "src/components/scan/scanner-view.tsx"
+   ]
+  },
+  {
+   "key": "The first things in <0>{home}</0> go where you choose. You can change it any time from the place at the top.",
+   "msgid": "The first things in <0>{home}</0> go where you choose. You can change it any time from the place at the top.",
+   "files": [
+    "src/components/capture/room-grid.tsx"
+   ]
+  },
+  {
+   "key": "This batch",
+   "msgid": "This batch",
+   "files": [
+    "src/components/capture/summary.tsx"
+   ]
+  },
+  {
+   "key": "This browser can't open the camera here.",
+   "msgid": "This browser can't open the camera here.",
+   "files": [
+    "src/components/capture/file-fallback.tsx",
+    "src/components/scan/scanner-view.tsx"
+   ]
+  },
+  {
+   "key": "This device has no camera Kept can use.",
+   "msgid": "This device has no camera Kept can use.",
+   "files": [
+    "src/components/capture/file-fallback.tsx",
+    "src/components/scan/scanner-view.tsx"
+   ]
+  },
+  {
+   "key": "This phone may be out of space.",
+   "msgid": "This phone may be out of space.",
+   "files": [
+    "src/components/capture/capture-screen.tsx"
+   ]
+  },
+  {
+   "key": "Type a name, or take a photo.",
+   "msgid": "Type a name, or take a photo.",
+   "files": [
+    "src/components/capture/capture-screen.tsx"
+   ]
+  },
+  {
+   "key": "Undo this batch",
+   "msgid": "Undo this batch",
+   "files": [
+    "src/components/capture/summary.tsx"
+   ]
+  },
+  {
+   "key": "Undo this batch?",
+   "msgid": "Undo this batch?",
+   "files": [
+    "src/components/capture/capture-screen.tsx"
+   ]
+  },
+  {
+   "key": "Unnamed file",
+   "msgid": "Unnamed file",
+   "files": [
+    "src/components/capture/shared-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Unplaced for now",
+   "msgid": "Unplaced for now",
+   "files": [
+    "src/components/capture/room-grid.tsx"
+   ]
+  },
+  {
+   "key": "up to ~{0} tokens",
+   "msgid": "up to ~{0} tokens",
+   "notes": [
+    "placeholder {0}: fmt.num(estimate.tokens)"
+   ],
+   "files": [
+    "src/components/capture/room-tray.tsx"
+   ]
+  },
+  {
+   "key": "Use a sample room photo",
+   "msgid": "Use a sample room photo",
+   "files": [
+    "src/components/capture/room-tray.tsx"
+   ]
+  },
+  {
+   "key": "Use the system camera",
+   "msgid": "Use the system camera",
+   "files": [
+    "src/components/capture/capture-screen.tsx"
+   ]
+  },
+  {
+   "key": "Waiting, ID pending",
+   "msgid": "Waiting, ID pending",
+   "files": [
+    "src/components/capture/summary.tsx"
+   ]
+  },
+  {
+   "key": "What was read?",
+   "msgid": "What was read?",
+   "files": [
+    "src/components/capture/reading-target.tsx"
+   ]
+  },
+  {
+   "key": "Which room are you in?",
+   "msgid": "Which room are you in?",
+   "files": [
+    "src/components/capture/room-grid.tsx"
+   ]
+  },
+  {
+   "key": "You can still take photos with your phone's camera app, or pick ones you have.",
+   "msgid": "You can still take photos with your phone's camera app, or pick ones you have.",
+   "files": [
+    "src/components/capture/file-fallback.tsx"
+   ]
+  },
+  {
+   "key": "Show as table",
+   "msgid": "Show as table",
+   "files": [
+    "src/components/charts/chart-table.tsx",
+    "src/components/fuel/fuel-trends.tsx"
+   ]
+  },
+  {
+   "key": "{0}: a closed claim reopens only with Undo, from its history.",
+   "msgid": "{0}: a closed claim reopens only with Undo, from its history.",
+   "notes": [
+    "placeholder {0}: statuses[c.status]"
+   ],
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A claim needs the day it was opened.",
+   "msgid": "A claim needs the day it was opened.",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "At",
+   "msgid": "At",
+   "files": [
+    "src/components/claims/claims-section.tsx",
+    "src/components/readings/log-reading-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Attach a job card or photo",
+   "msgid": "Attach a job card or photo",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Claim details",
+   "msgid": "Claim details",
+   "files": [
+    "src/components/claims/claims-section.tsx"
+   ]
+  },
+  {
+   "key": "Claim opened",
+   "msgid": "Claim opened",
+   "files": [
+    "src/components/claims/claim-sheet.tsx",
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Claim progress",
+   "msgid": "Claim progress",
+   "files": [
+    "src/components/claims/claims-section.tsx"
+   ]
+  },
+  {
+   "key": "Claim removed",
+   "msgid": "Claim removed",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Claim saved",
+   "msgid": "Claim saved",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Claim, closed",
+   "msgid": "Claim, closed",
+   "files": [
+    "src/components/claims/claims-section.tsx"
+   ]
+  },
+  {
+   "key": "Claim, open",
+   "msgid": "Claim, open",
+   "files": [
+    "src/components/claims/claims-section.tsx"
+   ]
+  },
+  {
+   "key": "Claim: {0}",
+   "msgid": "Claim: {0}",
+   "notes": [
+    "placeholder {0}: statuses[status]"
+   ],
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Claims",
+   "msgid": "Claims",
+   "files": [
+    "src/components/claims/claims-section.tsx",
+    "src/components/hints/hint-copy.ts",
+    "src/components/incidents/incident-screen.tsx",
+    "src/components/things/thing-screen.tsx"
+   ]
+  },
+  {
+   "key": "Closed on",
+   "msgid": "Closed on",
+   "files": [
+    "src/components/claims/claim-sheet.tsx",
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Couldn't remove it",
+   "msgid": "Couldn't remove it",
+   "files": [
+    "src/components/claims/claim-sheet.tsx",
+    "src/components/documents/subject-paperwork.tsx",
+    "src/components/fuel/fuel-tab.tsx",
+    "src/components/lending/thing-loans.tsx",
+    "src/components/money/value-section.tsx",
+    "src/components/notifications/settings/channels.tsx",
+    "src/components/registries/brand-logo.household.tsx",
+    "src/components/things/paperwork.tsx",
+    "src/components/things/photo-edit.tsx",
+    "src/components/vehicles/documents-tab.tsx",
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Covered by the warranty",
+   "msgid": "Covered by the warranty",
+   "files": [
+    "src/components/claims/claims-section.tsx"
+   ]
+  },
+  {
+   "key": "Enter an amount, like 1250 or 1250.50.",
+   "msgid": "Enter an amount, like 1250 or 1250.50.",
+   "files": [
+    "src/components/claims/claim-sheet.tsx",
+    "src/components/documents/document-sheets.tsx",
+    "src/components/filters/panel.tsx",
+    "src/components/fuel/log-fuel-sheet.tsx",
+    "src/components/money/value-section.tsx",
+    "src/components/schedules/complete-sheet.tsx",
+    "src/components/services/log-service-sheet.tsx",
+    "src/components/things/create-sheet.tsx",
+    "src/components/things/edit-form.tsx",
+    "src/components/things/lifecycle-sheet.tsx",
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "For a claim recorded by mistake. You can undo this for 7 days.",
+   "msgid": "For a claim recorded by mistake. You can undo this for 7 days.",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Gone for repair",
+   "msgid": "Gone for repair",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "In repair",
+   "msgid": "In repair",
+   "files": [
+    "src/components/claims/labels.ts",
+    "src/components/counts/count-page.tsx",
+    "src/components/filters/registry.tsx",
+    "src/components/status-pill.tsx"
+   ]
+  },
+  {
+   "key": "Loading the claims",
+   "msgid": "Loading the claims",
+   "files": [
+    "src/components/claims/claims-section.tsx"
+   ]
+  },
+  {
+   "key": "New claim",
+   "msgid": "New claim",
+   "files": [
+    "src/components/claims/claim-sheet.tsx",
+    "src/components/claims/claims-section.tsx"
+   ]
+  },
+  {
+   "key": "No claims",
+   "msgid": "No claims",
+   "files": [
+    "src/components/claims/claims-section.tsx"
+   ]
+  },
+  {
+   "key": "No warranty",
+   "msgid": "No warranty",
+   "files": [
+    "src/components/claims/claim-sheet.tsx",
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "claim status\u0004Open",
+   "context": "claim status",
+   "msgid": "Open",
+   "files": [
+    "src/components/claims/labels.ts"
+   ]
+  },
+  {
+   "key": "Open the claim",
+   "msgid": "Open the claim",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Opened",
+   "msgid": "Opened",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Opened {0}",
+   "msgid": "Opened {0}",
+   "notes": [
+    "placeholder {0}: fmt.day(c.openedOn)"
+   ],
+   "files": [
+    "src/components/claims/claims-section.tsx"
+   ]
+  },
+  {
+   "key": "Optional. Shown as \"Warranty saved you\" when the repair cost nothing.",
+   "msgid": "Optional. Shown as \"Warranty saved you\" when the repair cost nothing.",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "claim status\u0004Rejected",
+   "context": "claim status",
+   "msgid": "Rejected",
+   "files": [
+    "src/components/claims/labels.ts"
+   ]
+  },
+  {
+   "key": "Rejected {0}",
+   "msgid": "Rejected {0}",
+   "notes": [
+    "placeholder {0}: fmt.day(c.closedOn)"
+   ],
+   "files": [
+    "src/components/claims/claims-section.tsx"
+   ]
+  },
+  {
+   "key": "Remove this claim?",
+   "msgid": "Remove this claim?",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "claim status\u0004Resolved",
+   "context": "claim status",
+   "msgid": "Resolved",
+   "files": [
+    "src/components/claims/labels.ts"
+   ]
+  },
+  {
+   "key": "Resolved {0}",
+   "msgid": "Resolved {0}",
+   "notes": [
+    "placeholder {0}: fmt.day(c.closedOn)"
+   ],
+   "files": [
+    "src/components/claims/claims-section.tsx"
+   ]
+  },
+  {
+   "key": "Save",
+   "msgid": "Save",
+   "files": [
+    "src/components/claims/claim-sheet.tsx",
+    "src/components/codes/code-settings.tsx",
+    "src/components/codes/own-codes.tsx",
+    "src/components/consumables/stock.household.tsx",
+    "src/components/counts/count-regularly.tsx",
+    "src/components/filters/views.tsx",
+    "src/components/fuel/log-fuel-sheet.tsx",
+    "src/components/inbox/item-card.tsx",
+    "src/components/inbox/reading-review.tsx",
+    "src/components/incidents/incident-sheet.tsx",
+    "src/components/kits/kit-section.tsx",
+    "src/components/label-webhook/connection-settings.tsx",
+    "src/components/labels/printer-editor.tsx",
+    "src/components/labels/sheet-editor.tsx",
+    "src/components/lending/handover-return.tsx",
+    "src/components/lending/thing-loans.tsx",
+    "src/components/location-position.tsx",
+    "src/components/mailin/mailbox-settings.tsx",
+    "src/components/money/exchange-rates.tsx",
+    "src/components/money/value-section.tsx",
+    "src/components/moving/box-screen.tsx",
+    "src/components/notifications/settings/notification-settings.tsx",
+    "src/components/ops/backup-target-form.tsx",
+    "src/components/paperless/connection-settings.tsx",
+    "src/components/paperwork/rename-sheet.tsx",
+    "src/components/places/add-here-sheet.tsx",
+    "src/components/places/place-fields.tsx",
+    "src/components/places/rack.tsx",
+    "src/components/registries/contact-card.tsx",
+    "src/components/registries/field-sheet.tsx",
+    "src/components/registries/place-kinds.tsx",
+    "src/components/registries/registry-edit-sheet.tsx",
+    "src/components/registries/secret-policy-sheet.tsx",
+    "src/components/registries/type-editor.tsx",
+    "src/components/scan/session/summary.tsx",
+    "src/components/schedules/schedule-sheet.tsx",
+    "src/components/services/log-service-sheet.tsx",
+    "src/components/templates/place-template-list.tsx",
+    "src/components/templates/template-sheet.tsx",
+    "src/components/things/conflict-sheet.tsx",
+    "src/components/things/edit-form.tsx",
+    "src/components/things/lifecycle-sheet.tsx",
+    "src/components/things/meters-section.tsx",
+    "src/components/things/purchase-sheet.tsx",
+    "src/components/things/retype-sheet.tsx",
+    "src/components/things/secrets.tsx",
+    "src/components/things/size.tsx",
+    "src/components/warranties/warranty-sheet.tsx",
+    "src/components/webhooks/edit.tsx",
+    "src/routes/_app/p.$id.tsx",
+    "src/routes/_app/settings.location.$id.general.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx",
+    "src/routes/_app/settings.location.$id.track.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Still here",
+   "msgid": "Still here",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "The brand's claim page",
+   "msgid": "The brand's claim page",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "The one that covers longest.",
+   "msgid": "The one that covers longest.",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Update",
+   "msgid": "Update",
+   "files": [
+    "src/components/claims/claims-section.tsx",
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "Update the claim",
+   "msgid": "Update the claim",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Warranty",
+   "msgid": "Warranty",
+   "files": [
+    "src/components/claims/claim-sheet.tsx",
+    "src/components/claims/claims-section.tsx",
+    "src/components/registries/labels.ts",
+    "src/components/things/labels.ts",
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Warranty contact:",
+   "msgid": "Warranty contact:",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Warranty saved you {saved}",
+   "msgid": "Warranty saved you {saved}",
+   "files": [
+    "src/components/claims/claims-section.tsx"
+   ]
+  },
+  {
+   "key": "What it would have cost",
+   "msgid": "What it would have cost",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "What you paid",
+   "msgid": "What you paid",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "What's wrong",
+   "msgid": "What's wrong",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "When it breaks, open a claim: Kept fills in the warranty that covers longest and remembers where it went for repair.",
+   "msgid": "When it breaks, open a claim: Kept fills in the warranty that covers longest and remembers where it went for repair.",
+   "files": [
+    "src/components/claims/claims-section.tsx"
+   ]
+  },
+  {
+   "key": "Where it is now",
+   "msgid": "Where it is now",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Where to claim",
+   "msgid": "Where to claim",
+   "files": [
+    "src/components/claims/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "{0} For example: <0/>",
+   "msgid": "{0} For example: <0/>",
+   "notes": [
+    "placeholder {0}: rule.message"
+   ],
+   "files": [
+    "src/components/codes/own-codes.tsx"
+   ]
+  },
+  {
+   "key": "{codes, plural, one {Remove # Homebox code?} other {Remove # Homebox codes?}}",
+   "msgid": "{codes, plural, one {Remove # Homebox code?} other {Remove # Homebox codes?}}",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ],
+   "ukStructure": "{codes, plural, one {Видалити # код Homebox?} few {Видалити # коди Homebox?} many {Видалити # кодів Homebox?} other {Видалити # коду Homebox?}}"
+  },
+  {
+   "key": "{places, plural, one {# place still has its Homebox asset ID.} other {# places still have their Homebox asset IDs.}}",
+   "msgid": "{places, plural, one {# place still has its Homebox asset ID.} other {# places still have their Homebox asset IDs.}}",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ],
+   "ukStructure": "{places, plural, one {# місце досі має свій ID активу Homebox.} few {# місця досі мають свої ID активу Homebox.} many {# місць досі мають свої ID активу Homebox.} other {# місця досі мають свої ID активу Homebox.}}"
+  },
+  {
+   "key": "{removed, plural, one {Removed # Homebox code} other {Removed # Homebox codes}}",
+   "msgid": "{removed, plural, one {Removed # Homebox code} other {Removed # Homebox codes}}",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ],
+   "ukStructure": "{removed, plural, one {Видалено # код Homebox} few {Видалено # коди Homebox} many {Видалено # кодів Homebox} other {Видалено # коду Homebox}}"
+  },
+  {
+   "key": "{things, plural, one {# thing still has its Homebox asset ID.} other {# things still have their Homebox asset IDs.}}",
+   "msgid": "{things, plural, one {# thing still has its Homebox asset ID.} other {# things still have their Homebox asset IDs.}}",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ],
+   "ukStructure": "{things, plural, one {# річ досі має свій ID активу Homebox.} few {# речі досі мають свої ID активу Homebox.} many {# речей досі мають свої ID активу Homebox.} other {# речі досі мають свої ID активу Homebox.}}"
+  },
+  {
+   "key": "A code that doesn't match is refused when it's added or imported. Changing the rule never changes the codes you have.",
+   "msgid": "A code that doesn't match is refused when it's added or imported. Changing the rule never changes the codes you have.",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "A Homebox import kept them so old Homebox labels still scan. If you don't use those labels, remove them.",
+   "msgid": "A Homebox import kept them so old Homebox labels still scan. If you don't use those labels, remove them.",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "A regular expression the whole code must match. Capital and small letters count as the same.",
+   "msgid": "A regular expression the whole code must match. Capital and small letters count as the same.",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "Add a code",
+   "msgid": "Add a code",
+   "files": [
+    "src/components/codes/own-codes.tsx"
+   ]
+  },
+  {
+   "key": "Added {added}",
+   "msgid": "Added {added}",
+   "files": [
+    "src/components/codes/own-codes.tsx",
+    "src/components/places/add-here-sheet.tsx",
+    "src/components/places/furniture.tsx",
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Change {code}",
+   "msgid": "Change {code}",
+   "files": [
+    "src/components/codes/own-codes.tsx"
+   ]
+  },
+  {
+   "key": "Change {value}",
+   "msgid": "Change {value}",
+   "files": [
+    "src/components/codes/own-codes.tsx"
+   ]
+  },
+  {
+   "key": "Changed {code} to {to}",
+   "msgid": "Changed {code} to {to}",
+   "files": [
+    "src/components/codes/own-codes.tsx"
+   ]
+  },
+  {
+   "key": "Check codes against a format rule",
+   "msgid": "Check codes against a format rule",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "Check the code: 1 to 100 characters.",
+   "msgid": "Check the code: 1 to 100 characters.",
+   "files": [
+    "src/components/codes/own-codes.tsx"
+   ]
+  },
+  {
+   "key": "Code",
+   "msgid": "Code",
+   "files": [
+    "src/components/codes/own-codes.tsx"
+   ]
+  },
+  {
+   "key": "Codes that don't match the rule",
+   "msgid": "Codes that don't match the rule",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "Codes that don't match the rule ({count})",
+   "msgid": "Codes that don't match the rule ({count})",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "Digits",
+   "msgid": "Digits",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "Each new thing here gets the next code, which is never given out again, even after it's removed. Its short ID stays as it is.",
+   "msgid": "Each new thing here gets the next code, which is never given out again, even after it's removed. Its short ID stays as it is.",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "Every code here matches the rule",
+   "msgid": "Every code here matches the rule",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "Example",
+   "msgid": "Example",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "For example: <0/>",
+   "msgid": "For example: <0/>",
+   "files": [
+    "src/components/codes/own-codes.tsx"
+   ]
+  },
+  {
+   "key": "From an import",
+   "msgid": "From an import",
+   "files": [
+    "src/components/codes/own-codes.tsx"
+   ]
+  },
+  {
+   "key": "From Homebox",
+   "msgid": "From Homebox",
+   "files": [
+    "src/components/codes/own-codes.tsx"
+   ]
+  },
+  {
+   "key": "Homebox codes",
+   "msgid": "Homebox codes",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "In plain words, for whoever types the code.",
+   "msgid": "In plain words, for whoever types the code.",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "Kept can't read this pattern. Check its brackets.",
+   "msgid": "Kept can't read this pattern. Check its brackets.",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "Message when a code doesn't match",
+   "msgid": "Message when a code doesn't match",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "Next number: <0/>",
+   "msgid": "Next number: <0/>",
+   "files": [
+    "src/components/codes/own-codes.tsx"
+   ]
+  },
+  {
+   "key": "No Homebox codes left here.",
+   "msgid": "No Homebox codes left here.",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "None yet. Add a code you already use, like the number on an asset sticker, to find this by it too.",
+   "msgid": "None yet. Add a code you already use, like the number on an asset sticker, to find this by it too.",
+   "files": [
+    "src/components/codes/own-codes.tsx"
+   ]
+  },
+  {
+   "key": "Number new things automatically",
+   "msgid": "Number new things automatically",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "Old Homebox labels with these codes won't open their things any more. Codes you added stay.",
+   "msgid": "Old Homebox labels with these codes won't open their things any more. Codes you added stay.",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "Open what has it",
+   "msgid": "Open what has it",
+   "files": [
+    "src/components/codes/own-codes.tsx"
+   ]
+  },
+  {
+   "key": "Pattern",
+   "msgid": "Pattern",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "Prefix",
+   "msgid": "Prefix",
+   "files": [
+    "src/components/codes/code-settings.tsx",
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Remove {value}",
+   "msgid": "Remove {value}",
+   "files": [
+    "src/components/codes/own-codes.tsx"
+   ]
+  },
+  {
+   "key": "Remove Homebox codes",
+   "msgid": "Remove Homebox codes",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "Removed {value}",
+   "msgid": "Removed {value}",
+   "files": [
+    "src/components/codes/own-codes.tsx"
+   ]
+  },
+  {
+   "key": "The example doesn't match the pattern.",
+   "msgid": "The example doesn't match the pattern.",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "The format rule took too long to check this code.",
+   "msgid": "The format rule took too long to check this code.",
+   "files": [
+    "src/components/codes/own-codes.tsx"
+   ]
+  },
+  {
+   "key": "The next numbered code, {0}, doesn't match the format rule. Change the prefix or the rule.",
+   "msgid": "The next numbered code, {0}, doesn't match the format rule. Change the prefix or the rule.",
+   "notes": [
+    "placeholder {0}: next ?? preview"
+   ],
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "The next thing gets <0/>.",
+   "msgid": "The next thing gets <0/>.",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "The number changed since you looked.",
+   "msgid": "The number changed since you looked.",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "This code is already on something else here.",
+   "msgid": "This code is already on something else here.",
+   "files": [
+    "src/components/codes/own-codes.tsx"
+   ]
+  },
+  {
+   "key": "This location doesn't number its codes.",
+   "msgid": "This location doesn't number its codes.",
+   "files": [
+    "src/components/codes/own-codes.tsx"
+   ]
+  },
+  {
+   "key": "This pattern takes too long to check on a long code. Make it simpler, for example without a repeat inside a repeat.",
+   "msgid": "This pattern takes too long to check on a long code. Make it simpler, for example without a repeat inside a repeat.",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "Your codes",
+   "msgid": "Your codes",
+   "files": [
+    "src/components/codes/own-codes.tsx",
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Your own codes",
+   "msgid": "Your own codes",
+   "files": [
+    "src/components/codes/code-settings.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# photo} other {# photos}}",
+   "msgid": "{0, plural, one {# photo} other {# photos}}",
+   "notes": [
+    "placeholder {0}: o.photos",
+    "placeholder {0}: report.photoCount"
+   ],
+   "files": [
+    "src/components/condition/reports-screen.tsx",
+    "src/offline/provider.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# фото} few {# фото} many {# фото} other {# фото}}"
+  },
+  {
+   "key": "{0, plural, one {# room} other {# rooms}}",
+   "msgid": "{0, plural, one {# room} other {# rooms}}",
+   "notes": [
+    "placeholder {0}: report.roomCount",
+    "placeholder {0}: sum.rooms"
+   ],
+   "files": [
+    "src/components/condition/reports-screen.tsx",
+    "src/map/whats-in.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# кімната} few {# кімнати} many {# кімнат} other {# кімнати}}"
+  },
+  {
+   "key": "A room holds {MAX_ROOM_PHOTOS} photos. Remove one to add another.",
+   "msgid": "A room holds {MAX_ROOM_PHOTOS} photos. Remove one to add another.",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Add photos",
+   "msgid": "Add photos",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Add room",
+   "msgid": "Add room",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Added {when}",
+   "msgid": "Added {when}",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Another room",
+   "msgid": "Another room",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Balcony, hallway, storage",
+   "msgid": "Balcony, hallway, storage",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Both walk-throughs room by room, the earlier one first: each room's condition, note and photos, with the time Kept received each photo.",
+   "msgid": "Both walk-throughs room by room, the earlier one first: each room's condition, note and photos, with the time Kept received each photo.",
+   "files": [
+    "src/components/condition/pdf-sheet.tsx"
+   ]
+  },
+  {
+   "key": "by location",
+   "msgid": "by location",
+   "files": [
+    "src/components/condition/reports-screen.tsx",
+    "src/components/incidents/incidents-screen.tsx",
+    "src/components/moving/moves-screen.tsx",
+    "src/components/vehicles/list.tsx",
+    "src/routes/_app/assistant.index.tsx",
+    "src/routes/_app/lending.tsx",
+    "src/routes/_app/schedules.tsx"
+   ]
+  },
+  {
+   "key": "Compare with",
+   "msgid": "Compare with",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Condition not recorded",
+   "msgid": "Condition not recorded",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Condition report",
+   "msgid": "Condition report",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Condition report PDF",
+   "msgid": "Condition report PDF",
+   "files": [
+    "src/components/condition/pdf-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Condition reports",
+   "msgid": "Condition reports",
+   "files": [
+    "src/components/condition/reports-screen.tsx",
+    "src/components/on-demand-route-error.tsx",
+    "src/routes/_app/loc.$id.tsx"
+   ]
+  },
+  {
+   "key": "Damaged",
+   "msgid": "Damaged",
+   "files": [
+    "src/components/condition/labels.ts",
+    "src/components/lending/handover-return.tsx",
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Day of the walk-through",
+   "msgid": "Day of the walk-through",
+   "files": [
+    "src/components/condition/reports-screen.tsx"
+   ]
+  },
+  {
+   "key": "Delete this report?",
+   "msgid": "Delete this report?",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Each room's condition, note and photos, with the time Kept received each photo.",
+   "msgid": "Each room's condition, note and photos, with the time Kept received each photo.",
+   "files": [
+    "src/components/condition/pdf-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Fair",
+   "msgid": "Fair",
+   "files": [
+    "src/components/condition/labels.ts",
+    "src/components/history/labels.ts",
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Finish",
+   "msgid": "Finish",
+   "files": [
+    "src/components/condition/report-screen.tsx",
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Finish this report?",
+   "msgid": "Finish this report?",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Finished",
+   "msgid": "Finished",
+   "files": [
+    "src/components/condition/reports-screen.tsx"
+   ]
+  },
+  {
+   "key": "Finished by <0>{0}</0>, {1}",
+   "msgid": "Finished by <0>{0}</0>, {1}",
+   "notes": [
+    "placeholder {0}: report.finishedBy?.displayName ?? ''",
+    "placeholder {1}: dates.at(report.finishedAt, report.timezone)"
+   ],
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Good",
+   "msgid": "Good",
+   "files": [
+    "src/components/condition/labels.ts",
+    "src/components/history/labels.ts",
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "It is locked once finished: nothing in it can change, and its photos stay as they are.",
+   "msgid": "It is locked once finished: nothing in it can change, and its photos stay as they are.",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "It starts with the location's rooms. Add any it missed, and record each one with photos.",
+   "msgid": "It starts with the location's rooms. Add any it missed, and record each one with photos.",
+   "files": [
+    "src/components/condition/reports-screen.tsx"
+   ]
+  },
+  {
+   "key": "Its note and photos go with it.",
+   "msgid": "Its note and photos go with it.",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Its rooms, notes and photos go with it. This can't be undone.",
+   "msgid": "Its rooms, notes and photos go with it. This can't be undone.",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Kept makes at most five reports an hour. Try again later.",
+   "msgid": "Kept makes at most five reports an hour. Try again later.",
+   "files": [
+    "src/components/condition/pdf-sheet.tsx",
+    "src/components/filters/list-export.household.tsx",
+    "src/components/moving/contents-sheets.tsx",
+    "src/components/reports/insurance-report.tsx",
+    "src/components/reports/print-sheet.tsx",
+    "src/components/vehicles/history-report-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Keys handed over, meter readings, who was there",
+   "msgid": "Keys handed over, meter readings, who was there",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Kind, location or notes",
+   "msgid": "Kind, location or notes",
+   "files": [
+    "src/components/condition/reports-screen.tsx"
+   ]
+  },
+  {
+   "key": "Language",
+   "msgid": "Language",
+   "files": [
+    "src/components/condition/pdf-sheet.tsx",
+    "src/components/display-prefs.tsx",
+    "src/components/moving/contents-sheets.tsx",
+    "src/components/vehicles/history-report-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Make the PDF",
+   "msgid": "Make the PDF",
+   "files": [
+    "src/components/condition/pdf-sheet.tsx",
+    "src/components/condition/report-screen.tsx",
+    "src/components/moving/contents-sheets.tsx",
+    "src/components/reports/insurance-report.tsx",
+    "src/components/reports/print-sheet.tsx",
+    "src/components/vehicles/history-report-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Marks, damage, what works and what doesn't",
+   "msgid": "Marks, damage, what works and what doesn't",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Move-in",
+   "msgid": "Move-in",
+   "files": [
+    "src/components/condition/labels.ts"
+   ]
+  },
+  {
+   "key": "Move-out",
+   "msgid": "Move-out",
+   "files": [
+    "src/components/condition/labels.ts"
+   ]
+  },
+  {
+   "key": "Needs a connection: starting a report waits until you're back online.",
+   "msgid": "Needs a connection: starting a report waits until you're back online.",
+   "files": [
+    "src/components/condition/reports-screen.tsx"
+   ]
+  },
+  {
+   "key": "New condition report",
+   "msgid": "New condition report",
+   "files": [
+    "src/components/condition/reports-screen.tsx"
+   ]
+  },
+  {
+   "key": "New report",
+   "msgid": "New report",
+   "files": [
+    "src/components/condition/reports-screen.tsx"
+   ]
+  },
+  {
+   "key": "No condition reports",
+   "msgid": "No condition reports",
+   "files": [
+    "src/components/condition/reports-screen.tsx"
+   ]
+  },
+  {
+   "key": "No rooms yet. Add the first one below.",
+   "msgid": "No rooms yet. Add the first one below.",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Not finished",
+   "msgid": "Not finished",
+   "files": [
+    "src/components/condition/report-screen.tsx",
+    "src/components/condition/reports-screen.tsx"
+   ]
+  },
+  {
+   "key": "Not in this report.",
+   "msgid": "Not in this report.",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Note",
+   "msgid": "Note",
+   "files": [
+    "src/components/condition/report-screen.tsx",
+    "src/components/fuel/log-fuel-sheet.tsx",
+    "src/components/history/labels.ts",
+    "src/components/lending/borrow-sheet.tsx",
+    "src/components/lending/handover-return.tsx",
+    "src/components/lending/lend-sheet.tsx",
+    "src/components/lending/return-sheet.tsx",
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Notes (optional)",
+   "msgid": "Notes (optional)",
+   "files": [
+    "src/components/condition/reports-screen.tsx",
+    "src/components/incidents/incident-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Pick the day of the walk-through.",
+   "msgid": "Pick the day of the walk-through.",
+   "files": [
+    "src/components/condition/reports-screen.tsx"
+   ]
+  },
+  {
+   "key": "Poor",
+   "msgid": "Poor",
+   "files": [
+    "src/components/condition/labels.ts",
+    "src/components/history/labels.ts",
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Preview unavailable",
+   "msgid": "Preview unavailable",
+   "files": [
+    "src/components/condition/report-screen.tsx",
+    "src/components/things/paperwork.tsx",
+    "src/components/things/photos.tsx"
+   ]
+  },
+  {
+   "key": "Remove {0} from this report?",
+   "msgid": "Remove {0} from this report?",
+   "notes": [
+    "placeholder {0}: room.name"
+   ],
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Remove this photo?",
+   "msgid": "Remove this photo?",
+   "files": [
+    "src/components/condition/report-screen.tsx",
+    "src/components/things/photo-edit.tsx"
+   ]
+  },
+  {
+   "key": "Renting? When you move in, walk through each room and record how you found it, with photos. Do the same when you move out, and print both side by side if the deposit is disputed.",
+   "msgid": "Renting? When you move in, walk through each room and record how you found it, with photos. Do the same when you move out, and print both side by side if the deposit is disputed.",
+   "files": [
+    "src/components/condition/reports-screen.tsx"
+   ]
+  },
+  {
+   "key": "Room by room",
+   "msgid": "Room by room",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "Search condition reports",
+   "msgid": "Search condition reports",
+   "files": [
+    "src/components/condition/reports-screen.tsx"
+   ]
+  },
+  {
+   "key": "Start",
+   "msgid": "Start",
+   "files": [
+    "src/components/condition/reports-screen.tsx",
+    "src/components/moving/moves-screen.tsx",
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Started by <0>{0}</0>",
+   "msgid": "Started by <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: report.createdBy.displayName"
+   ],
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "This report is finished, so it can't change.",
+   "msgid": "This report is finished, so it can't change.",
+   "files": [
+    "src/components/condition/report-screen.tsx"
+   ]
+  },
+  {
+   "key": "This report isn't finished, and the PDF says so.",
+   "msgid": "This report isn't finished, and the PDF says so.",
+   "files": [
+    "src/components/condition/pdf-sheet.tsx"
+   ]
+  }
+ ]
+}

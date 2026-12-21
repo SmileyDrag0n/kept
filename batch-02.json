@@ -1,0 +1,2135 @@
+{
+ "batch": "02",
+ "areas": [
+  "src/components",
+  "src/components/admin"
+ ],
+ "messages": [
+  {
+   "key": "Email me a sign-in link",
+   "msgid": "Email me a sign-in link",
+   "files": [
+    "src/components/confirm-address-first.tsx",
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "Email-in",
+   "msgid": "Email-in",
+   "files": [
+    "src/components/location-settings.tsx",
+    "src/routes/_app/settings.location.$id.email-in.tsx"
+   ]
+  },
+  {
+   "key": "Enter a number from {from} to {to}.",
+   "msgid": "Enter a number from {from} to {to}.",
+   "files": [
+    "src/components/location-position.tsx"
+   ]
+  },
+  {
+   "key": "Enter an email address.",
+   "msgid": "Enter an email address.",
+   "files": [
+    "src/components/change-email.tsx"
+   ]
+  },
+  {
+   "key": "Enter the 6 digits.",
+   "msgid": "Enter the 6 digits.",
+   "files": [
+    "src/components/totp-setup.tsx",
+    "src/routes/signin/two-factor.tsx"
+   ]
+  },
+  {
+   "key": "Enter this key in the app instead:",
+   "msgid": "Enter this key in the app instead:",
+   "files": [
+    "src/components/totp-setup.tsx"
+   ]
+  },
+  {
+   "key": "Enter your password to confirm it's you.",
+   "msgid": "Enter your password to confirm it's you.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "Enter your password.",
+   "msgid": "Enter your password.",
+   "files": [
+    "src/components/change-email.tsx",
+    "src/components/ops/reauth-sheet.tsx",
+    "src/components/sign-in-security.household.tsx",
+    "src/routes/_app/settings.two-factor.tsx",
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "Everything else",
+   "msgid": "Everything else",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/hints/hint-copy.ts",
+    "src/routes/_app/more.tsx"
+   ]
+  },
+  {
+   "key": "Everything in Essentials",
+   "msgid": "Everything in Essentials",
+   "files": [
+    "src/components/preset-picker.tsx"
+   ]
+  },
+  {
+   "key": "Everything in Household",
+   "msgid": "Everything in Household",
+   "files": [
+    "src/components/preset-picker.tsx"
+   ]
+  },
+  {
+   "key": "Expand places",
+   "msgid": "Expand places",
+   "files": [
+    "src/components/page-aside.tsx"
+   ]
+  },
+  {
+   "key": "Expand sidebar",
+   "msgid": "Expand sidebar",
+   "files": [
+    "src/components/app-shell.tsx"
+   ]
+  },
+  {
+   "key": "Export my data",
+   "msgid": "Export my data",
+   "files": [
+    "src/components/delete-account.tsx",
+    "src/components/export/export-sheet.tsx",
+    "src/routes/_app/settings.export.tsx",
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Find a language",
+   "msgid": "Find a language",
+   "files": [
+    "src/components/languages.tsx"
+   ]
+  },
+  {
+   "key": "Fixes and small improvements",
+   "msgid": "Fixes and small improvements",
+   "files": [
+    "src/components/whats-new-card.tsx"
+   ]
+  },
+  {
+   "key": "Follows this device’s light or dark setting.",
+   "msgid": "Follows this device’s light or dark setting.",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "For a new phone or another authenticator app. Your current app keeps working until the new one is set up; then it stops, your backup codes are replaced, and every other device is signed out.",
+   "msgid": "For a new phone or another authenticator app. Your current app keeps working until the new one is set up; then it stops, your backup codes are replaced, and every other device is signed out.",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "from <0>{from}</0>",
+   "msgid": "from <0>{from}</0>",
+   "files": [
+    "src/components/whats-new-card.tsx"
+   ]
+  },
+  {
+   "key": "Full release notes",
+   "msgid": "Full release notes",
+   "files": [
+    "src/components/whats-new-card.tsx"
+   ]
+  },
+  {
+   "key": "Full width",
+   "msgid": "Full width",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "Full width gives lists and tables the whole screen. Text and forms keep a readable width.",
+   "msgid": "Full width gives lists and tables the whole screen. Text and forms keep a readable width.",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "General",
+   "msgid": "General",
+   "files": [
+    "src/components/location-settings.tsx",
+    "src/routes/_app/settings.location.$id.general.tsx"
+   ]
+  },
+  {
+   "key": "Go to Home",
+   "msgid": "Go to Home",
+   "files": [
+    "src/components/not-found.tsx"
+   ]
+  },
+  {
+   "key": "helm install printed this command with your names. The code is printed once: after a container restart add <0>--previous</0>; if the pod has been replaced, issue a new code.",
+   "msgid": "helm install printed this command with your names. The code is printed once: after a container restart add <0>--previous</0>; if the pod has been replaced, issue a new code.",
+   "files": [
+    "src/components/setup-code-help.tsx"
+   ]
+  },
+  {
+   "key": "Help",
+   "msgid": "Help",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "Hide <0>{personal}</0>",
+   "msgid": "Hide <0>{personal}</0>",
+   "files": [
+    "src/components/hide-personal.tsx"
+   ]
+  },
+  {
+   "key": "Highlights",
+   "msgid": "Highlights",
+   "files": [
+    "src/components/whats-new-card.tsx"
+   ]
+  },
+  {
+   "key": "Home",
+   "msgid": "Home",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/routes/_app/index.tsx"
+   ]
+  },
+  {
+   "key": "How dates, numbers and money are written. The words stay in your language.",
+   "msgid": "How dates, numbers and money are written. The words stay in your language.",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "How this server runs",
+   "msgid": "How this server runs",
+   "files": [
+    "src/components/setup-code-help.tsx"
+   ]
+  },
+  {
+   "key": "I've saved them",
+   "msgid": "I've saved them",
+   "files": [
+    "src/components/sign-in-security.household.tsx",
+    "src/routes/_app/settings.two-factor.tsx"
+   ]
+  },
+  {
+   "key": "ID pending",
+   "msgid": "ID pending",
+   "files": [
+    "src/components/id-chip.tsx"
+   ]
+  },
+  {
+   "key": "If you lose your phone, each of these signs you in once. Keep them somewhere other than this phone: a password manager or a printed page.",
+   "msgid": "If you lose your phone, each of these signs you in once. Keep them somewhere other than this phone: a password manager or a printed page.",
+   "files": [
+    "src/components/totp-setup.tsx"
+   ]
+  },
+  {
+   "key": "Imperial",
+   "msgid": "Imperial",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "Insights",
+   "msgid": "Insights",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/home/insights-teaser.tsx",
+    "src/components/on-demand-route-error.tsx",
+    "src/routes/_app/insights.tsx"
+   ]
+  },
+  {
+   "key": "Install guide",
+   "msgid": "Install guide",
+   "files": [
+    "src/components/setup-code-help.tsx"
+   ]
+  },
+  {
+   "key": "Instance admin",
+   "msgid": "Instance admin",
+   "files": [
+    "src/components/on-demand-route-error.tsx",
+    "src/routes/_app/admin.tsx",
+    "src/routes/_app/admin.users.tsx"
+   ]
+  },
+  {
+   "key": "It leaves the menu, Home, lists and search, for you only. Nothing in it changes, a link to it still opens it, and its reminders still reach you. Show it again here any time.",
+   "msgid": "It leaves the menu, Home, lists and search, for you only. Nothing in it changes, a link to it still opens it, and its reminders still reach you. Show it again here any time.",
+   "files": [
+    "src/components/hide-personal.tsx"
+   ]
+  },
+  {
+   "key": "It stops signing you in, and every other device is signed out. The passkey itself stays on the device until you delete it there.",
+   "msgid": "It stops signing you in, and every other device is signed out. The passkey itself stays on the device until you delete it there.",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Keep a copy first?",
+   "msgid": "Keep a copy first?",
+   "files": [
+    "src/components/delete-account.tsx"
+   ]
+  },
+  {
+   "key": "Keep my account",
+   "msgid": "Keep my account",
+   "files": [
+    "src/components/delete-account.tsx"
+   ]
+  },
+  {
+   "key": "Keep your backup codes",
+   "msgid": "Keep your backup codes",
+   "files": [
+    "src/components/totp-setup.tsx"
+   ]
+  },
+  {
+   "key": "Kept can't reach its database right now. Try again in a minute.",
+   "msgid": "Kept can't reach its database right now. Try again in a minute.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "Kept emails you a sign-in link. Open it in this same browser, while you're signed in here: that confirms the address and keeps your password. Opened anywhere else, it also removes this account's password, passkeys and other sessions, so nobody who set them up before you keeps a way in. Then come back here.",
+   "msgid": "Kept emails you a sign-in link. Open it in this same browser, while you're signed in here: that confirms the address and keeps your password. Opened anywhere else, it also removes this account's password, passkeys and other sessions, so nobody who set them up before you keeps a way in. Then come back here.",
+   "files": [
+    "src/components/confirm-address-first.tsx"
+   ]
+  },
+  {
+   "key": "Kept needs an address that can receive mail for an account.",
+   "msgid": "Kept needs an address that can receive mail for an account.",
+   "files": [
+    "src/components/oidc-sign-in.tsx"
+   ]
+  },
+  {
+   "key": "Kept never matches accounts by their email. If you're new here, open the invite someone sent you and join with <0>{who}</0> from there. If you already have an account, sign in another way.",
+   "msgid": "Kept never matches accounts by their email. If you're new here, open the invite someone sent you and join with <0>{who}</0> from there. If you already have an account, sign in another way.",
+   "files": [
+    "src/components/oidc-sign-in.tsx"
+   ]
+  },
+  {
+   "key": "Kept on the server is older than this app; ask your admin.",
+   "msgid": "Kept on the server is older than this app; ask your admin.",
+   "files": [
+    "src/components/sync-status.tsx"
+   ]
+  },
+  {
+   "key": "Kubernetes",
+   "msgid": "Kubernetes",
+   "files": [
+    "src/components/setup-code-help.tsx"
+   ]
+  },
+  {
+   "key": "Labels",
+   "msgid": "Labels",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/labels/sheet-editor.tsx",
+    "src/routes/_app/labels.tsx",
+    "src/routes/_app/settings.account.tsx"
+   ]
+  },
+  {
+   "key": "Latitude",
+   "msgid": "Latitude",
+   "files": [
+    "src/components/location-position.tsx"
+   ]
+  },
+  {
+   "key": "Leave {name}",
+   "msgid": "Leave {name}",
+   "files": [
+    "src/components/leave-location.tsx"
+   ]
+  },
+  {
+   "key": "Leave {name}?",
+   "msgid": "Leave {name}?",
+   "files": [
+    "src/components/leave-location.tsx"
+   ]
+  },
+  {
+   "key": "Leave this location",
+   "msgid": "Leave this location",
+   "files": [
+    "src/components/leave-location.tsx"
+   ]
+  },
+  {
+   "key": "Lending",
+   "msgid": "Lending",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/hints/hint-copy.ts",
+    "src/components/lending/lend-sheet.tsx",
+    "src/components/notifications/centre.tsx",
+    "src/components/notifications/route-error.tsx",
+    "src/components/notifications/settings/kinds.tsx",
+    "src/lib/labels.ts",
+    "src/routes/_app/lending.tsx"
+   ]
+  },
+  {
+   "key": "Light",
+   "msgid": "Light",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "Link",
+   "msgid": "Link",
+   "files": [
+    "src/components/sign-in-methods.tsx",
+    "src/components/things/links.tsx"
+   ]
+  },
+  {
+   "key": "Link sent",
+   "msgid": "Link sent",
+   "files": [
+    "src/components/confirm-address-first.tsx"
+   ]
+  },
+  {
+   "key": "Linking or unlinking a sign-in needs a sign-in in the last ten minutes.",
+   "msgid": "Linking or unlinking a sign-in needs a sign-in in the last ten minutes.",
+   "files": [
+    "src/components/sign-in-methods.tsx"
+   ]
+  },
+  {
+   "key": "Loading",
+   "msgid": "Loading",
+   "files": [
+    "src/components/page.tsx",
+    "src/components/sharelinks/list.tsx",
+    "src/components/sharelinks/shared-view.tsx",
+    "src/routes/_app/settings.two-factor.tsx",
+    "src/routes/s.$token.tsx"
+   ]
+  },
+  {
+   "key": "Loading {label}",
+   "msgid": "Loading {label}",
+   "files": [
+    "src/components/list-surface.tsx",
+    "src/components/sheet/sheet-view.tsx"
+   ]
+  },
+  {
+   "key": "Loading your sign-in methods",
+   "msgid": "Loading your sign-in methods",
+   "files": [
+    "src/components/sign-in-methods.tsx"
+   ]
+  },
+  {
+   "key": "Loading your sign-in settings",
+   "msgid": "Loading your sign-in settings",
+   "files": [
+    "src/components/sign-in-security.household.tsx",
+    "src/components/sign-in-security.tsx"
+   ]
+  },
+  {
+   "key": "Location settings",
+   "msgid": "Location settings",
+   "files": [
+    "src/components/location-settings.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Locations",
+   "msgid": "Locations",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/connections/token-create.tsx",
+    "src/components/settings-tabs.tsx",
+    "src/routes/_app/index.tsx",
+    "src/routes/_app/more.tsx"
+   ]
+  },
+  {
+   "key": "Longitude",
+   "msgid": "Longitude",
+   "files": [
+    "src/components/location-position.tsx"
+   ]
+  },
+  {
+   "key": "Main",
+   "msgid": "Main",
+   "files": [
+    "src/components/app-shell.tsx"
+   ]
+  },
+  {
+   "key": "Make new codes",
+   "msgid": "Make new codes",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Members",
+   "msgid": "Members",
+   "files": [
+    "src/components/location-settings.tsx",
+    "src/components/notifications/centre.tsx",
+    "src/components/notifications/notification-row.tsx",
+    "src/lib/labels.ts",
+    "src/routes/_app/settings.location.$id.members.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Metric",
+   "msgid": "Metric",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "More",
+   "msgid": "More",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/hints/hint-copy.ts",
+    "src/components/inbox/overflow-actions.tsx",
+    "src/components/label-webhook/print-dialog.tsx",
+    "src/components/labels/batch-builder.tsx",
+    "src/routes/_app/more.tsx"
+   ]
+  },
+  {
+   "key": "Moving",
+   "msgid": "Moving",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/hints/hint-copy.ts",
+    "src/components/moving/move-screen.tsx",
+    "src/components/moving/moves-screen.tsx"
+   ]
+  },
+  {
+   "key": "Needs a connection. Try again when you're back online.",
+   "msgid": "Needs a connection. Try again when you're back online.",
+   "files": [
+    "src/components/page.tsx",
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "New backup codes",
+   "msgid": "New backup codes",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "New code",
+   "msgid": "New code",
+   "files": [
+    "src/components/setup-code-help.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "New email address",
+   "msgid": "New email address",
+   "files": [
+    "src/components/change-email.tsx"
+   ]
+  },
+  {
+   "key": "New location",
+   "msgid": "New location",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/routes/_app/index.tsx",
+    "src/routes/_app/locations.new.tsx",
+    "src/routes/_app/more.tsx",
+    "src/routes/_app/settings.locations.tsx"
+   ]
+  },
+  {
+   "key": "No Kept account uses that sign-in yet",
+   "msgid": "No Kept account uses that sign-in yet",
+   "files": [
+    "src/components/oidc-sign-in.tsx"
+   ]
+  },
+  {
+   "key": "No passkeys yet",
+   "msgid": "No passkeys yet",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Not linked",
+   "msgid": "Not linked",
+   "files": [
+    "src/components/sign-in-methods.tsx"
+   ]
+  },
+  {
+   "key": "Nothing here",
+   "msgid": "Nothing here",
+   "files": [
+    "src/components/not-found.tsx"
+   ]
+  },
+  {
+   "key": "Nothing matches. Try fewer words or clear a filter.",
+   "msgid": "Nothing matches. Try fewer words or clear a filter.",
+   "files": [
+    "src/components/list-surface.tsx",
+    "src/components/sheet/sheet-view.tsx"
+   ]
+  },
+  {
+   "key": "Notifications",
+   "msgid": "Notifications",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/hints/hint-copy.ts",
+    "src/components/notification-bell.tsx",
+    "src/components/notifications/centre.tsx",
+    "src/components/notifications/route-error.tsx",
+    "src/components/ui/toast.tsx",
+    "src/routes/_app/notifications.tsx",
+    "src/routes/_app/settings.index.tsx",
+    "src/routes/_app/settings.me.notifications.tsx"
+   ]
+  },
+  {
+   "key": "Off. Some locations ask for it; until you turn it on, or sign in with a passkey, they stay hidden for you.",
+   "msgid": "Off. Some locations ask for it; until you turn it on, or sign in with a passkey, they stay hidden for you.",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Offline, as of last sync, {time}",
+   "msgid": "Offline, as of last sync, {time}",
+   "files": [
+    "src/components/sync-status.tsx"
+   ]
+  },
+  {
+   "key": "On a NAS or an app store, search its logs page for <0>KEPT SETUP CODE</0>.",
+   "msgid": "On a NAS or an app store, search its logs page for <0>KEPT SETUP CODE</0>.",
+   "files": [
+    "src/components/setup-code-help.tsx"
+   ]
+  },
+  {
+   "key": "On wide screens",
+   "msgid": "On wide screens",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "On. Signing in asks for a code from your authenticator app.",
+   "msgid": "On. Signing in asks for a code from your authenticator app.",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Once linked, that account signs you in here. Kept never links one because the email matches.",
+   "msgid": "Once linked, that account signs you in here. Kept never links one because the email matches.",
+   "files": [
+    "src/components/sign-in-methods.tsx"
+   ]
+  },
+  {
+   "key": "Only part of your Kept is on this phone.",
+   "msgid": "Only part of your Kept is on this phone.",
+   "files": [
+    "src/components/sync-status.tsx"
+   ]
+  },
+  {
+   "key": "Only the owner and admins change this",
+   "msgid": "Only the owner and admins change this",
+   "files": [
+    "src/components/location-settings.tsx"
+   ]
+  },
+  {
+   "key": "Open {expected}",
+   "msgid": "Open {expected}",
+   "files": [
+    "src/components/origin-mismatch.tsx",
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "Open in maps",
+   "msgid": "Open in maps",
+   "files": [
+    "src/components/location-position.tsx"
+   ]
+  },
+  {
+   "key": "Open to finish syncing ({waiting})",
+   "msgid": "Open to finish syncing ({waiting})",
+   "files": [
+    "src/components/sync-status.tsx"
+   ]
+  },
+  {
+   "key": "Paperless",
+   "msgid": "Paperless",
+   "files": [
+    "src/components/location-settings.tsx"
+   ]
+  },
+  {
+   "key": "Paperwork",
+   "msgid": "Paperwork",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/documents/subject-paperwork.tsx",
+    "src/components/hints/hint-copy.ts",
+    "src/components/notifications/route-error.tsx",
+    "src/components/things/paperwork.tsx",
+    "src/components/things/thing-screen.tsx",
+    "src/lib/labels.ts",
+    "src/routes/_app/paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Passkey",
+   "msgid": "Passkey",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Passkey added",
+   "msgid": "Passkey added",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Passkey removed",
+   "msgid": "Passkey removed",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Passkey renamed",
+   "msgid": "Passkey renamed",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Passkeys",
+   "msgid": "Passkeys",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Passkeys need HTTPS. On a plain-HTTP address browsers don't offer them; put Kept on HTTPS to add one.",
+   "msgid": "Passkeys need HTTPS. On a plain-HTTP address browsers don't offer them; put Kept on HTTPS to add one.",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Passkeys work only at <0/>, because browsers tie a passkey to one address. Add one there.",
+   "msgid": "Passkeys work only at <0/>, because browsers tie a passkey to one address. Add one there.",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Place tree",
+   "msgid": "Place tree",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "Play",
+   "msgid": "Play",
+   "files": [
+    "src/components/whats-new-card.tsx"
+   ]
+  },
+  {
+   "key": "Position removed",
+   "msgid": "Position removed",
+   "files": [
+    "src/components/location-position.tsx"
+   ]
+  },
+  {
+   "key": "QR code for your authenticator app",
+   "msgid": "QR code for your authenticator app",
+   "files": [
+    "src/components/totp-setup.tsx"
+   ]
+  },
+  {
+   "key": "Refreshing…",
+   "msgid": "Refreshing…",
+   "files": [
+    "src/components/pull-to-refresh.tsx"
+   ]
+  },
+  {
+   "key": "Region",
+   "msgid": "Region",
+   "files": [
+    "src/components/display-prefs.tsx",
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Release notes",
+   "msgid": "Release notes",
+   "files": [
+    "src/components/whats-new-card.tsx"
+   ]
+  },
+  {
+   "key": "Releases before <0>{version}</0> are on <1>the releases page</1>.",
+   "msgid": "Releases before <0>{version}</0> are on <1>the releases page</1>.",
+   "files": [
+    "src/components/whats-new-card.tsx"
+   ]
+  },
+  {
+   "key": "Remove <0>{name}</0>?",
+   "msgid": "Remove <0>{name}</0>?",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Remove position",
+   "msgid": "Remove position",
+   "files": [
+    "src/components/location-position.tsx"
+   ]
+  },
+  {
+   "key": "Rename passkey",
+   "msgid": "Rename passkey",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Replace the highlighted parts with your own names.",
+   "msgid": "Replace the highlighted parts with your own names.",
+   "files": [
+    "src/components/setup-code-help.tsx"
+   ]
+  },
+  {
+   "key": "Resize places",
+   "msgid": "Resize places",
+   "files": [
+    "src/components/page-aside.tsx"
+   ]
+  },
+  {
+   "key": "Scan session",
+   "msgid": "Scan session",
+   "files": [
+    "src/components/on-demand-route-error.tsx",
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Scan this with your authenticator app, then type the code it shows.",
+   "msgid": "Scan this with your authenticator app, then type the code it shows.",
+   "files": [
+    "src/components/totp-setup.tsx"
+   ]
+  },
+  {
+   "key": "Schedules",
+   "msgid": "Schedules",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/history/labels.ts",
+    "src/components/notifications/route-error.tsx",
+    "src/components/things/schedules-section.tsx",
+    "src/components/things/thing-screen.tsx",
+    "src/components/vehicles/overview.tsx",
+    "src/routes/_app/expiring.tsx",
+    "src/routes/_app/schedules.tsx"
+   ]
+  },
+  {
+   "key": "Search {label}",
+   "msgid": "Search {label}",
+   "files": [
+    "src/components/list-surface.tsx"
+   ]
+  },
+  {
+   "key": "Search or jump to…",
+   "msgid": "Search or jump to…",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "Sections",
+   "msgid": "Sections",
+   "files": [
+    "src/components/link-tabs.tsx",
+    "src/components/things/thing-screen.tsx"
+   ]
+  },
+  {
+   "key": "Send confirmation link",
+   "msgid": "Send confirmation link",
+   "files": [
+    "src/components/change-email.tsx"
+   ]
+  },
+  {
+   "key": "Set up again",
+   "msgid": "Set up again",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Set up two-factor",
+   "msgid": "Set up two-factor",
+   "files": [
+    "src/components/two-factor-hidden.tsx"
+   ]
+  },
+  {
+   "key": "Settings",
+   "msgid": "Settings",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/on-demand-route-error.tsx",
+    "src/components/ops/status-tiles.tsx",
+    "src/components/search/palette.tsx",
+    "src/components/settings-tabs.tsx",
+    "src/routes/_app/admin.backups.tsx",
+    "src/routes/_app/loc.$id.tsx",
+    "src/routes/_app/settings.index.tsx",
+    "src/routes/_app/settings.locations.tsx"
+   ]
+  },
+  {
+   "key": "Share links",
+   "msgid": "Share links",
+   "files": [
+    "src/components/location-settings.tsx",
+    "src/components/sharelinks/list.tsx",
+    "src/routes/_app/settings.location.$id.share-links.tsx"
+   ]
+  },
+  {
+   "key": "Sign in again first",
+   "msgid": "Sign in again first",
+   "files": [
+    "src/components/sign-in-methods.tsx",
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Sign in with <0>{name}</0>",
+   "msgid": "Sign in with <0>{name}</0>",
+   "files": [
+    "src/components/oidc-sign-in.tsx",
+    "src/components/sign-in-methods.tsx"
+   ]
+  },
+  {
+   "key": "Sign in with Face ID, a fingerprint or your phone's screen lock instead of typing a password. A passkey counts as two-factor on its own.",
+   "msgid": "Sign in with Face ID, a fingerprint or your phone's screen lock instead of typing a password. A passkey counts as two-factor on its own.",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Sign out",
+   "msgid": "Sign out",
+   "files": [
+    "src/components/delete-account.tsx",
+    "src/components/device/lock-screen.tsx",
+    "src/components/sign-out.tsx",
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Sign out anyway",
+   "msgid": "Sign out anyway",
+   "files": [
+    "src/components/sign-out.tsx"
+   ]
+  },
+  {
+   "key": "Sign-in and security",
+   "msgid": "Sign-in and security",
+   "files": [
+    "src/components/sign-in-security.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Sign-in link sent. It works once, for 15 minutes.",
+   "msgid": "Sign-in link sent. It works once, for 15 minutes.",
+   "files": [
+    "src/components/confirm-address-first.tsx"
+   ]
+  },
+  {
+   "key": "Sign-in methods",
+   "msgid": "Sign-in methods",
+   "files": [
+    "src/components/sign-in-methods.tsx"
+   ]
+  },
+  {
+   "key": "Signing in stops asking for a code, your backup codes stop working, and every other device is signed out. Locations that ask for two-factor stay hidden until you sign in with a passkey or turn it on again.",
+   "msgid": "Signing in stops asking for a code, your backup codes stop working, and every other device is signed out. Locations that ask for two-factor stay hidden until you sign in with a passkey or turn it on again.",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Signing in with <0>{who}</0> didn't work",
+   "msgid": "Signing in with <0>{who}</0> didn't work",
+   "files": [
+    "src/components/oidc-sign-in.tsx"
+   ]
+  },
+  {
+   "key": "Sizes on the map, label sizes, fuel use and a new vehicle’s odometer. What you’ve saved stays as it is.",
+   "msgid": "Sizes on the map, label sizes, fuel use and a new vehicle’s odometer. What you’ve saved stays as it is.",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "Slide {n} of {total}",
+   "msgid": "Slide {n} of {total}",
+   "files": [
+    "src/components/whats-new-card.tsx"
+   ]
+  },
+  {
+   "key": "Slide {n} of {total}: {title}",
+   "msgid": "Slide {n} of {total}: {title}",
+   "files": [
+    "src/components/whats-new-card.tsx"
+   ]
+  },
+  {
+   "key": "So you can tell your passkeys apart.",
+   "msgid": "So you can tell your passkeys apart.",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Some of that isn't valid. Check the fields and try again.",
+   "msgid": "Some of that isn't valid. Check the fields and try again.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "Something went wrong on the server. Try again in a moment.",
+   "msgid": "Something went wrong on the server. Try again in a moment.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "Something went wrong. Try again.",
+   "msgid": "Something went wrong. Try again.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "Source code",
+   "msgid": "Source code",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Stay signed in and open Kept with a connection to finish syncing first.",
+   "msgid": "Stay signed in and open Kept with a connection to finish syncing first.",
+   "files": [
+    "src/components/sign-out.tsx"
+   ]
+  },
+  {
+   "key": "Step {step} of {steps}",
+   "msgid": "Step {step} of {steps}",
+   "files": [
+    "src/components/auth-frame.tsx"
+   ]
+  },
+  {
+   "key": "System",
+   "msgid": "System",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "Ten new codes, shown once. Your old backup codes stop working, and every other device is signed out.",
+   "msgid": "Ten new codes, shown once. Your old backup codes stop working, and every other device is signed out.",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "That code didn't match. Check the time on your phone, then try the newest code.",
+   "msgid": "That code didn't match. Check the time on your phone, then try the newest code.",
+   "files": [
+    "src/components/totp-setup.tsx"
+   ]
+  },
+  {
+   "key": "That conflicts with a change someone else made. Reload and try again.",
+   "msgid": "That conflicts with a change someone else made. Reload and try again.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "That didn't work. Try again.",
+   "msgid": "That didn't work. Try again.",
+   "files": [
+    "src/components/sign-in-methods.tsx"
+   ]
+  },
+  {
+   "key": "That email address can't be used",
+   "msgid": "That email address can't be used",
+   "files": [
+    "src/components/oidc-sign-in.tsx"
+   ]
+  },
+  {
+   "key": "That password isn't right.",
+   "msgid": "That password isn't right.",
+   "files": [
+    "src/components/change-email.tsx",
+    "src/components/ops/reauth-sheet.tsx",
+    "src/components/sign-in-security.household.tsx",
+    "src/routes/_app/settings.two-factor.tsx"
+   ]
+  },
+  {
+   "key": "That setup code isn't right. Check the server's logs.",
+   "msgid": "That setup code isn't right. Check the server's logs.",
+   "files": [
+    "src/components/page.tsx",
+    "src/routes/setup.tsx"
+   ]
+  },
+  {
+   "key": "That's already your email address.",
+   "msgid": "That's already your email address.",
+   "files": [
+    "src/components/change-email.tsx"
+   ]
+  },
+  {
+   "key": "That's turned off in this location.",
+   "msgid": "That's turned off in this location.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "That's your only way to sign in. Add another passkey or link another sign-in first.",
+   "msgid": "That's your only way to sign in. Add another passkey or link another sign-in first.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "The code is printed once, on the first start. If the container has been recreated since, issue a new code.",
+   "msgid": "The code is printed once, on the first start. If the container has been recreated since, issue a new code.",
+   "files": [
+    "src/components/setup-code-help.tsx"
+   ]
+  },
+  {
+   "key": "The email addresses don't match",
+   "msgid": "The email addresses don't match",
+   "files": [
+    "src/components/oidc-sign-in.tsx"
+   ]
+  },
+  {
+   "key": "The email on your <0>{who}</0> account isn't the one this invite or account is for.",
+   "msgid": "The email on your <0>{who}</0> account isn't the one this invite or account is for.",
+   "files": [
+    "src/components/oidc-sign-in.tsx"
+   ]
+  },
+  {
+   "key": "The new app is set up. Codes from the old one no longer work.",
+   "msgid": "The new app is set up. Codes from the old one no longer work.",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "The release notes are in English.",
+   "msgid": "The release notes are in English.",
+   "files": [
+    "src/components/whats-new-card.tsx"
+   ]
+  },
+  {
+   "key": "Theme",
+   "msgid": "Theme",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "There's no account for you here yet",
+   "msgid": "There's no account for you here yet",
+   "files": [
+    "src/components/oidc-sign-in.tsx"
+   ]
+  },
+  {
+   "key": "This account was made for you by someone who runs a location. Ask them to remove it.",
+   "msgid": "This account was made for you by someone who runs a location. Ask them to remove it.",
+   "files": [
+    "src/components/delete-account.tsx"
+   ]
+  },
+  {
+   "key": "This address doesn't lead to a page in Kept. The link may be old.",
+   "msgid": "This address doesn't lead to a page in Kept. The link may be old.",
+   "files": [
+    "src/components/not-found.tsx"
+   ]
+  },
+  {
+   "key": "This browser can't add a passkey. Try another browser or device.",
+   "msgid": "This browser can't add a passkey. Try another browser or device.",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "This browser may clear Kept's offline copy after weeks unused. Open Kept to sync soon.",
+   "msgid": "This browser may clear Kept's offline copy after weeks unused. Open Kept to sync soon.",
+   "files": [
+    "src/components/sync-status.tsx"
+   ]
+  },
+  {
+   "key": "This changed since you opened it. Reload and try again.",
+   "msgid": "This changed since you opened it. Reload and try again.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "This device already has a passkey for your account.",
+   "msgid": "This device already has a passkey for your account.",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "This device only",
+   "msgid": "This device only",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "This invite no longer works.",
+   "msgid": "This invite no longer works.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "This isn't here any more, or you can't see it.",
+   "msgid": "This isn't here any more, or you can't see it.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "This Kept is set up for {address}. Open it there.",
+   "msgid": "This Kept is set up for {address}. Open it there.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "This Kept is set up for <0>{expected}</0>. Open it there.",
+   "msgid": "This Kept is set up for <0>{expected}</0>. Open it there.",
+   "files": [
+    "src/components/origin-mismatch.tsx"
+   ]
+  },
+  {
+   "key": "This Kept is set up for a different address. Open it at the address you were given.",
+   "msgid": "This Kept is set up for a different address. Open it at the address you were given.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "This Kept lets people in by invite. Ask someone who uses it to invite you, then join from the invite link.",
+   "msgid": "This Kept lets people in by invite. Ask someone who uses it to invite you, then join from the invite link.",
+   "files": [
+    "src/components/oidc-sign-in.tsx"
+   ]
+  },
+  {
+   "key": "This link no longer works. Links work once, and only for a while.",
+   "msgid": "This link no longer works. Links work once, and only for a while.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "This phone is out of space for Kept. Free some space to keep capturing offline.",
+   "msgid": "This phone is out of space for Kept. Free some space to keep capturing offline.",
+   "files": [
+    "src/components/sync-status.tsx"
+   ]
+  },
+  {
+   "key": "To come back, someone in {name} has to invite you again.",
+   "msgid": "To come back, someone in {name} has to invite you again.",
+   "files": [
+    "src/components/leave-location.tsx"
+   ]
+  },
+  {
+   "key": "To link one, go to <0/>: outside sign-ins come back to that address.",
+   "msgid": "To link one, go to <0/>: outside sign-ins come back to that address.",
+   "files": [
+    "src/components/sign-in-methods.tsx"
+   ]
+  },
+  {
+   "key": "Too many attempts. Wait a minute and try again.",
+   "msgid": "Too many attempts. Wait a minute and try again.",
+   "files": [
+    "src/components/page.tsx",
+    "src/routes/signin/index.tsx",
+    "src/routes/signin/two-factor.tsx"
+   ]
+  },
+  {
+   "key": "sidebar group\u0004Tools",
+   "context": "sidebar group",
+   "msgid": "Tools",
+   "files": [
+    "src/components/app-shell.tsx"
+   ]
+  },
+  {
+   "key": "sidebar group\u0004Tracking",
+   "context": "sidebar group",
+   "msgid": "Tracking",
+   "files": [
+    "src/components/app-shell.tsx"
+   ]
+  },
+  {
+   "key": "Trash",
+   "msgid": "Trash",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/on-demand-route-error.tsx",
+    "src/components/search/palette.tsx",
+    "src/routes/_app/trash.tsx"
+   ]
+  },
+  {
+   "key": "Try again, or sign in another way. The reason it gave: <0>{code}</0>",
+   "msgid": "Try again, or sign in another way. The reason it gave: <0>{code}</0>",
+   "files": [
+    "src/components/oidc-sign-in.tsx"
+   ]
+  },
+  {
+   "key": "Turn off two-factor?",
+   "msgid": "Turn off two-factor?",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Turn on {label} here",
+   "msgid": "Turn on {label} here",
+   "files": [
+    "src/components/module-turn-on.tsx"
+   ]
+  },
+  {
+   "key": "Turn on an authenticator app to open it, or add a passkey and sign in with it.",
+   "msgid": "Turn on an authenticator app to open it, or add a passkey and sign in with it.",
+   "files": [
+    "src/components/two-factor-hidden.tsx"
+   ]
+  },
+  {
+   "key": "Turn on two-factor",
+   "msgid": "Turn on two-factor",
+   "files": [
+    "src/components/on-demand-route-error.tsx",
+    "src/routes/_app/settings.two-factor.tsx"
+   ]
+  },
+  {
+   "key": "Two-factor is off",
+   "msgid": "Two-factor is off",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Two-factor with an authenticator app",
+   "msgid": "Two-factor with an authenticator app",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "measurement\u0004Units",
+   "context": "measurement",
+   "msgid": "Units",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "Unlink {name}?",
+   "msgid": "Unlink {name}?",
+   "files": [
+    "src/components/sign-in-methods.tsx"
+   ]
+  },
+  {
+   "key": "Unlinked",
+   "msgid": "Unlinked",
+   "files": [
+    "src/components/sign-in-methods.tsx"
+   ]
+  },
+  {
+   "key": "Until you enter a code from the new app, your current app keeps working. Close this and nothing changes.",
+   "msgid": "Until you enter a code from the new app, your current app keeps working. Close this and nothing changes.",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Update Kept to finish syncing.",
+   "msgid": "Update Kept to finish syncing.",
+   "files": [
+    "src/components/sync-status.tsx"
+   ]
+  },
+  {
+   "key": "Updated",
+   "msgid": "Updated",
+   "files": [
+    "src/components/pull-to-refresh.tsx"
+   ]
+  },
+  {
+   "key": "Updated to <0>{version}</0>",
+   "msgid": "Updated to <0>{version}</0>",
+   "files": [
+    "src/components/whats-new-card.tsx"
+   ]
+  },
+  {
+   "key": "Use the new app",
+   "msgid": "Use the new app",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Use where I am now",
+   "msgid": "Use where I am now",
+   "files": [
+    "src/components/location-position.tsx"
+   ]
+  },
+  {
+   "key": "Used when Kept is in Arabic, for amounts, dates and counts. Short IDs, codes and serials always stay 0–9.",
+   "msgid": "Used when Kept is in Arabic, for amounts, dates and counts. Short IDs, codes and serials always stay 0–9.",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "Vehicles",
+   "msgid": "Vehicles",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/hints/hint-copy.ts",
+    "src/components/vehicles/list.tsx",
+    "src/components/vehicles/route-error.tsx",
+    "src/lib/labels.ts",
+    "src/map/labels.ts",
+    "src/routes/_app/vehicles.tsx"
+   ]
+  },
+  {
+   "key": "Version <0>{version}</0>",
+   "msgid": "Version <0>{version}</0>",
+   "files": [
+    "src/components/whats-new-card.tsx"
+   ]
+  },
+  {
+   "key": "We sent a link to <0>{current}</0>. Open it to confirm the change; then a second link goes to <1>{next}</1>. Each link works once, for an hour. Until the second one is opened, you sign in with your current address.",
+   "msgid": "We sent a link to <0>{current}</0>. Open it to confirm the change; then a second link goes to <1>{next}</1>. Each link works once, for an hour. Until the second one is opened, you sign in with your current address.",
+   "files": [
+    "src/components/change-email.tsx"
+   ]
+  },
+  {
+   "key": "Webhooks",
+   "msgid": "Webhooks",
+   "files": [
+    "src/components/location-settings.tsx",
+    "src/components/notifications/settings/channels.tsx",
+    "src/components/webhooks/list.tsx",
+    "src/routes/_app/settings.connections.tsx",
+    "src/routes/_app/settings.location.$id.webhooks.tsx"
+   ]
+  },
+  {
+   "key": "Webhooks, share links and exports you made for {name} stop working.",
+   "msgid": "Webhooks, share links and exports you made for {name} stop working.",
+   "files": [
+    "src/components/leave-location.tsx"
+   ]
+  },
+  {
+   "key": "What you added to other people's locations stays there. Your other devices are signed out now.",
+   "msgid": "What you added to other people's locations stays there. Your other devices are signed out now.",
+   "files": [
+    "src/components/delete-account.tsx"
+   ]
+  },
+  {
+   "key": "What's new in Kept",
+   "msgid": "What's new in Kept",
+   "files": [
+    "src/components/whats-new-card.tsx",
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "Where to find it",
+   "msgid": "Where to find it",
+   "files": [
+    "src/components/setup-code-help.tsx"
+   ]
+  },
+  {
+   "key": "With Suggest where I am on, Capture picks this location when you're here. Your phone's position is compared on the phone and never sent. Only owners and admins see this.",
+   "msgid": "With Suggest where I am on, Capture picks this location when you're here. Your phone's position is compared on the phone and never sent. Only owners and admins see this.",
+   "files": [
+    "src/components/location-position.tsx"
+   ]
+  },
+  {
+   "key": "Works only until setup is finished. It replaces the old code and lifts the lockout on wrong codes. It needs the database owner's login: Compose's migrate service has it, and under Helm the pod that runs backups.",
+   "msgid": "Works only until setup is finished. It replaces the old code and lifts the lockout on wrong codes. It needs the database owner's login: Compose's migrate service has it, and under Helm the pod that runs backups.",
+   "files": [
+    "src/components/setup-code-help.tsx"
+   ]
+  },
+  {
+   "key": "You asked for it, with your own location and everything in it. Until then nothing else in Kept opens. Keep the account to go back to it as it was.",
+   "msgid": "You asked for it, with your own location and everything in it. Until then nothing else in Kept opens. Keep the account to go back to it as it was.",
+   "files": [
+    "src/components/delete-account.tsx"
+   ]
+  },
+  {
+   "key": "You don't have permission to do that.",
+   "msgid": "You don't have permission to do that.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "You left {name}",
+   "msgid": "You left {name}",
+   "files": [
+    "src/components/leave-location.tsx"
+   ]
+  },
+  {
+   "key": "You lose access to {name}. What you added stays in {name}.",
+   "msgid": "You lose access to {name}. What you added stays in {name}.",
+   "files": [
+    "src/components/leave-location.tsx"
+   ]
+  },
+  {
+   "key": "You own these locations. Hand each one to someone else, or delete it, first.",
+   "msgid": "You own these locations. Hand each one to someone else, or delete it, first.",
+   "files": [
+    "src/components/delete-account.tsx"
+   ]
+  },
+  {
+   "key": "You sign in with <0>{current}</0>. To change it, we send a link to that address first, then one to the new address.",
+   "msgid": "You sign in with <0>{current}</0>. To change it, we send a link to that address first, then one to the new address.",
+   "files": [
+    "src/components/change-email.tsx"
+   ]
+  },
+  {
+   "key": "You won't be able to sign in with {name} until you link it again. Your password and passkeys still work.",
+   "msgid": "You won't be able to sign in with {name} until you link it again. Your password and passkeys still work.",
+   "files": [
+    "src/components/sign-in-methods.tsx"
+   ]
+  },
+  {
+   "key": "You're the only person who runs this Kept. Make someone else an instance admin first.",
+   "msgid": "You're the only person who runs this Kept. Make someone else an instance admin first.",
+   "files": [
+    "src/components/delete-account.tsx"
+   ]
+  },
+  {
+   "key": "Your account can't be deleted yet",
+   "msgid": "Your account can't be deleted yet",
+   "files": [
+    "src/components/delete-account.tsx"
+   ]
+  },
+  {
+   "key": "Your account can't be deleted yet.",
+   "msgid": "Your account can't be deleted yet.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "Your account is going to be deleted. Keep it to use Kept again.",
+   "msgid": "Your account is going to be deleted. Keep it to use Kept again.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "Your account stays",
+   "msgid": "Your account stays",
+   "files": [
+    "src/components/delete-account.tsx"
+   ]
+  },
+  {
+   "key": "Your account will be deleted on {day}",
+   "msgid": "Your account will be deleted on {day}",
+   "files": [
+    "src/components/delete-account.tsx"
+   ]
+  },
+  {
+   "key": "Your account, your own location <0>{personal}</0> and everything in it are deleted 30 days from now. Until then you can sign in and keep the account; nothing else opens.",
+   "msgid": "Your account, your own location <0>{personal}</0> and everything in it are deleted 30 days from now. Until then you can sign in and keep the account; nothing else opens.",
+   "files": [
+    "src/components/delete-account.tsx"
+   ]
+  },
+  {
+   "key": "Your browser asks for Face ID, a fingerprint or your screen lock. The passkey is kept by this device or your password manager; Kept never sees it.",
+   "msgid": "Your browser asks for Face ID, a fingerprint or your screen lock. The passkey is kept by this device or your password manager; Kept never sees it.",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Your email isn't confirmed",
+   "msgid": "Your email isn't confirmed",
+   "files": [
+    "src/components/oidc-sign-in.tsx"
+   ]
+  },
+  {
+   "key": "Your password",
+   "msgid": "Your password",
+   "files": [
+    "src/components/change-email.tsx",
+    "src/components/ops/reauth-sheet.tsx",
+    "src/components/sign-in-security.household.tsx",
+    "src/routes/_app/settings.two-factor.tsx"
+   ]
+  },
+  {
+   "key": "Your session ended. Sign in again.",
+   "msgid": "Your session ended. Sign in again.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# location searches by name only} other {# locations search by name only}}",
+   "msgid": "{0, plural, one {# location searches by name only} other {# locations search by name only}}",
+   "notes": [
+    "placeholder {0}: e.keywordOnly ?? 0"
+   ],
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# локація шукає лише за назвою} few {# локації шукають лише за назвою} many {# локацій шукають лише за назвою} other {# локації шукають лише за назвою}}"
+  },
+  {
+   "key": "{got} of {size}",
+   "msgid": "{got} of {size}",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "{mb} MB",
+   "msgid": "{mb} MB",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "Apps like claude.ai connect over OAuth only to an https address they can reach. Set <0>KEPT_PUBLIC_URL</0> to one. Until then, people connect apps with a personal token.",
+   "msgid": "Apps like claude.ai connect over OAuth only to an https address they can reach. Set <0>KEPT_PUBLIC_URL</0> to one. Until then, people connect apps with a personal token.",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "Available",
+   "msgid": "Available",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "Callback URL to register at the provider",
+   "msgid": "Callback URL to register at the provider",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "Configured, not working",
+   "msgid": "Configured, not working",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "Connections from other apps",
+   "msgid": "Connections from other apps",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "Connectors (OAuth)",
+   "msgid": "Connectors (OAuth)",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "Copy",
+   "msgid": "Copy",
+   "files": [
+    "src/components/admin/oidc-status.tsx",
+    "src/components/connections/client-configs.tsx",
+    "src/components/connections/token-create.tsx",
+    "src/components/labels/label-setup.tsx",
+    "src/components/setup-code-help.tsx",
+    "src/components/things/secrets.tsx"
+   ]
+  },
+  {
+   "key": "Downloading the local model",
+   "msgid": "Downloading the local model",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "Each location's AI",
+   "msgid": "Each location's AI",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "Each location's AI provider indexes its things and each search, and that location pays. A location whose provider has no embeddings model searches by words only.",
+   "msgid": "Each location's AI provider indexes its things and each search, and that location pays. A location whose provider has no embeddings model searches by words only.",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "Fix it, then restart Kept. Everything else works meanwhile.",
+   "msgid": "Fix it, then restart Kept. Everything else works meanwhile.",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "Google sign-in reaches only an account already linked to it, or someone invited here. Nobody gets in on their own.",
+   "msgid": "Google sign-in reaches only an account already linked to it, or someone invited here. Nobody gets in on their own.",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "Indexed {indexed} of {total} things",
+   "msgid": "Indexed {indexed} of {total} things",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "Issuer",
+   "msgid": "Issuer",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "Kept downloads the model once ({size}) and runs it on this server: no key, no per-call cost. Everything is indexed again with it.",
+   "msgid": "Kept downloads the model once ({size}) and runs it on this server: no key, no per-call cost. Everything is indexed again with it.",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "Kept runs the model on this server: no key, no per-call cost. Everything is indexed again with it.",
+   "msgid": "Kept runs the model on this server: no key, no per-call cost. Everything is indexed again with it.",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "Make an OAuth client in Google Cloud, set <0>KEPT_GOOGLE_CLIENT_ID</0> and <1>KEPT_GOOGLE_CLIENT_SECRET</1>, then restart Kept.",
+   "msgid": "Make an OAuth client in Google Cloud, set <0>KEPT_GOOGLE_CLIENT_ID</0> and <1>KEPT_GOOGLE_CLIENT_SECRET</1>, then restart Kept.",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "MCP endpoint",
+   "msgid": "MCP endpoint",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "Needs an https public URL",
+   "msgid": "Needs an https public URL",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "Not configured",
+   "msgid": "Not configured",
+   "files": [
+    "src/components/admin/oidc-status.tsx",
+    "src/routes/_app/admin.backups.tsx",
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "Off",
+   "msgid": "Off",
+   "files": [
+    "src/components/admin/embeddings-source.tsx",
+    "src/components/ops/status-tiles.tsx",
+    "src/components/webhooks/list.tsx",
+    "src/routes/_app/admin.currencies.tsx"
+   ]
+  },
+  {
+   "key": "OIDC sign-in is off",
+   "msgid": "OIDC sign-in is off",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "On",
+   "msgid": "On",
+   "files": [
+    "src/components/admin/oidc-status.tsx",
+    "src/components/ops/status-tiles.tsx",
+    "src/components/sign-in-security.household.tsx",
+    "src/routes/_app/admin.currencies.tsx",
+    "src/routes/_app/paperwork.tsx"
+   ]
+  },
+  {
+   "key": "One of the provider's addresses isn't https.",
+   "msgid": "One of the provider's addresses isn't https.",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "People see \"Sign in with <0>{name}</0>\"",
+   "msgid": "People see \"Sign in with <0>{name}</0>\"",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "Redirect URI to register with Google",
+   "msgid": "Redirect URI to register with Google",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "Runs on this server; no key; no per-call cost.",
+   "msgid": "Runs on this server; no key; no per-call cost.",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "Search embeddings",
+   "msgid": "Search embeddings",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "Search embeddings updated",
+   "msgid": "Search embeddings updated",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "Search finds things by their words only.",
+   "msgid": "Search finds things by their words only.",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "Search finds things by their words only. Nothing more is sent for indexing.",
+   "msgid": "Search finds things by their words only. Nothing more is sent for indexing.",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "Search finds things by their words until then. Indexing carries on after.",
+   "msgid": "Search finds things by their words until then. Indexing carries on after.",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "Set <0>KEPT_OIDC_ISSUER</0>, <1>KEPT_OIDC_CLIENT_ID</1> and <2>KEPT_OIDC_CLIENT_SECRET</2>, then restart Kept.",
+   "msgid": "Set <0>KEPT_OIDC_ISSUER</0>, <1>KEPT_OIDC_CLIENT_ID</1> and <2>KEPT_OIDC_CLIENT_SECRET</2>, then restart Kept.",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "Sign-in with Google",
+   "msgid": "Sign-in with Google",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "Sign-in with OIDC",
+   "msgid": "Sign-in with OIDC",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "Signing in this way reaches only an account already linked to it, or someone invited here. Kept never joins accounts because their emails match.",
+   "msgid": "Signing in this way reaches only an account already linked to it, or someone invited here. Kept never joins accounts because their emails match.",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "State",
+   "msgid": "State",
+   "files": [
+    "src/components/admin/oidc-status.tsx",
+    "src/components/condition/reports-screen.tsx",
+    "src/components/connections/tokens.tsx",
+    "src/components/export/export-list.tsx",
+    "src/components/filters/registry.tsx",
+    "src/components/moving/move-screen.tsx",
+    "src/components/sharelinks/list.tsx",
+    "src/components/vehicles/list.tsx",
+    "src/components/vehicles/readings-tab.tsx",
+    "src/components/webhooks/list.tsx",
+    "src/routes/_app/expiring.tsx",
+    "src/routes/_app/lending.tsx",
+    "src/routes/_app/schedules.tsx"
+   ]
+  },
+  {
+   "key": "The local model isn't installed on this server, so it can't be chosen.",
+   "msgid": "The local model isn't installed on this server, so it can't be chosen.",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "The provider couldn't be reached when Kept started.",
+   "msgid": "The provider couldn't be reached when Kept started.",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "The provider says it's a different issuer from KEPT_OIDC_ISSUER.",
+   "msgid": "The provider says it's a different issuer from KEPT_OIDC_ISSUER.",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "The provider's address is on a private network, which this server doesn't allow.",
+   "msgid": "The provider's address is on a private network, which this server doesn't allow.",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "The provider's discovery document didn't load.",
+   "msgid": "The provider's discovery document didn't load.",
+   "files": [
+    "src/components/admin/oidc-status.tsx"
+   ]
+  },
+  {
+   "key": "Their AI has no embeddings model, so \"laptop\" won't find a MacBook Pro. Each owner chooses a Search model in Settings → AI → Advanced; a Search model on this server's key covers every location without one.",
+   "msgid": "Their AI has no embeddings model, so \"laptop\" won't find a MacBook Pro. Each owner chooses a Search model in Settings → AI → Advanced; a Search model on this server's key covers every location without one.",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "Things indexed for search",
+   "msgid": "Things indexed for search",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "This server",
+   "msgid": "This server",
+   "files": [
+    "src/components/admin/embeddings-source.tsx",
+    "src/components/ai/cap-bars.tsx",
+    "src/components/ai/paused-banner.tsx",
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "This server: a {size} download, once. Runs here; no key; no per-call cost.",
+   "msgid": "This server: a {size} download, once. Runs here; no key; no per-call cost.",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  }
+ ]
+}

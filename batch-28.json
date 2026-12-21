@@ -1,0 +1,850 @@
+{
+ "batch": "28",
+ "areas": [
+  "src/assistant",
+  "src/components/ai",
+  "src/components/fuel",
+  "src/components/history",
+  "src/components/inbox",
+  "src/components/labels",
+  "src/components/lending",
+  "src/components/mailin",
+  "src/components/markdown",
+  "src/components/notifications/settings",
+  "src/components/ops",
+  "src/components/places",
+  "src/components/things",
+  "src/routes/_app"
+ ],
+ "messages": [
+  {
+   "key": "{0, plural, one {# compartment} other {# compartments}}",
+   "msgid": "{0, plural, one {# compartment} other {# compartments}}",
+   "notes": [
+    "placeholder {0}: v.count"
+   ],
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# відділення} few {# відділення} many {# відділень} other {# відділення}}"
+  },
+  {
+   "key": "{across} across",
+   "msgid": "{across} across",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "{across} across, {up} up",
+   "msgid": "{across} across, {up} up",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "{rows, plural, one {# drawer} other {# drawers}}",
+   "msgid": "{rows, plural, one {# drawer} other {# drawers}}",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ],
+   "ukStructure": "{rows, plural, one {# шухляда} few {# шухляди} many {# шухляд} other {# шухляди}}"
+  },
+  {
+   "key": "{rows, plural, one {# shelf} other {# shelves}}",
+   "msgid": "{rows, plural, one {# shelf} other {# shelves}}",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ],
+   "ukStructure": "{rows, plural, one {# полиця} few {# полиці} many {# полиць} other {# полиці}}"
+  },
+  {
+   "key": "{up} up",
+   "msgid": "{up} up",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Add compartments",
+   "msgid": "Add compartments",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Codes {pattern}",
+   "msgid": "Codes {pattern}",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "compartment\u0004Layout",
+   "context": "compartment",
+   "msgid": "Layout",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "new ones at the bottom",
+   "msgid": "new ones at the bottom",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "new ones at the bottom and right",
+   "msgid": "new ones at the bottom and right",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "new ones at the left",
+   "msgid": "new ones at the left",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "new ones at the right",
+   "msgid": "new ones at the right",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "new ones at the top",
+   "msgid": "new ones at the top",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "new ones at the top and left",
+   "msgid": "new ones at the top and left",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "No codes",
+   "msgid": "No codes",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "No template",
+   "msgid": "No template",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "This place already has compartments.",
+   "msgid": "This place already has compartments.",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "This takes compartments out, which is done on the furniture’s page, so Kept will refuse it here.",
+   "msgid": "This takes compartments out, which is done on the furniture’s page, so Kept will refuse it here.",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Enter a whole number of seconds, from {min} to {max}.",
+   "msgid": "Enter a whole number of seconds, from {min} to {max}.",
+   "files": [
+    "src/components/ai/advanced.tsx"
+   ]
+  },
+  {
+   "key": "In seconds, {usual} unless you change it. A local model that has to load first may need longer.",
+   "msgid": "In seconds, {usual} unless you change it. A local model that has to load first may need longer.",
+   "files": [
+    "src/components/ai/advanced.tsx"
+   ]
+  },
+  {
+   "key": "Kept was restarting",
+   "msgid": "Kept was restarting",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Wait for an answer",
+   "msgid": "Wait for an answer",
+   "files": [
+    "src/components/ai/advanced.tsx"
+   ]
+  },
+  {
+   "key": "Edit the fill",
+   "msgid": "Edit the fill",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {The code {list} is on something else now, so it stays there.} other {The codes {list} are on something else now, so they stay there.}}",
+   "msgid": "{0, plural, one {The code {list} is on something else now, so it stays there.} other {The codes {list} are on something else now, so they stay there.}}",
+   "notes": [
+    "placeholder {0}: codes.length"
+   ],
+   "files": [
+    "src/components/history/undo.ts"
+   ],
+   "ukStructure": "{0, plural, one {Код {list} тепер на чомусь іншому, тож він там і лишається.} few {Коди {list} тепер на чомусь іншому, тож вони там і лишаються.} many {Коди {list} тепер на чомусь іншому, тож вони там і лишаються.} other {Коди {list} тепер на чомусь іншому, тож вони там і лишаються.}}"
+  },
+  {
+   "key": "{more, plural, one {{shown} and # more} other {{shown} and # more}}",
+   "msgid": "{more, plural, one {{shown} and # more} other {{shown} and # more}}",
+   "files": [
+    "src/components/history/undo.ts"
+   ],
+   "ukStructure": "{more, plural, one {{shown} і ще #} few {{shown} і ще #} many {{shown} і ще #} other {{shown} і ще #}}"
+  },
+  {
+   "key": "Added compartments to {name}",
+   "msgid": "Added compartments to {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Changed the layout of {name}",
+   "msgid": "Changed the layout of {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Put the floors of {name} in a new order",
+   "msgid": "Put the floors of {name} in a new order",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "{more, plural, one {{moreCount} more field on its page} other {{moreCount} more fields on its page}}",
+   "msgid": "{more, plural, one {{moreCount} more field on its page} other {{moreCount} more fields on its page}}",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ],
+   "ukStructure": "{more, plural, one {Ще {moreCount} поле на її сторінці} few {Ще {moreCount} поля на її сторінці} many {Ще {moreCount} полів на її сторінці} other {Ще {moreCount} поля на її сторінці}}"
+  },
+  {
+   "key": "{when}, {count} added, <0>{where}</0>",
+   "msgid": "{when}, {count} added, <0>{where}</0>",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Added by a connection",
+   "msgid": "Added by a connection",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "Added by the connection {who}",
+   "msgid": "Added by the connection {who}",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "Discard this receipt?",
+   "msgid": "Discard this receipt?",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Discarded the receipt",
+   "msgid": "Discarded the receipt",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Its photos and what was read from them go too. This can't be undone.",
+   "msgid": "Its photos and what was read from them go too. This can't be undone.",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "The purchase stays as it is, with its photos. This can't be undone.",
+   "msgid": "The purchase stays as it is, with its photos. This can't be undone.",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Leave it off for things that move around. Scanning the label shows where a thing is now.",
+   "msgid": "Leave it off for things that move around. Scanning the label shows where a thing is now.",
+   "files": [
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "Print the place",
+   "msgid": "Print the place",
+   "files": [
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "Between {min} and {max}.",
+   "msgid": "Between {min} and {max}.",
+   "files": [
+    "src/components/lending/lend-sheet.tsx",
+    "src/components/mailin/mailbox-settings.tsx",
+    "src/components/things/split-sheet.tsx"
+   ]
+  },
+  {
+   "key": "STARTTLS ({starttlsPort})",
+   "msgid": "STARTTLS ({starttlsPort})",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "TLS ({tlsPort})",
+   "msgid": "TLS ({tlsPort})",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "{label}: write or preview",
+   "msgid": "{label}: write or preview",
+   "files": [
+    "src/components/markdown/markdown-field.tsx"
+   ]
+  },
+  {
+   "key": "Image: <0>{words}</0>",
+   "msgid": "Image: <0>{words}</0>",
+   "files": [
+    "src/components/markdown/markdown.tsx"
+   ]
+  },
+  {
+   "key": "Markdown works here: headings, lists, tables, links, bold and italic.",
+   "msgid": "Markdown works here: headings, lists, tables, links, bold and italic.",
+   "files": [
+    "src/components/markdown/markdown-field.tsx"
+   ]
+  },
+  {
+   "key": "Nothing to preview yet.",
+   "msgid": "Nothing to preview yet.",
+   "files": [
+    "src/components/markdown/markdown-field.tsx"
+   ]
+  },
+  {
+   "key": "Write",
+   "msgid": "Write",
+   "files": [
+    "src/components/markdown/markdown-field.tsx"
+   ]
+  },
+  {
+   "key": "About this server: set it under All locations.",
+   "msgid": "About this server: set it under All locations.",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Add Discord",
+   "msgid": "Add Discord",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Add Slack",
+   "msgid": "Add Slack",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Admin alerts",
+   "msgid": "Admin alerts",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "It asked Kept to slow down. Try again in a minute.",
+   "msgid": "It asked Kept to slow down. Try again in a minute.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Nothing here reaches you now. Admin alerts show only in Admin → Alerts.",
+   "msgid": "Nothing here reaches you now. Admin alerts show only in Admin → Alerts.",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Problems with this server. Always listed in Admin → Alerts too.",
+   "msgid": "Problems with this server. Always listed in Admin → Alerts too.",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Reminders in a Discord channel, with the same words as the reminder email.",
+   "msgid": "Reminders in a Discord channel, with the same words as the reminder email.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Reminders in a Slack channel, with the same words as the reminder email.",
+   "msgid": "Reminders in a Slack channel, with the same words as the reminder email.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "That webhook no longer exists. Remove it here and add a new one.",
+   "msgid": "That webhook no longer exists. Remove it here and add a new one.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "The incoming webhook URL Slack gives you, like https://hooks.slack.com/services/….",
+   "msgid": "The incoming webhook URL Slack gives you, like https://hooks.slack.com/services/….",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "The webhook URL Discord gives you, like https://discord.com/api/webhooks/….",
+   "msgid": "The webhook URL Discord gives you, like https://discord.com/api/webhooks/….",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Webhook URL",
+   "msgid": "Webhook URL",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "You have {most}, the most Kept allows.",
+   "msgid": "You have {most}, the most Kept allows.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Kept doesn't ask for new versions. Turn it on in Admin → Settings.",
+   "msgid": "Kept doesn't ask for new versions. Turn it on in Admin → Settings.",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "{name}: {what}",
+   "msgid": "{name}: {what}",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "A compartment can't have compartments of its own: add them to the furniture or to a place inside it.",
+   "msgid": "A compartment can't have compartments of its own: add them to the furniture or to a place inside it.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "A floor can't take compartments: add a room or a piece of furniture to it instead.",
+   "msgid": "A floor can't take compartments: add a room or a piece of furniture to it instead.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "A rack has units, not compartments. Choose another template.",
+   "msgid": "A rack has units, not compartments. Choose another template.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "A room can't take compartments: if this is furniture, change its kind first.",
+   "msgid": "A room can't take compartments: if this is furniture, change its kind first.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "A to Z, numbers in order. Floors come first, in their own order.",
+   "msgid": "A to Z, numbers in order. Floors come first, in their own order.",
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "Added compartments to {placeName}",
+   "msgid": "Added compartments to {placeName}",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "At the bottom",
+   "msgid": "At the bottom",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "At the left",
+   "msgid": "At the left",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "At the right",
+   "msgid": "At the right",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "At the top",
+   "msgid": "At the top",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Change layout…",
+   "msgid": "Change layout…",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Change the layout of {unit}",
+   "msgid": "Change the layout of {unit}",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Changed the layout of {unit}",
+   "msgid": "Changed the layout of {unit}",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Columns taken out",
+   "msgid": "Columns taken out",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Compartments after the change",
+   "msgid": "Compartments after the change",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Drag a floor, or move it up or down. The first is the ground floor on the map; the other places here stay A to Z.",
+   "msgid": "Drag a floor, or move it up or down. The first is the ground floor on the map; the other places here stay A to Z.",
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "Drag a place, or move it up or down. Back to A to Z keeps this order for next time.",
+   "msgid": "Drag a place, or move it up or down. Back to A to Z keeps this order for next time.",
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "Each compartment's name is 1 to 120 characters. Make the names shorter.",
+   "msgid": "Each compartment's name is 1 to 120 characters. Make the names shorter.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "Each gets the number and code of where it now stands, top left first. Printed labels stay with theirs; a code whose place is gone is freed.",
+   "msgid": "Each gets the number and code of where it now stands, top left first. Printed labels stay with theirs; a code whose place is gone is freed.",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Each keeps its number, name and codes; new ones are numbered after them.",
+   "msgid": "Each keeps its number, name and codes; new ones are numbered after them.",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "compartment\u0004empty",
+   "context": "compartment",
+   "msgid": "empty",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Floors of {0}",
+   "msgid": "Floors of {0}",
+   "notes": [
+    "placeholder {0}: isolate(name)"
+   ],
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "Give the place its own code first: these codes start with it.",
+   "msgid": "Give the place its own code first: these codes start with it.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "Give the place its own code first: these names start with it.",
+   "msgid": "Give the place its own code first: these names start with it.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "Its compartments are",
+   "msgid": "Its compartments are",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "compartment\u0004New",
+   "context": "compartment",
+   "msgid": "New",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "New columns go",
+   "msgid": "New columns go",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "New ones go",
+   "msgid": "New ones go",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "New rows go",
+   "msgid": "New rows go",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "No floors here yet",
+   "msgid": "No floors here yet",
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "Nothing is put in the trash but the empty compartments.",
+   "msgid": "Nothing is put in the trash but the empty compartments.",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Nothing to change yet: choose another size or kind.",
+   "msgid": "Nothing to change yet: choose another size or kind.",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Order of the floors in {0}",
+   "msgid": "Order of the floors in {0}",
+   "notes": [
+    "placeholder {0}: isolate(name)"
+   ],
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "Rows taken out",
+   "msgid": "Rows taken out",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Split {name} first, or keep all its rows and columns.",
+   "msgid": "Split {name} first, or keep all its rows and columns.",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Taken out",
+   "msgid": "Taken out",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "The Unplaced area can't take compartments: it is where things wait for a place.",
+   "msgid": "The Unplaced area can't take compartments: it is where things wait for a place.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "This place already has compartments: change its layout instead.",
+   "msgid": "This place already has compartments: change its layout instead.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "This place holds compartments of another piece of furniture: move them out first.",
+   "msgid": "This place holds compartments of another piece of furniture: move them out first.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "This place is a rack: it has units, not compartments.",
+   "msgid": "This place is a rack: it has units, not compartments.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "Up",
+   "msgid": "Up",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "What is in them goes to",
+   "msgid": "What is in them goes to",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "{empty, plural, one {{count} more field for this type is empty. Edit to fill it in.} other {{count} more fields for this type are empty. Edit to fill them in.}}",
+   "msgid": "{empty, plural, one {{count} more field for this type is empty. Edit to fill it in.} other {{count} more fields for this type are empty. Edit to fill them in.}}",
+   "files": [
+    "src/components/things/overview.tsx"
+   ],
+   "ukStructure": "{empty, plural, one {Ще {count} поле цього типу порожнє. Відредагуйте річ, щоб його заповнити.} few {Ще {count} поля цього типу порожні. Відредагуйте річ, щоб їх заповнити.} many {Ще {count} полів цього типу порожні. Відредагуйте річ, щоб їх заповнити.} other {Ще {count} поля цього типу порожні. Відредагуйте річ, щоб їх заповнити.}}"
+  },
+  {
+   "key": "Dimensions",
+   "msgid": "Dimensions",
+   "files": [
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "The place is left out. Change this when you print.",
+   "msgid": "The place is left out. Change this when you print.",
+   "files": [
+    "src/components/things/label-preview.tsx"
+   ]
+  },
+  {
+   "key": "Add compartments to <0>{current}</0>",
+   "msgid": "Add compartments to <0>{current}</0>",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Add compartments…",
+   "msgid": "Add compartments…",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "If this is furniture, change its kind first",
+   "msgid": "If this is furniture, change its kind first",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Kept raises an alert here when something on the server needs a person, and tells each instance admin at most once a day, on the channels they chose in their notification settings.",
+   "msgid": "Kept raises an alert here when something on the server needs a person, and tells each instance admin at most once a day, on the channels they chose in their notification settings.",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx"
+   ]
+  },
+  {
+   "key": "No admin is told about alerts: every instance admin has them all off, or nothing they chose gets through. They show only here.",
+   "msgid": "No admin is told about alerts: every instance admin has them all off, or nothing they chose gets through. They show only here.",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx"
+   ]
+  },
+  {
+   "key": "Order of the floors",
+   "msgid": "Order of the floors",
+   "files": [
+    "src/routes/_app/loc.$id.tsx"
+   ]
+  },
+  {
+   "key": "Shelves, drawers or cubes, keeping what's in it",
+   "msgid": "Shelves, drawers or cubes, keeping what's in it",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  }
+ ]
+}

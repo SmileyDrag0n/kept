@@ -1,0 +1,2206 @@
+{
+ "batch": "17",
+ "areas": [
+  "src/components/paperless",
+  "src/components/paperwork",
+  "src/components/places"
+ ],
+ "messages": [
+  {
+   "key": "Unlink this document?",
+   "msgid": "Unlink this document?",
+   "files": [
+    "src/components/paperless/documents.tsx"
+   ]
+  },
+  {
+   "key": "Use https:// for a Paperless outside your network. Over http the token would travel unencrypted.",
+   "msgid": "Use https:// for a Paperless outside your network. Over http the token would travel unencrypted.",
+   "files": [
+    "src/components/paperless/words.ts"
+   ]
+  },
+  {
+   "key": "Version unknown",
+   "msgid": "Version unknown",
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Words from the title or the text, a correspondent, a type or a tag.",
+   "msgid": "Words from the title or the text, a correspondent, a type or a tag.",
+   "files": [
+    "src/components/paperless/picker.tsx"
+   ]
+  },
+  {
+   "key": "{title} for {0}",
+   "msgid": "{title} for {0}",
+   "notes": [
+    "placeholder {0}: row.subject.name"
+   ],
+   "files": [
+    "src/components/paperwork/rows.tsx"
+   ]
+  },
+  {
+   "key": "Name cleared",
+   "msgid": "Name cleared",
+   "files": [
+    "src/components/paperwork/rename-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Named {0}",
+   "msgid": "Named {0}",
+   "notes": [
+    "placeholder {0}: isolate(trimmed)"
+   ],
+   "files": [
+    "src/components/paperwork/rename-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Open {what}",
+   "msgid": "Open {what}",
+   "files": [
+    "src/components/paperwork/rows.tsx"
+   ]
+  },
+  {
+   "key": "Share {what}",
+   "msgid": "Share {what}",
+   "files": [
+    "src/components/paperwork/rows.tsx"
+   ]
+  },
+  {
+   "key": "Use {NAME_MAX} characters or fewer.",
+   "msgid": "Use {NAME_MAX} characters or fewer.",
+   "files": [
+    "src/components/paperwork/rename-sheet.tsx",
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "What it is, e.g. Insurance 2026. Leave it empty to show its kind.",
+   "msgid": "What it is, e.g. Insurance 2026. Leave it empty to show its kind.",
+   "files": [
+    "src/components/paperwork/rename-sheet.tsx"
+   ]
+  },
+  {
+   "key": " and ",
+   "msgid": " and ",
+   "files": [
+    "src/components/places/trash-contents-dialog.tsx"
+   ]
+  },
+  {
+   "key": "(empty)",
+   "msgid": "(empty)",
+   "files": [
+    "src/components/places/place-fields.tsx",
+    "src/components/things/edit-form.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# place} other {# places}}",
+   "msgid": "{0, plural, one {# place} other {# places}}",
+   "notes": [
+    "placeholder {0}: counts.places"
+   ],
+   "files": [
+    "src/components/places/trash-contents-dialog.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# місце} few {# місця} many {# місць} other {# місця}}"
+  },
+  {
+   "key": "{0, plural, one {Move # here} other {Move # here}}",
+   "msgid": "{0, plural, one {Move # here} other {Move # here}}",
+   "notes": [
+    "placeholder {0}: ids.length",
+    "placeholder {0}: thingIds.length"
+   ],
+   "files": [
+    "src/components/places/move-picker.tsx",
+    "src/components/tray/tray.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Перемістити # сюди} few {Перемістити # сюди} many {Перемістити # сюди} other {Перемістити # сюди}}"
+  },
+  {
+   "key": "{0, plural, one {Move # thing to…} other {Move # things to…}}",
+   "msgid": "{0, plural, one {Move # thing to…} other {Move # things to…}}",
+   "notes": [
+    "placeholder {0}: thingIds.length"
+   ],
+   "files": [
+    "src/components/places/move-picker.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Перемістити # річ до…} few {Перемістити # речі до…} many {Перемістити # речей до…} other {Перемістити # речі до…}}"
+  },
+  {
+   "key": "{0, plural, one {Moved # thing to {where}} other {Moved # things to {where}}}",
+   "msgid": "{0, plural, one {Moved # thing to {where}} other {Moved # things to {where}}}",
+   "notes": [
+    "placeholder {0}: carried.length",
+    "placeholder {0}: thingIds.length"
+   ],
+   "files": [
+    "src/components/places/move-picker.tsx",
+    "src/components/scan/scan-screen.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Переміщено # річ до {where}} few {Переміщено # речі до {where}} many {Переміщено # речей до {where}} other {Переміщено # речі до {where}}}"
+  },
+  {
+   "key": "{0} is above U{1}: move it lower first.",
+   "msgid": "{0} is above U{1}: move it lower first.",
+   "notes": [
+    "placeholder {0}: isolate(above.name)",
+    "placeholder {1}: above.top"
+   ],
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "{0} moved to {1} of {2}",
+   "msgid": "{0} moved to {1} of {2}",
+   "notes": [
+    "placeholder {0}: isolate(nameOf(moved))",
+    "placeholder {1}: fmt.num(at + 1)",
+    "placeholder {2}: fmt.num(next.length)"
+   ],
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "{across} across, {up} up, counted from the top left, row by row",
+   "msgid": "{across} across, {up} up, counted from the top left, row by row",
+   "files": [
+    "src/components/places/compartments.tsx",
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "{code} doesn't follow this location's code rule: {message}",
+   "msgid": "{code} doesn't follow this location's code rule: {message}",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "{code} doesn't follow this location's code rule.",
+   "msgid": "{code} doesn't follow this location's code rule.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "{code} is already on something else here.",
+   "msgid": "{code} is already on something else here.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "{code} would be on two places. Change the code pattern.",
+   "msgid": "{code} would be on two places. Change the code pattern.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "{compartments, plural, one {Its # compartment goes to the trash with it, and comes back with it on Restore.} other {Its # compartments go to the trash with it, and come back with it on Restore.}}",
+   "msgid": "{compartments, plural, one {Its # compartment goes to the trash with it, and comes back with it on Restore.} other {Its # compartments go to the trash with it, and come back with it on Restore.}}",
+   "files": [
+    "src/components/places/trash-contents-dialog.tsx"
+   ],
+   "ukStructure": "{compartments, plural, one {Його # відділення потрапить до кошика разом із ним і повернеться разом із ним під час відновлення.} few {Його # відділення потраплять до кошика разом із ним і повернуться разом із ним під час відновлення.} many {Його # відділень потраплять до кошика разом із ним і повернуться разом із ним під час відновлення.} other {Його # відділення потраплять до кошика разом із ним і повернуться разом із ним під час відновлення.}}"
+  },
+  {
+   "key": "{count, plural, one {# chosen} other {# chosen}}",
+   "msgid": "{count, plural, one {# chosen} other {# chosen}}",
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ],
+   "ukStructure": "{count, plural, one {# вибрано} few {# вибрано} many {# вибрано} other {# вибрано}}"
+  },
+  {
+   "key": "{count, plural, one {+# box} other {+# boxes}}",
+   "msgid": "{count, plural, one {+# box} other {+# boxes}}",
+   "files": [
+    "src/components/places/tree.tsx"
+   ],
+   "ukStructure": "{count, plural, one {+# коробка} few {+# коробки} many {+# коробок} other {+# коробки}}"
+  },
+  {
+   "key": "{count, plural, one {Turn # place into a box} other {Turn # places into boxes}}",
+   "msgid": "{count, plural, one {Turn # place into a box} other {Turn # places into boxes}}",
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ],
+   "ukStructure": "{count, plural, one {Перетворити # місце на коробку} few {Перетворити # місця на коробки} many {Перетворити # місць на коробки} other {Перетворити # місця на коробки}}"
+  },
+  {
+   "key": "{first} will lose sight of {it}.",
+   "msgid": "{first} will lose sight of {it}.",
+   "files": [
+    "src/components/places/move-picker.tsx"
+   ]
+  },
+  {
+   "key": "{inside, plural, one {With # place inside} other {With # places inside}}",
+   "msgid": "{inside, plural, one {With # place inside} other {With # places inside}}",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ],
+   "ukStructure": "{inside, plural, one {З # місцем усередині} few {З # місцями всередині} many {З # місцями всередині} other {З # місцями всередині}}"
+  },
+  {
+   "key": "{label}, at the front",
+   "msgid": "{label}, at the front",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "{label}, at the rear",
+   "msgid": "{label}, at the rear",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "{label}, full depth",
+   "msgid": "{label}, full depth",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "{moved, plural, one {# thing has a place now.} other {# things have a place now.}}",
+   "msgid": "{moved, plural, one {# thing has a place now.} other {# things have a place now.}}",
+   "files": [
+    "src/components/places/unplaced-sort.tsx"
+   ],
+   "ukStructure": "{moved, plural, one {# річ тепер має своє місце.} few {# речі тепер мають своє місце.} many {# речей тепер мають своє місце.} other {# речі тепер мають своє місце.}}"
+  },
+  {
+   "key": "{N} is the number, {ROW} and {COL} where it sits.",
+   "msgid": "{N} is the number, {ROW} and {COL} where it sits.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "{name} in {rackName}",
+   "msgid": "{name} in {rackName}",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "{name} is a box now",
+   "msgid": "{name} is a box now",
+   "files": [
+    "src/components/places/convert-dialog.tsx"
+   ]
+  },
+  {
+   "key": "{name} is in the trash",
+   "msgid": "{name} is in the trash",
+   "files": [
+    "src/components/places/trash-contents-dialog.tsx"
+   ]
+  },
+  {
+   "key": "{others, plural, one {{first} and # other will lose sight of {it}.} other {{first} and # others will lose sight of {it}.}}",
+   "msgid": "{others, plural, one {{first} and # other will lose sight of {it}.} other {{first} and # others will lose sight of {it}.}}",
+   "files": [
+    "src/components/places/move-picker.tsx"
+   ],
+   "ukStructure": "{others, plural, one {{first} і ще # особа перестане бачити {it}.} few {{first} і ще # особи перестануть бачити {it}.} many {{first} і ще # осіб перестануть бачити {it}.} other {{first} і ще # особи перестануть бачити {it}.}}"
+  },
+  {
+   "key": "{PARENT} is its own code; {PADDED} pads to two digits.",
+   "msgid": "{PARENT} is its own code; {PADDED} pads to two digits.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "{target} belongs to someone else's account: its type, tags and purchase are copied there.",
+   "msgid": "{target} belongs to someone else's account: its type, tags and purchase are copied there.",
+   "files": [
+    "src/components/places/move-picker.tsx"
+   ]
+  },
+  {
+   "key": "{things, plural, one {# thing} other {# things}}",
+   "msgid": "{things, plural, one {# thing} other {# things}}",
+   "files": [
+    "src/components/places/rows.tsx"
+   ],
+   "ukStructure": "{things, plural, one {# річ} few {# речі} many {# речей} other {# речі}}"
+  },
+  {
+   "key": "{u} is taken by {name} at the front.",
+   "msgid": "{u} is taken by {name} at the front.",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "{u} is taken by {name} at the rear.",
+   "msgid": "{u} is taken by {name} at the rear.",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "{units, plural, one {# unit, U1 at the bottom} other {# units, U1 at the bottom}}",
+   "msgid": "{units, plural, one {# unit, U1 at the bottom} other {# units, U1 at the bottom}}",
+   "files": [
+    "src/components/places/rack-elevation.tsx"
+   ],
+   "ukStructure": "{units, plural, one {# юніт, U1 знизу} few {# юніти, U1 знизу} many {# юнітів, U1 знизу} other {# юніта, U1 знизу}}"
+  },
+  {
+   "key": "{units, plural, one {# unit, U1 at the top} other {# units, U1 at the top}}",
+   "msgid": "{units, plural, one {# unit, U1 at the top} other {# units, U1 at the top}}",
+   "files": [
+    "src/components/places/rack-elevation.tsx"
+   ],
+   "ukStructure": "{units, plural, one {# юніт, U1 згори} few {# юніти, U1 згори} many {# юнітів, U1 згори} other {# юніта, U1 згори}}"
+  },
+  {
+   "key": "{units, plural, one {#U on a wall} other {#U on a wall}}",
+   "msgid": "{units, plural, one {#U on a wall} other {#U on a wall}}",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ],
+   "ukStructure": "{units, plural, one {Настінна стійка, #U} few {Настінна стійка, #U} many {Настінна стійка, #U} other {Настінна стійка, #U}}"
+  },
+  {
+   "key": "{units, plural, one {10-inch rack, #U} other {10-inch rack, #U}}",
+   "msgid": "{units, plural, one {10-inch rack, #U} other {10-inch rack, #U}}",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ],
+   "ukStructure": "{units, plural, one {Стійка 10 дюймів, #U} few {Стійка 10 дюймів, #U} many {Стійка 10 дюймів, #U} other {Стійка 10 дюймів, #U}}"
+  },
+  {
+   "key": "{units, plural, one {19-inch rack, #U} other {19-inch rack, #U}}",
+   "msgid": "{units, plural, one {19-inch rack, #U} other {19-inch rack, #U}}",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ],
+   "ukStructure": "{units, plural, one {Стійка 19 дюймів, #U} few {Стійка 19 дюймів, #U} many {Стійка 19 дюймів, #U} other {Стійка 19 дюймів, #U}}"
+  },
+  {
+   "key": "{units, plural, one {It doesn't fit: the rack is # unit high.} other {It doesn't fit: the rack is # units high.}}",
+   "msgid": "{units, plural, one {It doesn't fit: the rack is # unit high.} other {It doesn't fit: the rack is # units high.}}",
+   "files": [
+    "src/components/places/rack.tsx"
+   ],
+   "ukStructure": "{units, plural, one {Не вміщується: стійка заввишки # юніт.} few {Не вміщується: стійка заввишки # юніти.} many {Не вміщується: стійка заввишки # юнітів.} other {Не вміщується: стійка заввишки # юніта.}}"
+  },
+  {
+   "key": "{who} changed it to <0>{theirs}</0>; you have <1>{mine}</1>.",
+   "msgid": "{who} changed it to <0>{theirs}</0>; you have <1>{mine}</1>.",
+   "files": [
+    "src/components/places/place-fields.tsx"
+   ]
+  },
+  {
+   "key": "<0>{0}</0> and its compartments hold {inside}. What should happen to them?",
+   "msgid": "<0>{0}</0> and its compartments hold {inside}. What should happen to them?",
+   "notes": [
+    "placeholder {0}: place.name"
+   ],
+   "files": [
+    "src/components/places/trash-contents-dialog.tsx"
+   ]
+  },
+  {
+   "key": "<0>{0}</0> has {inside} inside. What should happen to them?",
+   "msgid": "<0>{0}</0> has {inside} inside. What should happen to them?",
+   "notes": [
+    "placeholder {0}: place.name"
+   ],
+   "files": [
+    "src/components/places/trash-contents-dialog.tsx"
+   ]
+  },
+  {
+   "key": "<0>{0}</0> is empty",
+   "msgid": "<0>{0}</0> is empty",
+   "notes": [
+    "placeholder {0}: parent.name"
+   ],
+   "files": [
+    "src/components/places/contents-list.tsx"
+   ]
+  },
+  {
+   "key": "1 to {0}.",
+   "msgid": "1 to {0}.",
+   "notes": [
+    "placeholder {0}: RACK_LIMITS.units"
+   ],
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "A box is a thing: it can be moved, with everything in it, in one step. <0>{name}</0> keeps its ID and label, and what's in it stays in it.",
+   "msgid": "A box is a thing: it can be moved, with everything in it, in one step. <0>{name}</0> keeps its ID and label, and what's in it stays in it.",
+   "files": [
+    "src/components/places/convert-dialog.tsx"
+   ]
+  },
+  {
+   "key": "A place",
+   "msgid": "A place",
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "A rack is 1 to {0} units high.",
+   "msgid": "A rack is 1 to {0} units high.",
+   "notes": [
+    "placeholder {0}: RACK_LIMITS.units"
+   ],
+   "files": [
+    "src/components/places/rack.tsx",
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "A room is at least {min} across.",
+   "msgid": "A room is at least {min} across.",
+   "files": [
+    "src/components/places/room-size.tsx"
+   ]
+  },
+  {
+   "key": "A room is at least {min} m across.",
+   "msgid": "A room is at least {min} m across.",
+   "files": [
+    "src/components/places/room-size.tsx"
+   ]
+  },
+  {
+   "key": "A room is at most {max} across.",
+   "msgid": "A room is at most {max} across.",
+   "files": [
+    "src/components/places/room-size.tsx"
+   ]
+  },
+  {
+   "key": "A room is at most {max} m across.",
+   "msgid": "A room is at most {max} m across.",
+   "files": [
+    "src/components/places/room-size.tsx"
+   ]
+  },
+  {
+   "key": "Add a box to {hereName}",
+   "msgid": "Add a box to {hereName}",
+   "files": [
+    "src/components/places/add-here-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Add a cover photo",
+   "msgid": "Add a cover photo",
+   "files": [
+    "src/components/places/cover.tsx"
+   ]
+  },
+  {
+   "key": "Add a room or spot to {hereName}",
+   "msgid": "Add a room or spot to {hereName}",
+   "files": [
+    "src/components/places/add-here-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Add a size",
+   "msgid": "Add a size",
+   "files": [
+    "src/components/places/place-size.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Add a thing to {hereName}",
+   "msgid": "Add a thing to {hereName}",
+   "files": [
+    "src/components/places/add-here-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Add furniture to {hereName}",
+   "msgid": "Add furniture to {hereName}",
+   "files": [
+    "src/components/places/add-here-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Add it here",
+   "msgid": "Add it here",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "All places",
+   "msgid": "All places",
+   "files": [
+    "src/components/places/tree.tsx"
+   ]
+  },
+  {
+   "key": "As it stands.",
+   "msgid": "As it stands.",
+   "files": [
+    "src/components/places/place-size.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "As you face it.",
+   "msgid": "As you face it.",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Back to top",
+   "msgid": "Back to top",
+   "files": [
+    "src/components/places/tree.tsx"
+   ]
+  },
+  {
+   "key": "Beside the rails (0U)",
+   "msgid": "Beside the rails (0U)",
+   "files": [
+    "src/components/places/rack.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Between the rails and front to back: gear is checked against them.",
+   "msgid": "Between the rails and front to back: gear is checked against them.",
+   "files": [
+    "src/components/places/place-size.tsx"
+   ]
+  },
+  {
+   "key": "Bookcase",
+   "msgid": "Bookcase",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "Borrowed thing",
+   "msgid": "Borrowed thing",
+   "files": [
+    "src/components/places/add-here-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Box / container",
+   "msgid": "Box / container",
+   "files": [
+    "src/components/places/add-here-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Box 3",
+   "msgid": "Box 3",
+   "files": [
+    "src/components/places/add-here-sheet.tsx"
+   ]
+  },
+  {
+   "key": "by tag",
+   "msgid": "by tag",
+   "files": [
+    "src/components/places/contents-list.tsx"
+   ]
+  },
+  {
+   "key": "by type",
+   "msgid": "by type",
+   "files": [
+    "src/components/places/contents-list.tsx",
+    "src/components/sharelinks/shared-view.tsx",
+    "src/components/sheet/sheet-view.tsx",
+    "src/components/tags/tag-page.tsx",
+    "src/components/vehicles/list.tsx"
+   ]
+  },
+  {
+   "key": "Captured into <0>{locationName}</0>, no place yet",
+   "msgid": "Captured into <0>{locationName}</0>, no place yet",
+   "files": [
+    "src/components/places/unplaced-sort.tsx"
+   ]
+  },
+  {
+   "key": "Change {name}",
+   "msgid": "Change {name}",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Change rack",
+   "msgid": "Change rack",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Change the cover",
+   "msgid": "Change the cover",
+   "files": [
+    "src/components/places/cover.tsx"
+   ]
+  },
+  {
+   "key": "Changed {name}",
+   "msgid": "Changed {name}",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Changed since you opened it",
+   "msgid": "Changed since you opened it",
+   "files": [
+    "src/components/places/place-fields.tsx"
+   ]
+  },
+  {
+   "key": "Chest of drawers",
+   "msgid": "Chest of drawers",
+   "files": [
+    "src/components/places/furniture.tsx",
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Choose 1 to {max}.",
+   "msgid": "Choose 1 to {max}.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "Choose a photo",
+   "msgid": "Choose a photo",
+   "files": [
+    "src/components/places/cover.tsx"
+   ]
+  },
+  {
+   "key": "Choose another place",
+   "msgid": "Choose another place",
+   "files": [
+    "src/components/places/trash-contents-dialog.tsx"
+   ]
+  },
+  {
+   "key": "Choose compartments side by side to merge them, or one merged compartment to split it again.",
+   "msgid": "Choose compartments side by side to merge them, or one merged compartment to split it again.",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Choose places inside <0>{name}</0> to turn into boxes. A box is a thing: it moves with everything in it. Each keeps its ID, its label and what's in it, and one Undo turns them all back.",
+   "msgid": "Choose places inside <0>{name}</0> to turn into boxes. A box is a thing: it moves with everything in it. Each keeps its ID, its label and what's in it, and one Undo turns them all back.",
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "Closet",
+   "msgid": "Closet",
+   "files": [
+    "src/components/places/labels.ts"
+   ]
+  },
+  {
+   "key": "Compartment codes (optional)",
+   "msgid": "Compartment codes (optional)",
+   "files": [
+    "src/components/places/furniture.tsx",
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Compartment names",
+   "msgid": "Compartment names",
+   "files": [
+    "src/components/places/furniture.tsx",
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Compartments",
+   "msgid": "Compartments",
+   "files": [
+    "src/components/places/compartments.tsx",
+    "src/components/places/furniture.tsx",
+    "src/components/templates/place-template-list.tsx",
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Compartments after turning",
+   "msgid": "Compartments after turning",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Contents of {name}",
+   "msgid": "Contents of {name}",
+   "files": [
+    "src/components/places/contents-list.tsx",
+    "src/components/places/tree.tsx"
+   ]
+  },
+  {
+   "key": "Cover photo",
+   "msgid": "Cover photo",
+   "files": [
+    "src/components/places/cover.tsx"
+   ]
+  },
+  {
+   "key": "Cube",
+   "msgid": "Cube",
+   "files": [
+    "src/components/places/labels.ts"
+   ]
+  },
+  {
+   "key": "Cube {n}",
+   "msgid": "Cube {n}",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "Cube shelf {across} × {up}",
+   "msgid": "Cube shelf {across} × {up}",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "Decrease {label}",
+   "msgid": "Decrease {label}",
+   "files": [
+    "src/components/places/room-size.tsx",
+    "src/map/floor-plan/panel.tsx",
+    "src/map/size.tsx"
+   ]
+  },
+  {
+   "key": "Depth",
+   "msgid": "Depth",
+   "files": [
+    "src/components/places/rack.tsx",
+    "src/components/templates/place-template-list.tsx",
+    "src/components/things/size.tsx",
+    "src/map/floor-plan/panel.tsx",
+    "src/map/size.tsx"
+   ]
+  },
+  {
+   "key": "Details",
+   "msgid": "Details",
+   "files": [
+    "src/components/places/place-fields.tsx",
+    "src/components/things/overview.tsx",
+    "src/components/things/thing-screen.tsx",
+    "src/components/vehicles/vehicle-tabs.tsx",
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Details need a connection.",
+   "msgid": "Details need a connection.",
+   "files": [
+    "src/components/places/offline-pages.tsx"
+   ]
+  },
+  {
+   "key": "Drag gear onto free units, or press Move, then the up and down arrows and Enter.",
+   "msgid": "Drag gear onto free units, or press Move, then the up and down arrows and Enter.",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Drawer",
+   "msgid": "Drawer",
+   "files": [
+    "src/components/places/labels.ts"
+   ]
+  },
+  {
+   "key": "Drawer {n}",
+   "msgid": "Drawer {n}",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "Drawers",
+   "msgid": "Drawers",
+   "files": [
+    "src/components/places/furniture.tsx",
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Drawn as a {size} rack on the map",
+   "msgid": "Drawn as a {size} rack on the map",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Each gets the number and code of where it now stands, top left first. An old code opens the compartment now in its place; printed labels stay with theirs.",
+   "msgid": "Each gets the number and code of where it now stands, top left first. An old code opens the compartment now in its place; printed labels stay with theirs.",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Edit photos",
+   "msgid": "Edit photos",
+   "files": [
+    "src/components/places/cover.tsx",
+    "src/components/things/photos.tsx"
+   ]
+  },
+  {
+   "key": "Empty",
+   "msgid": "Empty",
+   "files": [
+    "src/components/places/rack-elevation.tsx",
+    "src/components/places/rows.tsx",
+    "src/map/rack-card.tsx"
+   ]
+  },
+  {
+   "key": "Enter feet and inches, like {example}.",
+   "msgid": "Enter feet and inches, like {example}.",
+   "files": [
+    "src/components/places/room-size.tsx",
+    "src/map/floor-plan/panel.tsx",
+    "src/map/height.tsx"
+   ]
+  },
+  {
+   "key": "Enter metres, like {example}.",
+   "msgid": "Enter metres, like {example}.",
+   "files": [
+    "src/components/places/room-size.tsx",
+    "src/map/height.tsx"
+   ]
+  },
+  {
+   "key": "Everything in <0>{name}</0> moves into the place you choose, and <1>{name}</1> goes away. Its history stays with the things.",
+   "msgid": "Everything in <0>{name}</0> moves into the place you choose, and <1>{name}</1> goes away. Its history stays with the things.",
+   "files": [
+    "src/components/places/merge-dialog.tsx"
+   ]
+  },
+  {
+   "key": "Everything inside goes with it, and comes back with it on Restore.",
+   "msgid": "Everything inside goes with it, and comes back with it on Restore.",
+   "files": [
+    "src/components/places/trash-contents-dialog.tsx"
+   ]
+  },
+  {
+   "key": "Faces",
+   "msgid": "Faces",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Floor",
+   "msgid": "Floor",
+   "files": [
+    "src/components/places/labels.ts",
+    "src/graph/floors-3d.tsx",
+    "src/lib/labels.ts",
+    "src/map/card.tsx",
+    "src/map/floor-plan/panel.tsx",
+    "src/map/map-view.tsx",
+    "src/map/whats-in.tsx"
+   ]
+  },
+  {
+   "key": "Fold all",
+   "msgid": "Fold all",
+   "files": [
+    "src/components/places/tree.tsx"
+   ]
+  },
+  {
+   "key": "From {who}",
+   "msgid": "From {who}",
+   "files": [
+    "src/components/places/offline-pages.tsx"
+   ]
+  },
+  {
+   "key": "From {who}, due back {due}",
+   "msgid": "From {who}, due back {due}",
+   "files": [
+    "src/components/places/offline-pages.tsx"
+   ]
+  },
+  {
+   "key": "From its photos",
+   "msgid": "From its photos",
+   "files": [
+    "src/components/places/cover.tsx"
+   ]
+  },
+  {
+   "key": "From the size of <0><1>{0}</1></0>",
+   "msgid": "From the size of <0><1>{0}</1></0>",
+   "notes": [
+    "placeholder {0}: inside.furniture.name"
+   ],
+   "files": [
+    "src/components/places/place-size.tsx"
+   ]
+  },
+  {
+   "key": "From the template",
+   "msgid": "From the template",
+   "files": [
+    "src/components/places/template-picture.tsx"
+   ]
+  },
+  {
+   "key": "Front",
+   "msgid": "Front",
+   "files": [
+    "src/components/places/rack-elevation.tsx",
+    "src/components/places/rack.tsx",
+    "src/lib/labels.ts",
+    "src/map/rack-card.tsx"
+   ]
+  },
+  {
+   "key": "Furniture",
+   "msgid": "Furniture",
+   "files": [
+    "src/components/places/labels.ts",
+    "src/map/labels.ts",
+    "src/routes/_app/settings.account.templates.tsx"
+   ]
+  },
+  {
+   "key": "Furniture with compartments…",
+   "msgid": "Furniture with compartments…",
+   "files": [
+    "src/components/places/add-here-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Gear stays where it is; only the numbers on its units change.",
+   "msgid": "Gear stays where it is; only the numbers on its units change.",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Gear with no height sits beside the rails.",
+   "msgid": "Gear with no height sits beside the rails.",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Give it a name, like Cube shelf 01.",
+   "msgid": "Give it a name, like Cube shelf 01.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "Give it a name, like Shelf A or Balcony.",
+   "msgid": "Give it a name, like Shelf A or Balcony.",
+   "files": [
+    "src/components/places/add-here-sheet.tsx",
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Give it a size, and Kept says whether a thing fits when you move it here.",
+   "msgid": "Give it a size, and Kept says whether a thing fits when you move it here.",
+   "files": [
+    "src/components/places/place-size.tsx"
+   ]
+  },
+  {
+   "key": "Give the box a name, like Box 3.",
+   "msgid": "Give the box a name, like Box 3.",
+   "files": [
+    "src/components/places/add-here-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Give the furniture its own code first: these codes start with it.",
+   "msgid": "Give the furniture its own code first: these codes start with it.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "Give the furniture its own code first: these names start with it.",
+   "msgid": "Give the furniture its own code first: these names start with it.",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "Give the width and the length, or neither.",
+   "msgid": "Give the width and the length, or neither.",
+   "files": [
+    "src/components/places/add-here-sheet.tsx"
+   ]
+  },
+  {
+   "key": "graph",
+   "msgid": "graph",
+   "files": [
+    "src/components/places/contents-list.tsx"
+   ]
+  },
+  {
+   "key": "Graph",
+   "msgid": "Graph",
+   "files": [
+    "src/components/places/contents-list.tsx",
+    "src/map/remembered.tsx"
+   ]
+  },
+  {
+   "key": "grid",
+   "msgid": "grid",
+   "files": [
+    "src/components/places/contents-list.tsx",
+    "src/components/sheet/sheet-view.tsx",
+    "src/components/tags/tag-page.tsx",
+    "src/routes/_app/paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Grid",
+   "msgid": "Grid",
+   "files": [
+    "src/components/places/contents-list.tsx",
+    "src/components/sheet/sheet-view.tsx",
+    "src/components/tags/tag-page.tsx",
+    "src/map/remembered.tsx",
+    "src/routes/_app/paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Half depth",
+   "msgid": "Half depth",
+   "files": [
+    "src/components/places/rack-elevation.tsx",
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Half units only: 1, 1.5, 2 …",
+   "msgid": "Half units only: 1, 1.5, 2 …",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Height",
+   "msgid": "Height",
+   "files": [
+    "src/components/places/rack.tsx",
+    "src/components/templates/place-template-list.tsx",
+    "src/components/things/size.tsx",
+    "src/map/height.tsx",
+    "src/map/size.tsx"
+   ]
+  },
+  {
+   "key": "Hidden",
+   "msgid": "Hidden",
+   "files": [
+    "src/components/places/place-fields.tsx"
+   ]
+  },
+  {
+   "key": "How furniture made from this template looks",
+   "msgid": "How furniture made from this template looks",
+   "files": [
+    "src/components/places/template-picture.tsx"
+   ]
+  },
+  {
+   "key": "How it stands",
+   "msgid": "How it stands",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "How many rack units (U) high.",
+   "msgid": "How many rack units (U) high.",
+   "files": [
+    "src/components/places/furniture.tsx",
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "In rack units, halves allowed. 0 sits beside the rails.",
+   "msgid": "In rack units, halves allowed. 0 sits beside the rails.",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Increase {label}",
+   "msgid": "Increase {label}",
+   "files": [
+    "src/components/places/room-size.tsx",
+    "src/map/floor-plan/panel.tsx",
+    "src/map/size.tsx"
+   ]
+  },
+  {
+   "key": "Inside {0}",
+   "msgid": "Inside {0}",
+   "notes": [
+    "placeholder {0}: thing.name ?? ''"
+   ],
+   "files": [
+    "src/components/places/offline-pages.tsx"
+   ]
+  },
+  {
+   "key": "it",
+   "msgid": "it",
+   "files": [
+    "src/components/places/move-picker.tsx"
+   ]
+  },
+  {
+   "key": "It can still go here.",
+   "msgid": "It can still go here.",
+   "files": [
+    "src/components/places/rack.tsx",
+    "src/components/things/move-sheet.tsx"
+   ]
+  },
+  {
+   "key": "It has places inside",
+   "msgid": "It has places inside",
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "It has places inside: move them out first",
+   "msgid": "It has places inside: move them out first",
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "It is as high as it goes.",
+   "msgid": "It is as high as it goes.",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "It is as low as it goes.",
+   "msgid": "It is as low as it goes.",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "It is no longer in {0}",
+   "msgid": "It is no longer in {0}",
+   "notes": [
+    "placeholder {0}: isolate(name)"
+   ],
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "It isn't in this phone's copy. It opens when you're back online.",
+   "msgid": "It isn't in this phone's copy. It opens when you're back online.",
+   "files": [
+    "src/components/places/offline-pages.tsx"
+   ]
+  },
+  {
+   "key": "It stays there for 30 days.",
+   "msgid": "It stays there for 30 days.",
+   "files": [
+    "src/components/places/trash-contents-dialog.tsx"
+   ]
+  },
+  {
+   "key": "It's empty. You can restore it from Trash for 30 days.",
+   "msgid": "It's empty. You can restore it from Trash for 30 days.",
+   "files": [
+    "src/components/places/trash-contents-dialog.tsx"
+   ]
+  },
+  {
+   "key": "Its compartments",
+   "msgid": "Its compartments",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Its first photo of its own replaces this picture.",
+   "msgid": "Its first photo of its own replaces this picture.",
+   "files": [
+    "src/components/places/template-picture.tsx"
+   ]
+  },
+  {
+   "key": "Its lowest unit, as the rack numbers them.",
+   "msgid": "Its lowest unit, as the rack numbers them.",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Its own code (optional)",
+   "msgid": "Its own code (optional)",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "Its top unit, as the rack numbers them.",
+   "msgid": "Its top unit, as the rack numbers them.",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Its top went",
+   "msgid": "Its top went",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Keep mine",
+   "msgid": "Keep mine",
+   "files": [
+    "src/components/places/place-fields.tsx",
+    "src/components/sheet/staging.tsx",
+    "src/components/things/conflict-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Keep the name under 120 characters.",
+   "msgid": "Keep the name under 120 characters.",
+   "files": [
+    "src/components/places/add-here-sheet.tsx",
+    "src/components/places/furniture.tsx",
+    "src/routes/_app/locations.new.tsx",
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Keep the name under 200 characters.",
+   "msgid": "Keep the name under 200 characters.",
+   "files": [
+    "src/components/places/add-here-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Keep theirs",
+   "msgid": "Keep theirs",
+   "files": [
+    "src/components/places/place-fields.tsx",
+    "src/components/sheet/staging.tsx",
+    "src/components/things/conflict-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Large",
+   "msgid": "Large",
+   "files": [
+    "src/components/places/contents-list.tsx",
+    "src/components/tags/tag-page.tsx"
+   ]
+  },
+  {
+   "key": "Display button\u0004Last seen",
+   "context": "Display button",
+   "msgid": "Last seen",
+   "files": [
+    "src/components/places/contents-list.tsx",
+    "src/components/sheet/sheet-view.tsx"
+   ]
+  },
+  {
+   "key": "Leave it empty: each compartment takes its inside from the outside.",
+   "msgid": "Leave it empty: each compartment takes its inside from the outside.",
+   "files": [
+    "src/components/places/place-size.tsx"
+   ]
+  },
+  {
+   "key": "Length",
+   "msgid": "Length",
+   "files": [
+    "src/components/places/room-size.tsx"
+   ]
+  },
+  {
+   "key": "List",
+   "msgid": "List",
+   "files": [
+    "src/components/places/contents-list.tsx",
+    "src/components/sharelinks/list.tsx",
+    "src/components/sharelinks/words.tsx",
+    "src/components/sheet/sheet-view.tsx",
+    "src/components/tags/tag-page.tsx",
+    "src/map/remembered.tsx",
+    "src/routes/_app/paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Loading places",
+   "msgid": "Loading places",
+   "files": [
+    "src/components/places/move-picker.tsx",
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "Make photo {n} the cover",
+   "msgid": "Make photo {n} the cover",
+   "files": [
+    "src/components/places/cover.tsx"
+   ]
+  },
+  {
+   "key": "map",
+   "msgid": "map",
+   "files": [
+    "src/components/places/contents-list.tsx",
+    "src/components/sheet/sheet-view.tsx"
+   ]
+  },
+  {
+   "key": "Matches",
+   "msgid": "Matches",
+   "files": [
+    "src/components/places/move-picker.tsx"
+   ]
+  },
+  {
+   "key": "Merge {name} into…",
+   "msgid": "Merge {name} into…",
+   "files": [
+    "src/components/places/merge-dialog.tsx",
+    "src/components/registries/merge-sheet.tsx",
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Merge into",
+   "msgid": "Merge into",
+   "files": [
+    "src/components/places/merge-dialog.tsx",
+    "src/components/registries/merge-sheet.tsx",
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Merge into {into}",
+   "msgid": "Merge into {into}",
+   "files": [
+    "src/components/places/merge-dialog.tsx",
+    "src/components/registries/merge-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Merge or split…",
+   "msgid": "Merge or split…",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Merged {from} into {into}",
+   "msgid": "Merged {from} into {into}",
+   "files": [
+    "src/components/places/merge-dialog.tsx",
+    "src/components/registries/merge-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Merged into {merged}",
+   "msgid": "Merged into {merged}",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Move {0}",
+   "msgid": "Move {0}",
+   "notes": [
+    "placeholder {0}: g.name",
+    "placeholder {0}: thing.name ?? ''"
+   ],
+   "files": [
+    "src/components/places/rack.tsx",
+    "src/components/things/move-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Move {0} down",
+   "msgid": "Move {0} down",
+   "notes": [
+    "placeholder {0}: isolate(nameOf(c))"
+   ],
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "Move {0} up",
+   "msgid": "Move {0} up",
+   "notes": [
+    "placeholder {0}: isolate(nameOf(c))"
+   ],
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "Move {name} to the trash?",
+   "msgid": "Move {name} to the trash?",
+   "files": [
+    "src/components/places/trash-contents-dialog.tsx"
+   ]
+  },
+  {
+   "key": "Move here",
+   "msgid": "Move here",
+   "files": [
+    "src/components/places/move-picker.tsx",
+    "src/components/scan/session/summary.tsx",
+    "src/components/things/move-sheet.tsx",
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Move them to",
+   "msgid": "Move them to",
+   "files": [
+    "src/components/places/trash-contents-dialog.tsx"
+   ]
+  },
+  {
+   "key": "Move them to <0>{targetName}</0>",
+   "msgid": "Move them to <0>{targetName}</0>",
+   "files": [
+    "src/components/places/trash-contents-dialog.tsx"
+   ]
+  },
+  {
+   "key": "Move to trash",
+   "msgid": "Move to trash",
+   "files": [
+    "src/components/places/trash-contents-dialog.tsx",
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Move to…",
+   "msgid": "Move to…",
+   "files": [
+    "src/components/places/move-picker.tsx",
+    "src/components/sheet/sheet-view.tsx"
+   ]
+  },
+  {
+   "key": "Moved {what} to {to}",
+   "msgid": "Moved {what} to {to}",
+   "files": [
+    "src/components/places/contents-list.tsx"
+   ]
+  },
+  {
+   "key": "Moved to {where}",
+   "msgid": "Moved to {where}",
+   "files": [
+    "src/components/places/move-picker.tsx"
+   ]
+  },
+  {
+   "key": "Moving…",
+   "msgid": "Moving…",
+   "files": [
+    "src/components/places/contents-list.tsx"
+   ]
+  },
+  {
+   "key": "No place matches that.",
+   "msgid": "No place matches that.",
+   "files": [
+    "src/components/places/move-picker.tsx"
+   ]
+  },
+  {
+   "key": "No places match",
+   "msgid": "No places match",
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "Not saved yet",
+   "msgid": "Not saved yet",
+   "files": [
+    "src/components/places/contents-list.tsx"
+   ]
+  },
+  {
+   "key": "Nothing here in this phone's copy.",
+   "msgid": "Nothing here in this phone's copy.",
+   "files": [
+    "src/components/places/offline-pages.tsx"
+   ]
+  },
+  {
+   "key": "Nothing here matches.",
+   "msgid": "Nothing here matches.",
+   "files": [
+    "src/components/places/rack.tsx",
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Nothing here yet",
+   "msgid": "Nothing here yet",
+   "files": [
+    "src/components/places/contents-list.tsx",
+    "src/components/registries/registry-list.tsx",
+    "src/components/sharelinks/shared-view.tsx",
+    "src/components/sheet/sheet-view.tsx",
+    "src/components/tags/tag-page.tsx",
+    "src/routes/_app/p.$id.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Nothing moved. They're still in Unplaced.",
+   "msgid": "Nothing moved. They're still in Unplaced.",
+   "files": [
+    "src/components/places/unplaced-sort.tsx"
+   ]
+  },
+  {
+   "key": "On its side",
+   "msgid": "On its side",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "On the map at its size.",
+   "msgid": "On the map at its size.",
+   "files": [
+    "src/components/places/add-here-sheet.tsx"
+   ]
+  },
+  {
+   "key": "On this phone",
+   "msgid": "On this phone",
+   "files": [
+    "src/components/places/offline-pages.tsx",
+    "src/components/search/offline-results.tsx"
+   ]
+  },
+  {
+   "key": "On this phone, as of last sync, {time}",
+   "msgid": "On this phone, as of last sync, {time}",
+   "files": [
+    "src/components/places/offline-pages.tsx",
+    "src/components/search/offline-results.tsx"
+   ]
+  },
+  {
+   "key": "Only {0} goes to the trash.",
+   "msgid": "Only {0} goes to the trash.",
+   "notes": [
+    "placeholder {0}: place.name"
+   ],
+   "files": [
+    "src/components/places/trash-contents-dialog.tsx"
+   ]
+  },
+  {
+   "key": "Only {placeName} and its compartments go to the trash.",
+   "msgid": "Only {placeName} and its compartments go to the trash.",
+   "files": [
+    "src/components/places/trash-contents-dialog.tsx"
+   ]
+  },
+  {
+   "key": "Only how it stands changes: each keeps its number, name and codes.",
+   "msgid": "Only how it stands changes: each keeps its number, name and codes.",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Open all",
+   "msgid": "Open all",
+   "files": [
+    "src/components/places/tree.tsx"
+   ]
+  },
+  {
+   "key": "Optional, to the centimetre. Leave it empty and the map sizes the room itself.",
+   "msgid": "Optional, to the centimetre. Leave it empty and the map sizes the room itself.",
+   "files": [
+    "src/components/places/add-here-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Or add a new thing",
+   "msgid": "Or add a new thing",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Order of the places in {0}",
+   "msgid": "Order of the places in {0}",
+   "notes": [
+    "placeholder {0}: isolate(place.name)"
+   ],
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "Path",
+   "msgid": "Path",
+   "files": [
+    "src/components/places/breadcrumb.tsx"
+   ]
+  },
+  {
+   "key": "Photo {n}, the cover",
+   "msgid": "Photo {n}, the cover",
+   "files": [
+    "src/components/places/cover.tsx"
+   ]
+  },
+  {
+   "key": "photos",
+   "msgid": "photos",
+   "files": [
+    "src/components/places/contents-list.tsx"
+   ]
+  },
+  {
+   "key": "Photos of what's in {name}",
+   "msgid": "Photos of what's in {name}",
+   "files": [
+    "src/components/places/contents-list.tsx"
+   ]
+  },
+  {
+   "key": "Picked up {0}. Up and down arrows move it, Enter puts it down.",
+   "msgid": "Picked up {0}. Up and down arrows move it, Enter puts it down.",
+   "notes": [
+    "placeholder {0}: g.name"
+   ],
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Place it",
+   "msgid": "Place it",
+   "files": [
+    "src/components/places/rack.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Placed {name}",
+   "msgid": "Placed {name}",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Places in {name}",
+   "msgid": "Places in {name}",
+   "files": [
+    "src/components/places/offline-pages.tsx",
+    "src/components/places/tree.tsx"
+   ]
+  },
+  {
+   "key": "Places inside",
+   "msgid": "Places inside",
+   "files": [
+    "src/components/places/sub-places-lazy.tsx"
+   ]
+  },
+  {
+   "key": "Places inside {0}",
+   "msgid": "Places inside {0}",
+   "notes": [
+    "placeholder {0}: isolate(name)",
+    "placeholder {0}: isolate(place.name)"
+   ],
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "Places keep their own order.",
+   "msgid": "Places keep their own order.",
+   "files": [
+    "src/components/places/contents-list.tsx"
+   ]
+  },
+  {
+   "key": "Places, <0>{placeCount}</0>",
+   "msgid": "Places, <0>{placeCount}</0>",
+   "files": [
+    "src/components/places/contents-list.tsx"
+   ]
+  },
+  {
+   "key": "Print their labels",
+   "msgid": "Print their labels",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Put {0} down here",
+   "msgid": "Put {0} down here",
+   "notes": [
+    "placeholder {0}: g.name"
+   ],
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Put back at {0}.",
+   "msgid": "Put back at {0}.",
+   "notes": [
+    "placeholder {0}: unitsLabel(rack, g.at.u, g.units ?? 1)"
+   ],
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Put down",
+   "msgid": "Put down",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Put something here",
+   "msgid": "Put something here",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Put something in {where}",
+   "msgid": "Put something in {where}",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Rack",
+   "msgid": "Rack",
+   "files": [
+    "src/components/places/rack-elevation.tsx",
+    "src/components/places/rack.tsx",
+    "src/components/templates/place-template-list.tsx",
+    "src/map/rack-card.tsx"
+   ]
+  },
+  {
+   "key": "Rear",
+   "msgid": "Rear",
+   "files": [
+    "src/components/places/rack-elevation.tsx",
+    "src/components/places/rack.tsx",
+    "src/map/rack-card.tsx"
+   ]
+  },
+  {
+   "key": "Recent",
+   "msgid": "Recent",
+   "files": [
+    "src/components/places/move-picker.tsx",
+    "src/routes/_app/search.tsx"
+   ]
+  },
+  {
+   "key": "Renumbered. Print their labels again for the new names.",
+   "msgid": "Renumbered. Print their labels again for the new names.",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Room or spot",
+   "msgid": "Room or spot",
+   "files": [
+    "src/components/places/add-here-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Search {name}",
+   "msgid": "Search {name}",
+   "files": [
+    "src/components/places/contents-list.tsx",
+    "src/components/sheet/sheet-view.tsx"
+   ]
+  },
+  {
+   "key": "Search places",
+   "msgid": "Search places",
+   "files": [
+    "src/components/places/move-picker.tsx",
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "Seen from",
+   "msgid": "Seen from",
+   "files": [
+    "src/components/places/rack-elevation.tsx",
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Select {0}",
+   "msgid": "Select {0}",
+   "notes": [
+    "placeholder {0}: row.name ?? ''",
+    "placeholder {0}: thing.name ?? ''",
+    "placeholder {0}: x.name ?? ''"
+   ],
+   "files": [
+    "src/components/places/contents-list.tsx",
+    "src/components/sheet/sheet-view.tsx",
+    "src/components/tags/tag-page.tsx"
+   ]
+  },
+  {
+   "key": "Select all",
+   "msgid": "Select all",
+   "files": [
+    "src/components/places/sub-places.tsx",
+    "src/components/sheet/sheet-view.tsx"
+   ]
+  },
+  {
+   "key": "Set a field…",
+   "msgid": "Set a field…",
+   "files": [
+    "src/components/places/contents-list.tsx",
+    "src/components/sheet/sheet-view.tsx"
+   ]
+  },
+  {
+   "key": "Set it up as a rack to put gear at its units.",
+   "msgid": "Set it up as a rack to put gear at its units.",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Set up",
+   "msgid": "Set up",
+   "files": [
+    "src/components/places/rack.tsx",
+    "src/routes/_app/settings.location.$id.invite.tsx"
+   ]
+  },
+  {
+   "key": "Set up {name} as a rack",
+   "msgid": "Set up {name} as a rack",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Set up as a rack",
+   "msgid": "Set up as a rack",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Shelf",
+   "msgid": "Shelf",
+   "files": [
+    "src/components/places/labels.ts"
+   ]
+  },
+  {
+   "key": "Shelf {n}",
+   "msgid": "Shelf {n}",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "Shelves",
+   "msgid": "Shelves",
+   "files": [
+    "src/components/places/furniture.tsx",
+    "src/components/templates/place-template-list.tsx",
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Shelving unit",
+   "msgid": "Shelving unit",
+   "files": [
+    "src/components/places/furniture.tsx",
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Size of {name}",
+   "msgid": "Size of {name}",
+   "files": [
+    "src/components/places/place-size.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Size saved",
+   "msgid": "Size saved",
+   "files": [
+    "src/components/places/place-size.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Small",
+   "msgid": "Small",
+   "files": [
+    "src/components/places/contents-list.tsx",
+    "src/components/tags/tag-page.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Some places weren't turned into boxes",
+   "msgid": "Some places weren't turned into boxes",
+   "files": [
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "Someone",
+   "msgid": "Someone",
+   "files": [
+    "src/components/places/place-fields.tsx",
+    "src/components/registries/type-editor.tsx",
+    "src/components/things/conflict-sheet.tsx",
+    "src/components/things/edit-form.tsx"
+   ]
+  },
+  {
+   "key": "Sort them",
+   "msgid": "Sort them",
+   "files": [
+    "src/components/places/unplaced-sort.tsx",
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Sort Unplaced",
+   "msgid": "Sort Unplaced",
+   "files": [
+    "src/components/places/unplaced-sort.tsx"
+   ]
+  },
+  {
+   "key": "Sort Unplaced, {n} of {total}",
+   "msgid": "Sort Unplaced, {n} of {total}",
+   "files": [
+    "src/components/places/unplaced-sort.tsx"
+   ]
+  },
+  {
+   "key": "Split {0}",
+   "msgid": "Split {0}",
+   "notes": [
+    "placeholder {0}: isolate(one)",
+    "placeholder {0}: thing.name ?? ''"
+   ],
+   "files": [
+    "src/components/places/compartments.tsx",
+    "src/components/things/split-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Spot",
+   "msgid": "Spot",
+   "files": [
+    "src/components/places/labels.ts"
+   ]
+  },
+  {
+   "key": "Starts at",
+   "msgid": "Starts at",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "table",
+   "msgid": "table",
+   "files": [
+    "src/components/places/contents-list.tsx",
+    "src/components/sheet/sheet-view.tsx"
+   ]
+  },
+  {
+   "key": "Table",
+   "msgid": "Table",
+   "files": [
+    "src/components/places/contents-list.tsx",
+    "src/components/sheet/sheet-view.tsx",
+    "src/map/remembered.tsx"
+   ]
+  },
+  {
+   "key": "Take it off its unit",
+   "msgid": "Take it off its unit",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Template",
+   "msgid": "Template",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "That photo is now the cover.",
+   "msgid": "That photo is now the cover.",
+   "files": [
+    "src/components/places/cover.tsx",
+    "src/components/things/photo-edit.tsx"
+   ]
+  },
+  {
+   "key": "The cover of {0}",
+   "msgid": "The cover of {0}",
+   "notes": [
+    "placeholder {0}: isolate(name)"
+   ],
+   "files": [
+    "src/components/places/cover.tsx"
+   ]
+  },
+  {
+   "key": "The cover shows at the top of <0>{name}</0>, on its tile, in search and on the map.",
+   "msgid": "The cover shows at the top of <0>{name}</0>, on its tile, in search and on the map.",
+   "files": [
+    "src/components/places/cover.tsx"
+   ]
+  },
+  {
+   "key": "The numbers and codes are as they were.",
+   "msgid": "The numbers and codes are as they were.",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "The photo was added, but it couldn't be made the cover.",
+   "msgid": "The photo was added, but it couldn't be made the cover.",
+   "files": [
+    "src/components/places/cover.tsx"
+   ]
+  },
+  {
+   "key": "The room inside it, for the things it holds.",
+   "msgid": "The room inside it, for the things it holds.",
+   "files": [
+    "src/components/places/place-size.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "them",
+   "msgid": "them",
+   "files": [
+    "src/components/places/move-picker.tsx"
+   ]
+  },
+  {
+   "key": "Things here, <0>{thingCount}</0>",
+   "msgid": "Things here, <0>{thingCount}</0>",
+   "files": [
+    "src/components/places/contents-list.tsx"
+   ]
+  }
+ ]
+}

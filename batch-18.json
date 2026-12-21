@@ -1,0 +1,2153 @@
+{
+ "batch": "18",
+ "areas": [
+  "src/components/places",
+  "src/components/portability",
+  "src/components/readings",
+  "src/components/registries"
+ ],
+ "messages": [
+  {
+   "key": "Things, <0>{thingCount}</0>",
+   "msgid": "Things, <0>{thingCount}</0>",
+   "files": [
+    "src/components/places/contents-list.tsx"
+   ]
+  },
+  {
+   "key": "Things: sort by",
+   "msgid": "Things: sort by",
+   "files": [
+    "src/components/places/contents-list.tsx"
+   ]
+  },
+  {
+   "key": "This moves it to {target}",
+   "msgid": "This moves it to {target}",
+   "files": [
+    "src/components/places/move-picker.tsx"
+   ]
+  },
+  {
+   "key": "To the left",
+   "msgid": "To the left",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "To the right",
+   "msgid": "To the right",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Took {name} off its unit",
+   "msgid": "Took {name} off its unit",
+   "files": [
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Trash them too",
+   "msgid": "Trash them too",
+   "files": [
+    "src/components/places/trash-contents-dialog.tsx"
+   ]
+  },
+  {
+   "key": "Turn {name} into a box?",
+   "msgid": "Turn {name} into a box?",
+   "files": [
+    "src/components/places/convert-dialog.tsx"
+   ]
+  },
+  {
+   "key": "Turn {unit}",
+   "msgid": "Turn {unit}",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Turn it…",
+   "msgid": "Turn it…",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Turned {unit}",
+   "msgid": "Turned {unit}",
+   "files": [
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "rack\u0004Units",
+   "context": "rack",
+   "msgid": "Units",
+   "files": [
+    "src/components/places/furniture.tsx",
+    "src/components/places/rack.tsx",
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Untitled",
+   "msgid": "Untitled",
+   "files": [
+    "src/components/places/move-picker.tsx",
+    "src/components/places/tree.tsx",
+    "src/components/search/documents.tsx",
+    "src/components/sharelinks/shared-view.tsx",
+    "src/components/sheet/sheet-view.tsx",
+    "src/components/things/action-menu.tsx",
+    "src/components/things/contents.tsx",
+    "src/components/things/drop-files.tsx",
+    "src/components/things/header.tsx",
+    "src/components/things/links.tsx",
+    "src/components/things/photo-edit.tsx",
+    "src/components/things/pickers.tsx",
+    "src/components/things/purchase-sheet.tsx",
+    "src/components/things/thing-screen.tsx",
+    "src/components/things/trash.tsx",
+    "src/components/vehicles/list.tsx",
+    "src/components/vehicles/overview.tsx",
+    "src/components/vehicles/readings-tab.tsx"
+   ]
+  },
+  {
+   "key": "Upright",
+   "msgid": "Upright",
+   "files": [
+    "src/components/places/furniture.tsx"
+   ]
+  },
+  {
+   "key": "Use {N} for the number, or {ROW} and {COL}.",
+   "msgid": "Use {N} for the number, or {ROW} and {COL}.",
+   "files": [
+    "src/components/places/furniture.tsx",
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Use {N}, or {ROW} and {COL}, so each one gets its own code.",
+   "msgid": "Use {N}, or {ROW} and {COL}, so each one gets its own code.",
+   "files": [
+    "src/components/places/furniture.tsx",
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Use Add here to put the first thing in.",
+   "msgid": "Use Add here to put the first thing in.",
+   "files": [
+    "src/components/places/contents-list.tsx"
+   ]
+  },
+  {
+   "key": "What happens to what's inside",
+   "msgid": "What happens to what's inside",
+   "files": [
+    "src/components/places/trash-contents-dialog.tsx"
+   ]
+  },
+  {
+   "key": "Where to",
+   "msgid": "Where to",
+   "files": [
+    "src/components/places/move-picker.tsx",
+    "src/components/tray/tray.tsx"
+   ]
+  },
+  {
+   "key": "Width",
+   "msgid": "Width",
+   "files": [
+    "src/components/places/room-size.tsx",
+    "src/components/templates/place-template-list.tsx",
+    "src/components/things/size.tsx",
+    "src/map/floor-plan/panel.tsx",
+    "src/map/size.tsx"
+   ]
+  },
+  {
+   "key": "With {who}",
+   "msgid": "With {who}",
+   "files": [
+    "src/components/places/offline-pages.tsx"
+   ]
+  },
+  {
+   "key": "With {who}, due {due}",
+   "msgid": "With {who}, due {due}",
+   "files": [
+    "src/components/places/offline-pages.tsx"
+   ]
+  },
+  {
+   "key": "{bytes, plural, one {# byte} other {# bytes}}",
+   "msgid": "{bytes, plural, one {# byte} other {# bytes}}",
+   "files": [
+    "src/components/portability/size.ts"
+   ],
+   "ukStructure": "{bytes, plural, one {# байт} few {# байти} many {# байтів} other {# байти}}"
+  },
+  {
+   "key": "{0, plural, one {# day} other {# days}}",
+   "msgid": "{0, plural, one {# day} other {# days}}",
+   "notes": [
+    "placeholder {0}: Math.round(check.days)"
+   ],
+   "files": [
+    "src/components/readings/reading-field.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# день} few {# дні} many {# днів} other {# дні}}"
+  },
+  {
+   "key": "{typed} {unit} is lower than {before} {unit} on {on}. Readings can't go down: check the digits, or record that the meter was replaced.",
+   "msgid": "{typed} {unit} is lower than {before} {unit} on {on}. Readings can't go down: check the digits, or record that the meter was replaced.",
+   "files": [
+    "src/components/readings/reading-field.tsx"
+   ]
+  },
+  {
+   "key": "A new meter starts again from 0. Kept adds what the old one had reached, so the history keeps going up.",
+   "msgid": "A new meter starts again from 0. Kept adds what the old one had reached, so the history keeps going up.",
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't upload the photo",
+   "msgid": "Couldn't upload the photo",
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Enter the reading it carries on from, like 51220.",
+   "msgid": "Enter the reading it carries on from, like 51220.",
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Enter the reading, like 53000 or 53000.5.",
+   "msgid": "Enter the reading, like 53000 or 53000.5.",
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Fits: {delta} {unit} since {before} {unit} on {on}, about {perDay} {unit} a day.",
+   "msgid": "Fits: {delta} {unit} since {before} {unit} on {on}, about {perDay} {unit} a day.",
+   "files": [
+    "src/components/readings/reading-field.tsx"
+   ]
+  },
+  {
+   "key": "Fits: {delta} {unit} since {before} {unit} on {on}.",
+   "msgid": "Fits: {delta} {unit} since {before} {unit} on {on}.",
+   "files": [
+    "src/components/readings/reading-field.tsx"
+   ]
+  },
+  {
+   "key": "It's right",
+   "msgid": "It's right",
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Kept as proof",
+   "msgid": "Kept as proof",
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Kept checks it against your other readings when it syncs; if it doesn't fit, it waits in your Inbox.",
+   "msgid": "Kept checks it against your other readings when it syncs; if it doesn't fit, it waits in your Inbox.",
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Last reading <0>{0} {unit}</0>, {1}",
+   "msgid": "Last reading <0>{0} {unit}</0>, {1}",
+   "notes": [
+    "placeholder {0}: fmt.num(Number(latest.value))",
+    "placeholder {1}: fmt.day(latest.takenAt)"
+   ],
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx"
+   ]
+  },
+  {
+   "key": "No connection. The reading is saved on this phone and checked against the others when it syncs.",
+   "msgid": "No connection. The reading is saved on this phone and checked against the others when it syncs.",
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Optional. It joins the meter's proof photos.",
+   "msgid": "Optional. It joins the meter's proof photos.",
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Photo of the meter",
+   "msgid": "Photo of the meter",
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx",
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Pick the day it was read.",
+   "msgid": "Pick the day it was read.",
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Record and save the reading",
+   "msgid": "Record and save the reading",
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Remove the photo",
+   "msgid": "Remove the photo",
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx",
+    "src/components/things/create-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Save reading",
+   "msgid": "Save reading",
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Saved for review",
+   "msgid": "Saved for review",
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx",
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "Saved on this phone",
+   "msgid": "Saved on this phone",
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Taken on",
+   "msgid": "Taken on",
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx"
+   ]
+  },
+  {
+   "key": "That's {delta} {unit} in {days}, about {perDay} {unit} a day, over the limit of {limit} {unit} a day. Is it right?",
+   "msgid": "That's {delta} {unit} in {days}, about {perDay} {unit} a day, over the limit of {limit} {unit} a day. Is it right?",
+   "files": [
+    "src/components/readings/reading-field.tsx"
+   ]
+  },
+  {
+   "key": "The old meter had reached ({unit})",
+   "msgid": "The old meter had reached ({unit})",
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx"
+   ]
+  },
+  {
+   "key": "This phone isn't ready to save offline yet. Try again in a moment.",
+   "msgid": "This phone isn't ready to save offline yet. Try again in a moment.",
+   "files": [
+    "src/components/readings/log-reading-sheet.tsx"
+   ]
+  },
+  {
+   "key": "waiting to sync",
+   "msgid": "waiting to sync",
+   "files": [
+    "src/components/readings/pending.tsx"
+   ]
+  },
+  {
+   "key": ", inherited",
+   "msgid": ", inherited",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "“{clash}” is already a field of this type, one it inherits from, or one below it. Pick another key.",
+   "msgid": "“{clash}” is already a field of this type, one it inherits from, or one below it. Pick another key.",
+   "files": [
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, =0 {no fields} one {# field} other {# fields}}",
+   "msgid": "{0, plural, =0 {no fields} one {# field} other {# fields}}",
+   "notes": [
+    "placeholder {0}: k.fields.length"
+   ],
+   "files": [
+    "src/components/registries/place-kinds.tsx"
+   ],
+   "ukStructure": "{0, plural, =0 {немає полів} one {# поле} few {# поля} many {# полів} other {# поля}}"
+  },
+  {
+   "key": "{0, plural, one {# converts} other {# convert}}",
+   "msgid": "{0, plural, one {# converts} other {# convert}}",
+   "notes": [
+    "placeholder {0}: l.convertible"
+   ],
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# перетворюється} few {# перетворюються} many {# перетворюються} other {# перетворюються}}"
+  },
+  {
+   "key": "{0, plural, one {# goes to the notes} other {# go to the notes}}",
+   "msgid": "{0, plural, one {# goes to the notes} other {# go to the notes}}",
+   "notes": [
+    "placeholder {0}: l.toNotes"
+   ],
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# переходить у нотатки} few {# переходять у нотатки} many {# переходять у нотатки} other {# переходять у нотатки}}"
+  },
+  {
+   "key": "{0, plural, one {# thing uses it} other {# things use it}}",
+   "msgid": "{0, plural, one {# thing uses it} other {# things use it}}",
+   "notes": [
+    "placeholder {0}: type.inUse"
+   ],
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# річ його використовує} few {# речі його використовують} many {# речей його використовують} other {# речі його використовують}}"
+  },
+  {
+   "key": "{0, plural, one {# value becomes plain text} other {# values become plain text}}",
+   "msgid": "{0, plural, one {# value becomes plain text} other {# values become plain text}}",
+   "notes": [
+    "placeholder {0}: l.values"
+   ],
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# значення стає звичайним текстом} few {# значення стають звичайним текстом} many {# значень стають звичайним текстом} other {# значення стають звичайним текстом}}"
+  },
+  {
+   "key": "{0, plural, one {# value moves to secrets} other {# values move to secrets}}",
+   "msgid": "{0, plural, one {# value moves to secrets} other {# values move to secrets}}",
+   "notes": [
+    "placeholder {0}: l.values"
+   ],
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# значення переходить у секрети} few {# значення переходять у секрети} many {# значень переходять у секрети} other {# значення переходять у секрети}}"
+  },
+  {
+   "key": "{0, plural, one {Also affects # location you can't see.} other {Also affects # locations you can't see.}}",
+   "msgid": "{0, plural, one {Also affects # location you can't see.} other {Also affects # locations you can't see.}}",
+   "notes": [
+    "placeholder {0}: d.hiddenLocations"
+   ],
+   "files": [
+    "src/components/registries/impact-preview.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Також стосується # локації, якої ви не бачите.} few {Також стосується # локацій, яких ви не бачите.} many {Також стосується # локацій, яких ви не бачите.} other {Також стосується # локацій, яких ви не бачите.}}"
+  },
+  {
+   "key": "{0} changed kind",
+   "msgid": "{0} changed kind",
+   "notes": [
+    "placeholder {0}: isolate(label)"
+   ],
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "{0} converted, {1} moved to the things' notes.",
+   "msgid": "{0} converted, {1} moved to the things' notes.",
+   "notes": [
+    "placeholder {0}: fmt.num(r.converted)",
+    "placeholder {1}: fmt.num(r.toNotes)"
+   ],
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "{0} is plain text now",
+   "msgid": "{0} is plain text now",
+   "notes": [
+    "placeholder {0}: isolate(label)"
+   ],
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "{0} is secret now",
+   "msgid": "{0} is secret now",
+   "notes": [
+    "placeholder {0}: isolate(label)"
+   ],
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "{0} months",
+   "msgid": "{0} months",
+   "notes": [
+    "placeholder {0}: b.defaultWarrantyMonths"
+   ],
+   "files": [
+    "src/components/registries/registry-page.tsx"
+   ]
+  },
+  {
+   "key": "{0}'s account",
+   "msgid": "{0}'s account",
+   "notes": [
+    "placeholder {0}: a.ownerDisplayName"
+   ],
+   "files": [
+    "src/components/registries/account-switcher.tsx"
+   ]
+  },
+  {
+   "key": "{group} group",
+   "msgid": "{group} group",
+   "files": [
+    "src/components/registries/field-list.tsx"
+   ]
+  },
+  {
+   "key": "{group} group, shared by {shared}",
+   "msgid": "{group} group, shared by {shared}",
+   "files": [
+    "src/components/registries/field-list.tsx"
+   ]
+  },
+  {
+   "key": "{label}, inherited",
+   "msgid": "{label}, inherited",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "{more, plural, one {# more icon matches. Type more to narrow.} other {# more icons match. Type more to narrow.}}",
+   "msgid": "{more, plural, one {# more icon matches. Type more to narrow.} other {# more icons match. Type more to narrow.}}",
+   "files": [
+    "src/components/registries/icon-picker.tsx"
+   ],
+   "ukStructure": "{more, plural, one {Ще # збіг за значком. Введіть більше, щоб звузити пошук.} few {Ще # збіги за значком. Введіть більше, щоб звузити пошук.} many {Ще # збігів за значком. Введіть більше, щоб звузити пошук.} other {Ще # збіги за значком. Введіть більше, щоб звузити пошук.}}"
+  },
+  {
+   "key": "{name} is in use: things or types below it still use it. Merge it into another type instead.",
+   "msgid": "{name} is in use: things or types below it still use it. Merge it into another type instead.",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "{name} is now your account's own",
+   "msgid": "{name} is now your account's own",
+   "files": [
+    "src/components/registries/place-kinds.tsx"
+   ]
+  },
+  {
+   "key": "{name} is now your account's own type",
+   "msgid": "{name} is now your account's own type",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "{name} is still used by some things. Merge it into another instead.",
+   "msgid": "{name} is still used by some things. Merge it into another instead.",
+   "files": [
+    "src/components/registries/registry-list.tsx"
+   ]
+  },
+  {
+   "key": "{repointed, plural, one {# thing changed type.} other {# things changed type.}}",
+   "msgid": "{repointed, plural, one {# thing changed type.} other {# things changed type.}}",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ],
+   "ukStructure": "{repointed, plural, one {# річ змінила тип.} few {# речі змінили тип.} many {# речей змінили тип.} other {# речі змінили тип.}}"
+  },
+  {
+   "key": "{repointed, plural, one {# thing updated.} other {# things updated.}}",
+   "msgid": "{repointed, plural, one {# thing updated.} other {# things updated.}}",
+   "files": [
+    "src/components/registries/merge-sheet.tsx"
+   ],
+   "ukStructure": "{repointed, plural, one {# річ оновлено.} few {# речі оновлено.} many {# речей оновлено.} other {# речі оновлено.}}"
+  },
+  {
+   "key": "{who} changed this type since you opened it. Reload to see their change, then make yours again.",
+   "msgid": "{who} changed this type since you opened it. Reload to see their change, then make yours again.",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "<0>{0}</0> is already in this list",
+   "msgid": "<0>{0}</0> is already in this list",
+   "notes": [
+    "placeholder {0}: outcome.name"
+   ],
+   "files": [
+    "src/components/registries/registry-list.tsx"
+   ]
+  },
+  {
+   "key": "A contact, without a Kept account",
+   "msgid": "A contact, without a Kept account",
+   "files": [
+    "src/components/registries/registry-page.tsx"
+   ]
+  },
+  {
+   "key": "A field group",
+   "msgid": "A field group",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "A key is a lower-case word in English letters, digits and _, starting with a letter.",
+   "msgid": "A key is a lower-case word in English letters, digits and _, starting with a letter.",
+   "files": [
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A kind needs a name.",
+   "msgid": "A kind needs a name.",
+   "files": [
+    "src/components/registries/place-kinds.tsx"
+   ]
+  },
+  {
+   "key": "A location you can't see",
+   "msgid": "A location you can't see",
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "A name is needed.",
+   "msgid": "A name is needed.",
+   "files": [
+    "src/components/registries/registry-edit-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A similar name was already here. An admin can merge them if they're the same.",
+   "msgid": "A similar name was already here. An admin can merge them if they're the same.",
+   "files": [
+    "src/components/registries/registry-list.tsx"
+   ]
+  },
+  {
+   "key": "A similar name was already here. If they're the same, merge them.",
+   "msgid": "A similar name was already here. If they're the same, merge them.",
+   "files": [
+    "src/components/registries/registry-list.tsx"
+   ]
+  },
+  {
+   "key": "A type can't sit inside itself or a type below it. Pick a parent outside this branch.",
+   "msgid": "A type can't sit inside itself or a type below it. Pick a parent outside this branch.",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "A type inherits the capabilities and fields of the types it sits inside.",
+   "msgid": "A type inherits the capabilities and fields of the types it sits inside.",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "A type needs a name.",
+   "msgid": "A type needs a name.",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Account-wide",
+   "msgid": "Account-wide",
+   "files": [
+    "src/components/registries/impact-preview.tsx"
+   ]
+  },
+  {
+   "key": "Actions for {name}",
+   "msgid": "Actions for {name}",
+   "files": [
+    "src/components/registries/registry-list.tsx"
+   ]
+  },
+  {
+   "key": "Add a brand",
+   "msgid": "Add a brand",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Add a field",
+   "msgid": "Add a field",
+   "files": [
+    "src/components/registries/field-sheet.tsx",
+    "src/components/registries/place-kinds.tsx",
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Add a group",
+   "msgid": "Add a group",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Add a logo",
+   "msgid": "Add a logo",
+   "files": [
+    "src/components/registries/brand-logo.household.tsx"
+   ]
+  },
+  {
+   "key": "Add a person",
+   "msgid": "Add a person",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Add a shop or service",
+   "msgid": "Add a shop or service",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Add a tag",
+   "msgid": "Add a tag",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Add the people things belong to, and who you lend to.",
+   "msgid": "Add the people things belong to, and who you lend to.",
+   "files": [
+    "src/components/registries/registry-list.tsx"
+   ]
+  },
+  {
+   "key": "Added {value}",
+   "msgid": "Added {value}",
+   "files": [
+    "src/components/registries/registry-list.tsx"
+   ]
+  },
+  {
+   "key": "Added <0>{0}</0>. Is it <1>{1}</1>, already here?",
+   "msgid": "Added <0>{0}</0>. Is it <1>{1}</1>, already here?",
+   "notes": [
+    "placeholder {0}: outcome.name",
+    "placeholder {1}: dup.name"
+   ],
+   "files": [
+    "src/components/registries/registry-list.tsx"
+   ]
+  },
+  {
+   "key": "All place kinds",
+   "msgid": "All place kinds",
+   "files": [
+    "src/components/registries/place-kinds.tsx"
+   ]
+  },
+  {
+   "key": "Archive",
+   "msgid": "Archive",
+   "files": [
+    "src/components/registries/field-list.tsx",
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Archive {0}",
+   "msgid": "Archive {0}",
+   "notes": [
+    "placeholder {0}: fieldName(f)"
+   ],
+   "files": [
+    "src/components/registries/field-list.tsx"
+   ]
+  },
+  {
+   "key": "Archived fields, values are kept",
+   "msgid": "Archived fields, values are kept",
+   "files": [
+    "src/components/registries/field-list.tsx"
+   ]
+  },
+  {
+   "key": "Asked for on new edits only; things saved before aren't flagged.",
+   "msgid": "Asked for on new edits only; things saved before aren't flagged.",
+   "files": [
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Belongs to {name}",
+   "msgid": "Belongs to {name}",
+   "files": [
+    "src/components/registries/registry-page.tsx"
+   ]
+  },
+  {
+   "key": "Bought from {name}",
+   "msgid": "Bought from {name}",
+   "files": [
+    "src/components/registries/registry-page.tsx"
+   ]
+  },
+  {
+   "key": "Brands are added here, or while you add a thing.",
+   "msgid": "Brands are added here, or while you add a thing.",
+   "files": [
+    "src/components/registries/registry-list.tsx"
+   ]
+  },
+  {
+   "key": "Built in",
+   "msgid": "Built in",
+   "files": [
+    "src/components/registries/place-kinds.tsx",
+    "src/components/registries/registry-list.tsx",
+    "src/components/registries/registry-page.tsx"
+   ]
+  },
+  {
+   "key": "Built in, read-only until you customise it",
+   "msgid": "Built in, read-only until you customise it",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Built in, read-only. Its fields are listed above",
+   "msgid": "Built in, read-only. Its fields are listed above",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Built in. Customise it to rename it or give it fields",
+   "msgid": "Built in. Customise it to rename it or give it fields",
+   "files": [
+    "src/components/registries/place-kinds.tsx"
+   ]
+  },
+  {
+   "key": "Built-in field group, read-only",
+   "msgid": "Built-in field group, read-only",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Built-in types are customised first: use Customise to make an editable copy.",
+   "msgid": "Built-in types are customised first: use Customise to make an editable copy.",
+   "files": [
+    "src/components/registries/field-sheet.tsx",
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Built-in types are shared by everyone on this server. Customise makes your account's own copy: your things of this type move to it, the built-in types below it come along, and then you can change its name, icon, capabilities and fields.",
+   "msgid": "Built-in types are shared by everyone on this server. Customise makes your account's own copy: your things of this type move to it, the built-in types below it come along, and then you can change its name, icon, capabilities and fields.",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Can carry warranties.",
+   "msgid": "Can carry warranties.",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Can hold other things, like a box or a car.",
+   "msgid": "Can hold other things, like a box or a car.",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Can hold several values",
+   "msgid": "Can hold several values",
+   "files": [
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Capabilities",
+   "msgid": "Capabilities",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Change icon",
+   "msgid": "Change icon",
+   "files": [
+    "src/components/registries/icon-choice.tsx"
+   ]
+  },
+  {
+   "key": "Change kind",
+   "msgid": "Change kind",
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx",
+    "src/components/registries/field-list.tsx"
+   ]
+  },
+  {
+   "key": "Change the kind of {0}",
+   "msgid": "Change the kind of {0}",
+   "notes": [
+    "placeholder {0}: isolate(label)"
+   ],
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "Choose an icon",
+   "msgid": "Choose an icon",
+   "files": [
+    "src/components/registries/icon-choice.tsx"
+   ]
+  },
+  {
+   "key": "Consumable",
+   "msgid": "Consumable",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Contact for {name}",
+   "msgid": "Contact for {name}",
+   "files": [
+    "src/components/registries/contact-card.tsx"
+   ]
+  },
+  {
+   "key": "Contact saved",
+   "msgid": "Contact saved",
+   "files": [
+    "src/components/registries/contact-card.tsx"
+   ]
+  },
+  {
+   "key": "Customise",
+   "msgid": "Customise",
+   "files": [
+    "src/components/registries/place-kinds.tsx",
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Customise makes this account's own copy: every place of this kind uses it, and you can rename it and give it fields.",
+   "msgid": "Customise makes this account's own copy: every place of this kind uses it, and you can rename it and give it fields.",
+   "files": [
+    "src/components/registries/place-kinds.tsx"
+   ]
+  },
+  {
+   "key": "Customised from the built-in type",
+   "msgid": "Customised from the built-in type",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Each owner's locations share one set of types and lists.",
+   "msgid": "Each owner's locations share one set of types and lists.",
+   "files": [
+    "src/components/registries/account-switcher.tsx"
+   ]
+  },
+  {
+   "key": "Edit {0}",
+   "msgid": "Edit {0}",
+   "notes": [
+    "placeholder {0}: fieldName(f)",
+    "placeholder {0}: l.description",
+    "placeholder {0}: labelOf(target.field)"
+   ],
+   "files": [
+    "src/components/registries/field-list.tsx",
+    "src/components/registries/field-sheet.tsx",
+    "src/components/schedules/schedule-sheet.tsx",
+    "src/components/services/invoice-suggestions.tsx",
+    "src/components/things/edit-form.tsx"
+   ]
+  },
+  {
+   "key": "Edit {name}",
+   "msgid": "Edit {name}",
+   "files": [
+    "src/components/registries/registry-edit-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Edit on {0}",
+   "msgid": "Edit on {0}",
+   "notes": [
+    "placeholder {0}: sourceName(f.source.typeId)"
+   ],
+   "files": [
+    "src/components/registries/field-list.tsx"
+   ]
+  },
+  {
+   "key": "Every room or spot has a kind. Give your own kinds fields, like a shelf's width or an air filter's size, and every place of that kind can record them.",
+   "msgid": "Every room or spot has a kind. Give your own kinds fields, like a shelf's width or an air filter's size, and every place of that kind can record them.",
+   "files": [
+    "src/components/registries/place-kinds.tsx"
+   ]
+  },
+  {
+   "key": "Everything that points at <0>{from}</0> will point at the one you choose, and <1>{from}</1> goes away. Its history stays with the things.",
+   "msgid": "Everything that points at <0>{from}</0> will point at the one you choose, and <1>{from}</1> goes away. Its history stays with the things.",
+   "files": [
+    "src/components/registries/merge-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Expires on",
+   "msgid": "Expires on",
+   "files": [
+    "src/components/registries/labels.ts",
+    "src/components/things/edit-form.tsx"
+   ]
+  },
+  {
+   "key": "Exports made before now still hold it.",
+   "msgid": "Exports made before now still hold it.",
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "Field groups",
+   "msgid": "Field groups",
+   "files": [
+    "src/components/registries/type-editor.tsx",
+    "src/components/registries/type-tree.tsx"
+   ]
+  },
+  {
+   "key": "Fields",
+   "msgid": "Fields",
+   "files": [
+    "src/components/registries/place-kinds.tsx",
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Fields to archive",
+   "msgid": "Fields to archive",
+   "files": [
+    "src/components/registries/impact-preview.tsx"
+   ]
+  },
+  {
+   "key": "File",
+   "msgid": "File",
+   "files": [
+    "src/components/registries/labels.ts",
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "From {from}, inherited",
+   "msgid": "From {from}, inherited",
+   "files": [
+    "src/components/registries/field-list.tsx"
+   ]
+  },
+  {
+   "key": "Fuel station",
+   "msgid": "Fuel station",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Give the field a label, like Screen size.",
+   "msgid": "Give the field a label, like Screen size.",
+   "files": [
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Give the kind a name, like Shelf or Bay.",
+   "msgid": "Give the kind a name, like Shelf or Bay.",
+   "files": [
+    "src/components/registries/place-kinds.tsx"
+   ]
+  },
+  {
+   "key": "Give the type a name, like Board game.",
+   "msgid": "Give the type a name, like Board game.",
+   "files": [
+    "src/components/registries/new-type-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Has a Kept account",
+   "msgid": "Has a Kept account",
+   "files": [
+    "src/components/registries/registry-list.tsx",
+    "src/components/registries/registry-page.tsx"
+   ]
+  },
+  {
+   "key": "Has a reading that grows, like kilometres or hours.",
+   "msgid": "Has a reading that grows, like kilometres or hours.",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Has an expiry date to be reminded about.",
+   "msgid": "Has an expiry date to be reminded about.",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Icons",
+   "msgid": "Icons",
+   "files": [
+    "src/components/registries/icon-picker.tsx"
+   ]
+  },
+  {
+   "key": "Identity",
+   "msgid": "Identity",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Inherited",
+   "msgid": "Inherited",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Inside <0>{0}</0>",
+   "msgid": "Inside <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: typeName(parent)"
+   ],
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "It inherits the capabilities and fields of the type it sits inside.",
+   "msgid": "It inherits the capabilities and fields of the type it sits inside.",
+   "files": [
+    "src/components/registries/new-type-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Its fields show on every type that uses the group.",
+   "msgid": "Its fields show on every type that uses the group.",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Its things move to the type you choose and take its fields; values the other type doesn't have are archived, not lost. Then <0>{name}</0> is gone.",
+   "msgid": "Its things move to the type you choose and take its fields; values the other type doesn't have are archived, not lost. Then <0>{name}</0> is gone.",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Its values show to everyone who can see the thing, and history keeps them from now on.",
+   "msgid": "Its values show to everyone who can see the thing, and history keeps them from now on.",
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "Keep both",
+   "msgid": "Keep both",
+   "files": [
+    "src/components/registries/registry-list.tsx"
+   ]
+  },
+  {
+   "key": "Keep notes to 5,000 characters.",
+   "msgid": "Keep notes to 5,000 characters.",
+   "files": [
+    "src/components/registries/contact-card.tsx"
+   ]
+  },
+  {
+   "key": "Keep the label to 80 characters.",
+   "msgid": "Keep the label to 80 characters.",
+   "files": [
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Keep the name to {max} characters.",
+   "msgid": "Keep the name to {max} characters.",
+   "files": [
+    "src/components/registries/registry-edit-sheet.tsx",
+    "src/components/registries/registry-list.tsx"
+   ]
+  },
+  {
+   "key": "Keep the name to 80 characters.",
+   "msgid": "Keep the name to 80 characters.",
+   "files": [
+    "src/components/registries/new-type-sheet.tsx",
+    "src/components/registries/place-kinds.tsx",
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Keep the phone number to 40 characters.",
+   "msgid": "Keep the phone number to 40 characters.",
+   "files": [
+    "src/components/registries/contact-card.tsx"
+   ]
+  },
+  {
+   "key": "Keep the unit short, like cm or W.",
+   "msgid": "Keep the unit short, like cm or W.",
+   "files": [
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Kept apart and encrypted, and revealed only per its policy. Only you, the account owner, can make a field secret, and only now.",
+   "msgid": "Kept apart and encrypted, and revealed only per its policy. Only you, the account owner, can make a field secret, and only now.",
+   "files": [
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Key",
+   "msgid": "Key",
+   "files": [
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Key <0>{0}</0>, {1}",
+   "msgid": "Key <0>{0}</0>, {1}",
+   "notes": [
+    "placeholder {0}: editing.key",
+    "placeholder {1}: kindLabels[editing.kind]"
+   ],
+   "files": [
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Like a MAC address for Wi-Fi and one for Ethernet.",
+   "msgid": "Like a MAC address for Wi-Fi and one for Ethernet.",
+   "files": [
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "List the choices, separated by commas.",
+   "msgid": "List the choices, separated by commas.",
+   "files": [
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Loading icons",
+   "msgid": "Loading icons",
+   "files": [
+    "src/components/registries/icon-choice.tsx"
+   ]
+  },
+  {
+   "key": "Loading the type",
+   "msgid": "Loading the type",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Logo of {name}",
+   "msgid": "Logo of {name}",
+   "files": [
+    "src/components/registries/brand-logo.household.tsx"
+   ]
+  },
+  {
+   "key": "Made {n}",
+   "msgid": "Made {n}",
+   "files": [
+    "src/components/registries/new-type-sheet.tsx",
+    "src/components/registries/place-kinds.tsx"
+   ]
+  },
+  {
+   "key": "Make {0} plain?",
+   "msgid": "Make {0} plain?",
+   "notes": [
+    "placeholder {0}: isolate(label)"
+   ],
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "Make {0} secret?",
+   "msgid": "Make {0} secret?",
+   "notes": [
+    "placeholder {0}: isolate(label)"
+   ],
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "Make plain",
+   "msgid": "Make plain",
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx",
+    "src/components/registries/field-list.tsx"
+   ]
+  },
+  {
+   "key": "Make secret",
+   "msgid": "Make secret",
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx",
+    "src/components/registries/field-list.tsx"
+   ]
+  },
+  {
+   "key": "Make the kind",
+   "msgid": "Make the kind",
+   "files": [
+    "src/components/registries/place-kinds.tsx"
+   ]
+  },
+  {
+   "key": "Make the type",
+   "msgid": "Make the type",
+   "files": [
+    "src/components/registries/new-type-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Merge {name} into {into}?",
+   "msgid": "Merge {name} into {into}?",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Merge into {0}",
+   "msgid": "Merge into {0}",
+   "notes": [
+    "placeholder {0}: dup.name"
+   ],
+   "files": [
+    "src/components/registries/registry-list.tsx"
+   ]
+  },
+  {
+   "key": "Merge into…",
+   "msgid": "Merge into…",
+   "files": [
+    "src/components/registries/registry-list.tsx",
+    "src/components/registries/registry-page.tsx",
+    "src/components/registries/type-editor.tsx",
+    "src/components/tags/tag-page.tsx"
+   ]
+  },
+  {
+   "key": "Merged {name} into {into}",
+   "msgid": "Merged {name} into {into}",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Metered",
+   "msgid": "Metered",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Money",
+   "msgid": "Money",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Months as a whole number, like 24.",
+   "msgid": "Months as a whole number, like 24.",
+   "files": [
+    "src/components/registries/registry-edit-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Names are matched ignoring case, accents and Arabic letter forms, so it wasn't added twice.",
+   "msgid": "Names are matched ignoring case, accents and Arabic letter forms, so it wasn't added twice.",
+   "files": [
+    "src/components/registries/registry-list.tsx"
+   ]
+  },
+  {
+   "key": "New kind",
+   "msgid": "New kind",
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx",
+    "src/components/registries/place-kinds.tsx"
+   ]
+  },
+  {
+   "key": "New place kind",
+   "msgid": "New place kind",
+   "files": [
+    "src/components/registries/place-kinds.tsx"
+   ]
+  },
+  {
+   "key": "New type",
+   "msgid": "New type",
+   "files": [
+    "src/components/registries/new-type-sheet.tsx",
+    "src/components/things/retype-sheet.tsx",
+    "src/routes/_app/settings.account.types.tsx"
+   ]
+  },
+  {
+   "key": "No contact details yet.",
+   "msgid": "No contact details yet.",
+   "files": [
+    "src/components/registries/contact-card.tsx"
+   ]
+  },
+  {
+   "key": "No field groups.",
+   "msgid": "No field groups.",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "No fields yet. Places of this kind have a name and what's in them.",
+   "msgid": "No fields yet. Places of this kind have a name and what's in them.",
+   "files": [
+    "src/components/registries/place-kinds.tsx"
+   ]
+  },
+  {
+   "key": "No fields yet. Things of this type have the usual name, photo and place.",
+   "msgid": "No fields yet. Things of this type have the usual name, photo and place.",
+   "files": [
+    "src/components/registries/field-list.tsx"
+   ]
+  },
+  {
+   "key": "No icon matches. Try another word, like \"box\" or \"tool\".",
+   "msgid": "No icon matches. Try another word, like \"box\" or \"tool\".",
+   "files": [
+    "src/components/registries/icon-picker.tsx"
+   ]
+  },
+  {
+   "key": "No place kinds",
+   "msgid": "No place kinds",
+   "files": [
+    "src/components/registries/place-kinds.tsx"
+   ]
+  },
+  {
+   "key": "No things use it in the locations you can see.",
+   "msgid": "No things use it in the locations you can see.",
+   "files": [
+    "src/components/registries/impact-preview.tsx"
+   ]
+  },
+  {
+   "key": "No type matches.",
+   "msgid": "No type matches.",
+   "files": [
+    "src/components/registries/type-tree.tsx"
+   ]
+  },
+  {
+   "key": "Not inside another type",
+   "msgid": "Not inside another type",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Nothing holds a value yet: only the field changes.",
+   "msgid": "Nothing holds a value yet: only the field changes.",
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "Nothing yet",
+   "msgid": "Nothing yet",
+   "files": [
+    "src/components/registries/registry-page.tsx"
+   ]
+  },
+  {
+   "key": "Now: {0}",
+   "msgid": "Now: {0}",
+   "notes": [
+    "placeholder {0}: kinds[field.kind]"
+   ],
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "Off by default. When on, the assistant can use it to answer you.",
+   "msgid": "Off by default. When on, the assistant can use it to answer you.",
+   "files": [
+    "src/components/registries/secret-policy-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Offered when you add a warranty for this brand.",
+   "msgid": "Offered when you add a warranty for this brand.",
+   "files": [
+    "src/components/registries/registry-edit-sheet.tsx"
+   ]
+  },
+  {
+   "key": "One choice",
+   "msgid": "One choice",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "One of a kind, with a serial number: always quantity 1.",
+   "msgid": "One of a kind, with a serial number: always quantity 1.",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Online shop",
+   "msgid": "Online shop",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Only a type nothing uses can be deleted. To move its things to another type, merge it instead.",
+   "msgid": "Only a type nothing uses can be deleted. To move its things to another type, merge it instead.",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Only admins of every location that uses <0>{name}</0> see these, and never offline.",
+   "msgid": "Only admins of every location that uses <0>{name}</0> see these, and never offline.",
+   "files": [
+    "src/components/registries/contact-card.tsx"
+   ]
+  },
+  {
+   "key": "Only something nothing uses can be deleted. Otherwise, merge it into another.",
+   "msgid": "Only something nothing uses can be deleted. Otherwise, merge it into another.",
+   "files": [
+    "src/components/registries/registry-list.tsx",
+    "src/components/tags/tag-page.tsx"
+   ]
+  },
+  {
+   "key": "Only the owner and admins add and change brands.",
+   "msgid": "Only the owner and admins add and change brands.",
+   "files": [
+    "src/components/registries/registry-list.tsx"
+   ]
+  },
+  {
+   "key": "Only the owner and admins change these. You can look them up here.",
+   "msgid": "Only the owner and admins change these. You can look them up here.",
+   "files": [
+    "src/components/registries/registry-list.tsx"
+   ]
+  },
+  {
+   "key": "Only the owner and admins change types. You can see how they're set up.",
+   "msgid": "Only the owner and admins change types. You can see how they're set up.",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Only the owner of a location sets its secret policies.",
+   "msgid": "Only the owner of a location sets its secret policies.",
+   "files": [
+    "src/components/registries/secret-policy-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Past history keeps that the value changed, but no longer the value.",
+   "msgid": "Past history keeps that the value changed, but no longer the value.",
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "person",
+   "msgid": "person",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Pick a field group",
+   "msgid": "Pick a field group",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Pick a kind",
+   "msgid": "Pick a kind",
+   "files": [
+    "src/components/registries/place-kinds.tsx"
+   ]
+  },
+  {
+   "key": "Place kinds",
+   "msgid": "Place kinds",
+   "files": [
+    "src/components/registries/place-kinds.tsx",
+    "src/routes/_app/settings.account.tsx"
+   ]
+  },
+  {
+   "key": "PNG, JPEG, WebP or SVG, up to 2 MB.",
+   "msgid": "PNG, JPEG, WebP or SVG, up to 2 MB.",
+   "files": [
+    "src/components/registries/brand-logo.household.tsx"
+   ]
+  },
+  {
+   "key": "Policy",
+   "msgid": "Policy",
+   "files": [
+    "src/components/registries/field-list.tsx"
+   ]
+  },
+  {
+   "key": "Policy {0}",
+   "msgid": "Policy {0}",
+   "notes": [
+    "placeholder {0}: labelOf(f)"
+   ],
+   "files": [
+    "src/components/registries/field-list.tsx"
+   ]
+  },
+  {
+   "key": "Policy saved",
+   "msgid": "Policy saved",
+   "files": [
+    "src/components/registries/secret-policy-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Reload",
+   "msgid": "Reload",
+   "files": [
+    "src/components/registries/type-editor.tsx",
+    "src/components/things/bulk-trash-lazy.tsx",
+    "src/pwa/update-prompt.tsx"
+   ]
+  },
+  {
+   "key": "Remove the {gname} group",
+   "msgid": "Remove the {gname} group",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Remove the logo",
+   "msgid": "Remove the logo",
+   "files": [
+    "src/components/registries/brand-logo.household.tsx"
+   ]
+  },
+  {
+   "key": "Remove the logo?",
+   "msgid": "Remove the logo?",
+   "files": [
+    "src/components/registries/brand-logo.household.tsx"
+   ]
+  },
+  {
+   "key": "repeatable",
+   "msgid": "repeatable",
+   "files": [
+    "src/components/registries/field-list.tsx"
+   ]
+  },
+  {
+   "key": "Replace the logo",
+   "msgid": "Replace the logo",
+   "files": [
+    "src/components/registries/brand-logo.household.tsx"
+   ]
+  },
+  {
+   "key": "Restore {0}",
+   "msgid": "Restore {0}",
+   "notes": [
+    "placeholder {0}: fieldName(f)"
+   ],
+   "files": [
+    "src/components/registries/field-list.tsx"
+   ]
+  },
+  {
+   "key": "Reveal: owner and admins by default. AI: not allowed",
+   "msgid": "Reveal: owner and admins by default. AI: not allowed",
+   "files": [
+    "src/components/registries/field-list.tsx"
+   ]
+  },
+  {
+   "key": "Save changes to {name}?",
+   "msgid": "Save changes to {name}?",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Saved {n}",
+   "msgid": "Saved {n}",
+   "files": [
+    "src/components/registries/registry-edit-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Saving shows what it changes first: the things affected in each location, and the types below it.",
+   "msgid": "Saving shows what it changes first: the things affected in each location, and the types below it.",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Search brands",
+   "msgid": "Search brands",
+   "files": [
+    "src/components/registries/labels.ts",
+    "src/components/things/pickers.tsx"
+   ]
+  },
+  {
+   "key": "Search icons",
+   "msgid": "Search icons",
+   "files": [
+    "src/components/registries/icon-picker.tsx"
+   ]
+  },
+  {
+   "key": "Search icons: sofa, drill, box…",
+   "msgid": "Search icons: sofa, drill, box…",
+   "files": [
+    "src/components/registries/icon-picker.tsx"
+   ]
+  },
+  {
+   "key": "Search place kinds",
+   "msgid": "Search place kinds",
+   "files": [
+    "src/components/registries/place-kinds.tsx"
+   ]
+  },
+  {
+   "key": "Search tags",
+   "msgid": "Search tags",
+   "files": [
+    "src/components/registries/labels.ts",
+    "src/components/sheet/editors.tsx"
+   ]
+  },
+  {
+   "key": "Search types",
+   "msgid": "Search types",
+   "files": [
+    "src/components/registries/type-tree.tsx",
+    "src/components/things/pickers.tsx"
+   ]
+  },
+  {
+   "key": "Search vendors",
+   "msgid": "Search vendors",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Secret",
+   "msgid": "Secret",
+   "files": [
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "secret text",
+   "msgid": "secret text",
+   "files": [
+    "src/components/registries/field-list.tsx"
+   ]
+  },
+  {
+   "key": "Secret:",
+   "msgid": "Secret:",
+   "files": [
+    "src/components/registries/field-list.tsx"
+   ]
+  },
+  {
+   "key": "Secrets are values Kept must be able to recover. Save the recovery kit on the status page, then make the field secret again.",
+   "msgid": "Secrets are values Kept must be able to recover. Save the recovery kit on the status page, then make the field secret again.",
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "Separate the choices with commas.",
+   "msgid": "Separate the choices with commas.",
+   "files": [
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Separate the choices with commas. A value that isn't one of them goes to the notes.",
+   "msgid": "Separate the choices with commas. A value that isn't one of them goes to the notes.",
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "Serialized",
+   "msgid": "Serialized",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Service centre",
+   "msgid": "Service centre",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Several choices",
+   "msgid": "Several choices",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Shop or service",
+   "msgid": "Shop or service",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Shops and services are added here, or while you record a purchase.",
+   "msgid": "Shops and services are added here, or while you record a purchase.",
+   "files": [
+    "src/components/registries/registry-list.tsx"
+   ]
+  },
+  {
+   "key": "Shown next to the number, never converted: in, cm, W.",
+   "msgid": "Shown next to the number, never converted: in, cm, W.",
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx",
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Someone changed this {0} since you opened it. Close and open it again to see their change.",
+   "msgid": "Someone changed this {0} since you opened it. Close and open it again to see their change.",
+   "notes": [
+    "placeholder {0}: words[kind].one"
+   ],
+   "files": [
+    "src/components/registries/registry-edit-sheet.tsx"
+   ]
+  },
+  {
+   "key": "tag",
+   "msgid": "tag",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Tags are labels you filter and search by, like \"winter\" or \"kids\".",
+   "msgid": "Tags are labels you filter and search by, like \"winter\" or \"kids\".",
+   "files": [
+    "src/components/registries/registry-list.tsx"
+   ]
+  },
+  {
+   "key": "Text",
+   "msgid": "Text",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "That doesn't look like an email address.",
+   "msgid": "That doesn't look like an email address.",
+   "files": [
+    "src/components/registries/contact-card.tsx"
+   ]
+  },
+  {
+   "key": "That key is already a field of this type, one it inherits from, or one below it. Pick another key.",
+   "msgid": "That key is already a field of this type, one it inherits from, or one below it. Pick another key.",
+   "files": [
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "That name is already in this list. Merge the two instead.",
+   "msgid": "That name is already in this list. Merge the two instead.",
+   "files": [
+    "src/components/registries/registry-edit-sheet.tsx"
+   ]
+  },
+  {
+   "key": "That would give a field key twice: a group or parent already has a field this type defines. Remove the clash first.",
+   "msgid": "That would give a field key twice: a group or parent already has a field this type defines. Remove the clash first.",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "That would give the field “{clash}” twice: a group or parent already has it. Remove the clash first.",
+   "msgid": "That would give the field “{clash}” twice: a group or parent already has it. Remove the clash first.",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "The assistant may read it",
+   "msgid": "The assistant may read it",
+   "files": [
+    "src/components/registries/secret-policy-sheet.tsx"
+   ]
+  },
+  {
+   "key": "The brand's icon shows instead.",
+   "msgid": "The brand's icon shows instead.",
+   "files": [
+    "src/components/registries/brand-logo.household.tsx"
+   ]
+  },
+  {
+   "key": "The key and kind stay as they are. Changing a kind comes with a preview, later.",
+   "msgid": "The key and kind stay as they are. Changing a kind comes with a preview, later.",
+   "files": [
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "The person who runs this server needs to save the recovery kit before secrets can be kept. Ask them, then make the field secret again.",
+   "msgid": "The person who runs this server needs to save the recovery kit before secrets can be kept. Ask them, then make the field secret again.",
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "There's already a kind with that name.",
+   "msgid": "There's already a kind with that name.",
+   "files": [
+    "src/components/registries/place-kinds.tsx"
+   ]
+  },
+  {
+   "key": "These fields leave the type. Their values are archived on each thing, not deleted, and come back if the field does:",
+   "msgid": "These fields leave the type. Their values are archived on each thing, not deleted, and come back if the field does:",
+   "files": [
+    "src/components/registries/impact-preview.tsx"
+   ]
+  },
+  {
+   "key": "These things change type:",
+   "msgid": "These things change type:",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Things affected",
+   "msgid": "Things affected",
+   "files": [
+    "src/components/registries/impact-preview.tsx"
+   ]
+  },
+  {
+   "key": "Things by {name}",
+   "msgid": "Things by {name}",
+   "files": [
+    "src/components/registries/registry-page.tsx"
+   ]
+  },
+  {
+   "key": "Things show here when a purchase from here is recorded for them.",
+   "msgid": "Things show here when a purchase from here is recorded for them.",
+   "files": [
+    "src/components/registries/registry-page.tsx"
+   ]
+  },
+  {
+   "key": "Things show here when you set their brand.",
+   "msgid": "Things show here when you set their brand.",
+   "files": [
+    "src/components/registries/registry-page.tsx"
+   ]
+  },
+  {
+   "key": "Things show here when you set who they belong to, on the thing's page.",
+   "msgid": "Things show here when you set who they belong to, on the thing's page.",
+   "files": [
+    "src/components/registries/registry-page.tsx"
+   ]
+  },
+  {
+   "key": "This can't be undone.",
+   "msgid": "This can't be undone.",
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "Top level",
+   "msgid": "Top level",
+   "files": [
+    "src/components/registries/new-type-sheet.tsx",
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Type {0} to confirm",
+   "msgid": "Type {0} to confirm",
+   "notes": [
+    "placeholder {0}: isolate(label)"
+   ],
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "Type a name first.",
+   "msgid": "Type a name first.",
+   "files": [
+    "src/components/registries/registry-list.tsx"
+   ]
+  },
+  {
+   "key": "Types below it, which inherit the change",
+   "msgid": "Types below it, which inherit the change",
+   "files": [
+    "src/components/registries/impact-preview.tsx"
+   ]
+  },
+  {
+   "key": "Types, place kinds and lists here are shared by every location in <0>{0}</0>.",
+   "msgid": "Types, place kinds and lists here are shared by every location in <0>{0}</0>.",
+   "notes": [
+    "placeholder {0}: label(current)"
+   ],
+   "files": [
+    "src/components/registries/account-switcher.tsx"
+   ]
+  },
+  {
+   "key": "Types, place kinds and lists here are shared by every location you own.",
+   "msgid": "Types, place kinds and lists here are shared by every location you own.",
+   "files": [
+    "src/components/registries/account-switcher.tsx"
+   ]
+  }
+ ]
+}

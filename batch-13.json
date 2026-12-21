@@ -1,0 +1,2176 @@
+{
+ "batch": "13",
+ "areas": [
+  "src/components/inbox",
+  "src/components/incidents",
+  "src/components/insights",
+  "src/components/kits",
+  "src/components/label-webhook",
+  "src/components/labels"
+ ],
+ "messages": [
+  {
+   "key": "Waiting for the AI budget until {0}.",
+   "msgid": "Waiting for the AI budget until {0}.",
+   "notes": [
+    "placeholder {0}: fmt.dateTime(room.pausedUntil)"
+   ],
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "warranty end",
+   "msgid": "warranty end",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "What {0} is",
+   "msgid": "What {0} is",
+   "notes": [
+    "placeholder {0}: line.description"
+   ],
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "What it changed no longer exists.",
+   "msgid": "What it changed no longer exists.",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Where it was going was trashed in the meantime.",
+   "msgid": "Where it was going was trashed in the meantime.",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Which one stays",
+   "msgid": "Which one stays",
+   "files": [
+    "src/components/inbox/duplicate-review.tsx"
+   ]
+  },
+  {
+   "key": "Which one stays?",
+   "msgid": "Which one stays?",
+   "files": [
+    "src/components/inbox/duplicate-review.tsx"
+   ]
+  },
+  {
+   "key": "Whose",
+   "msgid": "Whose",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Will be confirmed when you accept",
+   "msgid": "Will be confirmed when you accept",
+   "files": [
+    "src/components/inbox/suggested-field.tsx"
+   ]
+  },
+  {
+   "key": "Will be left out when you accept",
+   "msgid": "Will be left out when you accept",
+   "files": [
+    "src/components/inbox/suggested-field.tsx"
+   ]
+  },
+  {
+   "key": "Yesterday",
+   "msgid": "Yesterday",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "You already have <0>{0}</0>.",
+   "msgid": "You already have <0>{0}</0>.",
+   "notes": [
+    "placeholder {0}: nearby.name"
+   ],
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "You can no longer change things there.",
+   "msgid": "You can no longer change things there.",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "You can view your locations but not change them, so there is nothing here for you to review.",
+   "msgid": "You can view your locations but not change them, so there is nothing here for you to review.",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "You were removed from that location.",
+   "msgid": "You were removed from that location.",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# claim} other {# claims}}",
+   "msgid": "{0, plural, one {# claim} other {# claims}}",
+   "notes": [
+    "placeholder {0}: incident.claimCount"
+   ],
+   "files": [
+    "src/components/incidents/incidents-screen.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# претензія} few {# претензії} many {# претензій} other {# претензії}}"
+  },
+  {
+   "key": "{0, plural, one {Added # thing to {name}} other {Added # things to {name}}}",
+   "msgid": "{0, plural, one {Added # thing to {name}} other {Added # things to {name}}}",
+   "notes": [
+    "placeholder {0}: thingIds.length"
+   ],
+   "files": [
+    "src/components/incidents/incident-sheet.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Додано # річ до {name}} few {Додано # речі до {name}} many {Додано # речей до {name}} other {Додано # речі до {name}}}"
+  },
+  {
+   "key": "{0, plural, one {Ended # thing} other {Ended # things}}",
+   "msgid": "{0, plural, one {Ended # thing} other {Ended # things}}",
+   "notes": [
+    "placeholder {0}: events.length"
+   ],
+   "files": [
+    "src/components/incidents/incident-screen.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Завершено # річ} few {Завершено # речі} many {Завершено # речей} other {Завершено # речі}}"
+  },
+  {
+   "key": "{0, plural, one {The thing still in use ends on the day of the incident. It leaves your counts and totals, and stays in the history.} other {The # things still in use end on the day of the incident. They leave your counts and totals, and stay in the history.}}",
+   "msgid": "{0, plural, one {The thing still in use ends on the day of the incident. It leaves your counts and totals, and stays in the history.} other {The # things still in use end on the day of the incident. They leave your counts and totals, and stay in the history.}}",
+   "notes": [
+    "placeholder {0}: inUse.length"
+   ],
+   "files": [
+    "src/components/incidents/incident-screen.tsx"
+   ],
+   "ukStructure": "{0, plural, =1 {Річ, яку все ще використовують, завершується в день інциденту. Вона зникає з ваших підрахунків і підсумків і залишається в історії.} one {# річ, яку все ще використовують, завершується в день інциденту. Вона зникає з ваших підрахунків і підсумків і залишається в історії.} few {# речі, які все ще використовують, завершуються в день інциденту. Вони зникають з ваших підрахунків і підсумків і залишаються в історії.} many {# речей, які все ще використовують, завершуються в день інциденту. Вони зникають з ваших підрахунків і підсумків і залишаються в історії.} other {# речі, які все ще використовують, завершуються в день інциденту. Вони зникають з ваших підрахунків і підсумків і залишаються в історії.}}"
+  },
+  {
+   "key": "{0, plural, one {The thing you chose leaves your counts and totals, and stays in the history.} other {The # things you chose leave your counts and totals, and stay in the history.}}",
+   "msgid": "{0, plural, one {The thing you chose leaves your counts and totals, and stays in the history.} other {The # things you chose leave your counts and totals, and stay in the history.}}",
+   "notes": [
+    "placeholder {0}: thingIds.length"
+   ],
+   "files": [
+    "src/components/incidents/incident-sheet.tsx"
+   ],
+   "ukStructure": "{0, plural, =1 {Річ, яку ви обрали, зникає з ваших підрахунків і підсумків і залишається в історії.} one {# річ, яку ви обрали, зникає з ваших підрахунків і підсумків і залишається в історії.} few {# речі, які ви обрали, зникають з ваших підрахунків і підсумків і залишаються в історії.} many {# речей, які ви обрали, зникають з ваших підрахунків і підсумків і залишаються в історії.} other {# речі, які ви обрали, зникають з ваших підрахунків і підсумків і залишаються в історії.}}"
+  },
+  {
+   "key": "{kind} on {day}",
+   "msgid": "{kind} on {day}",
+   "files": [
+    "src/components/incidents/labels.ts"
+   ]
+  },
+  {
+   "key": "{n, plural, one {Add # thing to an incident} other {Add # things to an incident}}",
+   "msgid": "{n, plural, one {Add # thing to an incident} other {Add # things to an incident}}",
+   "files": [
+    "src/components/incidents/incident-sheet.tsx"
+   ],
+   "ukStructure": "{n, plural, one {Додати # річ до інциденту} few {Додати # речі до інциденту} many {Додати # речей до інциденту} other {Додати # речі до інциденту}}"
+  },
+  {
+   "key": "A new incident",
+   "msgid": "A new incident",
+   "files": [
+    "src/components/incidents/incident-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A thing",
+   "msgid": "A thing",
+   "files": [
+    "src/components/incidents/incident-screen.tsx"
+   ]
+  },
+  {
+   "key": "Add a document",
+   "msgid": "Add a document",
+   "files": [
+    "src/components/incidents/incident-screen.tsx",
+    "src/components/vehicles/documents-tab.tsx"
+   ]
+  },
+  {
+   "key": "Add them to",
+   "msgid": "Add them to",
+   "files": [
+    "src/components/incidents/incident-sheet.tsx"
+   ]
+  },
+  {
+   "key": "An owner or admin records a burglary, fire, flood or loss here.",
+   "msgid": "An owner or admin records a burglary, fire, flood or loss here.",
+   "files": [
+    "src/components/incidents/incidents-screen.tsx"
+   ]
+  },
+  {
+   "key": "Back to this location's incidents",
+   "msgid": "Back to this location's incidents",
+   "files": [
+    "src/components/incidents/incident-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Choose a location.",
+   "msgid": "Choose a location.",
+   "files": [
+    "src/components/incidents/incident-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Claim pack",
+   "msgid": "Claim pack",
+   "files": [
+    "src/components/incidents/incident-screen.tsx",
+    "src/components/incidents/lazy.tsx",
+    "src/components/reports/claim-pack.tsx",
+    "src/components/things/selection-bar.tsx"
+   ]
+  },
+  {
+   "key": "Claims under {name}",
+   "msgid": "Claims under {name}",
+   "files": [
+    "src/components/incidents/incident-screen.tsx"
+   ]
+  },
+  {
+   "key": "Delete {name}?",
+   "msgid": "Delete {name}?",
+   "files": [
+    "src/components/incidents/incident-screen.tsx",
+    "src/components/registries/registry-list.tsx",
+    "src/components/registries/type-editor.tsx",
+    "src/components/tags/tag-page.tsx",
+    "src/components/templates/place-template-list.tsx",
+    "src/components/templates/template-list.tsx"
+   ]
+  },
+  {
+   "key": "Documents",
+   "msgid": "Documents",
+   "files": [
+    "src/components/incidents/incident-screen.tsx",
+    "src/components/search/documents.tsx",
+    "src/components/vehicles/documents-tab.tsx",
+    "src/components/vehicles/history-report-sheet.tsx",
+    "src/components/vehicles/overview.tsx",
+    "src/components/vehicles/vehicle-tabs.tsx",
+    "src/components/warranties/warranty-sheet.tsx",
+    "src/routes/_app/expiring.tsx"
+   ]
+  },
+  {
+   "key": "Documents for {name}",
+   "msgid": "Documents for {name}",
+   "files": [
+    "src/components/incidents/incident-screen.tsx"
+   ]
+  },
+  {
+   "key": "Edit the incident",
+   "msgid": "Edit the incident",
+   "files": [
+    "src/components/incidents/incident-sheet.tsx"
+   ]
+  },
+  {
+   "key": "For the insurer",
+   "msgid": "For the insurer",
+   "files": [
+    "src/components/incidents/incident-screen.tsx"
+   ]
+  },
+  {
+   "key": "If something is stolen, burnt, flooded or lost, record it here, or select the things in a location's list and choose Add to incident.",
+   "msgid": "If something is stolen, burnt, flooded or lost, record it here, or select the things in a location's list and choose Add to incident.",
+   "files": [
+    "src/components/incidents/incidents-screen.tsx"
+   ]
+  },
+  {
+   "key": "Incident",
+   "msgid": "Incident",
+   "files": [
+    "src/components/incidents/incident-screen.tsx",
+    "src/components/incidents/lazy.tsx",
+    "src/components/search/documents.tsx"
+   ]
+  },
+  {
+   "key": "Incidents",
+   "msgid": "Incidents",
+   "files": [
+    "src/components/incidents/incidents-screen.tsx",
+    "src/components/incidents/lazy.tsx",
+    "src/components/incidents/route-error.tsx",
+    "src/routes/_app/loc.$id.tsx"
+   ]
+  },
+  {
+   "key": "Insurance report",
+   "msgid": "Insurance report",
+   "files": [
+    "src/components/incidents/incident-screen.tsx",
+    "src/components/incidents/lazy.tsx",
+    "src/components/reports/insurance-report.tsx",
+    "src/routes/_app/loc.$id.tsx"
+   ]
+  },
+  {
+   "key": "Insurer: <0>{0}</0>",
+   "msgid": "Insurer: <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: r.value"
+   ],
+   "files": [
+    "src/components/incidents/incidents-screen.tsx"
+   ]
+  },
+  {
+   "key": "Insurer's reference",
+   "msgid": "Insurer's reference",
+   "files": [
+    "src/components/incidents/incident-screen.tsx"
+   ]
+  },
+  {
+   "key": "Insurer's reference (optional)",
+   "msgid": "Insurer's reference (optional)",
+   "files": [
+    "src/components/incidents/incident-sheet.tsx"
+   ]
+  },
+  {
+   "key": "It can't be in the future.",
+   "msgid": "It can't be in the future.",
+   "files": [
+    "src/components/incidents/incident-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Keep the notes under {NOTES_MAX} characters.",
+   "msgid": "Keep the notes under {NOTES_MAX} characters.",
+   "files": [
+    "src/components/incidents/incident-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Kind or reference",
+   "msgid": "Kind or reference",
+   "files": [
+    "src/components/incidents/incidents-screen.tsx"
+   ]
+  },
+  {
+   "key": "Mark these destroyed",
+   "msgid": "Mark these destroyed",
+   "files": [
+    "src/components/incidents/labels.ts"
+   ]
+  },
+  {
+   "key": "Mark these lost",
+   "msgid": "Mark these lost",
+   "files": [
+    "src/components/incidents/labels.ts"
+   ]
+  },
+  {
+   "key": "Mark these stolen",
+   "msgid": "Mark these stolen",
+   "files": [
+    "src/components/incidents/labels.ts"
+   ]
+  },
+  {
+   "key": "Needs a connection: recording an incident waits until you're back online.",
+   "msgid": "Needs a connection: recording an incident waits until you're back online.",
+   "files": [
+    "src/components/incidents/incidents-screen.tsx"
+   ]
+  },
+  {
+   "key": "New incident",
+   "msgid": "New incident",
+   "files": [
+    "src/components/incidents/incident-sheet.tsx",
+    "src/components/incidents/incidents-screen.tsx"
+   ]
+  },
+  {
+   "key": "No incidents",
+   "msgid": "No incidents",
+   "files": [
+    "src/components/incidents/incidents-screen.tsx"
+   ]
+  },
+  {
+   "key": "Nothing yet. In the location's list, choose Select, pick the things, then Add to incident.",
+   "msgid": "Nothing yet. In the location's list, choose Select, pick the things, then Add to incident.",
+   "files": [
+    "src/components/incidents/incident-screen.tsx"
+   ]
+  },
+  {
+   "key": "Pick the day it happened.",
+   "msgid": "Pick the day it happened.",
+   "files": [
+    "src/components/incidents/incident-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Police reference (optional)",
+   "msgid": "Police reference (optional)",
+   "files": [
+    "src/components/incidents/incident-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Police: <0>{0}</0>",
+   "msgid": "Police: <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: r.value"
+   ],
+   "files": [
+    "src/components/incidents/incidents-screen.tsx"
+   ]
+  },
+  {
+   "key": "Record",
+   "msgid": "Record",
+   "files": [
+    "src/components/incidents/incident-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Recorded {name}",
+   "msgid": "Recorded {name}",
+   "files": [
+    "src/components/incidents/incident-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Recorded by",
+   "msgid": "Recorded by",
+   "files": [
+    "src/components/incidents/incident-screen.tsx",
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Report",
+   "msgid": "Report",
+   "files": [
+    "src/components/incidents/route-error.tsx",
+    "src/routes/_app/reports.$kind.tsx"
+   ]
+  },
+  {
+   "key": "Search incidents",
+   "msgid": "Search incidents",
+   "files": [
+    "src/components/incidents/incidents-screen.tsx"
+   ]
+  },
+  {
+   "key": "Take {0} out of the incident",
+   "msgid": "Take {0} out of the incident",
+   "notes": [
+    "placeholder {0}: thing.name ?? ''"
+   ],
+   "files": [
+    "src/components/incidents/incident-screen.tsx"
+   ]
+  },
+  {
+   "key": "Take out",
+   "msgid": "Take out",
+   "files": [
+    "src/components/incidents/incident-screen.tsx"
+   ]
+  },
+  {
+   "key": "The things stay as they are; only the incident and its references go. You can undo this for 7 days from the history.",
+   "msgid": "The things stay as they are; only the incident and its references go. You can undo this for 7 days from the history.",
+   "files": [
+    "src/components/incidents/incident-screen.tsx"
+   ]
+  },
+  {
+   "key": "Things in {name}",
+   "msgid": "Things in {name}",
+   "files": [
+    "src/components/incidents/incident-screen.tsx",
+    "src/components/places/offline-pages.tsx",
+    "src/components/sheet/sheet-view.tsx"
+   ]
+  },
+  {
+   "key": "Took {what} out of {name}",
+   "msgid": "Took {what} out of {name}",
+   "files": [
+    "src/components/incidents/incident-screen.tsx"
+   ]
+  },
+  {
+   "key": "What happened",
+   "msgid": "What happened",
+   "files": [
+    "src/components/incidents/incident-sheet.tsx",
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "What it affected",
+   "msgid": "What it affected",
+   "files": [
+    "src/components/incidents/incident-screen.tsx"
+   ]
+  },
+  {
+   "key": "(no longer in use)",
+   "msgid": "(no longer in use)",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# purchase} other {# purchases}}",
+   "msgid": "{0, plural, one {# purchase} other {# purchases}}",
+   "notes": [
+    "placeholder {0}: full.reduce((a, y) => a + y.purchases, 0)"
+   ],
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# покупка} few {# покупки} many {# покупок} other {# покупки}}"
+  },
+  {
+   "key": "{0} of {1} valued",
+   "msgid": "{0} of {1} valued",
+   "notes": [
+    "placeholder {0}: fmt.num(p.valued ?? 0)",
+    "placeholder {1}: fmt.num(p.things)"
+   ],
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "{0} so far",
+   "msgid": "{0} so far",
+   "notes": [
+    "placeholder {0}: months.title(soFar.month)",
+    "placeholder {0}: n.year(r.year)",
+    "placeholder {0}: n.year(soFar.year)"
+   ],
+   "files": [
+    "src/components/insights/insights-screen.tsx",
+    "src/components/vehicles/costs-tab.tsx"
+   ]
+  },
+  {
+   "key": "{unpriced, plural, one {# purchase has no amount and isn't in the totals.} other {# purchases have no amount and aren't in the totals.}}",
+   "msgid": "{unpriced, plural, one {# purchase has no amount and isn't in the totals.} other {# purchases have no amount and aren't in the totals.}}",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ],
+   "ukStructure": "{unpriced, plural, one {# покупка не має суми й не входить у підсумки.} few {# покупки не мають суми й не входять у підсумки.} many {# покупок не мають суми й не входять у підсумки.} other {# покупки не мають суми й не входять у підсумки.}}"
+  },
+  {
+   "key": "Capture a receipt",
+   "msgid": "Capture a receipt",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "cost {0}, covered {1}",
+   "msgid": "cost {0}, covered {1}",
+   "notes": [
+    "placeholder {0}: money(c.cost, c.currency)",
+    "placeholder {1}: money(c.covered, c.currency)"
+   ],
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Cover ended",
+   "msgid": "Cover ended",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Covered now: {0} of {1} things",
+   "msgid": "Covered now: {0} of {1} things",
+   "notes": [
+    "placeholder {0}: fmt.num(data.covered + data.expiring)",
+    "placeholder {1}: fmt.num(data.things)"
+   ],
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Each thing in use at its latest valuation. Things without one count, but add nothing.",
+   "msgid": "Each thing in use at its latest valuation. Things without one count, but add nothing.",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Each vehicle per year",
+   "msgid": "Each vehicle per year",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Each vehicle per year, {currency}",
+   "msgid": "Each vehicle per year, {currency}",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Ending soon",
+   "msgid": "Ending soon",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Ends {0}",
+   "msgid": "Ends {0}",
+   "notes": [
+    "placeholder {0}: end ?? ''",
+    "placeholder {0}: fmt.day(w.endsOn)"
+   ],
+   "files": [
+    "src/components/insights/insights-screen.tsx",
+    "src/components/warranties/warranties-section.tsx"
+   ]
+  },
+  {
+   "key": "Fees & insurance",
+   "msgid": "Fees & insurance",
+   "files": [
+    "src/components/insights/insights-screen.tsx",
+    "src/components/vehicles/costs-tab.tsx"
+   ]
+  },
+  {
+   "key": "Fills: {0}, services: {1}",
+   "msgid": "Fills: {0}, services: {1}",
+   "notes": [
+    "placeholder {0}: fmt.num(y?.fills ?? 0)",
+    "placeholder {1}: fmt.num(y?.services ?? 0)"
+   ],
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Insights is off in your locations",
+   "msgid": "Insights is off in your locations",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Insights is part of Money. An owner or admin turns Money on in the location's settings, under What to track.",
+   "msgid": "Insights is part of Money. An owner or admin turns Money on in the location's settings, under What to track.",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Insights shows the locations where Money is on. Pick another location.",
+   "msgid": "Insights shows the locations where Money is on. Pick another location.",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Loading insights",
+   "msgid": "Loading insights",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Money is off here",
+   "msgid": "Money is off here",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "No full years yet.",
+   "msgid": "No full years yet.",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "No purchases yet",
+   "msgid": "No purchases yet",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "No things yet.",
+   "msgid": "No things yet.",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "No vehicles yet.",
+   "msgid": "No vehicles yet.",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "not compared with full years",
+   "msgid": "not compared with full years",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Other places ({0})",
+   "msgid": "Other places ({0})",
+   "notes": [
+    "placeholder {0}: fmt.num(p.others ?? 0)"
+   ],
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "purchases",
+   "msgid": "purchases",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Purchases",
+   "msgid": "Purchases",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Purchases per year",
+   "msgid": "Purchases per year",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Purchases per year. Arrow keys move between years.",
+   "msgid": "Purchases per year. Arrow keys move between years.",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Receipts you capture or add to things show up here, by the year you bought.",
+   "msgid": "Receipts you capture or add to things show up here, by the year you bought.",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Repairs resolved, {year}: {0}",
+   "msgid": "Repairs resolved, {year}: {0}",
+   "notes": [
+    "placeholder {0}: fmt.num(r.resolved)"
+   ],
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Running cost per month, {currency}",
+   "msgid": "Running cost per month, {currency}",
+   "files": [
+    "src/components/insights/insights-screen.tsx",
+    "src/components/vehicles/costs-tab.tsx"
+   ]
+  },
+  {
+   "key": "Running cost per month. Arrow keys move between months and categories.",
+   "msgid": "Running cost per month. Arrow keys move between months and categories.",
+   "files": [
+    "src/components/insights/insights-screen.tsx",
+    "src/components/vehicles/costs-tab.tsx"
+   ]
+  },
+  {
+   "key": "See all on Expiring",
+   "msgid": "See all on Expiring",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "See all vehicles ({0} more)",
+   "msgid": "See all vehicles ({0} more)",
+   "notes": [
+    "placeholder {0}: fmt.num(data.more)"
+   ],
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Service & parts",
+   "msgid": "Service & parts",
+   "files": [
+    "src/components/insights/insights-screen.tsx",
+    "src/components/vehicles/costs-tab.tsx"
+   ]
+  },
+  {
+   "key": "Spending on things",
+   "msgid": "Spending on things",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Spent",
+   "msgid": "Spent",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Spent per year, {currency}",
+   "msgid": "Spent per year, {currency}",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Spent per year. Arrow keys move between years.",
+   "msgid": "Spent per year. Arrow keys move between years.",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Total, {period}",
+   "msgid": "Total, {period}",
+   "files": [
+    "src/components/insights/insights-screen.tsx",
+    "src/components/vehicles/costs-tab.tsx"
+   ]
+  },
+  {
+   "key": "Under warranty",
+   "msgid": "Under warranty",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Value by place",
+   "msgid": "Value by place",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Valued: {0} of {1} things",
+   "msgid": "Valued: {0} of {1} things",
+   "notes": [
+    "placeholder {0}: fmt.num(l.valued ?? 0)",
+    "placeholder {1}: fmt.num(l.things)"
+   ],
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Vehicle",
+   "msgid": "Vehicle",
+   "files": [
+    "src/components/insights/insights-screen.tsx",
+    "src/components/vehicles/list.tsx"
+   ]
+  },
+  {
+   "key": "Vehicle costs",
+   "msgid": "Vehicle costs",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Warranty coverage",
+   "msgid": "Warranty coverage",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Year",
+   "msgid": "Year",
+   "files": [
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# part not in the kit} other {# parts not in the kit}}",
+   "msgid": "{0, plural, one {# part not in the kit} other {# parts not in the kit}}",
+   "notes": [
+    "placeholder {0}: kit.summary.notInKit"
+   ],
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# частина не в наборі} few {# частини не в наборі} many {# частин не в наборі} other {# частини не в наборі}}"
+  },
+  {
+   "key": "A kit remembers what should be in it: move a part out or lend it, and the kit still knows.",
+   "msgid": "A kit remembers what should be in it: move a part out or lend it, and the kit still knows.",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Add a part",
+   "msgid": "Add a part",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Check this kit",
+   "msgid": "Check this kit",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Complete",
+   "msgid": "Complete",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't change it",
+   "msgid": "Couldn't change it",
+   "files": [
+    "src/components/kits/kit-section.tsx",
+    "src/components/things/archive.ts",
+    "src/components/things/lifecycle-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't put it back",
+   "msgid": "Couldn't put it back",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Edit parts",
+   "msgid": "Edit parts",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Elsewhere",
+   "msgid": "Elsewhere",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "in <0>{0}</0>",
+   "msgid": "in <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: l.pathAtLend",
+    "placeholder {0}: p.where.name"
+   ],
+   "files": [
+    "src/components/kits/kit-section.tsx",
+    "src/components/lending/handover-return.tsx"
+   ]
+  },
+  {
+   "key": "In the kit",
+   "msgid": "In the kit",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Its parts stay where they are; only the list goes. You can undo this for 7 days.",
+   "msgid": "Its parts stay where they are; only the list goes. You can undo this for 7 days.",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Loading the kit",
+   "msgid": "Loading the kit",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Made a kit",
+   "msgid": "Made a kit",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Make {0} a kit",
+   "msgid": "Make {0} a kit",
+   "notes": [
+    "placeholder {0}: thing.name ?? ''"
+   ],
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Make this a kit",
+   "msgid": "Make this a kit",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "No longer a kit",
+   "msgid": "No longer a kit",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "No longer a kit?",
+   "msgid": "No longer a kit?",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Not a kit",
+   "msgid": "Not a kit",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Nothing in it yet: add its parts below.",
+   "msgid": "Nothing in it yet: add its parts below.",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Parts",
+   "msgid": "Parts",
+   "files": [
+    "src/components/kits/kit-section.tsx",
+    "src/components/things/thing-screen.tsx"
+   ]
+  },
+  {
+   "key": "Parts changed",
+   "msgid": "Parts changed",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Parts of {0}",
+   "msgid": "Parts of {0}",
+   "notes": [
+    "placeholder {0}: thing.name ?? ''"
+   ],
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Put back",
+   "msgid": "Put back",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Put back in {0}",
+   "msgid": "Put back in {0}",
+   "notes": [
+    "placeholder {0}: isolate(thing.name ?? '')"
+   ],
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Put it back anyway",
+   "msgid": "Put it back anyway",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Search things here",
+   "msgid": "Search things here",
+   "files": [
+    "src/components/kits/kit-section.tsx",
+    "src/components/things/links.tsx"
+   ]
+  },
+  {
+   "key": "with <0>{0}</0>",
+   "msgid": "with <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: l.with.name ?? ''",
+    "placeholder {0}: p.with.person",
+    "placeholder {0}: root.thing.name ?? first.with?.name ?? ''"
+   ],
+   "files": [
+    "src/components/kits/kit-section.tsx",
+    "src/components/lending/person-loans.tsx",
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "With <0>{0}</0> since {1}",
+   "msgid": "With <0>{0}</0> since {1}",
+   "notes": [
+    "placeholder {0}: kit.lent.person",
+    "placeholder {1}: fmt.day(kit.lent.since)"
+   ],
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "With someone",
+   "msgid": "With someone",
+   "files": [
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# label sent to the printer} other {# labels sent to the printer}}",
+   "msgid": "{0, plural, one {# label sent to the printer} other {# labels sent to the printer}}",
+   "notes": [
+    "placeholder {0}: sent.copies ?? 1"
+   ],
+   "files": [
+    "src/components/label-webhook/print-dialog.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# етикетку надіслано на принтер} few {# етикетки надіслано на принтер} many {# етикеток надіслано на принтер} other {# етикетки надіслано на принтер}}"
+  },
+  {
+   "key": "Add a parameter",
+   "msgid": "Add a parameter",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "At most 200 characters.",
+   "msgid": "At most 200 characters.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx",
+    "src/components/schedules/schedule-sheet.tsx",
+    "src/components/things/create-sheet.tsx"
+   ]
+  },
+  {
+   "key": "At most 500 characters.",
+   "msgid": "At most 500 characters.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Change the webhook",
+   "msgid": "Change the webhook",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Changed {0}",
+   "msgid": "Changed {0}",
+   "notes": [
+    "placeholder {0}: fmt.relative(w.updatedAt)"
+   ],
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Changing the URL or header removes the saved secret — enter it again to keep signing.",
+   "msgid": "Changing the URL or header removes the saved secret — enter it again to keep signing.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Copies",
+   "msgid": "Copies",
+   "files": [
+    "src/components/label-webhook/print-dialog.tsx"
+   ]
+  },
+  {
+   "key": "Fewer",
+   "msgid": "Fewer",
+   "files": [
+    "src/components/label-webhook/print-dialog.tsx",
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Give the name and its value, or remove the row.",
+   "msgid": "Give the name and its value, or remove the row.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Header name",
+   "msgid": "Header name",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Its ID is still being made. Try again in a moment.",
+   "msgid": "Its ID is still being made. Try again in a moment.",
+   "files": [
+    "src/components/label-webhook/print-dialog.tsx",
+    "src/components/things/label-preview.tsx",
+    "src/components/things/label-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Kept couldn't reach the receiver.",
+   "msgid": "Kept couldn't reach the receiver.",
+   "files": [
+    "src/components/label-webhook/words.ts"
+   ]
+  },
+  {
+   "key": "Kept couldn't save the webhook",
+   "msgid": "Kept couldn't save the webhook",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Kept couldn't send the sample",
+   "msgid": "Kept couldn't send the sample",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Label webhook",
+   "msgid": "Label webhook",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx",
+    "src/components/location-settings.tsx",
+    "src/routes/_app/settings.location.$id.label-webhook.tsx"
+   ]
+  },
+  {
+   "key": "Label webhook removed",
+   "msgid": "Label webhook removed",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Label webhook saved",
+   "msgid": "Label webhook saved",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Label webhook set up",
+   "msgid": "Label webhook set up",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Letters, digits and _ . - only, up to 64 characters.",
+   "msgid": "Letters, digits and _ . - only, up to 64 characters.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Letters, digits and hyphens, starting with a letter. Not a name HTTP or Kept uses itself, such as Host, Cookie, Content-* or Kept-*.",
+   "msgid": "Letters, digits and hyphens, starting with a letter. Not a name HTTP or Kept uses itself, such as Host, Cookie, Content-* or Kept-*.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "No #fragment in the address.",
+   "msgid": "No #fragment in the address.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "No authentication",
+   "msgid": "No authentication",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "No header",
+   "msgid": "No header",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "No secret",
+   "msgid": "No secret",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Optional name and value pairs, sent in every request. For example a printer name or a label size.",
+   "msgid": "Optional name and value pairs, sent in every request. For example a printer name or a label size.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Optional. Sent in the header above, and used to sign every request. For Authorization, enter the whole value, for example Bearer abc123.",
+   "msgid": "Optional. Sent in the header above, and used to sign every request. For Authorization, enter the whole value, for example Bearer abc123.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Optional. The header the secret travels in, for example Authorization.",
+   "msgid": "Optional. The header the secret travels in, for example Authorization.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Parameter name {0}",
+   "msgid": "Parameter name {0}",
+   "notes": [
+    "placeholder {0}: i + 1"
+   ],
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Parameter value {0}",
+   "msgid": "Parameter value {0}",
+   "notes": [
+    "placeholder {0}: i + 1"
+   ],
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Parameters",
+   "msgid": "Parameters",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Print goes back to the browser's print dialog for everyone here. The saved secret is deleted.",
+   "msgid": "Print goes back to the browser's print dialog for everyone here. The saved secret is deleted.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Print in browser instead",
+   "msgid": "Print in browser instead",
+   "files": [
+    "src/components/label-webhook/print-dialog.tsx"
+   ]
+  },
+  {
+   "key": "Print label",
+   "msgid": "Print label",
+   "files": [
+    "src/components/label-webhook/print-dialog.tsx"
+   ]
+  },
+  {
+   "key": "Print then sends the label's data (name, short code, place) to an address you run, such as a print bridge or n8n. Kept doesn't talk to the printer itself.",
+   "msgid": "Print then sends the label's data (name, short code, place) to an address you run, such as a print bridge or n8n. Kept doesn't talk to the printer itself.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Printable characters, no space at the start or end, at most 512.",
+   "msgid": "Printable characters, no space at the start or end, at most 512.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Remove parameter {0}",
+   "msgid": "Remove parameter {0}",
+   "notes": [
+    "placeholder {0}: i + 1"
+   ],
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Remove secret",
+   "msgid": "Remove secret",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Remove the label webhook?",
+   "msgid": "Remove the label webhook?",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Remove webhook",
+   "msgid": "Remove webhook",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Requests are sent unsigned and without authentication.",
+   "msgid": "Requests are sent unsigned and without authentication.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Save the webhook again",
+   "msgid": "Save the webhook again",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Saved – leave empty to keep it.",
+   "msgid": "Saved – leave empty to keep it.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Saved settings need to be saved again",
+   "msgid": "Saved settings need to be saved again",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "webhook secret\u0004Secret",
+   "context": "webhook secret",
+   "msgid": "Secret",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Secret saved",
+   "msgid": "Secret saved",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Sending…",
+   "msgid": "Sending…",
+   "files": [
+    "src/components/label-webhook/print-dialog.tsx"
+   ]
+  },
+  {
+   "key": "Set up a webhook",
+   "msgid": "Set up a webhook",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Signature only",
+   "msgid": "Signature only",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Test webhook",
+   "msgid": "Test webhook",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "That address is on a private network. An instance admin can allow it in Admin → Settings.",
+   "msgid": "That address is on a private network. An instance admin can allow it in Admin → Settings.",
+   "files": [
+    "src/components/label-webhook/words.ts",
+    "src/components/mailin/mailbox-settings.tsx",
+    "src/components/paperless/words.ts"
+   ]
+  },
+  {
+   "key": "That name is used twice.",
+   "msgid": "That name is used twice.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "The label wasn't sent",
+   "msgid": "The label wasn't sent",
+   "files": [
+    "src/components/label-webhook/print-dialog.tsx"
+   ]
+  },
+  {
+   "key": "The printer didn't take the label",
+   "msgid": "The printer didn't take the label",
+   "files": [
+    "src/components/label-webhook/print-dialog.tsx"
+   ]
+  },
+  {
+   "key": "The receiver answered {0}.",
+   "msgid": "The receiver answered {0}.",
+   "notes": [
+    "placeholder {0}: result.status"
+   ],
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "The receiver answered {status} and refused the label.",
+   "msgid": "The receiver answered {status} and refused the label.",
+   "files": [
+    "src/components/label-webhook/words.ts"
+   ]
+  },
+  {
+   "key": "The receiver answered with a redirect, which Kept doesn't follow. Use the address it leads to.",
+   "msgid": "The receiver answered with a redirect, which Kept doesn't follow. Use the address it leads to.",
+   "files": [
+    "src/components/label-webhook/words.ts"
+   ]
+  },
+  {
+   "key": "The receiver didn't answer in time.",
+   "msgid": "The receiver didn't answer in time.",
+   "files": [
+    "src/components/label-webhook/words.ts"
+   ]
+  },
+  {
+   "key": "The receiver didn't take the label.",
+   "msgid": "The receiver didn't take the label.",
+   "files": [
+    "src/components/label-webhook/words.ts"
+   ]
+  },
+  {
+   "key": "The receiver didn't take the sample",
+   "msgid": "The receiver didn't take the sample",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "The receiver took the sample",
+   "msgid": "The receiver took the sample",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "The saved secret is removed",
+   "msgid": "The saved secret is removed",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "The saved webhook can't be read, either because it no longer matches its sealed copy or because this server's secret key changed, so Print can't send. Fill it in again and save to repair it, or remove it. The saved secret and parameters are not kept: enter them again.",
+   "msgid": "The saved webhook can't be read, either because it no longer matches its sealed copy or because this server's secret key changed, so Print can't send. Fill it in again and save to repair it, or remove it. The saved secret and parameters are not kept: enter them again.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "The secret field was emptied: enter the secret again.",
+   "msgid": "The secret field was emptied: enter the secret again.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "The secret is removed when you save.",
+   "msgid": "The secret is removed when you save.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "The secret is sent in clear text",
+   "msgid": "The secret is sent in clear text",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "The test sends a real sample label to the saved address. The receiver may really print a label.",
+   "msgid": "The test sends a real sample label to the saved address. The receiver may really print a label.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "This address starts with http://, so anyone on the network path can read the secret and the label data. Use an https:// address if the receiver offers one.",
+   "msgid": "This address starts with http://, so anyone on the network path can read the secret and the label data. Use an https:// address if the receiver offers one.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "To the printer",
+   "msgid": "To the printer",
+   "files": [
+    "src/components/label-webhook/print-dialog.tsx"
+   ]
+  },
+  {
+   "key": "Webhook address",
+   "msgid": "Webhook address",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Where Kept sends the label. For example https://labels.example.com/print.",
+   "msgid": "Where Kept sends the label. For example https://labels.example.com/print.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Without a header name, the secret only signs the request (Kept-Signature). It is not sent as a header.",
+   "msgid": "Without a header name, the secret only signs the request (Kept-Signature). It is not sent as a header.",
+   "files": [
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# name is too long for this label} other {# names are too long for this label}}",
+   "msgid": "{0, plural, one {# name is too long for this label} other {# names are too long for this label}}",
+   "notes": [
+    "placeholder {0}: labels.length"
+   ],
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# назва задовга для цієї етикетки} few {# назви задовгі для цієї етикетки} many {# назв задовгі для цієї етикетки} other {# назви задовгі для цієї етикетки}}"
+  },
+  {
+   "key": "{0} (copy)",
+   "msgid": "{0} (copy)",
+   "notes": [
+    "placeholder {0}: s.name"
+   ],
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "{0} mm",
+   "msgid": "{0} mm",
+   "notes": [
+    "placeholder {0}: fmt.num(across)",
+    "placeholder {0}: fmt.num(down)"
+   ],
+   "files": [
+    "src/components/labels/sheet.tsx"
+   ]
+  },
+  {
+   "key": "{a} × {b} in",
+   "msgid": "{a} × {b} in",
+   "files": [
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "{a} × {b} mm",
+   "msgid": "{a} × {b} mm",
+   "files": [
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "{cell} roll",
+   "msgid": "{cell} roll",
+   "files": [
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "{cols} × {rows} labels, each {cell}",
+   "msgid": "{cols} × {rows} labels, each {cell}",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "{cols} × {rows}, each {cell}",
+   "msgid": "{cols} × {rows}, each {cell}",
+   "files": [
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "{cols} × {rows}, each {cell}, any office printer",
+   "msgid": "{cols} × {rows}, each {cell}, any office printer",
+   "files": [
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "{cols} × {rows}, each {cell}, QR and code only",
+   "msgid": "{cols} × {rows}, each {cell}, QR and code only",
+   "files": [
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "{count, plural, one {Print # label} other {Print # labels}}",
+   "msgid": "{count, plural, one {Print # label} other {Print # labels}}",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ],
+   "ukStructure": "{count, plural, one {Надрукувати # етикетку} few {Надрукувати # етикетки} many {Надрукувати # етикеток} other {Надрукувати # етикетки}}"
+  },
+  {
+   "key": "{count}: {list}",
+   "msgid": "{count}: {list}",
+   "files": [
+    "src/components/labels/batch-summary.ts"
+   ]
+  },
+  {
+   "key": "{more, plural, one {# more} other {# more}}",
+   "msgid": "{more, plural, one {# more} other {# more}}",
+   "files": [
+    "src/components/labels/batch-summary.ts"
+   ],
+   "ukStructure": "{more, plural, one {ще #} few {ще #} many {ще #} other {ще #}}"
+  },
+  {
+   "key": "{n, plural, one {# blank label} other {# blank labels}}",
+   "msgid": "{n, plural, one {# blank label} other {# blank labels}}",
+   "files": [
+    "src/components/labels/batch-summary.ts"
+   ],
+   "ukStructure": "{n, plural, one {# порожня етикетка} few {# порожні етикетки} many {# порожніх етикеток} other {# порожні етикетки}}"
+  },
+  {
+   "key": "{n, plural, one {# label} other {# labels}}",
+   "msgid": "{n, plural, one {# label} other {# labels}}",
+   "files": [
+    "src/components/labels/batch-summary.ts",
+    "src/components/labels/stock-picker.tsx"
+   ],
+   "ukStructure": "{n, plural, one {# етикетка} few {# етикетки} many {# етикеток} other {# етикетки}}"
+  },
+  {
+   "key": "{other, plural, one {# can't be labelled here: it is in the trash or in another location.} other {# can't be labelled here: they are in the trash or in another location.}}",
+   "msgid": "{other, plural, one {# can't be labelled here: it is in the trash or in another location.} other {# can't be labelled here: they are in the trash or in another location.}}",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ],
+   "ukStructure": "{other, plural, one {# не можна позначити тут: вона в кошику або в іншій локації.} few {# не можна позначити тут: вони в кошику або в іншій локації.} many {# не можна позначити тут: вони в кошику або в іншій локації.} other {# не можна позначити тут: вони в кошику або в іншій локації.}}"
+  },
+  {
+   "key": "{paper} sheet, {count}",
+   "msgid": "{paper} sheet, {count}",
+   "files": [
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "{pending, plural, one {# is waiting to sync: its ID is still pending.} other {# are waiting to sync: their IDs are still pending.}}",
+   "msgid": "{pending, plural, one {# is waiting to sync: its ID is still pending.} other {# are waiting to sync: their IDs are still pending.}}",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ],
+   "ukStructure": "{pending, plural, one {# чекає синхронізації: її ID ще в очікуванні.} few {# чекають синхронізації: їхні ID ще в очікуванні.} many {# чекають синхронізації: їхні ID ще в очікуванні.} other {# чекають синхронізації: їхні ID ще в очікуванні.}}"
+  },
+  {
+   "key": "{pending, plural, one {# thing was left out: its ID is still pending.} other {# things were left out: their IDs are still pending.}}",
+   "msgid": "{pending, plural, one {# thing was left out: its ID is still pending.} other {# things were left out: their IDs are still pending.}}",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ],
+   "ukStructure": "{pending, plural, one {# річ випущено: її ID ще в очікуванні.} few {# речі випущено: їхні ID ще в очікуванні.} many {# речей випущено: їхні ID ще в очікуванні.} other {# речі випущено: їхні ID ще в очікуванні.}}"
+  },
+  {
+   "key": "{usedN} already used",
+   "msgid": "{usedN} already used",
+   "files": [
+    "src/components/labels/start-cell.tsx"
+   ]
+  },
+  {
+   "key": "{width} in tape",
+   "msgid": "{width} in tape",
+   "files": [
+    "src/components/labels/stock-picker.tsx",
+    "src/components/labels/tape-title.test.ts"
+   ]
+  },
+  {
+   "key": "{width} mm tape",
+   "msgid": "{width} mm tape",
+   "files": [
+    "src/components/labels/stock-picker.tsx",
+    "src/components/labels/tape-title.test.ts"
+   ]
+  },
+  {
+   "key": "<0>{name}</0> and its calibration go for everyone who prints with it.",
+   "msgid": "<0>{name}</0> and its calibration go for everyone who prints with it.",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "<0>{name}</0> goes from the stock picker in every location of this account. Batches printed on it reprint on the default sheet.",
+   "msgid": "<0>{name}</0> goes from the stock picker in every location of this account. Batches printed on it reprint on the default sheet.",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "A built-in sheet's figures, to adjust to yours.",
+   "msgid": "A built-in sheet's figures, to adjust to yours.",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "A figure is out of range.",
+   "msgid": "A figure is out of range.",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "A printer's correction, for when its labels land a little off. Choose it when printing; it moves every sheet printed with it.",
+   "msgid": "A printer's correction, for when its labels land a little off. Choose it when printing; it moves every sheet printed with it.",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "A sheet holds at most 200 labels.",
+   "msgid": "A sheet holds at most 200 labels.",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "A smaller QR code. Scan it with Kept's scanner.",
+   "msgid": "A smaller QR code. Scan it with Kept's scanner.",
+   "files": [
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "A4",
+   "msgid": "A4",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Across, the margins, labels and gaps come to {sum}; the page is {size} wide.",
+   "msgid": "Across, the margins, labels and gaps come to {sum}; the page is {size} wide.",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Add one for a sheet the built-in stocks don't cover.",
+   "msgid": "Add one for a sheet the built-in stocks don't cover.",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Add your printer, print the test page, then enter how far off it is.",
+   "msgid": "Add your printer, print the test page, then enter how far off it is.",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "An empty A4 sheet",
+   "msgid": "An empty A4 sheet",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Any phone camera opens it.",
+   "msgid": "Any phone camera opens it.",
+   "files": [
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "Between a label and the one below.",
+   "msgid": "Between a label and the one below.",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Between two labels side by side.",
+   "msgid": "Between two labels side by side.",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Blank labels",
+   "msgid": "Blank labels",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Bottom margin",
+   "msgid": "Bottom margin",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Change printer",
+   "msgid": "Change printer",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Change sheet template",
+   "msgid": "Change sheet template",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Check that the labels sit inside their cells and that one scans. Yes records today as their print date.",
+   "msgid": "Check that the labels sit inside their cells and that one scans. Yes records today as their print date.",
+   "files": [
+    "src/components/labels/printed-ok.tsx"
+   ]
+  },
+  {
+   "key": "Check the figure that is off; Kept won't change one to make them fit.",
+   "msgid": "Check the figure that is off; Kept won't change one to make them fit.",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Corrected",
+   "msgid": "Corrected",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Correction",
+   "msgid": "Correction",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Delete this printer?",
+   "msgid": "Delete this printer?",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Delete this sheet template?",
+   "msgid": "Delete this sheet template?",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Down, the margins, labels and gaps come to {sum}; the page is {size} high.",
+   "msgid": "Down, the margins, labels and gaps come to {sum}; the page is {size} high.",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Each blank label gets its own code when you print.",
+   "msgid": "Each blank label gets its own code when you print.",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Each label: QR code and short ID",
+   "msgid": "Each label: QR code and short ID",
+   "files": [
+    "src/components/labels/start-cell.tsx"
+   ]
+  },
+  {
+   "key": "Each label: QR code and short ID. The codes are made when you print.",
+   "msgid": "Each label: QR code and short ID. The codes are made when you print.",
+   "files": [
+    "src/components/labels/start-cell.tsx"
+   ]
+  },
+  {
+   "key": "Each label: QR code, name, where it is and short ID",
+   "msgid": "Each label: QR code, name, where it is and short ID",
+   "files": [
+    "src/components/labels/start-cell.tsx"
+   ]
+  },
+  {
+   "key": "Enter a figure.",
+   "msgid": "Enter a figure.",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Every place in here with no printed label, the ones never labelled too: each gets its ID now.",
+   "msgid": "Every place in here with no printed label, the ones never labelled too: each gets its ID now.",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Every thing in here with no printed label.",
+   "msgid": "Every thing in here with no printed label.",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Everything here already has a printed label.",
+   "msgid": "Everything here already has a printed label.",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Everything listed has been printed since.",
+   "msgid": "Everything listed has been printed since.",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Fill in every figure to check that they add up to the page.",
+   "msgid": "Fill in every figure to check that they add up to the page.",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "From {low} to {high} %.",
+   "msgid": "From {low} to {high} %.",
+   "files": [
+    "src/components/labels/printer-editor.tsx"
+   ]
+  },
+  {
+   "key": "From −{most} to {most}.",
+   "msgid": "From −{most} to {most}.",
+   "files": [
+    "src/components/labels/printer-editor.tsx"
+   ]
+  }
+ ]
+}

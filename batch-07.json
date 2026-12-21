@@ -1,0 +1,2181 @@
+{
+ "batch": "07",
+ "areas": [
+  "src/components/documents",
+  "src/components/export",
+  "src/components/filters",
+  "src/components/fuel"
+ ],
+ "messages": [
+  {
+   "key": "Registration",
+   "msgid": "Registration",
+   "files": [
+    "src/components/documents/labels.ts",
+    "src/components/things/labels.ts",
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "Remind me, days before",
+   "msgid": "Remind me, days before",
+   "files": [
+    "src/components/documents/document-sheets.tsx",
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Remove {name}?",
+   "msgid": "Remove {name}?",
+   "files": [
+    "src/components/documents/subject-paperwork.tsx",
+    "src/components/notifications/settings/channels.tsx",
+    "src/components/vehicles/documents-tab.tsx"
+   ]
+  },
+  {
+   "key": "Removed {name}",
+   "msgid": "Removed {name}",
+   "files": [
+    "src/components/documents/subject-paperwork.tsx",
+    "src/components/vehicles/documents-tab.tsx"
+   ]
+  },
+  {
+   "key": "Renewed {name}",
+   "msgid": "Renewed {name}",
+   "files": [
+    "src/components/documents/document-sheets.tsx"
+   ]
+  },
+  {
+   "key": "Runs out on",
+   "msgid": "Runs out on",
+   "files": [
+    "src/components/documents/document-sheets.tsx"
+   ]
+  },
+  {
+   "key": "The new term has to end after the current one.",
+   "msgid": "The new term has to end after the current one.",
+   "files": [
+    "src/components/documents/document-sheets.tsx"
+   ]
+  },
+  {
+   "key": "The old term stays in its history.",
+   "msgid": "The old term stays in its history.",
+   "files": [
+    "src/components/documents/document-sheets.tsx"
+   ]
+  },
+  {
+   "key": "This document was renewed or removed since. Refresh to see it now.",
+   "msgid": "This document was renewed or removed since. Refresh to see it now.",
+   "files": [
+    "src/components/documents/document-sheets.tsx"
+   ]
+  },
+  {
+   "key": "<0>{hiddenName}</0> is hidden, so it isn't in this file. To export it, choose it under Export a location.",
+   "msgid": "<0>{hiddenName}</0> is hidden, so it isn't in this file. To export it, choose it under Export a location.",
+   "files": [
+    "src/components/export/export-sheet.tsx"
+   ]
+  },
+  {
+   "key": "<0>{name}</0> stays restorable for 30 days, then it's gone with its files.",
+   "msgid": "<0>{name}</0> stays restorable for 30 days, then it's gone with its files.",
+   "files": [
+    "src/components/export/delete-location-sheet.tsx"
+   ]
+  },
+  {
+   "key": "<0>{personal}</0> with its files, your profile and preferences, and the AI calls you made. Locations you own are exported one by one.",
+   "msgid": "<0>{personal}</0> with its files, your profile and preferences, and the AI calls you made. Locations you own are exported one by one.",
+   "files": [
+    "src/components/export/export-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A copy of everything in <0>{name}</0>, its files and a readable copy, before it goes.",
+   "msgid": "A copy of everything in <0>{name}</0>, its files and a readable copy, before it goes.",
+   "files": [
+    "src/components/export/export-first.tsx"
+   ]
+  },
+  {
+   "key": "A copy you can read without Kept",
+   "msgid": "A copy you can read without Kept",
+   "files": [
+    "src/components/export/export-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A location you no longer run",
+   "msgid": "A location you no longer run",
+   "files": [
+    "src/components/export/export-list.tsx"
+   ]
+  },
+  {
+   "key": "An export of this location is already running.",
+   "msgid": "An export of this location is already running.",
+   "files": [
+    "src/components/export/labels.ts"
+   ]
+  },
+  {
+   "key": "Anyone with this file and the passphrase can read every secret in it. Kept can't recover a forgotten passphrase.",
+   "msgid": "Anyone with this file and the passphrase can read every secret in it. Kept can't recover a forgotten passphrase.",
+   "files": [
+    "src/components/export/export-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Asked for {0}",
+   "msgid": "Asked for {0}",
+   "notes": [
+    "placeholder {0}: f.dateTime(run.createdAt)"
+   ],
+   "files": [
+    "src/components/export/export-list.tsx"
+   ]
+  },
+  {
+   "key": "At least {min} characters.",
+   "msgid": "At least {min} characters.",
+   "files": [
+    "src/components/export/passphrase-field.tsx"
+   ]
+  },
+  {
+   "key": "Delete <0>{name}</0>",
+   "msgid": "Delete <0>{name}</0>",
+   "files": [
+    "src/components/export/delete-location-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Delete <0>{name}</0>?",
+   "msgid": "Delete <0>{name}</0>?",
+   "files": [
+    "src/components/export/delete-location-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Delete <0>{name}</0>…",
+   "msgid": "Delete <0>{name}</0>…",
+   "files": [
+    "src/components/export/delete-location-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Deleted {0}. It can be restored for 30 days.",
+   "msgid": "Deleted {0}. It can be restored for 30 days.",
+   "notes": [
+    "placeholder {0}: isolate(name)"
+   ],
+   "files": [
+    "src/components/export/delete-location-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Deleting <0>{name}</0> removes it for everyone in it. It stays restorable for 30 days.",
+   "msgid": "Deleting <0>{name}</0> removes it for everyone in it. It stays restorable for 30 days.",
+   "files": [
+    "src/components/export/delete-location-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Download",
+   "msgid": "Download",
+   "files": [
+    "src/components/export/export-first.tsx",
+    "src/components/export/export-list.tsx",
+    "src/components/ops/kit-download.tsx",
+    "src/components/paperless/documents.tsx",
+    "src/components/reports/claim-pack.tsx",
+    "src/components/reports/progress.tsx",
+    "src/components/things/label-preview.tsx"
+   ]
+  },
+  {
+   "key": "Download the export of {name}",
+   "msgid": "Download the export of {name}",
+   "files": [
+    "src/components/export/export-list.tsx"
+   ]
+  },
+  {
+   "key": "Each export is kept here for seven days after it's ready.",
+   "msgid": "Each export is kept here for seven days after it's ready.",
+   "files": [
+    "src/components/export/export-list.tsx"
+   ]
+  },
+  {
+   "key": "Encrypted with a passphrase you choose. The readable copy never holds them.",
+   "msgid": "Encrypted with a passphrase you choose. The readable copy never holds them.",
+   "files": [
+    "src/components/export/export-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Ended things (sold, given away, thrown out)",
+   "msgid": "Ended things (sold, given away, thrown out)",
+   "files": [
+    "src/components/export/export-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Every thing, place, photo and document is always in it.",
+   "msgid": "Every thing, place, photo and document is always in it.",
+   "files": [
+    "src/components/export/export-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Export <0>{name}</0>",
+   "msgid": "Export <0>{name}</0>",
+   "files": [
+    "src/components/export/export-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Export a location",
+   "msgid": "Export a location",
+   "files": [
+    "src/components/export/export-sheet.tsx",
+    "src/routes/_app/settings.export.tsx"
+   ]
+  },
+  {
+   "key": "Export again",
+   "msgid": "Export again",
+   "files": [
+    "src/components/export/export-list.tsx"
+   ]
+  },
+  {
+   "key": "Export first",
+   "msgid": "Export first",
+   "files": [
+    "src/components/export/export-first.tsx"
+   ]
+  },
+  {
+   "key": "Exported",
+   "msgid": "Exported",
+   "files": [
+    "src/components/export/export-first.tsx"
+   ]
+  },
+  {
+   "key": "Exporting",
+   "msgid": "Exporting",
+   "files": [
+    "src/components/export/labels.ts"
+   ]
+  },
+  {
+   "key": "Exporting…",
+   "msgid": "Exporting…",
+   "files": [
+    "src/components/export/export-first.tsx"
+   ]
+  },
+  {
+   "key": "Exports",
+   "msgid": "Exports",
+   "files": [
+    "src/components/export/export-list.tsx"
+   ]
+  },
+  {
+   "key": "Failed",
+   "msgid": "Failed",
+   "files": [
+    "src/components/export/labels.ts",
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "Five exports an hour at most. Try again a little later.",
+   "msgid": "Five exports an hour at most. Try again a little later.",
+   "files": [
+    "src/components/export/labels.ts"
+   ]
+  },
+  {
+   "key": "History",
+   "msgid": "History",
+   "files": [
+    "src/components/export/export-sheet.tsx",
+    "src/components/history/timeline.tsx",
+    "src/components/things/thing-screen.tsx"
+   ]
+  },
+  {
+   "key": "Include secrets",
+   "msgid": "Include secrets",
+   "files": [
+    "src/components/export/export-sheet.tsx"
+   ]
+  },
+  {
+   "key": "it stopped before the end",
+   "msgid": "it stopped before the end",
+   "files": [
+    "src/components/export/labels.ts"
+   ]
+  },
+  {
+   "key": "Its digits",
+   "msgid": "Its digits",
+   "files": [
+    "src/components/export/export-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Made {0}",
+   "msgid": "Made {0}",
+   "notes": [
+    "placeholder {0}: f.day(run.finishedAt ?? run.createdAt)"
+   ],
+   "files": [
+    "src/components/export/export-list.tsx"
+   ]
+  },
+  {
+   "key": "My data",
+   "msgid": "My data",
+   "files": [
+    "src/components/export/export-list.tsx"
+   ]
+  },
+  {
+   "key": "No exports yet",
+   "msgid": "No exports yet",
+   "files": [
+    "src/components/export/export-list.tsx"
+   ]
+  },
+  {
+   "key": "Only owners and admins export a location; only its owner includes secrets.",
+   "msgid": "Only owners and admins export a location; only its owner includes secrets.",
+   "files": [
+    "src/components/export/labels.ts"
+   ]
+  },
+  {
+   "key": "Over plain HTTP, secret values stay out of the export. Each one is marked as left out, and the rest imports as usual.",
+   "msgid": "Over plain HTTP, secret values stay out of the export. Each one is marked as left out, and the rest imports as usual.",
+   "files": [
+    "src/components/export/export-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Passphrase",
+   "msgid": "Passphrase",
+   "files": [
+    "src/components/export/passphrase-field.tsx",
+    "src/components/import/kept-choices.tsx"
+   ]
+  },
+  {
+   "key": "Ready",
+   "msgid": "Ready",
+   "files": [
+    "src/components/export/labels.ts"
+   ]
+  },
+  {
+   "key": "Ready {0}",
+   "msgid": "Ready {0}",
+   "notes": [
+    "placeholder {0}: f.day(run.finishedAt ?? run.createdAt)"
+   ],
+   "files": [
+    "src/components/export/export-list.tsx"
+   ]
+  },
+  {
+   "key": "Search exports",
+   "msgid": "Search exports",
+   "files": [
+    "src/components/export/export-list.tsx"
+   ]
+  },
+  {
+   "key": "Secrets leave Kept only once the recovery kit is saved. An instance admin saves it from the status page.",
+   "msgid": "Secrets leave Kept only once the recovery kit is saved. An instance admin saves it from the status page.",
+   "files": [
+    "src/components/export/labels.ts"
+   ]
+  },
+  {
+   "key": "Started {0}{1}{done} of {total}",
+   "msgid": "Started {0}{1}{done} of {total}",
+   "notes": [
+    "placeholder {0}: f.dateTime(run.createdAt)",
+    "placeholder {1}: f.sep"
+   ],
+   "files": [
+    "src/components/export/export-list.tsx"
+   ]
+  },
+  {
+   "key": "That didn't work",
+   "msgid": "That didn't work",
+   "files": [
+    "src/components/export/delete-location-sheet.tsx",
+    "src/components/export/export-sheet.tsx",
+    "src/components/import/archive-run.tsx",
+    "src/components/import/enrich-offer.tsx",
+    "src/components/import/stepper.tsx",
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "That isn't the location's name.",
+   "msgid": "That isn't the location's name.",
+   "files": [
+    "src/components/export/delete-location-sheet.tsx"
+   ]
+  },
+  {
+   "key": "The export didn't finish",
+   "msgid": "The export didn't finish",
+   "files": [
+    "src/components/export/export-first.tsx"
+   ]
+  },
+  {
+   "key": "The passphrase again",
+   "msgid": "The passphrase again",
+   "files": [
+    "src/components/export/passphrase-field.tsx"
+   ]
+  },
+  {
+   "key": "The readable copy's language",
+   "msgid": "The readable copy's language",
+   "files": [
+    "src/components/export/export-sheet.tsx"
+   ]
+  },
+  {
+   "key": "the server ran out of space",
+   "msgid": "the server ran out of space",
+   "files": [
+    "src/components/export/labels.ts"
+   ]
+  },
+  {
+   "key": "the server restarted while it ran",
+   "msgid": "the server restarted while it ran",
+   "files": [
+    "src/components/export/labels.ts"
+   ]
+  },
+  {
+   "key": "The two passphrases are different.",
+   "msgid": "The two passphrases are different.",
+   "files": [
+    "src/components/export/passphrase-field.tsx"
+   ]
+  },
+  {
+   "key": "Things in the Trash",
+   "msgid": "Things in the Trash",
+   "files": [
+    "src/components/export/export-sheet.tsx"
+   ]
+  },
+  {
+   "key": "This export has expired. Export again for a new one.",
+   "msgid": "This export has expired. Export again for a new one.",
+   "files": [
+    "src/components/export/export-list.tsx",
+    "src/components/export/labels.ts"
+   ]
+  },
+  {
+   "key": "Type {name} to confirm",
+   "msgid": "Type {name} to confirm",
+   "files": [
+    "src/components/export/delete-location-sheet.tsx"
+   ]
+  },
+  {
+   "key": "until {0}",
+   "msgid": "until {0}",
+   "notes": [
+    "placeholder {0}: f.day(run.expiresAt)"
+   ],
+   "files": [
+    "src/components/export/export-list.tsx"
+   ]
+  },
+  {
+   "key": "Use a passphrase of at least 12 characters, the same both times.",
+   "msgid": "Use a passphrase of at least 12 characters, the same both times.",
+   "files": [
+    "src/components/export/labels.ts"
+   ]
+  },
+  {
+   "key": "Waiting",
+   "msgid": "Waiting",
+   "files": [
+    "src/components/export/labels.ts"
+   ]
+  },
+  {
+   "key": "What goes in",
+   "msgid": "What goes in",
+   "files": [
+    "src/components/export/export-sheet.tsx"
+   ]
+  },
+  {
+   "key": "with secrets",
+   "msgid": "with secrets",
+   "files": [
+    "src/components/export/export-list.tsx"
+   ]
+  },
+  {
+   "key": "with the inventory PDF",
+   "msgid": "with the inventory PDF",
+   "files": [
+    "src/components/export/export-sheet.tsx"
+   ]
+  },
+  {
+   "key": "you're no longer an owner or admin there",
+   "msgid": "you're no longer an owner or admin there",
+   "files": [
+    "src/components/export/labels.ts"
+   ]
+  },
+  {
+   "key": ", ",
+   "msgid": ", ",
+   "files": [
+    "src/components/filters/strip.tsx",
+    "src/components/reports/print-sheet.tsx",
+    "src/components/things/action-menu.tsx",
+    "src/components/vehicles/overview.tsx",
+    "src/routes/_app/settings.location.$id.track.tsx"
+   ]
+  },
+  {
+   "key": "(changed)",
+   "msgid": "(changed)",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "(in use)",
+   "msgid": "(in use)",
+   "files": [
+    "src/components/filters/panel.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# chosen} other {# chosen}}",
+   "msgid": "{0, plural, one {# chosen} other {# chosen}}",
+   "notes": [
+    "placeholder {0}: chosen.length"
+   ],
+   "files": [
+    "src/components/filters/strip.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# вибрано} few {# вибрано} many {# вибрано} other {# вибрано}}"
+  },
+  {
+   "key": "{label}: {summary}",
+   "msgid": "{label}: {summary}",
+   "files": [
+    "src/components/filters/strip.tsx"
+   ]
+  },
+  {
+   "key": "{label}: all of {summary}",
+   "msgid": "{label}: all of {summary}",
+   "files": [
+    "src/components/filters/strip.tsx"
+   ]
+  },
+  {
+   "key": "{label}: not {summary}",
+   "msgid": "{label}: not {summary}",
+   "files": [
+    "src/components/filters/strip.tsx"
+   ]
+  },
+  {
+   "key": "{name}, {extra}",
+   "msgid": "{name}, {extra}",
+   "files": [
+    "src/components/filters/display.tsx"
+   ]
+  },
+  {
+   "key": "{unnamed, plural, one {and # more} other {and # more}}",
+   "msgid": "{unnamed, plural, one {and # more} other {and # more}}",
+   "files": [
+    "src/components/filters/strip.tsx"
+   ],
+   "ukStructure": "{unnamed, plural, one {і ще #} few {і ще #} many {і ще #} other {і ще #}}"
+  },
+  {
+   "key": "A PDF of this list, up to {0} things",
+   "msgid": "A PDF of this list, up to {0} things",
+   "notes": [
+    "placeholder {0}: fmt.num(PRINT_MAX_THINGS)"
+   ],
+   "files": [
+    "src/components/filters/list-export.household.tsx"
+   ]
+  },
+  {
+   "key": "All",
+   "msgid": "All",
+   "files": [
+    "src/components/filters/views.tsx",
+    "src/components/home/recent-activity.tsx",
+    "src/components/inbox/inbox-list.tsx",
+    "src/components/reports/print-sheet.tsx",
+    "src/components/vehicles/overview.tsx",
+    "src/graph/floors-3d.tsx",
+    "src/graph/graph-view.tsx",
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "All filters",
+   "msgid": "All filters",
+   "files": [
+    "src/components/filters/panel.tsx"
+   ]
+  },
+  {
+   "key": "Apply",
+   "msgid": "Apply",
+   "files": [
+    "src/components/filters/panel.tsx"
+   ]
+  },
+  {
+   "key": "Archived",
+   "msgid": "Archived",
+   "files": [
+    "src/components/filters/registry.tsx",
+    "src/components/history/labels.ts",
+    "src/components/import/choices-step.tsx",
+    "src/components/import/homebox-choices.tsx",
+    "src/components/things/archive.ts",
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Borrowed",
+   "msgid": "Borrowed",
+   "files": [
+    "src/components/filters/registry.tsx",
+    "src/components/history/labels.ts",
+    "src/components/lending/thing-loans.tsx",
+    "src/components/status-pill.tsx"
+   ]
+  },
+  {
+   "key": "Brands",
+   "msgid": "Brands",
+   "files": [
+    "src/components/filters/registry.tsx",
+    "src/components/registries/labels.ts",
+    "src/routes/_app/settings.account.tsx"
+   ]
+  },
+  {
+   "key": "by {groupName}",
+   "msgid": "by {groupName}",
+   "files": [
+    "src/components/filters/display.tsx"
+   ]
+  },
+  {
+   "key": "Clear",
+   "msgid": "Clear",
+   "files": [
+    "src/components/filters/panel.tsx",
+    "src/components/sheet/editors.tsx",
+    "src/components/sheet/sheet-view.tsx",
+    "src/components/ui/combobox.tsx"
+   ]
+  },
+  {
+   "key": "Clear all",
+   "msgid": "Clear all",
+   "files": [
+    "src/components/filters/strip.tsx"
+   ]
+  },
+  {
+   "key": "Clear search",
+   "msgid": "Clear search",
+   "files": [
+    "src/components/filters/strip.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't load the choices. Try again in a moment.",
+   "msgid": "Couldn't load the choices. Try again in a moment.",
+   "files": [
+    "src/components/filters/panel.tsx",
+    "src/components/tags/picker.tsx"
+   ]
+  },
+  {
+   "key": "CSV",
+   "msgid": "CSV",
+   "files": [
+    "src/components/filters/registry.tsx"
+   ]
+  },
+  {
+   "key": "Custom range",
+   "msgid": "Custom range",
+   "files": [
+    "src/components/filters/panel.tsx"
+   ]
+  },
+  {
+   "key": "Default",
+   "msgid": "Default",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Delete {name}",
+   "msgid": "Delete {name}",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Delete the saved view {name}?",
+   "msgid": "Delete the saved view {name}?",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Deleted {name}",
+   "msgid": "Deleted {name}",
+   "files": [
+    "src/components/filters/views.tsx",
+    "src/components/incidents/incident-screen.tsx",
+    "src/components/registries/registry-list.tsx",
+    "src/components/registries/type-editor.tsx",
+    "src/components/tags/tag-page.tsx"
+   ]
+  },
+  {
+   "key": "Deleted by",
+   "msgid": "Deleted by",
+   "files": [
+    "src/components/filters/registry.tsx"
+   ]
+  },
+  {
+   "key": "Display",
+   "msgid": "Display",
+   "files": [
+    "src/components/filters/display.tsx",
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Display options",
+   "msgid": "Display options",
+   "files": [
+    "src/components/filters/display.tsx"
+   ]
+  },
+  {
+   "key": "Display options: sorted by {sortName}, {dirName}",
+   "msgid": "Display options: sorted by {sortName}, {dirName}",
+   "files": [
+    "src/components/filters/display.tsx"
+   ]
+  },
+  {
+   "key": "Draft",
+   "msgid": "Draft",
+   "files": [
+    "src/components/filters/registry.tsx",
+    "src/components/history/labels.ts",
+    "src/components/inbox/labels.ts",
+    "src/components/status-pill.tsx",
+    "src/components/vehicles/recent-services.tsx"
+   ]
+  },
+  {
+   "key": "Ended",
+   "msgid": "Ended",
+   "files": [
+    "src/components/filters/registry.tsx",
+    "src/components/status-pill.tsx"
+   ]
+  },
+  {
+   "key": "Everyone in {where}",
+   "msgid": "Everyone in {where}",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Export",
+   "msgid": "Export",
+   "files": [
+    "src/components/filters/list-export.household.tsx",
+    "src/components/filters/list-export.tsx",
+    "src/components/hints/hint-copy.ts",
+    "src/components/portability/route-error.tsx",
+    "src/components/settings-tabs.tsx",
+    "src/routes/_app/settings.export.tsx",
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Export or print this list",
+   "msgid": "Export or print this list",
+   "files": [
+    "src/components/filters/list-export.household.tsx"
+   ]
+  },
+  {
+   "key": "Export view (CSV)",
+   "msgid": "Export view (CSV)",
+   "files": [
+    "src/components/filters/list-export.household.tsx"
+   ]
+  },
+  {
+   "key": "Filter",
+   "msgid": "Filter",
+   "files": [
+    "src/components/filters/strip.tsx"
+   ]
+  },
+  {
+   "key": "Filter by",
+   "msgid": "Filter by",
+   "files": [
+    "src/components/filters/panel.tsx",
+    "src/components/filters/strip.tsx"
+   ]
+  },
+  {
+   "key": "Filters",
+   "msgid": "Filters",
+   "files": [
+    "src/components/filters/strip.tsx"
+   ]
+  },
+  {
+   "key": "Filters in use",
+   "msgid": "Filters in use",
+   "files": [
+    "src/components/filters/strip.tsx"
+   ]
+  },
+  {
+   "key": "Find a brand",
+   "msgid": "Find a brand",
+   "files": [
+    "src/components/filters/registry.tsx"
+   ]
+  },
+  {
+   "key": "Find a filter",
+   "msgid": "Find a filter",
+   "files": [
+    "src/components/filters/panel.tsx"
+   ]
+  },
+  {
+   "key": "Find a tag",
+   "msgid": "Find a tag",
+   "files": [
+    "src/components/filters/registry.tsx",
+    "src/components/tags/picker.tsx"
+   ]
+  },
+  {
+   "key": "Find a type",
+   "msgid": "Find a type",
+   "files": [
+    "src/components/filters/registry.tsx"
+   ]
+  },
+  {
+   "key": "Find a value",
+   "msgid": "Find a value",
+   "files": [
+    "src/components/filters/panel.tsx"
+   ]
+  },
+  {
+   "key": "From {0}",
+   "msgid": "From {0}",
+   "notes": [
+    "placeholder {0}: found.attribution",
+    "placeholder {0}: n(min)"
+   ],
+   "files": [
+    "src/components/filters/strip.tsx",
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "From {from}",
+   "msgid": "From {from}",
+   "files": [
+    "src/components/filters/strip.tsx"
+   ]
+  },
+  {
+   "key": "Give it a name, like Cables or This week.",
+   "msgid": "Give it a name, like Cables or This week.",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Group",
+   "msgid": "Group",
+   "files": [
+    "src/components/filters/display.tsx"
+   ]
+  },
+  {
+   "key": "has all of",
+   "msgid": "has all of",
+   "files": [
+    "src/components/filters/panel.tsx"
+   ]
+  },
+  {
+   "key": "Homebox",
+   "msgid": "Homebox",
+   "files": [
+    "src/components/filters/registry.tsx"
+   ]
+  },
+  {
+   "key": "Homebox export",
+   "msgid": "Homebox export",
+   "files": [
+    "src/components/filters/registry.tsx"
+   ]
+  },
+  {
+   "key": "Imported by",
+   "msgid": "Imported by",
+   "files": [
+    "src/components/filters/registry.tsx"
+   ]
+  },
+  {
+   "key": "Incomplete kits",
+   "msgid": "Incomplete kits",
+   "files": [
+    "src/components/filters/registry.tsx"
+   ]
+  },
+  {
+   "key": "is any of",
+   "msgid": "is any of",
+   "files": [
+    "src/components/filters/panel.tsx"
+   ]
+  },
+  {
+   "key": "is none of",
+   "msgid": "is none of",
+   "files": [
+    "src/components/filters/panel.tsx"
+   ]
+  },
+  {
+   "key": "It goes for everyone it's shared with. What it shows stays.",
+   "msgid": "It goes for everyone it's shared with. What it shows stays.",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "It stays in your saved views.",
+   "msgid": "It stays in your saved views.",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Kept export",
+   "msgid": "Kept export",
+   "files": [
+    "src/components/filters/registry.tsx"
+   ]
+  },
+  {
+   "key": "Kept exports at most five lists an hour. Try again later.",
+   "msgid": "Kept exports at most five lists an hour. Try again later.",
+   "files": [
+    "src/components/filters/list-export.household.tsx"
+   ]
+  },
+  {
+   "key": "Kits",
+   "msgid": "Kits",
+   "files": [
+    "src/components/filters/registry.tsx",
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Last 30 days",
+   "msgid": "Last 30 days",
+   "files": [
+    "src/components/filters/panel.tsx"
+   ]
+  },
+  {
+   "key": "Last 7 days",
+   "msgid": "Last 7 days",
+   "files": [
+    "src/components/filters/panel.tsx"
+   ]
+  },
+  {
+   "key": "Latest first",
+   "msgid": "Latest first",
+   "files": [
+    "src/components/filters/display.tsx"
+   ]
+  },
+  {
+   "key": "Layout",
+   "msgid": "Layout",
+   "files": [
+    "src/components/filters/display.tsx",
+    "src/map/remembered.tsx"
+   ]
+  },
+  {
+   "key": "Loading…",
+   "msgid": "Loading…",
+   "files": [
+    "src/components/filters/panel.tsx",
+    "src/components/tags/picker.tsx"
+   ]
+  },
+  {
+   "key": "LubeLogger CSV",
+   "msgid": "LubeLogger CSV",
+   "files": [
+    "src/components/filters/registry.tsx"
+   ]
+  },
+  {
+   "key": "Match",
+   "msgid": "Match",
+   "files": [
+    "src/components/filters/panel.tsx",
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Members of {where} see it too. Each still sees only what they may.",
+   "msgid": "Members of {where} see it too. Each still sees only what they may.",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Narrow the list to {0} things to print it.",
+   "msgid": "Narrow the list to {0} things to print it.",
+   "notes": [
+    "placeholder {0}: fmt.num(PRINT_MAX_THINGS)"
+   ],
+   "files": [
+    "src/components/filters/list-export.household.tsx"
+   ]
+  },
+  {
+   "key": "Newest first",
+   "msgid": "Newest first",
+   "files": [
+    "src/components/filters/display.tsx"
+   ]
+  },
+  {
+   "key": "Next month",
+   "msgid": "Next month",
+   "files": [
+    "src/components/filters/panel.tsx",
+    "src/components/ui/date-picker.tsx"
+   ]
+  },
+  {
+   "key": "No matches",
+   "msgid": "No matches",
+   "files": [
+    "src/components/filters/panel.tsx",
+    "src/components/sheet/editors.tsx",
+    "src/components/tags/picker.tsx",
+    "src/components/ui/combobox.tsx"
+   ]
+  },
+  {
+   "key": "No saved views yet. Filter the list, then save it to come back to it.",
+   "msgid": "No saved views yet. Filter the list, then save it to come back to it.",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Not seen for a long time",
+   "msgid": "Not seen for a long time",
+   "files": [
+    "src/components/filters/registry.tsx"
+   ]
+  },
+  {
+   "key": "Not sure where",
+   "msgid": "Not sure where",
+   "files": [
+    "src/components/filters/registry.tsx",
+    "src/components/history/labels.ts",
+    "src/components/status-pill.tsx"
+   ]
+  },
+  {
+   "key": "Oldest first",
+   "msgid": "Oldest first",
+   "files": [
+    "src/components/filters/display.tsx"
+   ]
+  },
+  {
+   "key": "Only {0}",
+   "msgid": "Only {0}",
+   "notes": [
+    "placeholder {0}: def.label"
+   ],
+   "files": [
+    "src/components/filters/panel.tsx"
+   ]
+  },
+  {
+   "key": "Only me",
+   "msgid": "Only me",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Only this",
+   "msgid": "Only this",
+   "files": [
+    "src/components/filters/panel.tsx"
+   ]
+  },
+  {
+   "key": "Only you",
+   "msgid": "Only you",
+   "files": [
+    "src/components/filters/views.tsx",
+    "src/components/home/location-card.tsx",
+    "src/components/search/saved-views.tsx",
+    "src/routes/_app/loc.$id.tsx"
+   ]
+  },
+  {
+   "key": "Open {name} first here",
+   "msgid": "Open {name} first here",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Open this list with it",
+   "msgid": "Open this list with it",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "People",
+   "msgid": "People",
+   "files": [
+    "src/components/filters/registry.tsx",
+    "src/components/notifications/settings/kinds.tsx",
+    "src/components/registries/labels.ts",
+    "src/components/search/results.tsx",
+    "src/routes/_app/settings.account.tsx"
+   ]
+  },
+  {
+   "key": "Pin {name}",
+   "msgid": "Pin {name}",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Pin it as a tab above the list",
+   "msgid": "Pin it as a tab above the list",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Pinned views",
+   "msgid": "Pinned views",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Previous month",
+   "msgid": "Previous month",
+   "files": [
+    "src/components/filters/panel.tsx",
+    "src/components/ui/date-picker.tsx"
+   ]
+  },
+  {
+   "key": "Price hidden here",
+   "msgid": "Price hidden here",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Print",
+   "msgid": "Print",
+   "files": [
+    "src/components/filters/list-export.household.tsx",
+    "src/components/home/checklist.tsx",
+    "src/components/label-webhook/print-dialog.tsx",
+    "src/components/things/label-preview.tsx",
+    "src/routes/_print/label-test.tsx",
+    "src/routes/_print/labels.$batchId.tsx"
+   ]
+  },
+  {
+   "key": "Print this list",
+   "msgid": "Print this list",
+   "files": [
+    "src/components/filters/list-export.household.tsx"
+   ]
+  },
+  {
+   "key": "Reading the list…",
+   "msgid": "Reading the list…",
+   "files": [
+    "src/components/filters/list-export.household.tsx"
+   ]
+  },
+  {
+   "key": "Readings to review",
+   "msgid": "Readings to review",
+   "files": [
+    "src/components/filters/registry.tsx"
+   ]
+  },
+  {
+   "key": "Remove the {label} filter",
+   "msgid": "Remove the {label} filter",
+   "files": [
+    "src/components/filters/strip.tsx"
+   ]
+  },
+  {
+   "key": "Save as new",
+   "msgid": "Save as new",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Save changes",
+   "msgid": "Save changes",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Save view",
+   "msgid": "Save view",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Saved {name}",
+   "msgid": "Saved {name}",
+   "files": [
+    "src/components/filters/views.tsx",
+    "src/components/incidents/incident-sheet.tsx",
+    "src/components/registries/field-sheet.tsx",
+    "src/components/registries/place-kinds.tsx",
+    "src/components/registries/type-editor.tsx",
+    "src/components/templates/place-template-list.tsx",
+    "src/components/templates/template-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Saved {saved}",
+   "msgid": "Saved {saved}",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Saved views",
+   "msgid": "Saved views",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Search or filter the list first; a view keeps what you chose.",
+   "msgid": "Search or filter the list first; a view keeps what you chose.",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Shared with {name}",
+   "msgid": "Shared with {name}",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Shared with {name}, by {by}",
+   "msgid": "Shared with {name}, by {by}",
+   "files": [
+    "src/components/filters/views.tsx",
+    "src/components/search/saved-views.tsx"
+   ]
+  },
+  {
+   "key": "Show everything",
+   "msgid": "Show everything",
+   "files": [
+    "src/components/filters/panel.tsx"
+   ]
+  },
+  {
+   "key": "Soonest first",
+   "msgid": "Soonest first",
+   "files": [
+    "src/components/filters/display.tsx"
+   ]
+  },
+  {
+   "key": "Sort",
+   "msgid": "Sort",
+   "files": [
+    "src/components/filters/display.tsx"
+   ]
+  },
+  {
+   "key": "Stop opening {name} first",
+   "msgid": "Stop opening {name} first",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Tag",
+   "msgid": "Tag",
+   "files": [
+    "src/components/filters/registry.tsx",
+    "src/components/on-demand-route-error.tsx",
+    "src/components/places/contents-list.tsx",
+    "src/components/tags/tag-page.tsx",
+    "src/graph/card.tsx",
+    "src/graph/words.ts"
+   ]
+  },
+  {
+   "key": "The lowest is above the highest.",
+   "msgid": "The lowest is above the highest.",
+   "files": [
+    "src/components/filters/panel.tsx"
+   ]
+  },
+  {
+   "key": "The price paid for one, as recorded on its purchase.",
+   "msgid": "The price paid for one, as recorded on its purchase.",
+   "files": [
+    "src/components/filters/panel.tsx"
+   ]
+  },
+  {
+   "key": "The things in this list, as a spreadsheet",
+   "msgid": "The things in this list, as a spreadsheet",
+   "files": [
+    "src/components/filters/list-export.household.tsx"
+   ]
+  },
+  {
+   "key": "There's nothing in this list to print.",
+   "msgid": "There's nothing in this list to print.",
+   "files": [
+    "src/components/filters/list-export.household.tsx"
+   ]
+  },
+  {
+   "key": "Things",
+   "msgid": "Things",
+   "files": [
+    "src/components/filters/registry.tsx",
+    "src/components/labels/batch-builder.tsx",
+    "src/components/places/offline-pages.tsx",
+    "src/components/places/rack.tsx",
+    "src/components/search/offline-results.tsx",
+    "src/components/search/palette.tsx",
+    "src/components/search/results.tsx",
+    "src/components/sharelinks/shared-view.tsx",
+    "src/routes/_app/paperwork.tsx",
+    "src/routes/_app/schedules.tsx",
+    "src/routes/_app/settings.account.templates.tsx"
+   ]
+  },
+  {
+   "key": "This list holds things from more than one account. Filter it to one location to print it.",
+   "msgid": "This list holds things from more than one account. Filter it to one location to print it.",
+   "files": [
+    "src/components/filters/list-export.household.tsx"
+   ]
+  },
+  {
+   "key": "This year",
+   "msgid": "This year",
+   "files": [
+    "src/components/filters/panel.tsx"
+   ]
+  },
+  {
+   "key": "Today",
+   "msgid": "Today",
+   "files": [
+    "src/components/filters/panel.tsx",
+    "src/components/inbox/inbox-list.tsx",
+    "src/components/warranties/coverage-bar.tsx",
+    "src/routes/_app/assistant.index.tsx"
+   ]
+  },
+  {
+   "key": "Types",
+   "msgid": "Types",
+   "files": [
+    "src/components/filters/registry.tsx",
+    "src/components/import/homebox-choices.tsx",
+    "src/components/registries/type-tree.tsx",
+    "src/components/reports/print-sheet.tsx",
+    "src/routes/_app/settings.account.tsx"
+   ]
+  },
+  {
+   "key": "Undo changes",
+   "msgid": "Undo changes",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Unpin {name}",
+   "msgid": "Unpin {name}",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Until {to}",
+   "msgid": "Until {to}",
+   "files": [
+    "src/components/filters/strip.tsx"
+   ]
+  },
+  {
+   "key": "Up to",
+   "msgid": "Up to",
+   "files": [
+    "src/components/filters/panel.tsx"
+   ]
+  },
+  {
+   "key": "Up to {0}",
+   "msgid": "Up to {0}",
+   "notes": [
+    "placeholder {0}: n(max)"
+   ],
+   "files": [
+    "src/components/filters/strip.tsx"
+   ]
+  },
+  {
+   "key": "Vendors",
+   "msgid": "Vendors",
+   "files": [
+    "src/components/filters/registry.tsx",
+    "src/components/registries/labels.ts",
+    "src/routes/_app/settings.account.tsx"
+   ]
+  },
+  {
+   "key": "Views",
+   "msgid": "Views",
+   "files": [
+    "src/components/filters/views.tsx",
+    "src/components/hints/hint-copy.ts"
+   ]
+  },
+  {
+   "key": "Waiting for a place",
+   "msgid": "Waiting for a place",
+   "files": [
+    "src/components/filters/registry.tsx"
+   ]
+  },
+  {
+   "key": "What it shows stays.",
+   "msgid": "What it shows stays.",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Who sees it",
+   "msgid": "Who sees it",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "You",
+   "msgid": "You",
+   "files": [
+    "src/components/filters/registry.tsx"
+   ]
+  },
+  {
+   "key": "You changed <0>{name}</0>.",
+   "msgid": "You changed <0>{name}</0>.",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "You have 100 saved views, the most there can be. Delete one to save this.",
+   "msgid": "You have 100 saved views, the most there can be. Delete one to save this.",
+   "files": [
+    "src/components/filters/views.tsx"
+   ]
+  },
+  {
+   "key": "Z to A",
+   "msgid": "Z to A",
+   "files": [
+    "src/components/filters/display.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {a month, over the last month} other {a month, over the last # months}}",
+   "msgid": "{0, plural, one {a month, over the last month} other {a month, over the last # months}}",
+   "notes": [
+    "placeholder {0}: m.months"
+   ],
+   "files": [
+    "src/components/fuel/fuel-summary.tsx"
+   ],
+   "ukStructure": "{0, plural, =1 {місяць, за останній місяць} one {місяць, за останній # місяць} few {місяць, за останні # місяці} many {місяць, за останні # місяців} other {місяць, за останні # місяці}}"
+  },
+  {
+   "key": "{0, plural, one {the last full fill} other {the last # full fills}}",
+   "msgid": "{0, plural, one {the last full fill} other {the last # full fills}}",
+   "notes": [
+    "placeholder {0}: u.consumption.fills"
+   ],
+   "files": [
+    "src/components/fuel/fuel-summary.tsx"
+   ],
+   "ukStructure": "{0, plural, =1 {останнє повне заповнення} one {останнє # повне заповнення} few {останні # повні заповнення} many {останні # повних заповнень} other {останні # повні заповнення}}"
+  },
+  {
+   "key": "{amount} per {u}",
+   "msgid": "{amount} per {u}",
+   "files": [
+    "src/components/fuel/fuel-trends.tsx"
+   ]
+  },
+  {
+   "key": "{amount}/{unit}",
+   "msgid": "{amount}/{unit}",
+   "files": [
+    "src/components/fuel/fuel-summary.tsx"
+   ]
+  },
+  {
+   "key": "{price} per {unit}",
+   "msgid": "{price} per {unit}",
+   "files": [
+    "src/components/fuel/fuel-tab.tsx"
+   ]
+  },
+  {
+   "key": "{v} {u} an hour",
+   "msgid": "{v} {u} an hour",
+   "files": [
+    "src/components/fuel/labels.tsx"
+   ]
+  },
+  {
+   "key": "{v} kWh/100 km",
+   "msgid": "{v} kWh/100 km",
+   "files": [
+    "src/components/fuel/labels.tsx"
+   ]
+  },
+  {
+   "key": "{v} L/100 km",
+   "msgid": "{v} L/100 km",
+   "files": [
+    "src/components/fuel/labels.tsx"
+   ]
+  },
+  {
+   "key": "{v} mi/kWh",
+   "msgid": "{v} mi/kWh",
+   "files": [
+    "src/components/fuel/labels.tsx"
+   ]
+  },
+  {
+   "key": "{v} mpg",
+   "msgid": "{v} mpg",
+   "files": [
+    "src/components/fuel/labels.tsx"
+   ]
+  },
+  {
+   "key": "≈ {amount}",
+   "msgid": "≈ {amount}",
+   "files": [
+    "src/components/fuel/fuel-summary.tsx"
+   ]
+  },
+  {
+   "key": "A missed fill-up breaks the count. Consumption shows again after two full fills with odometer readings.",
+   "msgid": "A missed fill-up breaks the count. Consumption shows again after two full fills with odometer readings.",
+   "files": [
+    "src/components/fuel/labels.tsx"
+   ]
+  },
+  {
+   "key": "A new station: it's added to your vendors when you save.",
+   "msgid": "A new station: it's added to your vendors when you save.",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Amount, {0}",
+   "msgid": "Amount, {0}",
+   "notes": [
+    "placeholder {0}: unitNames[unit]"
+   ],
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "by unit",
+   "msgid": "by unit",
+   "files": [
+    "src/components/fuel/fuel-tab.tsx"
+   ]
+  },
+  {
+   "key": "Charge",
+   "msgid": "Charge",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Consumption",
+   "msgid": "Consumption",
+   "files": [
+    "src/components/fuel/fuel-trends.tsx"
+   ]
+  },
+  {
+   "key": "Consumption is measured from one full fill to the next; this one counts in the next full's.",
+   "msgid": "Consumption is measured from one full fill to the next; this one counts in the next full's.",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Consumption needs the odometer on the fills. Add it when you log fuel.",
+   "msgid": "Consumption needs the odometer on the fills. Add it when you log fuel.",
+   "files": [
+    "src/components/fuel/labels.tsx"
+   ]
+  },
+  {
+   "key": "Consumption needs two full fills in the same unit, with no fill in another unit between them.",
+   "msgid": "Consumption needs two full fills in the same unit, with no fill in another unit between them.",
+   "files": [
+    "src/components/fuel/labels.tsx"
+   ]
+  },
+  {
+   "key": "Consumption needs two full fills with odometer readings.",
+   "msgid": "Consumption needs two full fills with odometer readings.",
+   "files": [
+    "src/components/fuel/labels.tsx"
+   ]
+  },
+  {
+   "key": "Consumption skips the gap, so it stays right.",
+   "msgid": "Consumption skips the gap, so it stays right.",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Consumption, {0}",
+   "msgid": "Consumption, {0}",
+   "notes": [
+    "placeholder {0}: short[u.unit]"
+   ],
+   "files": [
+    "src/components/fuel/fuel-trends.tsx"
+   ]
+  },
+  {
+   "key": "Costs:",
+   "msgid": "Costs:",
+   "files": [
+    "src/components/fuel/fuel-summary.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't log the fuel",
+   "msgid": "Couldn't log the fuel",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't upload {0}",
+   "msgid": "Couldn't upload {0}",
+   "notes": [
+    "placeholder {0}: file.name"
+   ],
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx",
+    "src/components/services/log-service-sheet.tsx",
+    "src/components/things/pending-files.tsx",
+    "src/components/things/upload.tsx"
+   ]
+  },
+  {
+   "key": "Enter a number, like 52340.",
+   "msgid": "Enter a number, like 52340.",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Enter how much, like 40 or 38.5.",
+   "msgid": "Enter how much, like 40 or 38.5.",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Fill",
+   "msgid": "Fill",
+   "files": [
+    "src/components/fuel/fuel-tab.tsx",
+    "src/components/fuel/fuel-trends.tsx",
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Fills and charges",
+   "msgid": "Fills and charges",
+   "files": [
+    "src/components/fuel/fuel-tab.tsx"
+   ]
+  },
+  {
+   "key": "Find a station",
+   "msgid": "Find a station",
+   "files": [
+    "src/components/fuel/fuel-tab.tsx"
+   ]
+  },
+  {
+   "key": "Fuel",
+   "msgid": "Fuel",
+   "files": [
+    "src/components/fuel/fuel-summary.tsx",
+    "src/components/hints/hint-copy.ts",
+    "src/components/insights/insights-screen.tsx",
+    "src/components/vehicles/costs-tab.tsx",
+    "src/components/vehicles/history-report-sheet.tsx",
+    "src/components/vehicles/lubelogger-import.tsx",
+    "src/components/vehicles/vehicle-tabs.tsx",
+    "src/components/vehicles/words.tsx",
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Fuel & charging",
+   "msgid": "Fuel & charging",
+   "files": [
+    "src/components/fuel/fuel-tab.tsx"
+   ]
+  },
+  {
+   "key": "Fuel logged",
+   "msgid": "Fuel logged",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx",
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "fuel only",
+   "msgid": "fuel only",
+   "files": [
+    "src/components/fuel/fuel-summary.tsx"
+   ]
+  },
+  {
+   "key": "Full",
+   "msgid": "Full",
+   "files": [
+    "src/components/fuel/fuel-tab.tsx"
+   ]
+  },
+  {
+   "key": "Full fill",
+   "msgid": "Full fill",
+   "files": [
+    "src/components/fuel/fuel-trends.tsx"
+   ]
+  },
+  {
+   "key": "gal",
+   "msgid": "gal",
+   "files": [
+    "src/components/fuel/labels.tsx"
+   ]
+  },
+  {
+   "key": "I missed a fill-up before this one",
+   "msgid": "I missed a fill-up before this one",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Its odometer reading goes with it. You can undo this.",
+   "msgid": "Its odometer reading goes with it. You can undo this.",
+   "files": [
+    "src/components/fuel/fuel-tab.tsx"
+   ]
+  },
+  {
+   "key": "kWh",
+   "msgid": "kWh",
+   "files": [
+    "src/components/fuel/labels.tsx"
+   ]
+  },
+  {
+   "key": "L",
+   "msgid": "L",
+   "files": [
+    "src/components/fuel/labels.tsx"
+   ]
+  },
+  {
+   "key": "Latest:",
+   "msgid": "Latest:",
+   "files": [
+    "src/components/fuel/fuel-summary.tsx"
+   ]
+  },
+  {
+   "key": "Litres",
+   "msgid": "Litres",
+   "files": [
+    "src/components/fuel/labels.tsx",
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "Log fuel",
+   "msgid": "Log fuel",
+   "files": [
+    "src/components/fuel/fuel-summary.tsx",
+    "src/components/fuel/fuel-tab.tsx",
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Log fuel after a fill-up or a charge to see consumption and the cost per km.",
+   "msgid": "Log fuel after a fill-up or a charge to see consumption and the cost per km.",
+   "files": [
+    "src/components/fuel/fuel-tab.tsx"
+   ]
+  },
+  {
+   "key": "Missed a fill-up before this one",
+   "msgid": "Missed a fill-up before this one",
+   "files": [
+    "src/components/fuel/fuel-tab.tsx"
+   ]
+  },
+  {
+   "key": "Needs a connection: it has money.",
+   "msgid": "Needs a connection: it has money.",
+   "files": [
+    "src/components/fuel/fuel-summary.tsx"
+   ]
+  },
+  {
+   "key": "Needs a connection: it has money. A reading alone can be logged offline.",
+   "msgid": "Needs a connection: it has money. A reading alone can be logged offline.",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx",
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "No fills yet",
+   "msgid": "No fills yet",
+   "files": [
+    "src/components/fuel/fuel-tab.tsx"
+   ]
+  },
+  {
+   "key": "No fills yet. Log one to start the consumption and the cost per km.",
+   "msgid": "No fills yet. Log one to start the consumption and the cost per km.",
+   "files": [
+    "src/components/fuel/fuel-summary.tsx"
+   ]
+  },
+  {
+   "key": "No match: this name is added as a new station",
+   "msgid": "No match: this name is added as a new station",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Odometer, {0}",
+   "msgid": "Odometer, {0}",
+   "notes": [
+    "placeholder {0}: unitOf(meter.unit)"
+   ],
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Optional. Checked against the readings before and after it.",
+   "msgid": "Optional. Checked against the readings before and after it.",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx",
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Optional. Pick one, or type a new name.",
+   "msgid": "Optional. Pick one, or type a new name.",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx",
+    "src/components/services/vendor-field.tsx"
+   ]
+  },
+  {
+   "key": "Partial",
+   "msgid": "Partial",
+   "files": [
+    "src/components/fuel/fuel-tab.tsx",
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Photo added",
+   "msgid": "Photo added",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Photo of the odometer",
+   "msgid": "Photo of the odometer",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Pick the day.",
+   "msgid": "Pick the day.",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Price per {u}, {0}",
+   "msgid": "Price per {u}, {0}",
+   "notes": [
+    "placeholder {0}: p.currency"
+   ],
+   "files": [
+    "src/components/fuel/fuel-trends.tsx"
+   ]
+  },
+  {
+   "key": "Pump receipt",
+   "msgid": "Pump receipt",
+   "files": [
+    "src/components/fuel/fuel-tab.tsx",
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Remove the fill of {what} on {day}?",
+   "msgid": "Remove the fill of {what} on {day}?",
+   "files": [
+    "src/components/fuel/fuel-tab.tsx"
+   ]
+  },
+  {
+   "key": "Removed the fill of {what}",
+   "msgid": "Removed the fill of {what}",
+   "files": [
+    "src/components/fuel/fuel-tab.tsx"
+   ]
+  },
+  {
+   "key": "Replace the photo",
+   "msgid": "Replace the photo",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx",
+    "src/components/readings/log-reading-sheet.tsx",
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Replace the receipt",
+   "msgid": "Replace the receipt",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Search stations",
+   "msgid": "Search stations",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Station",
+   "msgid": "Station",
+   "files": [
+    "src/components/fuel/fuel-tab.tsx",
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "The odometer reading looks off, so it waits in your Inbox for a look.",
+   "msgid": "The odometer reading looks off, so it waits in your Inbox for a look.",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "The odometer reading waits for review",
+   "msgid": "The odometer reading waits for review",
+   "files": [
+    "src/components/fuel/fuel-tab.tsx"
+   ]
+  },
+  {
+   "key": "To full",
+   "msgid": "To full",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Unit",
+   "msgid": "Unit",
+   "files": [
+    "src/components/fuel/fuel-tab.tsx",
+    "src/components/fuel/log-fuel-sheet.tsx",
+    "src/components/history/labels.ts",
+    "src/components/registries/convert-field-sheet.household.tsx",
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Uploading…",
+   "msgid": "Uploading…",
+   "files": [
+    "src/components/fuel/log-fuel-sheet.tsx",
+    "src/components/readings/log-reading-sheet.tsx",
+    "src/components/services/log-service-sheet.tsx",
+    "src/components/things/upload.tsx"
+   ]
+  },
+  {
+   "key": "US gallons",
+   "msgid": "US gallons",
+   "files": [
+    "src/components/fuel/labels.tsx"
+   ]
+  },
+  {
+   "key": "Use the arrow keys to move between points.",
+   "msgid": "Use the arrow keys to move between points.",
+   "files": [
+    "src/components/fuel/fuel-trends.tsx"
+   ]
+  }
+ ]
+}

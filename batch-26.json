@@ -1,0 +1,1981 @@
+{
+ "batch": "26",
+ "areas": [
+  "src/routes/_app"
+ ],
+ "messages": [
+  {
+   "key": "Last day",
+   "msgid": "Last day",
+   "files": [
+    "src/routes/_app/settings.location.$id.invite.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Last good backup {lastOk}. The next good run resolves this alert.",
+   "msgid": "Last good backup {lastOk}. The next good run resolves this alert.",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx"
+   ]
+  },
+  {
+   "key": "Last restore drill {last}. A new drill resolves this alert.",
+   "msgid": "Last restore drill {last}. A new drill resolves this alert.",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx"
+   ]
+  },
+  {
+   "key": "Last used",
+   "msgid": "Last used",
+   "files": [
+    "src/routes/_app/assistant.index.tsx"
+   ]
+  },
+  {
+   "key": "Lend a thing from its page, and it shows here with who has it and when it's due back.",
+   "msgid": "Lend a thing from its page, and it shows here with who has it and when it's due back.",
+   "files": [
+    "src/routes/_app/lending.tsx"
+   ]
+  },
+  {
+   "key": "Lending is off in your locations",
+   "msgid": "Lending is off in your locations",
+   "files": [
+    "src/routes/_app/lending.tsx"
+   ]
+  },
+  {
+   "key": "Link expires {expires}",
+   "msgid": "Link expires {expires}",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Loading backups",
+   "msgid": "Loading backups",
+   "files": [
+    "src/routes/_app/admin.backups.tsx"
+   ]
+  },
+  {
+   "key": "Loading recent batches",
+   "msgid": "Loading recent batches",
+   "files": [
+    "src/routes/_app/labels.tsx"
+   ]
+  },
+  {
+   "key": "Loading types",
+   "msgid": "Loading types",
+   "files": [
+    "src/routes/_app/settings.account.types.tsx"
+   ]
+  },
+  {
+   "key": "Loading what needs you",
+   "msgid": "Loading what needs you",
+   "files": [
+    "src/routes/_app/index.tsx"
+   ]
+  },
+  {
+   "key": "Loading your devices",
+   "msgid": "Loading your devices",
+   "files": [
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Loading your locations",
+   "msgid": "Loading your locations",
+   "files": [
+    "src/routes/_app/index.tsx",
+    "src/routes/_app/settings.device.tsx"
+   ]
+  },
+  {
+   "key": "Location icon",
+   "msgid": "Location icon",
+   "files": [
+    "src/routes/_app/settings.location.$id.general.tsx"
+   ]
+  },
+  {
+   "key": "Location name",
+   "msgid": "Location name",
+   "files": [
+    "src/routes/_app/settings.location.$id.general.tsx"
+   ]
+  },
+  {
+   "key": "Lock Kept with a PIN, and keep a location available offline.",
+   "msgid": "Lock Kept with a PIN, and keep a location available offline.",
+   "files": [
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Look up products Kept doesn't know by their barcode",
+   "msgid": "Look up products Kept doesn't know by their barcode",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "Mail",
+   "msgid": "Mail",
+   "files": [
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "Mail isn't configured",
+   "msgid": "Mail isn't configured",
+   "files": [
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "Make {who} an instance admin?",
+   "msgid": "Make {who} an instance admin?",
+   "files": [
+    "src/routes/_app/admin.admins.tsx"
+   ]
+  },
+  {
+   "key": "Make admin",
+   "msgid": "Make admin",
+   "files": [
+    "src/routes/_app/admin.admins.tsx"
+   ]
+  },
+  {
+   "key": "Make someone an admin",
+   "msgid": "Make someone an admin",
+   "files": [
+    "src/routes/_app/admin.admins.tsx"
+   ]
+  },
+  {
+   "key": "Make someone else an admin first, then remove {who}.",
+   "msgid": "Make someone else an admin first, then remove {who}.",
+   "files": [
+    "src/routes/_app/admin.admins.tsx"
+   ]
+  },
+  {
+   "key": "Manage",
+   "msgid": "Manage",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Manage {who}",
+   "msgid": "Manage {who}",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Managed account",
+   "msgid": "Managed account",
+   "files": [
+    "src/routes/_app/admin.users.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Managed account, by {by}",
+   "msgid": "Managed account, by {by}",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Managed and disabled accounts can't be admins.",
+   "msgid": "Managed and disabled accounts can't be admins.",
+   "files": [
+    "src/routes/_app/admin.admins.tsx"
+   ]
+  },
+  {
+   "key": "member of {n}",
+   "msgid": "member of {n}",
+   "files": [
+    "src/routes/_app/admin.users.tsx"
+   ]
+  },
+  {
+   "key": "Members and roles",
+   "msgid": "Members and roles",
+   "files": [
+    "src/routes/_app/loc.$id.tsx"
+   ]
+  },
+  {
+   "key": "Members can open {name} with only their password again.",
+   "msgid": "Members can open {name} with only their password again.",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Members who haven't set up two-factor or a passkey can't open {name} until they do.",
+   "msgid": "Members who haven't set up two-factor or a passkey can't open {name} until they do.",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Merge into another place",
+   "msgid": "Merge into another place",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Move {name} into…",
+   "msgid": "Move {name} into…",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Move into",
+   "msgid": "Move into",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Move to the top level",
+   "msgid": "Move to the top level",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Moved into {where}",
+   "msgid": "Moved into {where}",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Moved to the top level",
+   "msgid": "Moved to the top level",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Name, brand, serial or ID",
+   "msgid": "Name, brand, serial or ID",
+   "files": [
+    "src/routes/_app/search.tsx"
+   ]
+  },
+  {
+   "key": "Needs {needs}",
+   "msgid": "Needs {needs}",
+   "files": [
+    "src/routes/_app/settings.location.$id.track.tsx"
+   ]
+  },
+  {
+   "key": "Needs {needs}, off in this location",
+   "msgid": "Needs {needs}, off in this location",
+   "files": [
+    "src/routes/_app/settings.location.$id.track.tsx"
+   ]
+  },
+  {
+   "key": "Needs a connection: completing, snoozing and changing schedules wait until you're back online.",
+   "msgid": "Needs a connection: completing, snoozing and changing schedules wait until you're back online.",
+   "files": [
+    "src/routes/_app/schedules.tsx"
+   ]
+  },
+  {
+   "key": "Needs a connection: marking things returned waits until you're back online.",
+   "msgid": "Needs a connection: marking things returned waits until you're back online.",
+   "files": [
+    "src/routes/_app/lending.tsx"
+   ]
+  },
+  {
+   "key": "Needs email set up on this server",
+   "msgid": "Needs email set up on this server",
+   "files": [
+    "src/routes/_app/settings.location.$id.invite.tsx"
+   ]
+  },
+  {
+   "key": "New amounts default to this. Existing amounts keep theirs; converted totals need Account → Exchange rates.",
+   "msgid": "New amounts default to this. Existing amounts keep theirs; converted totals need Account → Exchange rates.",
+   "files": [
+    "src/routes/_app/settings.location.$id.general.tsx"
+   ]
+  },
+  {
+   "key": "New one-time code",
+   "msgid": "New one-time code",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "New versions",
+   "msgid": "New versions",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "Next time you sign in, Kept asks for a code from your app.",
+   "msgid": "Next time you sign in, Kept asks for a code from your app.",
+   "files": [
+    "src/routes/_app/settings.two-factor.tsx"
+   ]
+  },
+  {
+   "key": "No activity matches",
+   "msgid": "No activity matches",
+   "files": [
+    "src/routes/_app/activity.tsx"
+   ]
+  },
+  {
+   "key": "No backup for more than 36 hours",
+   "msgid": "No backup for more than 36 hours",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx"
+   ]
+  },
+  {
+   "key": "No backup has finished yet. The next good run resolves this alert.",
+   "msgid": "No backup has finished yet. The next good run resolves this alert.",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx"
+   ]
+  },
+  {
+   "key": "No backup has succeeded yet. The next good run resolves this alert.",
+   "msgid": "No backup has succeeded yet. The next good run resolves this alert.",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx"
+   ]
+  },
+  {
+   "key": "No check for due reminders has finished yet, so nobody gets reminders.",
+   "msgid": "No check for due reminders has finished yet, so nobody gets reminders.",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx",
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "No currencies",
+   "msgid": "No currencies",
+   "files": [
+    "src/routes/_app/admin.currencies.tsx"
+   ]
+  },
+  {
+   "key": "No end date",
+   "msgid": "No end date",
+   "files": [
+    "src/routes/_app/settings.location.$id.invite.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "No failed jobs",
+   "msgid": "No failed jobs",
+   "files": [
+    "src/routes/_app/admin.jobs.tsx"
+   ]
+  },
+  {
+   "key": "No location to print labels for",
+   "msgid": "No location to print labels for",
+   "files": [
+    "src/routes/_app/labels.tsx"
+   ]
+  },
+  {
+   "key": "No pending invites",
+   "msgid": "No pending invites",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "No restore drill yet. A drill resolves this alert.",
+   "msgid": "No restore drill yet. A drill resolves this alert.",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx"
+   ]
+  },
+  {
+   "key": "No target",
+   "msgid": "No target",
+   "files": [
+    "src/routes/_app/admin.backups.tsx"
+   ]
+  },
+  {
+   "key": "No two-factor",
+   "msgid": "No two-factor",
+   "files": [
+    "src/routes/_app/admin.users.tsx"
+   ]
+  },
+  {
+   "key": "No two-factor yet, so {name} is hidden for them",
+   "msgid": "No two-factor yet, so {name} is hidden for them",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "No users yet",
+   "msgid": "No users yet",
+   "files": [
+    "src/routes/_app/admin.users.tsx"
+   ]
+  },
+  {
+   "key": "None open",
+   "msgid": "None open",
+   "files": [
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "None. Kept answers only at its own address.",
+   "msgid": "None. Kept answers only at its own address.",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "Not answering",
+   "msgid": "Not answering",
+   "files": [
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "Not confirmed",
+   "msgid": "Not confirmed",
+   "files": [
+    "src/routes/_app/labels.tsx"
+   ]
+  },
+  {
+   "key": "Not printed",
+   "msgid": "Not printed",
+   "files": [
+    "src/routes/_app/labels.tsx"
+   ]
+  },
+  {
+   "key": "Not set up yet: {names}",
+   "msgid": "Not set up yet: {names}",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Nothing has happened yet",
+   "msgid": "Nothing has happened yet",
+   "files": [
+    "src/routes/_app/activity.tsx"
+   ]
+  },
+  {
+   "key": "Nothing lent or borrowed",
+   "msgid": "Nothing lent or borrowed",
+   "files": [
+    "src/routes/_app/lending.tsx"
+   ]
+  },
+  {
+   "key": "Nothing needs you",
+   "msgid": "Nothing needs you",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx"
+   ]
+  },
+  {
+   "key": "Nothing runs out soon",
+   "msgid": "Nothing runs out soon",
+   "files": [
+    "src/routes/_app/expiring.tsx"
+   ]
+  },
+  {
+   "key": "Notification settings",
+   "msgid": "Notification settings",
+   "files": [
+    "src/routes/_app/notifications.tsx"
+   ]
+  },
+  {
+   "key": "Off. A scanned product barcode finds only what Kept already holds.",
+   "msgid": "Off. A scanned product barcode finds only what Kept already holds.",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "Off. An AI provider's address must be on the public internet.",
+   "msgid": "Off. An AI provider's address must be on the public internet.",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "Off. Kept never asks; check the releases page yourself.",
+   "msgid": "Off. Kept never asks; check the releases page yourself.",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "Off. One photo, one thing.",
+   "msgid": "Off. One photo, one thing.",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "Off. Only the owner changes this.",
+   "msgid": "Off. Only the owner changes this.",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Old host name",
+   "msgid": "Old host name",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "On Home until every step is done.",
+   "msgid": "On Home until every step is done.",
+   "files": [
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "On once an AI provider is connected. Turn off to keep {name} out of AI.",
+   "msgid": "On once an AI provider is connected. Turn off to keep {name} out of AI.",
+   "files": [
+    "src/routes/_app/settings.location.$id.track.tsx"
+   ]
+  },
+  {
+   "key": "On your phone",
+   "msgid": "On your phone",
+   "files": [
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "On: a location uses it",
+   "msgid": "On: a location uses it",
+   "files": [
+    "src/routes/_app/admin.currencies.tsx"
+   ]
+  },
+  {
+   "key": "On. A scanned product barcode Kept doesn't know is looked up in Open Food Facts, Open Products Facts and Open Beauty Facts. Only the barcode is sent.",
+   "msgid": "On. A scanned product barcode Kept doesn't know is looked up in Open Food Facts, Open Products Facts and Open Beauty Facts. Only the barcode is sent.",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "On. An OpenAI-compatible AI provider can be on this server's own network, like a model you run at home.",
+   "msgid": "On. An OpenAI-compatible AI provider can be on this server's own network, like a model you run at home.",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "On. Each thing AI finds in a photo becomes its own draft, with its own picture cut from the photo.",
+   "msgid": "On. Each thing AI finds in a photo becomes its own draft, with its own picture cut from the photo.",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "On. Once a day the server asks GitHub for Kept's newest release, sending nothing but the request. Admin → Status says when one is out.",
+   "msgid": "On. Once a day the server asks GitHub for Kept's newest release, sending nothing but the request. Admin → Status says when one is out.",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "On. Only the owner changes this.",
+   "msgid": "On. Only the owner changes this.",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Once Kept is installed it's in the Share sheet. Share photos or PDFs to it from any app, and they open in Capture.",
+   "msgid": "Once Kept is installed it's in the Share sheet. Share photos or PDFs to it from any app, and they open in Capture.",
+   "files": [
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "One after another, on the real screens. Stop any time.",
+   "msgid": "One after another, on the real screens. Stop any time.",
+   "files": [
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "One at a time with the move picker, or use Select below to move several at once.",
+   "msgid": "One at a time with the move picker, or use Select below to move several at once.",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "One file per location: everything in it, the original photos and documents, and a copy you can read without Kept. Import it into this Kept or another one.",
+   "msgid": "One file per location: everything in it, the original photos and documents, and a copy you can read without Kept. Import it into this Kept or another one.",
+   "files": [
+    "src/routes/_app/settings.export.tsx"
+   ]
+  },
+  {
+   "key": "One use. Works for 7 days, until {expires}.",
+   "msgid": "One use. Works for 7 days, until {expires}.",
+   "files": [
+    "src/routes/_app/settings.location.$id.invite.tsx"
+   ]
+  },
+  {
+   "key": "One-time code",
+   "msgid": "One-time code",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx",
+    "src/routes/signin/code.tsx"
+   ]
+  },
+  {
+   "key": "Only for a server you host yourself. While this is on, anyone who can add an AI provider, and any location's admin through a webhook, can make this server send requests to machines on its network, such as your router or other services. A webhook's test shows the status they answer with. The Homebox import and OIDC sign-in can reach that network too.",
+   "msgid": "Only for a server you host yourself. While this is on, anyone who can add an AI provider, and any location's admin through a webhook, can make this server send requests to machines on its network, such as your router or other services. A webhook's test shows the status they answer with. The Homebox import and OIDC sign-in can reach that network too.",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "Only say yes once the two keys from kept admin recovery-kit are stored away from this server. Kept can't check.",
+   "msgid": "Only say yes once the two keys from kept admin recovery-kit are stored away from this server. Kept can't check.",
+   "files": [
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "Only the name, like kept.home.example.",
+   "msgid": "Only the name, like kept.home.example.",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "Only the owner changes admins",
+   "msgid": "Only the owner changes admins",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Only the owner of {who}’s home location, or whoever created the account while still an admin there, can give {who} a new code.",
+   "msgid": "Only the owner of {who}’s home location, or whoever created the account while still an admin there, can give {who} a new code.",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Only you see these. Restore one to bring it back with everything in it and everyone who had access.",
+   "msgid": "Only you see these. Restore one to bring it back with everything in it and everyone who had access.",
+   "files": [
+    "src/routes/_app/settings.locations.tsx"
+   ]
+  },
+  {
+   "key": "Open the invite link they sent you, or scan its QR code with this phone's camera.",
+   "msgid": "Open the invite link they sent you, or scan its QR code with this phone's camera.",
+   "files": [
+    "src/routes/_app/index.tsx"
+   ]
+  },
+  {
+   "key": "Open. New accounts get only their Personal location.",
+   "msgid": "Open. New accounts get only their Personal location.",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "Opening the camera",
+   "msgid": "Opening the camera",
+   "files": [
+    "src/routes/_app/capture.tsx",
+    "src/routes/_app/scan.tsx"
+   ]
+  },
+  {
+   "key": "Order of the places here",
+   "msgid": "Order of the places here",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Out now",
+   "msgid": "Out now",
+   "files": [
+    "src/routes/_app/lending.tsx"
+   ]
+  },
+  {
+   "key": "Out: lent",
+   "msgid": "Out: lent",
+   "files": [
+    "src/routes/_app/lending.tsx"
+   ]
+  },
+  {
+   "key": "Over plain HTTP, not renewed. <0/> makes it longer.",
+   "msgid": "Over plain HTTP, not renewed. <0/> makes it longer.",
+   "files": [
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "Over plain HTTP, set by <0/>. Renewed as it is used.",
+   "msgid": "Over plain HTTP, set by <0/>. Renewed as it is used.",
+   "files": [
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "owns {n}",
+   "msgid": "owns {n}",
+   "files": [
+    "src/routes/_app/admin.users.tsx"
+   ]
+  },
+  {
+   "key": "Owns {name}",
+   "msgid": "Owns {name}",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Paperwork is off in every location. An admin turns it on in What to track.",
+   "msgid": "Paperwork is off in every location. An admin turns it on in What to track.",
+   "files": [
+    "src/routes/_app/paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Past counts",
+   "msgid": "Past counts",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Pending invites",
+   "msgid": "Pending invites",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Pick a type",
+   "msgid": "Pick a type",
+   "files": [
+    "src/routes/_app/settings.account.types.tsx"
+   ]
+  },
+  {
+   "key": "Preset for {name}",
+   "msgid": "Preset for {name}",
+   "files": [
+    "src/routes/_app/settings.location.$id.track.tsx"
+   ]
+  },
+  {
+   "key": "print a label",
+   "msgid": "print a label",
+   "files": [
+    "src/routes/_app/index.tsx"
+   ]
+  },
+  {
+   "key": "Print labels for what's in here that never had one printed",
+   "msgid": "Print labels for what's in here that never had one printed",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Printed",
+   "msgid": "Printed",
+   "files": [
+    "src/routes/_app/labels.tsx"
+   ]
+  },
+  {
+   "key": "Printed OK",
+   "msgid": "Printed OK",
+   "files": [
+    "src/routes/_app/labels.tsx"
+   ]
+  },
+  {
+   "key": "Printing labels is for members and admins of this location.",
+   "msgid": "Printing labels is for members and admins of this location.",
+   "files": [
+    "src/routes/_app/labels.tsx"
+   ]
+  },
+  {
+   "key": "Private addresses",
+   "msgid": "Private addresses",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "private key saved",
+   "msgid": "private key saved",
+   "files": [
+    "src/routes/_app/admin.backups.tsx"
+   ]
+  },
+  {
+   "key": "Put it inside another place in {locationName}",
+   "msgid": "Put it inside another place in {locationName}",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "QR code for the invite link",
+   "msgid": "QR code for the invite link",
+   "files": [
+    "src/routes/_app/settings.location.$id.invite.tsx"
+   ]
+  },
+  {
+   "key": "Queued again",
+   "msgid": "Queued again",
+   "files": [
+    "src/routes/_app/admin.jobs.tsx"
+   ]
+  },
+  {
+   "key": "Readings due",
+   "msgid": "Readings due",
+   "files": [
+    "src/routes/_app/expiring.tsx"
+   ]
+  },
+  {
+   "key": "Receipts, manuals and warranty cards added to things, and the lease or insurance added to a location or a room, all show here.",
+   "msgid": "Receipts, manuals and warranty cards added to things, and the lease or insurance added to a location or a room, all show here.",
+   "files": [
+    "src/routes/_app/paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Recent batches",
+   "msgid": "Recent batches",
+   "files": [
+    "src/routes/_app/labels.tsx"
+   ]
+  },
+  {
+   "key": "Recent searches",
+   "msgid": "Recent searches",
+   "files": [
+    "src/routes/_app/search.tsx"
+   ]
+  },
+  {
+   "key": "Recently deleted",
+   "msgid": "Recently deleted",
+   "files": [
+    "src/routes/_app/settings.locations.tsx"
+   ]
+  },
+  {
+   "key": "Recovery kit",
+   "msgid": "Recovery kit",
+   "files": [
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "Reminders and alerts",
+   "msgid": "Reminders and alerts",
+   "files": [
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Reminders have stopped going out",
+   "msgid": "Reminders have stopped going out",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx",
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "Remove {host}",
+   "msgid": "Remove {host}",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "Remove {roomName}",
+   "msgid": "Remove {roomName}",
+   "files": [
+    "src/routes/_app/locations.new.tsx"
+   ]
+  },
+  {
+   "key": "Remove {who} as admin",
+   "msgid": "Remove {who} as admin",
+   "files": [
+    "src/routes/_app/admin.admins.tsx"
+   ]
+  },
+  {
+   "key": "Remove {who} as an instance admin?",
+   "msgid": "Remove {who} as an instance admin?",
+   "files": [
+    "src/routes/_app/admin.admins.tsx"
+   ]
+  },
+  {
+   "key": "Remove {who} from {place}?",
+   "msgid": "Remove {who} from {place}?",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Remove as admin",
+   "msgid": "Remove as admin",
+   "files": [
+    "src/routes/_app/admin.admins.tsx"
+   ]
+  },
+  {
+   "key": "Rename {current}",
+   "msgid": "Rename {current}",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Renamed to {trimmed}",
+   "msgid": "Renamed to {trimmed}",
+   "files": [
+    "src/routes/_app/settings.location.$id.general.tsx"
+   ]
+  },
+  {
+   "key": "Renewed as it is used.",
+   "msgid": "Renewed as it is used.",
+   "files": [
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "Renewed as it is used. <0/> has no effect over HTTPS.",
+   "msgid": "Renewed as it is used. <0/> has no effect over HTTPS.",
+   "files": [
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "Require two-factor",
+   "msgid": "Require two-factor",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Require two-factor for {name}?",
+   "msgid": "Require two-factor for {name}?",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Reset two-factor",
+   "msgid": "Reset two-factor",
+   "files": [
+    "src/routes/_app/admin.users.tsx"
+   ]
+  },
+  {
+   "key": "Reset two-factor for {who}?",
+   "msgid": "Reset two-factor for {who}?",
+   "files": [
+    "src/routes/_app/admin.users.tsx"
+   ]
+  },
+  {
+   "key": "Resolved",
+   "msgid": "Resolved",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx"
+   ]
+  },
+  {
+   "key": "Resolved {resolvedAt}",
+   "msgid": "Resolved {resolvedAt}",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx"
+   ]
+  },
+  {
+   "key": "Restore {name}",
+   "msgid": "Restore {name}",
+   "files": [
+    "src/routes/_app/settings.locations.tsx",
+    "src/routes/_app/trash.tsx"
+   ]
+  },
+  {
+   "key": "Revoke this invite?",
+   "msgid": "Revoke this invite?",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Room or spot {n}",
+   "msgid": "Room or spot {n}",
+   "files": [
+    "src/routes/_app/locations.new.tsx"
+   ]
+  },
+  {
+   "key": "Rooms in {name}",
+   "msgid": "Rooms in {name}",
+   "files": [
+    "src/routes/_app/locations.new.tsx"
+   ]
+  },
+  {
+   "key": "Running as a Home Assistant app",
+   "msgid": "Running as a Home Assistant app",
+   "files": [
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "Runs",
+   "msgid": "Runs",
+   "files": [
+    "src/routes/_app/admin.backups.tsx"
+   ]
+  },
+  {
+   "key": "Save contact",
+   "msgid": "Save contact",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "Scan a blank label you've stuck on it",
+   "msgid": "Scan a blank label you've stuck on it",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Scan every label in {name} in one walk",
+   "msgid": "Scan every label in {name} in one walk",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Scan with their phone",
+   "msgid": "Scan with their phone",
+   "files": [
+    "src/routes/_app/settings.location.$id.invite.tsx"
+   ]
+  },
+  {
+   "key": "Schedules are off in your locations",
+   "msgid": "Schedules are off in your locations",
+   "files": [
+    "src/routes/_app/schedules.tsx"
+   ]
+  },
+  {
+   "key": "Search activity",
+   "msgid": "Search activity",
+   "files": [
+    "src/routes/_app/activity.tsx"
+   ]
+  },
+  {
+   "key": "Search by code or name",
+   "msgid": "Search by code or name",
+   "files": [
+    "src/routes/_app/admin.currencies.tsx"
+   ]
+  },
+  {
+   "key": "Search by name or thing",
+   "msgid": "Search by name or thing",
+   "files": [
+    "src/routes/_app/schedules.tsx"
+   ]
+  },
+  {
+   "key": "Search by name, a name it's also called, its brand, model or serial, or the 6-character ID on its label, in English or Arabic. Filters narrow it to a place, a type or a tag.",
+   "msgid": "Search by name, a name it's also called, its brand, model or serial, or the 6-character ID on its label, in English or Arabic. Filters narrow it to a place, a type or a tag.",
+   "files": [
+    "src/routes/_app/search.tsx"
+   ]
+  },
+  {
+   "key": "Search by thing or person",
+   "msgid": "Search by thing or person",
+   "files": [
+    "src/routes/_app/lending.tsx"
+   ]
+  },
+  {
+   "key": "Search currencies",
+   "msgid": "Search currencies",
+   "files": [
+    "src/routes/_app/admin.currencies.tsx"
+   ]
+  },
+  {
+   "key": "Search everything",
+   "msgid": "Search everything",
+   "files": [
+    "src/routes/_app/search.tsx"
+   ]
+  },
+  {
+   "key": "Search loans",
+   "msgid": "Search loans",
+   "files": [
+    "src/routes/_app/lending.tsx"
+   ]
+  },
+  {
+   "key": "Search schedules",
+   "msgid": "Search schedules",
+   "files": [
+    "src/routes/_app/schedules.tsx"
+   ]
+  },
+  {
+   "key": "Search the trash",
+   "msgid": "Search the trash",
+   "files": [
+    "src/routes/_app/trash.tsx"
+   ]
+  },
+  {
+   "key": "Search your paperwork",
+   "msgid": "Search your paperwork",
+   "files": [
+    "src/routes/_app/paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Search your questions and answers",
+   "msgid": "Search your questions and answers",
+   "files": [
+    "src/routes/_app/assistant.index.tsx"
+   ]
+  },
+  {
+   "key": "secret key saved",
+   "msgid": "secret key saved",
+   "files": [
+    "src/routes/_app/admin.backups.tsx"
+   ]
+  },
+  {
+   "key": "Send by email",
+   "msgid": "Send by email",
+   "files": [
+    "src/routes/_app/settings.location.$id.invite.tsx"
+   ]
+  },
+  {
+   "key": "Sending",
+   "msgid": "Sending",
+   "files": [
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "Sessions and devices",
+   "msgid": "Sessions and devices",
+   "files": [
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Set aside",
+   "msgid": "Set aside",
+   "files": [
+    "src/routes/_app/labels.tsx"
+   ]
+  },
+  {
+   "key": "Set by the environment",
+   "msgid": "Set by the environment",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "Several things in one photo",
+   "msgid": "Several things in one photo",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "Share a link or a QR code. Choose what they can do and for how long.",
+   "msgid": "Share a link or a QR code. Choose what they can do and for how long.",
+   "files": [
+    "src/routes/_app/index.tsx"
+   ]
+  },
+  {
+   "key": "Share into Kept",
+   "msgid": "Share into Kept",
+   "files": [
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "Share…",
+   "msgid": "Share…",
+   "files": [
+    "src/routes/_app/settings.location.$id.invite.tsx"
+   ]
+  },
+  {
+   "key": "Show it again",
+   "msgid": "Show it again",
+   "files": [
+    "src/routes/_app/loc.$id.tsx"
+   ]
+  },
+  {
+   "key": "Show steps",
+   "msgid": "Show steps",
+   "files": [
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "Show the recipe",
+   "msgid": "Show the recipe",
+   "files": [
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "Shown in the menu, on Home and wherever this location is listed. Without one, the kind's icon shows.",
+   "msgid": "Shown in the menu, on Home and wherever this location is listed. Without one, the kind's icon shows.",
+   "files": [
+    "src/routes/_app/settings.location.$id.general.tsx"
+   ]
+  },
+  {
+   "key": "Sign {who} out everywhere?",
+   "msgid": "Sign {who} out everywhere?",
+   "files": [
+    "src/routes/_app/admin.users.tsx"
+   ]
+  },
+  {
+   "key": "Sign out {title}?",
+   "msgid": "Sign out {title}?",
+   "files": [
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Sign out everywhere",
+   "msgid": "Sign out everywhere",
+   "files": [
+    "src/routes/_app/admin.users.tsx"
+   ]
+  },
+  {
+   "key": "Sign out of all other devices",
+   "msgid": "Sign out of all other devices",
+   "files": [
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Sign out of every other device?",
+   "msgid": "Sign out of every other device?",
+   "files": [
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Sign out others",
+   "msgid": "Sign out others",
+   "files": [
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Sign-in length",
+   "msgid": "Sign-in length",
+   "files": [
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "Sign-up",
+   "msgid": "Sign-up",
+   "files": [
+    "src/routes/_app/admin.settings.tsx",
+    "src/routes/_app/admin.tsx"
+   ]
+  },
+  {
+   "key": "Signed in {since}",
+   "msgid": "Signed in {since}",
+   "files": [
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Signed out {title}",
+   "msgid": "Signed out {title}",
+   "files": [
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Signed out of your other devices",
+   "msgid": "Signed out of your other devices",
+   "files": [
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Skip keeps only Unplaced. You can add rooms later from the location.",
+   "msgid": "Skip keeps only Unplaced. You can add rooms later from the location.",
+   "files": [
+    "src/routes/_app/locations.new.tsx"
+   ]
+  },
+  {
+   "key": "So it can be carried, with what's in it, as one thing",
+   "msgid": "So it can be carried, with what's in it, as one thing",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Something not working?",
+   "msgid": "Something not working?",
+   "files": [
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "Stick them on now, name them on the first scan. {b} unclaimed here.",
+   "msgid": "Stick them on now, name them on the first scan. {b} unclaimed here.",
+   "files": [
+    "src/routes/_app/labels.tsx"
+   ]
+  },
+  {
+   "key": "Stop being an instance admin?",
+   "msgid": "Stop being an instance admin?",
+   "files": [
+    "src/routes/_app/admin.admins.tsx"
+   ]
+  },
+  {
+   "key": "Stop requiring",
+   "msgid": "Stop requiring",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Stop requiring two-factor for {name}?",
+   "msgid": "Stop requiring two-factor for {name}?",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Take the tour",
+   "msgid": "Take the tour",
+   "files": [
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "Tell your own server when things change here.",
+   "msgid": "Tell your own server when things change here.",
+   "files": [
+    "src/routes/_app/settings.connections.tsx"
+   ]
+  },
+  {
+   "key": "Templates for",
+   "msgid": "Templates for",
+   "files": [
+    "src/routes/_app/settings.account.templates.tsx"
+   ]
+  },
+  {
+   "key": "That account can't be made an admin now. Reload and try again.",
+   "msgid": "That account can't be made an admin now. Reload and try again.",
+   "files": [
+    "src/routes/_app/admin.admins.tsx"
+   ]
+  },
+  {
+   "key": "That is this server's own address.",
+   "msgid": "That is this server's own address.",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "That name is already listed.",
+   "msgid": "That name is already listed.",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "The backup disk is {used}% full.",
+   "msgid": "The backup disk is {used}% full.",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx"
+   ]
+  },
+  {
+   "key": "The checklist is back on Home",
+   "msgid": "The checklist is back on Home",
+   "files": [
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "The data disk is {used}% full.",
+   "msgid": "The data disk is {used}% full.",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx"
+   ]
+  },
+  {
+   "key": "The databases ask each app for a contact. Kept sends this email with each lookup, and nothing else about you.",
+   "msgid": "The databases ask each app for a contact. Kept sends this email with each lookup, and nothing else about you.",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "The key was rotated or the backup settings changed, so the kit you have can't restore everything. Download it again and replace the old one.",
+   "msgid": "The key was rotated or the backup settings changed, so the kit you have can't restore everything. Download it again and replace the old one.",
+   "files": [
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "The latest backup looks too small",
+   "msgid": "The latest backup looks too small",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx"
+   ]
+  },
+  {
+   "key": "The link stops working. Anyone who hasn't opened it yet will need a new one.",
+   "msgid": "The link stops working. Anyone who hasn't opened it yet will need a new one.",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "The main address, where links, mail and passkeys stay. Also, set by <0/>:",
+   "msgid": "The main address, where links, mail and passkeys stay. Also, set by <0/>:",
+   "files": [
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "The main address. <0/> adds more.",
+   "msgid": "The main address. <0/> adds more.",
+   "files": [
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "The nightly backup failed",
+   "msgid": "The nightly backup failed",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx"
+   ]
+  },
+  {
+   "key": "The owner is told about every new managed account.",
+   "msgid": "The owner is told about every new managed account.",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "The people who run this server manage users, sign-up and jobs here. Ask one of them if something needs changing.",
+   "msgid": "The people who run this server manage users, sign-up and jobs here. Ask one of them if something needs changing.",
+   "files": [
+    "src/routes/_app/admin.tsx"
+   ]
+  },
+  {
+   "key": "The recovery kit changed since you downloaded it",
+   "msgid": "The recovery kit changed since you downloaded it",
+   "files": [
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "The trash is empty",
+   "msgid": "The trash is empty",
+   "files": [
+    "src/routes/_app/trash.tsx"
+   ]
+  },
+  {
+   "key": "The weekly backup check found a problem",
+   "msgid": "The weekly backup check found a problem",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx"
+   ]
+  },
+  {
+   "key": "Their access, and any tokens they make, stop on this date.",
+   "msgid": "Their access, and any tokens they make, stop on this date.",
+   "files": [
+    "src/routes/_app/settings.location.$id.invite.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Their access, and any tokens they make, stop on this date. It can't be later than your own, {capText}.",
+   "msgid": "Their access, and any tokens they make, stop on this date. It can't be later than your own, {capText}.",
+   "files": [
+    "src/routes/_app/settings.location.$id.invite.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Their authenticator and backup codes stop working, and they set two-factor up again at their next sign-in. They get an email about it.",
+   "msgid": "Their authenticator and backup codes stop working, and they set two-factor up again at their next sign-in. They get an email about it.",
+   "files": [
+    "src/routes/_app/admin.users.tsx"
+   ]
+  },
+  {
+   "key": "Then: {after}",
+   "msgid": "Then: {after}",
+   "files": [
+    "src/routes/_app/index.tsx"
+   ]
+  },
+  {
+   "key": "They add one in Sign-in and security",
+   "msgid": "They add one in Sign-in and security",
+   "files": [
+    "src/routes/_app/settings.location.$id.invite.tsx"
+   ]
+  },
+  {
+   "key": "Thing or place",
+   "msgid": "Thing or place",
+   "files": [
+    "src/routes/_app/schedules.tsx"
+   ]
+  },
+  {
+   "key": "Things captured with no place yet",
+   "msgid": "Things captured with no place yet",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "This device stays signed in. The others need your password or passkey again.",
+   "msgid": "This device stays signed in. The others need your password or passkey again.",
+   "files": [
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Time for a restore drill",
+   "msgid": "Time for a restore drill",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx"
+   ]
+  },
+  {
+   "key": "Timezone",
+   "msgid": "Timezone",
+   "files": [
+    "src/routes/_app/settings.location.$id.general.tsx"
+   ]
+  },
+  {
+   "key": "Tips",
+   "msgid": "Tips",
+   "files": [
+    "src/routes/_app/search.tsx"
+   ]
+  },
+  {
+   "key": "To ask everyone for two-factor, sign in with a passkey or your authenticator app first.",
+   "msgid": "To ask everyone for two-factor, sign in with a passkey or your authenticator app first.",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Tokens and connected apps let AI apps like Claude, and your own scripts, find and add your things. Each is limited to the locations you choose, and every change it makes is listed below with undo.",
+   "msgid": "Tokens and connected apps let AI apps like Claude, and your own scripts, find and add your things. Each is limited to the locations you choose, and every change it makes is listed below with undo.",
+   "files": [
+    "src/routes/_app/settings.connections.tsx"
+   ]
+  },
+  {
+   "key": "Transfer is in Location settings",
+   "msgid": "Transfer is in Location settings",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Trashed {when}",
+   "msgid": "Trashed {when}",
+   "files": [
+    "src/routes/_app/trash.tsx"
+   ]
+  },
+  {
+   "key": "Trashed {when} by <0>{by}</0>",
+   "msgid": "Trashed {when} by <0>{by}</0>",
+   "files": [
+    "src/routes/_app/trash.tsx"
+   ]
+  },
+  {
+   "key": "Trashed things and places wait here for 30 days, then go for good. Restore anything trashed by mistake.",
+   "msgid": "Trashed things and places wait here for 30 days, then go for good. Restore anything trashed by mistake.",
+   "files": [
+    "src/routes/_app/trash.tsx"
+   ]
+  },
+  {
+   "key": "Try other words, another person, kind or date, or clear a filter.",
+   "msgid": "Try other words, another person, kind or date, or clear a filter.",
+   "files": [
+    "src/routes/_app/activity.tsx"
+   ]
+  },
+  {
+   "key": "Turn it on where you lend or borrow things: who has what, and when it's due back. Nothing else changes.",
+   "msgid": "Turn it on where you lend or borrow things: who has what, and when it's due back. Nothing else changes.",
+   "files": [
+    "src/routes/_app/lending.tsx"
+   ]
+  },
+  {
+   "key": "Turn places into boxes…",
+   "msgid": "Turn places into boxes…",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Turning something off hides it here. Nothing is deleted.",
+   "msgid": "Turning something off hides it here. Nothing is deleted.",
+   "files": [
+    "src/routes/_app/settings.location.$id.track.tsx"
+   ]
+  },
+  {
+   "key": "Turns off: {offList}. Hidden, not deleted.",
+   "msgid": "Turns off: {offList}. Hidden, not deleted.",
+   "files": [
+    "src/routes/_app/settings.location.$id.track.tsx"
+   ]
+  },
+  {
+   "key": "Turns on: {onList}.",
+   "msgid": "Turns on: {onList}.",
+   "files": [
+    "src/routes/_app/settings.location.$id.track.tsx"
+   ]
+  },
+  {
+   "key": "Two-factor",
+   "msgid": "Two-factor",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Two-factor is on",
+   "msgid": "Two-factor is on",
+   "files": [
+    "src/routes/_app/settings.two-factor.tsx"
+   ]
+  },
+  {
+   "key": "two-factor required",
+   "msgid": "two-factor required",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Two-factor required",
+   "msgid": "Two-factor required",
+   "files": [
+    "src/routes/_app/loc.$id.tsx"
+   ]
+  },
+  {
+   "key": "ungrouped",
+   "msgid": "ungrouped",
+   "files": [
+    "src/routes/_app/assistant.index.tsx"
+   ]
+  },
+  {
+   "key": "Unknown device",
+   "msgid": "Unknown device",
+   "files": [
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Use Add here to put the first thing in <0>{name}</0>.",
+   "msgid": "Use Add here to put the first thing in <0>{name}</0>.",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Use the kind's icon",
+   "msgid": "Use the kind's icon",
+   "files": [
+    "src/routes/_app/settings.location.$id.general.tsx"
+   ]
+  },
+  {
+   "key": "Username",
+   "msgid": "Username",
+   "files": [
+    "src/routes/_app/settings.location.$id.members.tsx",
+    "src/routes/signin/code.tsx"
+   ]
+  },
+  {
+   "key": "Users",
+   "msgid": "Users",
+   "files": [
+    "src/routes/_app/admin.tsx"
+   ]
+  },
+  {
+   "key": "Uses the AI provider connected for {name}.",
+   "msgid": "Uses the AI provider connected for {name}.",
+   "files": [
+    "src/routes/_app/settings.location.$id.track.tsx"
+   ]
+  },
+  {
+   "key": "Vehicles is off in your locations",
+   "msgid": "Vehicles is off in your locations",
+   "files": [
+    "src/routes/_app/vehicles.tsx"
+   ]
+  },
+  {
+   "key": "Version",
+   "msgid": "Version",
+   "files": [
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "Version <0>{version}</0>: fixes and small improvements.",
+   "msgid": "Version <0>{version}</0>: fixes and small improvements.",
+   "files": [
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "Version <0>{version}</0>: its highlights.",
+   "msgid": "Version <0>{version}</0>: its highlights.",
+   "files": [
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "Versioning is off on the file bucket",
+   "msgid": "Versioning is off on the file bucket",
+   "files": [
+    "src/routes/_app/admin.alerts.tsx"
+   ]
+  },
+  {
+   "key": "viewer in {n}",
+   "msgid": "viewer in {n}",
+   "files": [
+    "src/routes/_app/admin.users.tsx"
+   ]
+  },
+  {
+   "key": "Warranties, documents like the lease or the home insurance, and things with an expiry date show here, soonest first.",
+   "msgid": "Warranties, documents like the lease or the home insurance, and things with an expiry date show here, soonest first.",
+   "files": [
+    "src/routes/_app/expiring.tsx"
+   ]
+  },
+  {
+   "key": "Was in",
+   "msgid": "Was in",
+   "files": [
+    "src/routes/_app/trash.tsx"
+   ]
+  },
+  {
+   "key": "Welcome, {name}",
+   "msgid": "Welcome, {name}",
+   "files": [
+    "src/routes/_app/index.tsx"
+   ]
+  },
+  {
+   "key": "What reaches you and how, for all your locations or one at a time.",
+   "msgid": "What reaches you and how, for all your locations or one at a time.",
+   "files": [
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "What should {displayName} track?",
+   "msgid": "What should {displayName} track?",
+   "files": [
+    "src/routes/_app/locations.new.tsx"
+   ]
+  },
+  {
+   "key": "What you trash waits here for 30 days, so a slip of the finger is never final.",
+   "msgid": "What you trash waits here for 30 days, so a slip of the finger is never final.",
+   "files": [
+    "src/routes/_app/trash.tsx"
+   ]
+  },
+  {
+   "key": "What your insurer asks for",
+   "msgid": "What your insurer asks for",
+   "files": [
+    "src/routes/_app/reports.$kind.tsx"
+   ]
+  },
+  {
+   "key": "What's this place called?",
+   "msgid": "What's this place called?",
+   "files": [
+    "src/routes/_app/locations.new.tsx"
+   ]
+  },
+  {
+   "key": "When AI fills in a thing here, it adds search words in each of these languages, so anyone can find it in their own.",
+   "msgid": "When AI fills in a thing here, it adds search words in each of these languages, so anyone can find it in their own.",
+   "files": [
+    "src/routes/_app/settings.location.$id.general.tsx"
+   ]
+  },
+  {
+   "key": "When Kept moves to a new address, list the old names here and point them at this server. A label printed under an old address still opens: the request is sent to this one.",
+   "msgid": "When Kept moves to a new address, list the old names here and point them at this server. A label printed under an old address still opens: the request is sent to this one.",
+   "files": [
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "When two places are really the same one",
+   "msgid": "When two places are really the same one",
+   "files": [
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "When you photograph a room, Kept cuts a picture for each thing it finds. Once you close the room in the inbox, the full photos are deleted, unless this is on: then they stay on the room's page.",
+   "msgid": "When you photograph a room, Kept cuts a picture for each thing it finds. Once you close the room in the inbox, the full photos are deleted, unless this is on: then they stay on the room's page.",
+   "files": [
+    "src/routes/_app/settings.location.$id.general.tsx"
+   ]
+  },
+  {
+   "key": "When you save",
+   "msgid": "When you save",
+   "files": [
+    "src/routes/_app/settings.location.$id.track.tsx"
+   ]
+  },
+  {
+   "key": "Where it was is still in the trash, so it's in the Unplaced area now.",
+   "msgid": "Where it was is still in the trash, so it's in the Unplaced area now.",
+   "files": [
+    "src/routes/_app/trash.tsx"
+   ]
+  }
+ ]
+}

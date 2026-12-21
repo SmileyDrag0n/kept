@@ -1,0 +1,277 @@
+# ru web PR: progress
+
+Branch `ru-language`, on upstream `main` bc38529f (2026-12-22, Polish included). Tools need Node
+and run from the repo root.
+
+## Step 1: wiring (done, committed on `ru-language`)
+
+`APP_LOCALES` (`packages/shared/src/app-locales.ts`) is the app's language list, ru included. Mail,
+reminders and PDFs have no Russian yet and are written in English. `builtin-names.ts` has `ru`
+optional until its names are written. The server's database tests have not been run locally.
+
+Expected red until the catalogue is translated: `ru-plurals.test.ts`, `separator.test.ts` (ru, the
+label maker lines), `check-i18n-extract.test.mjs` (ru: every msgstr written), `check-i18n` in
+`pnpm lint`.
+
+**Open:** «кВт·ч» fails `separator.test.ts` and `catalogue-words.test.ts`, which allow no middle dot
+in any catalogue. Ukrainian writes «кВт-год». Decide on «кВт-ч» or ask upstream for an exception.
+
+## Russian text owed after the glossary (each its own commit, reviewed)
+
+- `builtin-names.ts`: a ru name for every built-in type and field; make `ru` required; add `ru`
+  to `MORE` in `builtin-names.test.ts`.
+- `assistant/select.ts` (+ test): `Lang` gains ru, Russian topic keywords, ru in the
+  at-word-start list.
+- `catalogue-words.test.ts`: a ru row for 'Table' / 'Manual link' (glossary terms).
+
+## Wordings the plurals test already fixes (confirm in their batch)
+
+- `{0, plural, =0 {Not opened yet} one {Opened once} other {Opened # times}}` →
+  `{0, plural, =0 {Ещё не открывали} =1 {Открыто один раз} one {Открыто # раз} few {Открыто # раза} many {Открыто # раз} other {Открыто # раза}}`
+- `{0, plural, one {Every month} other {Every # months}}` →
+  `{0, plural, =1 {Ежемесячно} one {Каждые # месяц} few {Каждые # месяца} many {Каждые # месяцев} other {Каждые # месяца}}`
+  (uncertain: «Каждые 21 месяц» vs «Каждый 21 месяц»; chose the plural form, usual with numerals)
+
+## Step 3 tooling (ready)
+
+`node .tmp/ru/po.mjs build | merge NN | status`. 28 batches (`batch-01.json` … `batch-28.json`, ~280
+each, by source directory). Batch 28 is the 115 messages upstream added after the first split; the
+10 it removed are gone from batches 12 to 25. Don't run `batches` again: it would renumber them.
+
+## Step 2: glossary
+
+GLOSSARY.md APPROVED 2026-12-10 (all open choices settled). Helpers: `terms.mjs` (word counts),
+`pair.mjs <word>` (en → uk for short messages).
+
+## Batches
+
+Per batch: `node .tmp/ru/show.mjs NN [from-to]` to read; write `tr-NN.txt` (index|Russian);
+`node .tmp/ru/tr2out.mjs NN && node .tmp/ru/po.mjs merge NN`; `node .tmp/ru/shape.mjs`
+(shapes, `one` keeps #, «», —, …, ё); `node .tmp/ru/review.mjs NN` → `review-NN.md` for the
+reviewer. Then stop.
+
+### Batch 01: src/assistant + src/components (top level). APPROVED 2026-12-10
+
+Review change: Needs a connection → «Нужен интернет» (offline). Terms below now in GLOSSARY.
+
+280/280. Shape check clean. Uncertain, for the reviewer:
+- **rack → «стойка»** (19-inch equipment rack: U positions, half depth), not «стеллаж».
+  Glossary change proposed: стойка = equipment rack, стеллаж = shelving unit.
+- **thread → «беседа»** (assistant conversations). New term.
+- **Activity → «Журнал»** (the undo/audit feed). New term.
+- **Counts → «Подсчёты»**, Box checks → «Проверка коробок». New terms.
+- **email → «почта»** («Изменить почту», «адрес почты»). New term.
+- **Name → «Название»**: one msgid shared by 39 files, some about people (members, borrow
+  sheet). «Имя» would fit those, «Название» the rest.
+- **From / To → «От» / «До»**: shared by date, time and currency pickers and the assistant's
+  move card.
+- **Provider → «Провайдер»**: shared by the AI provider and the warranty provider.
+- **Seen it → «Видели»** (assistant verb: mark a thing seen). Avoids a gendered past.
+- `{width}-inch` → `{width}″` (rack width), avoiding дюйм/дюйма/дюймов after a number.
+- Person placeholders kept out of gendered past tenses: «Изменено с тех пор: <0>{0}</0>»,
+  «… уже перемещено (<1>{by}</1>)», «Кто одолжил», «Кому одолжено», «Включить может {who}.»
+- `{days} days` with no plural → «{days} дн.».
+- Mark done → «Отметить выполненным» (20 chars, longest button here).
+
+### Batch 02: src/components (top level, cont.) + components/admin (OIDC, embeddings). APPROVED 2026-12-10
+
+No review changes. Terms below now in GLOSSARY.
+
+280/280. Shape check clean. Uncertain, for the reviewer:
+- **Two-factor: «2FA» in buttons, headings and states** («Включить 2FA», «Выключить 2FA?»,
+  «2FA выключена»), the full «двухфакторная аутентификация» in sentences. The full term is 28
+  characters, and buttons would run to 38.
+- **Link / Unlink a sign-in → «Привязать» / «Отвязать»**; "Not linked" → «Не привязано».
+- **Leave {name} → «Покинуть локацию {name}»**: the noun keeps the name in the nominative.
+- Paperwork → «Документы»; Insights → «Аналитика»; Highlights → «Новинки»; Main (sidebar
+  group) → «Главное»; Tracking (sidebar group) → «Учёт»; Email-in → «Приём почты».
+- Presets quoted as «Основное» (Essentials) and «Дом» (Household): the preset names themselves
+  come in a later batch; keep them identical.
+- "Suggest where I am" (setting name, quoted in 211) → «Подсказывать, где я»: check against the
+  setting's own msgid when its batch comes.
+- Theme: Light / Dark / System → «Светлая» / «Тёмная» / «Как в системе»; units Metric /
+  Imperial → «Метрические» / «Имперские».
+- Location position (GPS) → «координаты» («Удалить координаты»); "Use where I am now" →
+  «Определить, где я».
+- I've saved them (backup codes) → «Коды сохранены» (avoids «сохранил(а)»).
+- Admin OIDC: Issuer → «Издатель (issuer)»; Callback URL / Redirect URI kept in English;
+  embeddings → «эмбеддинги»; MCP endpoint → «Адрес MCP».
+- Paths quoted in text ("Settings → AI → Advanced") written as «Настройки → ИИ → Дополнительно»:
+  confirm against those tabs' msgids when their batch comes.
+
+### Batch 03: components/admin (embeddings, end) + agenda + ai (usage, costs, keys). APPROVED 2026-12-10
+
+Review change: Cut off → «Ответ неполный». Kept stays masculine. Terms below now in GLOSSARY.
+
+280/280. Shape check clean. Uncertain, for the reviewer:
+- **AI call → «вызов»** (# вызов ИИ / вызова / вызовов); the request it belongs to stays
+  «запрос» («попытка {0} запроса»).
+- **cap and limit → «лимит»** (cap on money: «лимит расходов»; on tokens: «лимит токенов»);
+  budget → «бюджет»; the provider's price listing → «прайс-лист»; price table → «таблица цен».
+- **AI usage → «Расход ИИ»** (tab/heading), «Мой расход ИИ».
+- Reasoning effort High / Medium / Low / Minimal → «Высокий / Средний / Низкий / Минимальный».
+- Warranty kinds: Maker's / Store / Extended / Card cover / Insurance cover → «Гарантия
+  производителя / магазина», «Расширенная гарантия», «Защита по карте», «Страховое покрытие».
+- Agenda: Due {day} → «Срок: {day}»; Ran out → «Закончилось»; Runs out soon → «Скоро
+  закончится»; Low since {day} → «Мало с {day}».
+- nameplate → «табличка»; aliases → «другие названия» (as "Also called" in batch 01).
+- Possessive names kept nominative: «Аккаунт: {who}», «Личный ключ: <0>{payer}</0>»,
+  «… с аккаунта владельца (<1>{owner}</1>)», «ИИ здесь не работает. Поможет: {who}».
+- Outcome "OK" → «Успешно»; "Cut off" → «Обрезано»; "Invalid answer" → «Неверный ответ».
+- `"Test connection"` (quoted button name) → «Проверить подключение»: keep the button's own
+  msgid ("Test connection", a later batch) identical.
+
+### Batch 04: components/ai (end) + boxcheck + capture (start). APPROVED 2026-12-10
+
+No review changes; режим «Вещь» confirmed. Terms below now in GLOSSARY.
+
+280/280. Shape check clean. Uncertain, for the reviewer:
+- **Box check status "not here" → «нет на месте»**, "seen" → «на месте», "ticked" → «отмечено».
+  Counts as «Нет на месте: #», «На месте: #» (no gender agreement with the count).
+- **Capture counts as labels**: «Добавлено: #», «Синхронизировано: #»; "captured into {where}" →
+  «Добавлено: # (место: {where})» to keep the place's name nominative.
+- Capture batch → «серия» («Серия отменена»); draft → «черновик»; Discard → «Отбросить».
+- One fewer / One more (stepper) → «Убавить» / «Прибавить».
+- Who pays: "paid by {payer}" → «платит {payer}»; "homes" in key scope → «локации»
+  («все локации владельца {ownerName}»).
+- Outcomes: Rate-limited → «Ограничение частоты»; Timed out → «Время истекло»; Refused →
+  «Отклонено»; the truncated reason → «ответ пришёл не полностью» (matches «Ответ неполный»).
+- Reasoning effort → «Глубина рассуждений»; Re-run extraction → «Распознать заново».
+- Try again → «Повторить» (shared msgid, 9 files).
+- **Paths quoted in text**: "Admin → AI" / "Admin → Settings" → «Администрирование → ИИ / →
+  Настройки»; the nav item "Admin" comes in a later batch: keep it identical. "Thing mode" →
+  режим «Вещь»; section "Meters" → «Счётчики»; Inbox → «Входящие».
+
+### Batch 05: capture (end) + charts + claims + codes + condition (start). APPROVED 2026-12-10
+
+No review changes. Terms below now in GLOSSARY.
+
+254/254 (batch ends at a directory boundary). Shape check clean. Uncertain, for the reviewer:
+- **Condition report → «акт осмотра»** (the standard Russian term for a rental check-in or
+  check-out record); walk-through → «обход»; Move-in / Move-out → «Заезд» / «Выезд».
+- Condition grades Good / Fair / Poor / Damaged → «Хорошо / Средне / Плохо / Повреждено».
+- Started by / Finished by {name} → «Кто начал: …» / «Кто завершил: …» (no gendered verb).
+- **Claim status**: Open / In repair / Resolved / Rejected → «Открыто / В ремонте / Решено /
+  Отклонено»; the item's whereabouts: Still here / Gone for repair → «Пока у меня» / «Отдано в
+  ремонт»; the vendor row "At" → «Куда»; job card → «акт».
+- "Warranty saved you {saved}" → «Гарантия сэкономила вам {saved}».
+- **Try Kept** (the demo) → «демо Kept»: check against the "Try Kept" button when it comes.
+- Shared files: Keep / Keep as → «Сохранить» / «Сохранить как».
+- Shutter aria labels "Take photo: …" → «Снять: …».
+- Codes: format rule → «правило формата»; pattern → «шаблон»; asset ID → «ID актива»; asset
+  sticker → «инвентарная наклейка».
+- "Capture" quoted as a section → «Добавить»: check against the nav item.
+
+### Batch 06: connections + consumables + counts + device (app lock, offline) + documents (start). APPROVED 2026-12-10
+
+No review changes. Terms below now in GLOSSARY.
+
+280/280. Shape check clean. Uncertain, for the reviewer:
+- **Revoke → «Отозвать»**; Revoked → «Отозван»; Connected apps → «Подключённые приложения»;
+  Read only / Read and change → «Только чтение» / «Чтение и изменение».
+- **iOS Shortcuts** in Russian iOS terms: Shortcuts app → «Быстрые команды», a Shortcut →
+  «быстрая команда»; actions «Получить содержимое URL», «Запросить ввод», fields «Тело
+  запроса», «Заголовки», «Текущая дата».
+- **PIN → «PIN-код»**; app lock → «блокировка приложения»; Keep offline → «Хранить офлайн».
+- Counts: «Не хватает: #», «Нашлось снова: #», «Новых пропаж: #»; planned count → «плановый
+  подсчёт»; Counted by → «Кто считал:»; box check "by {name}" → «автор: {name}».
+- Consumables: «Осталось: #»; Low / Enough → «Мало» / «Достаточно»; "Keep at least" →
+  «Держать не меньше». The feature toggle "Things you run out of" is called «Расходники» here.
+- Sections quoted in text: What to track → «Что отслеживать»; Scan → «Сканировать»; Settings →
+  Connections → «Настройки → Подключения»: check against the nav items when they come.
+- Document kinds: Contract / Inspection / Insurance / Lease / Licence → «Договор / Осмотр /
+  Страховка / Аренда / Лицензия»; an expiring document → «документ со сроком»; term → «срок».
+- "Ended: the account was reclaimed" → «Завершено: аккаунт возвращён владельцу».
+
+### Batch 07: documents (end) + export + filters + fuel. APPROVED 2026-12-11
+
+Review change: passphrase → «фраза-пароль». Vendors «Продавцы» and fill «заправка» kept. Terms below now in GLOSSARY.
+
+279/279. Shape check clean. Uncertain, for the reviewer:
+- **Saved view → «подборка»** (Сохранить подборку, Сохранённые подборки, Закреплённые
+  подборки). «Представление» was the literal choice but ran to 25 characters on buttons.
+- Display options → «Параметры вида»; Layout → «Раскладка»; Group → «Группировать».
+- Filter operators: is any of / is none of / has all of → «любое из» / «ни одно из» / «содержит
+  все».
+- Filters: Borrowed → «Взятое»; Vendors → «Продавцы»; Not sure where → «Неясно где»; Waiting
+  for a place → «Ждут места»; Not seen for a long time → «Давно не видели».
+- Export: passphrase → «парольная фраза»; Include secrets → «Включить секреты»; with the
+  inventory PDF → «с PDF-описью».
+- **Fuel**: fill → «заправка», charge → «зарядка», station → «АЗС», consumption → «расход»,
+  Full / Partial → «Полный бак» / «Неполная»; units л, гал, кВт·ч, л/100 км, миль/гал,
+  миль/кВт·ч.
+- "I missed a fill-up before this one" → «До этой была пропущена заправка» (no gendered «я
+  пропустил»); "Shared with {name}, by {by}" → «Доступно: {name}, от {by}».
+
+### Batch 08: hints (the tour) + history (audit rows, start). APPROVED 2026-12-11
+
+No review changes. Terms below now in GLOSSARY.
+
+280/280. Shape check clean. Also fixed batch 05 line 10: the quoted section is now «Добавление»,
+the msgid "Capture" as already translated. Uncertain, for the reviewer:
+- **The tour → «Экскурсия»**; tip → «подсказка»; Got it → «Понятно»; Show me → «Показать»;
+  chapter → «глава»; Needs you (home tile group) → «Ждёт вас».
+- Chapter titles: «Основы», «Добавление и входящие», «Вещи и места», «Поиск и этикетки»,
+  «Сканирование», «Документы и гарантии», «Транспорт и топливо», «Графики и напоминания»,
+  «Настройки и доступ», «Импорт и экспорт».
+- Map: Pins → «Метки»; Arrange → «Расстановка»; Floors → «Этажи».
+- Buttons named in hints (their own msgids come later): Accept → «Принять», Complete (schedule)
+  → «Готово», Mark returned → «Отметить возврат», Start a session → «Начать сеанс», scan modes
+  «Подсчёт», «Упаковать в», «Переместить в»; Scan → «Сканировать».
+- **History rows** are passive with no subject («Бренд изменён», «Добавлен шаблон»); names after
+  a colon. With a person: «Взято у: {person}», «Кто вернул: {person}», «Одолжено: {name}, кому:
+  {person}»; "Can't undo: {who} changed it since" → «Нельзя отменить: с тех пор это меняли
+  ({who})».
+- Moved/Packed into {name} → «(место: {name})» / «(коробка: {name})», as in batch 04.
+- Incident kinds: Broken / Burglary / Destroyed → «Сломано / Кража со взломом / Уничтожено»;
+  Disposed of → «Утилизировано»; Appraisal → «Оценка»; Covered (amount) → «Покрыто».
+- Schedule fields: Days of notice → «Предупредить за (дней)»; Counted from → «Отсчёт от».
+- template → «шаблон» (the same word as a code pattern in batch 05; different screens).
+
+### Batch 09: history (audit rows, middle). APPROVED 2026-12-22
+
+No review changes. Terms below now in GLOSSARY.
+
+280/280. Shape check clean. All history rows: passive, names after a colon. Uncertain, for the
+reviewer:
+- **Source collision, msgid "Kept"**: the timeline uses it for the Kept actor (automatic changes)
+  and for a reading's review state "accepted". Translated as «Kept» (the product name), so the
+  review state reads «Kept» in Russian too. Worth an upstream note: give the state its own
+  msgid, like "Accepted".
+- **Loan → «одалживание»** in event rows («Одалживание добавлено»), not «займ» (money, per the
+  glossary); "Loan returned" → «Одолженное возвращено».
+- Lent / Borrowed (direction) → «Одолжено» / «Взятое» (batch 07 filter); Lost by {person} →
+  «Кто потерял: {person}».
+- Warranty term "Lifetime" → «Пожизненная»; Position (of a location) → «Координаты»; meter Offset
+  → «Смещение»; compartment → «отсек».
+- Incident kinds: Fire / Flood / Loss / Other → «Пожар / Затопление / Утрата / Другое»; Police
+  reference → «Номер дела в полиции»; Insurer reference → «Номер дела у страховщика».
+- Valuation kinds: Estimate → «Примерная оценка», Insurer's value → «Оценка страховщика»
+  (Appraisal → «Оценка», batch 08).
+- Snooze → «отложить» («График отложен», «Отложено до»).
+- "Put {name} on {host}" (rack gear on a host) → «Размещено: {name} → {host}».
+
+### Batch 10: history (end) + home + import (start). APPROVED 2026-12-22
+
+No review changes. Terms below now in GLOSSARY.
+
+280/280. Shape check clean. Uncertain, for the reviewer:
+- **Homebox item → «предмет»**, so it stays apart from Kept's «вещь»; a Homebox location is
+  «локация Homebox».
+- **Source collision, msgid "Value"**: the value of a thing (3 places) and the placeholder for a
+  header's value in the label webhook settings. Translated «Стоимость»; wrong in the webhook
+  form. Second upstream note, with "Kept" (batch 09).
+- "Create your first home" / "Created a home" → «Создать первую локацию» / «Локация создана».
+- Get started → «С чего начать»; Shortcuts (home) → «Быстрые действия»; Recent activity →
+  «Недавнее»; All activity → «Весь журнал».
+- Home tiles: «На подходе», «Истекает», «Одолжено», «Мало», «Просрочено», Uncertain → «Неясно
+  где» (it opens the same filter), Long unseen → «Давно не видели», Borrowed in → «Взятое».
+- iOS / Android names: «На экран «Домой»», «Поделиться», «Добавить», «Установить приложение»,
+  «Добавить на главный экран», Safari on Mac «Файл › Добавить в Dock». From memory, not checked
+  on a device.
+- Import tiles have the number apart from the noun: "things to add" → «новая вещь / новые вещи /
+  новых вещей»; "in it" → «внутри».
+- "Quantity in Homebox: 0" stays English: the server writes it into the notes in English.
+- Quoted, check when their msgids come: status "Sending" → «Отправляется», Money → «Деньги»,
+  Contents tab → «Содержимое».
+

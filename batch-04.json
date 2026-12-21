@@ -1,0 +1,2276 @@
+{
+ "batch": "04",
+ "areas": [
+  "src/components/ai",
+  "src/components/boxcheck",
+  "src/components/capture"
+ ],
+ "messages": [
+  {
+   "key": "Only a copy of the photo with location and camera data removed, never the original. The fixed instructions and your location's languages. For the assistant, your question and the inventory it looks up, within your role. Never secret fields.",
+   "msgid": "Only a copy of the photo with location and camera data removed, never the original. The fixed instructions and your location's languages. For the assistant, your question and the inventory it looks up, within your role. Never secret fields.",
+   "files": [
+    "src/components/ai/data-use-note.tsx"
+   ]
+  },
+  {
+   "key": "Only a copy with the location and camera data removed. Kept never keeps it.",
+   "msgid": "Only a copy with the location and camera data removed. Kept never keeps it.",
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "Only where the provider bills images apart from tokens.",
+   "msgid": "Only where the provider bills images apart from tokens.",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Open the status page",
+   "msgid": "Open the status page",
+   "files": [
+    "src/components/ai/paste-key.tsx",
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "Open the thing it read",
+   "msgid": "Open the thing it read",
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "OpenAI says data sent to its API isn't used to train its models unless you opt in, and it keeps abuse-monitoring logs for up to 30 days.",
+   "msgid": "OpenAI says data sent to its API isn't used to train its models unless you opt in, and it keeps abuse-monitoring logs for up to 30 days.",
+   "files": [
+    "src/components/ai/data-use-note.tsx"
+   ]
+  },
+  {
+   "key": "OpenAI-compatible",
+   "msgid": "OpenAI-compatible",
+   "files": [
+    "src/components/ai/call-filters.tsx",
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "OpenAI-compatible (Ollama, LM Studio, …)",
+   "msgid": "OpenAI-compatible (Ollama, LM Studio, …)",
+   "files": [
+    "src/components/ai/advanced.tsx"
+   ]
+  },
+  {
+   "key": "OpenRouter says it logs only the time, the model and token counts, not prompts or responses unless you opt in, and sends requests to providers that log or train on them only if you allow it in its privacy settings.",
+   "msgid": "OpenRouter says it logs only the time, the model and token counts, not prompts or responses unless you opt in, and sends requests to providers that log or train on them only if you allow it in its privacy settings.",
+   "files": [
+    "src/components/ai/data-use-note.tsx"
+   ]
+  },
+  {
+   "key": "Optional. A token cap also counts calls whose cost is unknown.",
+   "msgid": "Optional. A token cap also counts calls whose cost is unknown.",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Other attempts of this request",
+   "msgid": "Other attempts of this request",
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "Other providers work as well: OpenAI, Anthropic, Google, OpenRouter, or your own OpenAI-compatible server. Paste their key, or choose one under Advanced.",
+   "msgid": "Other providers work as well: OpenAI, Anthropic, Google, OpenRouter, or your own OpenAI-compatible server. Paste their key, or choose one under Advanced.",
+   "files": [
+    "src/components/ai/settings-page.tsx"
+   ]
+  },
+  {
+   "key": "Outcome",
+   "msgid": "Outcome",
+   "files": [
+    "src/components/ai/call-filters.tsx"
+   ]
+  },
+  {
+   "key": "Outcomes",
+   "msgid": "Outcomes",
+   "files": [
+    "src/components/ai/usage-totals.tsx"
+   ]
+  },
+  {
+   "key": "Output, per million tokens",
+   "msgid": "Output, per million tokens",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Over budget",
+   "msgid": "Over budget",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Paid by",
+   "msgid": "Paid by",
+   "files": [
+    "src/components/ai/call-detail.tsx",
+    "src/components/ai/call-filters.tsx"
+   ]
+  },
+  {
+   "key": "paid by <0>{payer}</0>",
+   "msgid": "paid by <0>{payer}</0>",
+   "files": [
+    "src/components/ai/ai-line.tsx",
+    "src/components/import/enrich-offer.tsx"
+   ]
+  },
+  {
+   "key": "paid by this server",
+   "msgid": "paid by this server",
+   "files": [
+    "src/components/ai/ai-line.tsx"
+   ]
+  },
+  {
+   "key": "paid by you",
+   "msgid": "paid by you",
+   "files": [
+    "src/components/ai/ai-line.tsx"
+   ]
+  },
+  {
+   "key": "Paste the new key",
+   "msgid": "Paste the new key",
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "Paste your key",
+   "msgid": "Paste your key",
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "Pause AI",
+   "msgid": "Pause AI",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Pause AI?",
+   "msgid": "Pause AI?",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Paused",
+   "msgid": "Paused",
+   "files": [
+    "src/components/ai/cap-bars.tsx",
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Paused by hand",
+   "msgid": "Paused by hand",
+   "files": [
+    "src/components/ai/paused-banner.tsx"
+   ]
+  },
+  {
+   "key": "Per image (optional)",
+   "msgid": "Per image (optional)",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Period",
+   "msgid": "Period",
+   "files": [
+    "src/components/ai/usage-page.tsx",
+    "src/components/vehicles/history-report-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Person",
+   "msgid": "Person",
+   "files": [
+    "src/components/ai/call-filters.tsx",
+    "src/components/ai/usage-page.tsx",
+    "src/components/counts/counts-list.tsx",
+    "src/components/filters/registry.tsx",
+    "src/components/registries/labels.ts",
+    "src/components/registries/registry-page.tsx",
+    "src/routes/_app/admin.admins.tsx",
+    "src/routes/_app/lending.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Personal AI key",
+   "msgid": "Personal AI key",
+   "files": [
+    "src/components/ai/settings-page.tsx",
+    "src/components/on-demand-route-error.tsx",
+    "src/routes/_app/settings.me.ai.tsx"
+   ]
+  },
+  {
+   "key": "Photo",
+   "msgid": "Photo",
+   "files": [
+    "src/components/ai/labels.ts",
+    "src/components/things/labels.ts",
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "Photos",
+   "msgid": "Photos",
+   "files": [
+    "src/components/ai/paste-key.tsx",
+    "src/components/condition/pdf-sheet.tsx",
+    "src/components/inbox/room-review.tsx",
+    "src/components/places/contents-list.tsx",
+    "src/components/places/cover.tsx",
+    "src/components/things/photo-edit-lazy.tsx",
+    "src/components/things/photo-viewer.tsx",
+    "src/components/things/photos.tsx"
+   ]
+  },
+  {
+   "key": "photos and receipts",
+   "msgid": "photos and receipts",
+   "files": [
+    "src/components/ai/cap-bars.tsx"
+   ]
+  },
+  {
+   "key": "Photos and receipts",
+   "msgid": "Photos and receipts",
+   "files": [
+    "src/components/ai/caps.tsx",
+    "src/components/ai/key-scope.tsx",
+    "src/components/ai/model-picker.tsx",
+    "src/components/ai/usage-charts.tsx"
+   ]
+  },
+  {
+   "key": "Photos: not read",
+   "msgid": "Photos: not read",
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "Photos: not sent",
+   "msgid": "Photos: not sent",
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "Pick another",
+   "msgid": "Pick another",
+   "files": [
+    "src/components/ai/settings-page.tsx"
+   ]
+  },
+  {
+   "key": "Price saved",
+   "msgid": "Price saved",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Price saved as version {0}",
+   "msgid": "Price saved as version {0}",
+   "notes": [
+    "placeholder {0}: fmt.num(p.version)"
+   ],
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Prices",
+   "msgid": "Prices",
+   "files": [
+    "src/components/ai/prices.tsx",
+    "src/components/ai/settings-page.tsx"
+   ]
+  },
+  {
+   "key": "Provider error",
+   "msgid": "Provider error",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Raise and resume",
+   "msgid": "Raise and resume",
+   "files": [
+    "src/components/ai/resume-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Raise the cap to ({0})",
+   "msgid": "Raise the cap to ({0})",
+   "notes": [
+    "placeholder {0}: cap.monthlyCap.currency"
+   ],
+   "files": [
+    "src/components/ai/resume-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Raise the limit to (tokens)",
+   "msgid": "Raise the limit to (tokens)",
+   "files": [
+    "src/components/ai/resume-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Rate-limited",
+   "msgid": "Rate-limited",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Re-run extraction",
+   "msgid": "Re-run extraction",
+   "files": [
+    "src/components/ai/extraction-status.tsx"
+   ]
+  },
+  {
+   "key": "reasoning {0}",
+   "msgid": "reasoning {0}",
+   "notes": [
+    "placeholder {0}: money(r.reasoningPerMtok, price.currency)"
+   ],
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Reasoning effort",
+   "msgid": "Reasoning effort",
+   "files": [
+    "src/components/ai/advanced.tsx"
+   ]
+  },
+  {
+   "key": "Reasoning, per million (optional)",
+   "msgid": "Reasoning, per million (optional)",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Receipt",
+   "msgid": "Receipt",
+   "files": [
+    "src/components/ai/labels.ts",
+    "src/components/capture/mode-strip.tsx",
+    "src/components/capture/shared-sheet.tsx",
+    "src/components/inbox/currency-item.tsx",
+    "src/components/inbox/inbox-list.tsx",
+    "src/components/inbox/labels.ts",
+    "src/components/inbox/receipt-review.tsx",
+    "src/components/things/labels.ts",
+    "src/components/things/purchase-section.tsx"
+   ]
+  },
+  {
+   "key": "Recommended",
+   "msgid": "Recommended",
+   "files": [
+    "src/components/ai/model-picker.tsx"
+   ]
+  },
+  {
+   "key": "Recommended: Groq",
+   "msgid": "Recommended: Groq",
+   "files": [
+    "src/components/ai/recommended.tsx"
+   ]
+  },
+  {
+   "key": "Refresh list",
+   "msgid": "Refresh list",
+   "files": [
+    "src/components/ai/model-picker.tsx"
+   ]
+  },
+  {
+   "key": "Refused",
+   "msgid": "Refused",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Remove",
+   "msgid": "Remove",
+   "files": [
+    "src/components/ai/caps.tsx",
+    "src/components/claims/claim-sheet.tsx",
+    "src/components/codes/code-settings.tsx",
+    "src/components/condition/report-screen.tsx",
+    "src/components/documents/subject-paperwork.tsx",
+    "src/components/fuel/fuel-tab.tsx",
+    "src/components/lending/thing-loans.tsx",
+    "src/components/mailin/mailbox-settings.tsx",
+    "src/components/money/value-section.tsx",
+    "src/components/notifications/settings/channels.tsx",
+    "src/components/registries/brand-logo.household.tsx",
+    "src/components/sign-in-security.household.tsx",
+    "src/components/things/paperwork.tsx",
+    "src/components/things/photo-edit.tsx",
+    "src/components/things/purchase-sheet.tsx",
+    "src/components/vehicles/documents-tab.tsx",
+    "src/components/warranties/warranty-sheet.tsx",
+    "src/routes/_app/admin.admins.tsx",
+    "src/routes/_app/admin.settings.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Remove the cap",
+   "msgid": "Remove the cap",
+   "files": [
+    "src/components/ai/resume-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Remove this limit?",
+   "msgid": "Remove this limit?",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Replace key",
+   "msgid": "Replace key",
+   "files": [
+    "src/components/ai/paste-key.tsx",
+    "src/components/ai/settings-page.tsx"
+   ]
+  },
+  {
+   "key": "Replaced",
+   "msgid": "Replaced",
+   "files": [
+    "src/components/ai/prices.tsx",
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Resume",
+   "msgid": "Resume",
+   "files": [
+    "src/components/ai/ai-attention.tsx",
+    "src/components/import/archive-run.tsx",
+    "src/components/import/progress-step.tsx",
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Resume AI",
+   "msgid": "Resume AI",
+   "files": [
+    "src/components/ai/resume-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Resume now",
+   "msgid": "Resume now",
+   "files": [
+    "src/components/ai/paused-banner.tsx",
+    "src/components/ai/resume-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Review and save",
+   "msgid": "Review and save",
+   "files": [
+    "src/components/ai/prices.tsx",
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Room photo",
+   "msgid": "Room photo",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Room photos merged",
+   "msgid": "Room photos merged",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Run Test to check photos",
+   "msgid": "Run Test to check photos",
+   "files": [
+    "src/components/ai/model-picker.tsx"
+   ]
+  },
+  {
+   "key": "Save a key first: Kept then loads the provider's models to choose from.",
+   "msgid": "Save a key first: Kept then loads the provider's models to choose from.",
+   "files": [
+    "src/components/ai/advanced.tsx"
+   ]
+  },
+  {
+   "key": "Save and test",
+   "msgid": "Save and test",
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "Save limit",
+   "msgid": "Save limit",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Save models",
+   "msgid": "Save models",
+   "files": [
+    "src/components/ai/advanced.tsx"
+   ]
+  },
+  {
+   "key": "Save price",
+   "msgid": "Save price",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Saving adds a new version from now. Calls already costed keep their price.",
+   "msgid": "Saving adds a new version from now. Calls already costed keep their price.",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "search",
+   "msgid": "search",
+   "files": [
+    "src/components/ai/cap-bars.tsx"
+   ]
+  },
+  {
+   "key": "Search",
+   "msgid": "Search",
+   "files": [
+    "src/components/ai/caps.tsx",
+    "src/components/ai/key-scope.tsx",
+    "src/components/ai/model-picker.tsx",
+    "src/components/ai/usage-charts.tsx",
+    "src/components/app-shell.tsx",
+    "src/components/export/export-list.tsx",
+    "src/components/hints/hint-copy.ts",
+    "src/components/history/labels.ts",
+    "src/components/import/homebox-choices.tsx",
+    "src/components/list-surface.tsx",
+    "src/components/page.tsx",
+    "src/components/scan/claim-sheet.tsx",
+    "src/components/scan/where-picker.tsx",
+    "src/components/things/pickers.tsx",
+    "src/routes/_app/search.tsx"
+   ]
+  },
+  {
+   "key": "Search AI calls",
+   "msgid": "Search AI calls",
+   "files": [
+    "src/components/ai/call-list.tsx"
+   ]
+  },
+  {
+   "key": "Search index",
+   "msgid": "Search index",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Search matches names only",
+   "msgid": "Search matches names only",
+   "files": [
+    "src/components/ai/search-by-name.tsx"
+   ]
+  },
+  {
+   "key": "Semantic search",
+   "msgid": "Semantic search",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Set {0} a month",
+   "msgid": "Set {0} a month",
+   "notes": [
+    "placeholder {0}: money(suggested.monthlyCap.amount, suggested.monthlyCap.currency)"
+   ],
+   "files": [
+    "src/components/ai/cap-suggest.tsx"
+   ]
+  },
+  {
+   "key": "Set {0} tokens a month",
+   "msgid": "Set {0} tokens a month",
+   "notes": [
+    "placeholder {0}: tokens(suggested.tokensPerMonth ?? 0)"
+   ],
+   "files": [
+    "src/components/ai/cap-suggest.tsx"
+   ]
+  },
+  {
+   "key": "Set a limit",
+   "msgid": "Set a limit",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Set a limit for {0}",
+   "msgid": "Set a limit for {0}",
+   "notes": [
+    "placeholder {0}: account?.ownerName ?? ''",
+    "placeholder {0}: person?.name ?? ''"
+   ],
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Set a monthly limit?",
+   "msgid": "Set a monthly limit?",
+   "files": [
+    "src/components/ai/cap-suggest.tsx"
+   ]
+  },
+  {
+   "key": "Set a price in Admin → AI",
+   "msgid": "Set a price in Admin → AI",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Share",
+   "msgid": "Share",
+   "files": [
+    "src/components/ai/call-list.tsx",
+    "src/components/connections/token-create.tsx",
+    "src/components/filters/list-export.household.tsx",
+    "src/components/paperwork/rows.tsx",
+    "src/components/reports/claim-pack.tsx",
+    "src/components/reports/insurance-report.tsx",
+    "src/components/reports/progress.tsx",
+    "src/components/things/paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Share it to save it to Files or send it on.",
+   "msgid": "Share it to save it to Files or send it on.",
+   "files": [
+    "src/components/ai/call-list.tsx",
+    "src/components/filters/list-export.household.tsx",
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "Show as a table",
+   "msgid": "Show as a table",
+   "files": [
+    "src/components/ai/usage-charts.tsx"
+   ]
+  },
+  {
+   "key": "Show earlier versions",
+   "msgid": "Show earlier versions",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Since {0}",
+   "msgid": "Since {0}",
+   "notes": [
+    "placeholder {0}: fmt.dateTime(price.effectiveFrom)"
+   ],
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "so far",
+   "msgid": "so far",
+   "files": [
+    "src/components/ai/usage-charts.tsx"
+   ]
+  },
+  {
+   "key": "Stop pricing",
+   "msgid": "Stop pricing",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Stop pricing {0}?",
+   "msgid": "Stop pricing {0}?",
+   "notes": [
+    "placeholder {0}: price.model"
+   ],
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Structured answers",
+   "msgid": "Structured answers",
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "Structured answers: not given",
+   "msgid": "Structured answers: not given",
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "Task",
+   "msgid": "Task",
+   "files": [
+    "src/components/ai/call-filters.tsx",
+    "src/components/ai/usage-page.tsx"
+   ]
+  },
+  {
+   "key": "Test",
+   "msgid": "Test",
+   "files": [
+    "src/components/ai/paste-key.tsx",
+    "src/components/notifications/settings/channels.tsx",
+    "src/components/ops/backup-target-form.tsx",
+    "src/components/webhooks/words.tsx"
+   ]
+  },
+  {
+   "key": "Test connection",
+   "msgid": "Test connection",
+   "files": [
+    "src/components/ai/labels.ts",
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Test needs a connection",
+   "msgid": "Test needs a connection",
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "Test used {0} tokens with <0>{1}</0>",
+   "msgid": "Test used {0} tokens with <0>{1}</0>",
+   "notes": [
+    "placeholder {0}: fmt.num(result.tokens)",
+    "placeholder {1}: result.model"
+   ],
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "Tests",
+   "msgid": "Tests",
+   "files": [
+    "src/components/ai/usage-charts.tsx"
+   ]
+  },
+  {
+   "key": "That address is on a private network. On a self-hosted server, an instance admin can allow private addresses in Admin → Settings.",
+   "msgid": "That address is on a private network. On a self-hosted server, an instance admin can allow private addresses in Admin → Settings.",
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "That currency isn't turned on. An instance admin can add it.",
+   "msgid": "That currency isn't turned on. An instance admin can add it.",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "That was a test with made-up photos; Kept's evaluation with real photos checks it again. Groq has no embeddings model, so semantic search needs another provider or stays keyword only. On the key tier Kept measured, Groq reads {low}–{high} photos a minute; Kept paces to it, so a {photos}-photo session is named over {fromMin}–{toMin} minutes while you carry on.",
+   "msgid": "That was a test with made-up photos; Kept's evaluation with real photos checks it again. Groq has no embeddings model, so semantic search needs another provider or stays keyword only. On the key tier Kept measured, Groq reads {low}–{high} photos a minute; Kept paces to it, so a {photos}-photo session is named over {fromMin}–{toMin} minutes while you carry on.",
+   "files": [
+    "src/components/ai/recommended.tsx"
+   ]
+  },
+  {
+   "key": "The account",
+   "msgid": "The account",
+   "files": [
+    "src/components/ai/cap-bars.tsx"
+   ]
+  },
+  {
+   "key": "the account's key",
+   "msgid": "the account's key",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "The account's lower cap applies first.",
+   "msgid": "The account's lower cap applies first.",
+   "files": [
+    "src/components/ai/cap-bars.tsx"
+   ]
+  },
+  {
+   "key": "the answer was cut off",
+   "msgid": "the answer was cut off",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "the answer wasn't in the shape Kept asked for",
+   "msgid": "the answer wasn't in the shape Kept asked for",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "The cheapest reliable result in Kept's test: about USD {perReceipt} a receipt, with <0>{0}</0>. On the key tier Kept measured, Groq reads {low}–{high} photos a minute; Kept paces to it.",
+   "msgid": "The cheapest reliable result in Kept's test: about USD {perReceipt} a receipt, with <0>{0}</0>. On the key tier Kept measured, Groq reads {low}–{high} photos a minute; Kept paces to it.",
+   "notes": [
+    "placeholder {0}: RECOMMENDED.model"
+   ],
+   "files": [
+    "src/components/ai/recommended.tsx"
+   ]
+  },
+  {
+   "key": "The first AI key is a secret Kept must be able to recover. Save the recovery kit on the status page, then paste the key again.",
+   "msgid": "The first AI key is a secret Kept must be able to recover. Save the recovery kit on the status page, then paste the key again.",
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "The listing has no prices Kept can use.",
+   "msgid": "The listing has no prices Kept can use.",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "The monthly cap is reached",
+   "msgid": "The monthly cap is reached",
+   "files": [
+    "src/components/ai/paused-banner.tsx"
+   ]
+  },
+  {
+   "key": "the monthly cap was reached",
+   "msgid": "the monthly cap was reached",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "The monthly token limit is reached",
+   "msgid": "The monthly token limit is reached",
+   "files": [
+    "src/components/ai/paused-banner.tsx"
+   ]
+  },
+  {
+   "key": "the monthly token limit was reached",
+   "msgid": "the monthly token limit was reached",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "The person who runs this server needs to save the recovery kit before the first AI key. Ask them, then paste the key again.",
+   "msgid": "The person who runs this server needs to save the recovery kit before the first AI key. Ask them, then paste the key again.",
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "The photo request wasn't sent: AI may be paused, or the provider refused the key.",
+   "msgid": "The photo request wasn't sent: AI may be paused, or the provider refused the key.",
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "the provider asked Kept to slow down",
+   "msgid": "the provider asked Kept to slow down",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "the provider couldn't be reached",
+   "msgid": "the provider couldn't be reached",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "the provider declined it",
+   "msgid": "the provider declined it",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "the provider had an error",
+   "msgid": "the provider had an error",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "the provider refused the request",
+   "msgid": "the provider refused the request",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "the provider rejected the key",
+   "msgid": "the provider rejected the key",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "the provider timed out",
+   "msgid": "the provider timed out",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "the provider's content filter declined it",
+   "msgid": "the provider's content filter declined it",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "the provider's quota is used up",
+   "msgid": "the provider's quota is used up",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "the provider's rate limit was reached",
+   "msgid": "the provider's rate limit was reached",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "the request was more than the plan allows in one minute",
+   "msgid": "the request was more than the plan allows in one minute",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "The test didn't run",
+   "msgid": "The test didn't run",
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "The whole account",
+   "msgid": "The whole account",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Thing",
+   "msgid": "Thing",
+   "files": [
+    "src/components/ai/call-filters.tsx",
+    "src/components/capture/mode-strip.tsx",
+    "src/components/capture/shared-sheet.tsx",
+    "src/components/places/add-here-sheet.tsx",
+    "src/components/places/offline-pages.tsx",
+    "src/components/things/thing-screen.tsx",
+    "src/graph/words.ts",
+    "src/routes/_app/t.$id.tsx"
+   ]
+  },
+  {
+   "key": "This browser can't save files here. Open Kept in Safari to export it.",
+   "msgid": "This browser can't save files here. Open Kept in Safari to export it.",
+   "files": [
+    "src/components/ai/call-list.tsx",
+    "src/components/filters/list-export.household.tsx",
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "This key pays for all of <0>{ownerName}</0>'s homes: <1>{list}</1>.",
+   "msgid": "This key pays for all of <0>{ownerName}</0>'s homes: <1>{list}</1>.",
+   "files": [
+    "src/components/ai/key-scope.tsx"
+   ]
+  },
+  {
+   "key": "This key pays for all of <0>{ownerName}</0>'s homes: <1>{list}</1>. <2>{personal}</2> uses your personal key if you add one.",
+   "msgid": "This key pays for all of <0>{ownerName}</0>'s homes: <1>{list}</1>. <2>{personal}</2> uses your personal key if you add one.",
+   "files": [
+    "src/components/ai/key-scope.tsx"
+   ]
+  },
+  {
+   "key": "This key pays for the homes your account owns.",
+   "msgid": "This key pays for the homes your account owns.",
+   "files": [
+    "src/components/ai/key-scope.tsx"
+   ]
+  },
+  {
+   "key": "This model can't read photos here. Pick another under Advanced.",
+   "msgid": "This model can't read photos here. Pick another under Advanced.",
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "This month",
+   "msgid": "This month",
+   "files": [
+    "src/components/ai/settings-page.tsx",
+    "src/components/ai/usage-page.tsx"
+   ]
+  },
+  {
+   "key": "This provider has no embeddings model: search stays keyword only.",
+   "msgid": "This provider has no embeddings model: search stays keyword only.",
+   "files": [
+    "src/components/ai/model-picker.tsx"
+   ]
+  },
+  {
+   "key": "This provider lists no chat model.",
+   "msgid": "This provider lists no chat model.",
+   "files": [
+    "src/components/ai/model-picker.tsx"
+   ]
+  },
+  {
+   "key": "This provider lists no model that reads photos.",
+   "msgid": "This provider lists no model that reads photos.",
+   "files": [
+    "src/components/ai/model-picker.tsx"
+   ]
+  },
+  {
+   "key": "This server, overall",
+   "msgid": "This server, overall",
+   "files": [
+    "src/components/ai/cap-bars.tsx",
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "this server's key",
+   "msgid": "this server's key",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "This server's key pays for every location and person with no closer key. Limit what each account may spend below.",
+   "msgid": "This server's key pays for every location and person with no closer key. Limit what each account may spend below.",
+   "files": [
+    "src/components/ai/key-scope.tsx"
+   ]
+  },
+  {
+   "key": "Time",
+   "msgid": "Time",
+   "files": [
+    "src/components/ai/call-list.tsx",
+    "src/components/fuel/log-fuel-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Timed out",
+   "msgid": "Timed out",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Today's AI budget is used up",
+   "msgid": "Today's AI budget is used up",
+   "files": [
+    "src/components/ai/paused-banner.tsx"
+   ]
+  },
+  {
+   "key": "today's AI budget was used up",
+   "msgid": "today's AI budget was used up",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Tokens",
+   "msgid": "Tokens",
+   "files": [
+    "src/components/ai/call-detail.tsx",
+    "src/components/ai/call-filters.tsx",
+    "src/components/ai/usage-charts.tsx",
+    "src/components/ai/usage-totals.tsx"
+   ]
+  },
+  {
+   "key": "Tokens a day",
+   "msgid": "Tokens a day",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Tokens a minute",
+   "msgid": "Tokens a minute",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Tokens a month",
+   "msgid": "Tokens a month",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Tokens are counted; the cost shows once an instance admin sets a price.",
+   "msgid": "Tokens are counted; the cost shows once an instance admin sets a price.",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Tokens are counted; the cost shows once the model has a price.",
+   "msgid": "Tokens are counted; the cost shows once the model has a price.",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Tokens by day",
+   "msgid": "Tokens by day",
+   "files": [
+    "src/components/ai/usage-charts.tsx"
+   ]
+  },
+  {
+   "key": "Tokens by day, stacked by task",
+   "msgid": "Tokens by day, stacked by task",
+   "files": [
+    "src/components/ai/usage-charts.tsx"
+   ]
+  },
+  {
+   "key": "tokens vary",
+   "msgid": "tokens vary",
+   "files": [
+    "src/components/ai/what-uses-ai.tsx"
+   ]
+  },
+  {
+   "key": "Try again",
+   "msgid": "Try again",
+   "files": [
+    "src/components/ai/model-picker.tsx",
+    "src/components/capture/reading-target.tsx",
+    "src/components/export/export-list.tsx",
+    "src/components/import/archive-step.tsx",
+    "src/components/label-webhook/print-dialog.tsx",
+    "src/components/page.tsx",
+    "src/components/reports/progress.tsx",
+    "src/components/scan/scanner-view.tsx",
+    "src/map/floor-plan/notices.tsx"
+   ]
+  },
+  {
+   "key": "Type a model id instead.",
+   "msgid": "Type a model id instead.",
+   "files": [
+    "src/components/ai/model-picker.tsx"
+   ]
+  },
+  {
+   "key": "Use Groq's listed price",
+   "msgid": "Use Groq's listed price",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Used for <0>{personal}</0>, your private threads, and questions that span owners.",
+   "msgid": "Used for <0>{personal}</0>, your private threads, and questions that span owners.",
+   "files": [
+    "src/components/ai/key-scope.tsx"
+   ]
+  },
+  {
+   "key": "Used for your private threads, questions that span owners, <0>{personal}</0>, and a location you own and use alone that has no account key.",
+   "msgid": "Used for your private threads, questions that span owners, <0>{personal}</0>, and a location you own and use alone that has no account key.",
+   "files": [
+    "src/components/ai/key-scope.tsx"
+   ]
+  },
+  {
+   "key": "Using",
+   "msgid": "Using",
+   "files": [
+    "src/components/ai/key-scope.tsx",
+    "src/components/ai/settings-page.tsx"
+   ]
+  },
+  {
+   "key": "Version {0}",
+   "msgid": "Version {0}",
+   "notes": [
+    "placeholder {0}: c.version",
+    "placeholder {0}: fmt.num(price.version)"
+   ],
+   "files": [
+    "src/components/ai/prices.tsx",
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Waiting for {provider}, about {secs} s",
+   "msgid": "Waiting for {provider}, about {secs} s",
+   "files": [
+    "src/components/ai/status-line.tsx"
+   ]
+  },
+  {
+   "key": "Waiting for an AI provider, ask an admin to connect one",
+   "msgid": "Waiting for an AI provider, ask an admin to connect one",
+   "files": [
+    "src/components/ai/status-line.tsx",
+    "src/map/floor-plan/notices.tsx"
+   ]
+  },
+  {
+   "key": "Waiting for an AI provider. <0>Connect one in Settings → AI</0>",
+   "msgid": "Waiting for an AI provider. <0>Connect one in Settings → AI</0>",
+   "files": [
+    "src/components/ai/status-line.tsx"
+   ]
+  },
+  {
+   "key": "Waiting for the AI provider",
+   "msgid": "Waiting for the AI provider",
+   "files": [
+    "src/components/ai/extraction-status.tsx",
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Waiting: {0}",
+   "msgid": "Waiting: {0}",
+   "notes": [
+    "placeholder {0}: pausedUntil(latest.pausedUntil)",
+    "placeholder {0}: pausedUntil(until)"
+   ],
+   "files": [
+    "src/components/ai/extraction-status.tsx",
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "Waiting: AI is paused",
+   "msgid": "Waiting: AI is paused",
+   "files": [
+    "src/components/ai/extraction-status.tsx",
+    "src/components/inbox/inbox-list.tsx",
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "What for",
+   "msgid": "What for",
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "What is sent to {name}",
+   "msgid": "What is sent to {name}",
+   "files": [
+    "src/components/ai/data-use-note.tsx"
+   ]
+  },
+  {
+   "key": "What is sent to the provider",
+   "msgid": "What is sent to the provider",
+   "files": [
+    "src/components/ai/data-use-note.tsx",
+    "src/components/ai/what-uses-ai.tsx"
+   ]
+  },
+  {
+   "key": "What uses AI in Kept",
+   "msgid": "What uses AI in Kept",
+   "files": [
+    "src/components/ai/what-uses-ai.tsx"
+   ]
+  },
+  {
+   "key": "When",
+   "msgid": "When",
+   "files": [
+    "src/components/ai/call-detail.tsx",
+    "src/components/condition/reports-screen.tsx",
+    "src/components/incidents/incident-sheet.tsx",
+    "src/components/incidents/incidents-screen.tsx",
+    "src/components/schedules/schedule-sheet.tsx",
+    "src/components/things/lifecycle-sheet.tsx",
+    "src/components/webhooks/edit.tsx",
+    "src/routes/_app/assistant.index.tsx"
+   ]
+  },
+  {
+   "key": "Where and who",
+   "msgid": "Where and who",
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "Where your key lives",
+   "msgid": "Where your key lives",
+   "files": [
+    "src/components/ai/settings-page.tsx"
+   ]
+  },
+  {
+   "key": "Who pays for AI",
+   "msgid": "Who pays for AI",
+   "files": [
+    "src/components/ai/settings-page.tsx"
+   ]
+  },
+  {
+   "key": "Whose usage",
+   "msgid": "Whose usage",
+   "files": [
+    "src/components/ai/usage-page.tsx"
+   ]
+  },
+  {
+   "key": "Why: {0}",
+   "msgid": "Why: {0}",
+   "notes": [
+    "placeholder {0}: reason(call.outcome, call.errorCode)"
+   ],
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "Why?",
+   "msgid": "Why?",
+   "files": [
+    "src/components/ai/recommended.tsx"
+   ]
+  },
+  {
+   "key": "your AI provider",
+   "msgid": "your AI provider",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Your CSV is ready",
+   "msgid": "Your CSV is ready",
+   "files": [
+    "src/components/ai/call-list.tsx",
+    "src/components/filters/list-export.household.tsx",
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "Your key",
+   "msgid": "Your key",
+   "files": [
+    "src/components/ai/settings-page.tsx"
+   ]
+  },
+  {
+   "key": "Your limit in <0>{0}</0>'s account",
+   "msgid": "Your limit in <0>{0}</0>'s account",
+   "notes": [
+    "placeholder {0}: c.target.label"
+   ],
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Your own key is for <0>{personal}</0>, your private threads, and questions that span owners.",
+   "msgid": "Your own key is for <0>{personal}</0>, your private threads, and questions that span owners.",
+   "files": [
+    "src/components/ai/settings-page.tsx"
+   ]
+  },
+  {
+   "key": "Your own key is for your private threads and questions that span owners.",
+   "msgid": "Your own key is for your private threads and questions that span owners.",
+   "files": [
+    "src/components/ai/settings-page.tsx"
+   ]
+  },
+  {
+   "key": "Your personal key",
+   "msgid": "Your personal key",
+   "files": [
+    "src/components/ai/cap-bars.tsx",
+    "src/components/ai/caps.tsx",
+    "src/components/ai/settings-page.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# moved in} other {# moved in}}",
+   "msgid": "{0, plural, one {# moved in} other {# moved in}}",
+   "notes": [
+    "placeholder {0}: c.movedIn"
+   ],
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# переміщено сюди} few {# переміщено сюди} many {# переміщено сюди} other {# переміщено сюди}}"
+  },
+  {
+   "key": "{0, plural, one {# not here} other {# not here}}",
+   "msgid": "{0, plural, one {# not here} other {# not here}}",
+   "notes": [
+    "placeholder {0}: c.notHere"
+   ],
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# не тут} few {# не тут} many {# не тут} other {# не тут}}"
+  },
+  {
+   "key": "{0, plural, one {# of them} other {# of them}}",
+   "msgid": "{0, plural, one {# of them} other {# of them}}",
+   "notes": [
+    "placeholder {0}: line.quantity"
+   ],
+   "files": [
+    "src/components/boxcheck/checklist.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# з них} few {# з них} many {# з них} other {# з них}}"
+  },
+  {
+   "key": "{0, plural, one {# partly here: the rest is marked not here} other {# partly here: the rest is marked not here}}",
+   "msgid": "{0, plural, one {# partly here: the rest is marked not here} other {# partly here: the rest is marked not here}}",
+   "notes": [
+    "placeholder {0}: c.split"
+   ],
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# частково тут: решту позначено як «не тут»} few {# частково тут: решту позначено як «не тут»} many {# частково тут: решту позначено як «не тут»} other {# частково тут: решту позначено як «не тут»}}"
+  },
+  {
+   "key": "{0, plural, one {# seen} other {# seen}}",
+   "msgid": "{0, plural, one {# seen} other {# seen}}",
+   "notes": [
+    "placeholder {0}: c.seen"
+   ],
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# переглянуто} few {# переглянуто} many {# переглянуто} other {# переглянуто}}"
+  },
+  {
+   "key": "{0, plural, one {Box inside, # thing, not opened} other {Box inside, # things, not opened}}",
+   "msgid": "{0, plural, one {Box inside, # thing, not opened} other {Box inside, # things, not opened}}",
+   "notes": [
+    "placeholder {0}: line.inside"
+   ],
+   "files": [
+    "src/components/boxcheck/checklist.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Усередині коробки, # річ, не відкрито} few {Усередині коробки, # речі, не відкрито} many {Усередині коробки, # речей, не відкрито} other {Усередині коробки, # речі, не відкрито}}"
+  },
+  {
+   "key": "{0} of {1} ticked",
+   "msgid": "{0} of {1} ticked",
+   "notes": [
+    "placeholder {0}: fmt.num(ticked)",
+    "placeholder {1}: fmt.num(total)"
+   ],
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "{missing, plural, one {# will be marked not here} other {# will be marked not here}}",
+   "msgid": "{missing, plural, one {# will be marked not here} other {# will be marked not here}}",
+   "files": [
+    "src/components/boxcheck/checklist.tsx"
+   ],
+   "ukStructure": "{missing, plural, one {Позначимо # як «не тут»} few {Позначимо # як «не тут»} many {Позначимо # як «не тут»} other {Позначимо # як «не тут»}}"
+  },
+  {
+   "key": "{name}: how many you found, out of {total}",
+   "msgid": "{name}: how many you found, out of {total}",
+   "files": [
+    "src/components/boxcheck/count-stepper.tsx"
+   ]
+  },
+  {
+   "key": "Box check done",
+   "msgid": "Box check done",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "Box check, in progress",
+   "msgid": "Box check, in progress",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "Box inside, not opened",
+   "msgid": "Box inside, not opened",
+   "files": [
+    "src/components/boxcheck/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Close box check",
+   "msgid": "Close box check",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't finish the check",
+   "msgid": "Couldn't finish the check",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't undo that",
+   "msgid": "Couldn't undo that",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx",
+    "src/components/history/undo.ts",
+    "src/components/moving/box-screen.tsx",
+    "src/components/moving/box-write.tsx",
+    "src/components/tray/tray.tsx"
+   ]
+  },
+  {
+   "key": "Finish check",
+   "msgid": "Finish check",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "Found",
+   "msgid": "Found",
+   "files": [
+    "src/components/boxcheck/count-stepper.tsx",
+    "src/components/counts/count-page.tsx"
+   ]
+  },
+  {
+   "key": "Found here, from elsewhere",
+   "msgid": "Found here, from elsewhere",
+   "files": [
+    "src/components/boxcheck/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Found here, moves into this box",
+   "msgid": "Found here, moves into this box",
+   "files": [
+    "src/components/boxcheck/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Found something else",
+   "msgid": "Found something else",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "From this phone, as of last sync {0}",
+   "msgid": "From this phone, as of last sync {0}",
+   "notes": [
+    "placeholder {0}: fmt.dateTime(data.asOf)"
+   ],
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "It moves into this box when you finish.",
+   "msgid": "It moves into this box when you finish.",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "Leave {0} out",
+   "msgid": "Leave {0} out",
+   "notes": [
+    "placeholder {0}: it.name ?? ''"
+   ],
+   "files": [
+    "src/components/boxcheck/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Loading the box",
+   "msgid": "Loading the box",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx",
+    "src/components/moving/box-screen.tsx",
+    "src/routes/_app/box-check.$id.tsx"
+   ]
+  },
+  {
+   "key": "Name, or its code",
+   "msgid": "Name, or its code",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx",
+    "src/components/places/rack.tsx",
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Not on this phone",
+   "msgid": "Not on this phone",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx",
+    "src/components/places/offline-pages.tsx",
+    "src/components/scan/outcome-sheet.tsx",
+    "src/components/things/move-scan.tsx",
+    "src/components/tray/tray.tsx"
+   ]
+  },
+  {
+   "key": "Nothing is recorded in this box. Add what you find in it.",
+   "msgid": "Nothing is recorded in this box. Add what you find in it.",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "of {total}",
+   "msgid": "of {total}",
+   "files": [
+    "src/components/boxcheck/count-stepper.tsx"
+   ]
+  },
+  {
+   "key": "One fewer",
+   "msgid": "One fewer",
+   "files": [
+    "src/components/boxcheck/count-stepper.tsx",
+    "src/components/consumables/stock.household.tsx"
+   ]
+  },
+  {
+   "key": "One more",
+   "msgid": "One more",
+   "files": [
+    "src/components/boxcheck/count-stepper.tsx",
+    "src/components/consumables/stock.household.tsx"
+   ]
+  },
+  {
+   "key": "Open this box once while online, then you can check it offline too.",
+   "msgid": "Open this box once while online, then you can check it offline too.",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "Or search",
+   "msgid": "Or search",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "Results",
+   "msgid": "Results",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx",
+    "src/components/scan/claim-sheet.tsx",
+    "src/components/search/palette.tsx"
+   ]
+  },
+  {
+   "key": "Saved on this phone. It syncs when you're online.",
+   "msgid": "Saved on this phone. It syncs when you're online.",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "Scan its label",
+   "msgid": "Scan its label",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx",
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "That label isn't on a thing in your Kept.",
+   "msgid": "That label isn't on a thing in your Kept.",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "That's already on the list.",
+   "msgid": "That's already on the list.",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "That's in another location. Move it from its own page.",
+   "msgid": "That's in another location. Move it from its own page.",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "this box",
+   "msgid": "this box",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "Ticked",
+   "msgid": "Ticked",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "Undo",
+   "msgid": "Undo",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx",
+    "src/components/capture/capture-screen.tsx",
+    "src/components/connections/recent-changes.tsx",
+    "src/components/history/timeline.tsx",
+    "src/components/history/undo.ts",
+    "src/components/moving/box-screen.tsx",
+    "src/components/moving/box-write.tsx",
+    "src/components/tray/tray.tsx",
+    "src/routes/_app/index.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Undone",
+   "msgid": "Undone",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx",
+    "src/components/connections/recent-changes.tsx",
+    "src/components/counts/count-page.tsx",
+    "src/components/counts/counts-list.tsx",
+    "src/components/history/undo.ts",
+    "src/components/moving/box-screen.tsx",
+    "src/components/moving/box-write.tsx",
+    "src/components/tray/tray.tsx"
+   ]
+  },
+  {
+   "key": "Unnamed",
+   "msgid": "Unnamed",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx",
+    "src/components/boxcheck/checklist.tsx",
+    "src/components/capture/capture-screen.tsx",
+    "src/components/counts/box-check-page.tsx",
+    "src/components/counts/count-page.tsx",
+    "src/components/counts/counts-list.tsx",
+    "src/components/kits/kit-section.tsx",
+    "src/components/labels/pending-prompt.tsx",
+    "src/components/lending/handover-return.tsx",
+    "src/components/lending/lend-sheet.tsx",
+    "src/components/moving/box-screen.tsx",
+    "src/components/places/rack.tsx",
+    "src/components/scan/claim-sheet.tsx",
+    "src/components/scan/scan-screen.tsx",
+    "src/components/scan/session/session-screen.tsx",
+    "src/components/scan/session/summary.tsx",
+    "src/components/tray/tray.tsx"
+   ]
+  },
+  {
+   "key": "Unticked become <0>not here</0> when you finish.",
+   "msgid": "Unticked become <0>not here</0> when you finish.",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "Viewers can't check boxes. Ask a member or an admin of this location.",
+   "msgid": "Viewers can't check boxes. Ask a member or an admin of this location.",
+   "files": [
+    "src/components/boxcheck/box-check-screen.tsx"
+   ]
+  },
+  {
+   "key": "What the box should hold",
+   "msgid": "What the box should hold",
+   "files": [
+    "src/components/boxcheck/checklist.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {Kept # file} other {Kept # files}}",
+   "msgid": "{0, plural, one {Kept # file} other {Kept # files}}",
+   "notes": [
+    "placeholder {0}: queued.length"
+   ],
+   "files": [
+    "src/components/capture/capture-screen.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Kept зберіг # файл} few {Kept зберіг # файли} many {Kept зберіг # файлів} other {Kept зберіг # файли}}"
+  },
+  {
+   "key": "{captured, plural, one {# captured} other {# captured}}",
+   "msgid": "{captured, plural, one {# captured} other {# captured}}",
+   "files": [
+    "src/components/capture/counter.tsx"
+   ],
+   "ukStructure": "{captured, plural, one {# додано} few {# додано} many {# додано} other {# додано}}"
+  },
+  {
+   "key": "{count, plural, one {# file arrived.} other {# files arrived.}}",
+   "msgid": "{count, plural, one {# file arrived.} other {# files arrived.}}",
+   "files": [
+    "src/components/capture/shared-sheet.tsx"
+   ],
+   "ukStructure": "{count, plural, one {# файл надійшов.} few {# файли надійшли.} many {# файлів надійшло.} other {# файли надійшли.}}"
+  },
+  {
+   "key": "{n, plural, one {# captured into {where}} other {# captured into {where}}}",
+   "msgid": "{n, plural, one {# captured into {where}} other {# captured into {where}}}",
+   "files": [
+    "src/components/capture/summary.tsx"
+   ],
+   "ukStructure": "{n, plural, one {# додано до {where}} few {# додано до {where}} many {# додано до {where}} other {# додано до {where}}}"
+  },
+  {
+   "key": "{n, plural, one {# captured} other {# captured}}",
+   "msgid": "{n, plural, one {# captured} other {# captured}}",
+   "files": [
+    "src/components/capture/capture-screen.tsx",
+    "src/components/capture/summary.tsx"
+   ],
+   "ukStructure": "{n, plural, one {# додано} few {# додано} many {# додано} other {# додано}}"
+  },
+  {
+   "key": "{n, plural, one {# photo} other {# photos}}",
+   "msgid": "{n, plural, one {# photo} other {# photos}}",
+   "files": [
+    "src/components/capture/room-tray.tsx"
+   ],
+   "ukStructure": "{n, plural, one {# фото} few {# фото} many {# фото} other {# фото}}"
+  },
+  {
+   "key": "{n, plural, one {About # photo} other {About # photos}}",
+   "msgid": "{n, plural, one {About # photo} other {About # photos}}",
+   "files": [
+    "src/components/capture/room-tray.tsx"
+   ],
+   "ukStructure": "{n, plural, one {Близько # фото} few {Близько # фото} many {Близько # фото} other {Близько # фото}}"
+  },
+  {
+   "key": "{n, plural, one {Send # photo} other {Send # photos}}",
+   "msgid": "{n, plural, one {Send # photo} other {Send # photos}}",
+   "files": [
+    "src/components/capture/room-tray.tsx"
+   ],
+   "ukStructure": "{n, plural, one {Надіслати # фото} few {Надіслати # фото} many {Надіслати # фото} other {Надіслати # фото}}"
+  },
+  {
+   "key": "{synced, plural, one {# synced} other {# synced}}",
+   "msgid": "{synced, plural, one {# synced} other {# synced}}",
+   "files": [
+    "src/components/capture/summary.tsx"
+   ],
+   "ukStructure": "{synced, plural, one {# синхронізовано} few {# синхронізовано} many {# синхронізовано} other {# синхронізовано}}"
+  },
+  {
+   "key": "{waiting, plural, one {# waiting to sync} other {# waiting to sync}}",
+   "msgid": "{waiting, plural, one {# waiting to sync} other {# waiting to sync}}",
+   "files": [
+    "src/components/capture/counter.tsx",
+    "src/components/capture/summary.tsx",
+    "src/components/sync-status.tsx"
+   ],
+   "ukStructure": "{waiting, plural, one {# очікує синхронізації} few {# очікують синхронізації} many {# очікують синхронізації} other {# очікують синхронізації}}"
+  },
+  {
+   "key": "{waiting, plural, one {Open to finish syncing (#).} other {Open to finish syncing (#).}}",
+   "msgid": "{waiting, plural, one {Open to finish syncing (#).} other {Open to finish syncing (#).}}",
+   "files": [
+    "src/components/capture/summary.tsx"
+   ],
+   "ukStructure": "{waiting, plural, one {Відкрийте, щоб завершити синхронізацію (#).} few {Відкрийте, щоб завершити синхронізацію (#).} many {Відкрийте, щоб завершити синхронізацію (#).} other {Відкрийте, щоб завершити синхронізацію (#).}}"
+  },
+  {
+   "key": "+ page to this receipt",
+   "msgid": "+ page to this receipt",
+   "files": [
+    "src/components/capture/photo-to-this.tsx"
+   ]
+  },
+  {
+   "key": "+ photo to this thing",
+   "msgid": "+ photo to this thing",
+   "files": [
+    "src/components/capture/photo-to-this.tsx"
+   ]
+  },
+  {
+   "key": "<0>{name}</0>, <1>{meter}</1>",
+   "msgid": "<0>{name}</0>, <1>{meter}</1>",
+   "files": [
+    "src/components/capture/reading-target.tsx"
+   ]
+  },
+  {
+   "key": "<0>{name}</0>, <1>{meterLabel}</1> (<2>{unit}</2>)",
+   "msgid": "<0>{name}</0>, <1>{meterLabel}</1> (<2>{unit}</2>)",
+   "files": [
+    "src/components/capture/reading-target.tsx"
+   ]
+  },
+  {
+   "key": "a box",
+   "msgid": "a box",
+   "files": [
+    "src/components/capture/place-chip.tsx",
+    "src/components/capture/recognised.tsx"
+   ]
+  },
+  {
+   "key": "A computer: the camera icon in the address bar, then Allow.",
+   "msgid": "A computer: the camera icon in the address bar, then Allow.",
+   "files": [
+    "src/components/capture/file-fallback.tsx"
+   ]
+  },
+  {
+   "key": "A reading goes on the thing whose meter it is, with the photo as proof. Only things with a meter are listed.",
+   "msgid": "A reading goes on the thing whose meter it is, with the photo as proof. Only things with a meter are listed.",
+   "files": [
+    "src/components/capture/reading-target.tsx"
+   ]
+  },
+  {
+   "key": "A reading needs a meter: a car's odometer, a generator's hours. Add one on the thing's page, under Meters, then read it here. Until then, take the photo in Thing mode.",
+   "msgid": "A reading needs a meter: a car's odometer, a generator's hours. Add one on the thing's page, under Meters, then read it here. Until then, take the photo in Thing mode.",
+   "files": [
+    "src/components/capture/reading-target.tsx"
+   ]
+  },
+  {
+   "key": "AI capture is off in <0>{0}</0>. An owner or admin can turn it on.",
+   "msgid": "AI capture is off in <0>{0}</0>. An owner or admin can turn it on.",
+   "notes": [
+    "placeholder {0}: ai.location",
+    "placeholder {0}: block.location"
+   ],
+   "files": [
+    "src/components/capture/room-tray.tsx",
+    "src/map/floor-plan/notices.tsx"
+   ]
+  },
+  {
+   "key": "Android: tap the icon beside the address, then Permissions › Camera › Allow.",
+   "msgid": "Android: tap the icon beside the address, then Permissions › Camera › Allow.",
+   "files": [
+    "src/components/capture/file-fallback.tsx"
+   ]
+  },
+  {
+   "key": "Another app is using the camera. Close it, then come back.",
+   "msgid": "Another app is using the camera. Close it, then come back.",
+   "files": [
+    "src/components/capture/file-fallback.tsx",
+    "src/components/scan/scanner-view.tsx"
+   ]
+  },
+  {
+   "key": "Another place",
+   "msgid": "Another place",
+   "files": [
+    "src/components/capture/room-grid.tsx"
+   ]
+  },
+  {
+   "key": "As of last sync, {asOf}",
+   "msgid": "As of last sync, {asOf}",
+   "files": [
+    "src/components/capture/summary.tsx"
+   ]
+  },
+  {
+   "key": "Batch undone",
+   "msgid": "Batch undone",
+   "files": [
+    "src/components/capture/capture-screen.tsx"
+   ]
+  },
+  {
+   "key": "Blank label",
+   "msgid": "Blank label",
+   "files": [
+    "src/components/capture/recognised.tsx",
+    "src/components/scan/claim-sheet.tsx",
+    "src/components/things/move-scan.tsx"
+   ]
+  },
+  {
+   "key": "Camera access is off for Kept.",
+   "msgid": "Camera access is off for Kept.",
+   "files": [
+    "src/components/capture/file-fallback.tsx",
+    "src/components/scan/scanner-view.tsx",
+    "src/components/scan/session/camera.tsx"
+   ]
+  },
+  {
+   "key": "Camera view",
+   "msgid": "Camera view",
+   "files": [
+    "src/components/capture/capture-screen.tsx",
+    "src/components/scan/scanner-view.tsx",
+    "src/components/scan/session/camera.tsx"
+   ]
+  },
+  {
+   "key": "Capture done",
+   "msgid": "Capture done",
+   "files": [
+    "src/components/capture/summary.tsx"
+   ]
+  },
+  {
+   "key": "Capture into",
+   "msgid": "Capture into",
+   "files": [
+    "src/components/capture/place-chip.tsx"
+   ]
+  },
+  {
+   "key": "Capture into {name}",
+   "msgid": "Capture into {name}",
+   "files": [
+    "src/components/capture/recognised.tsx"
+   ]
+  },
+  {
+   "key": "Capture mode",
+   "msgid": "Capture mode",
+   "files": [
+    "src/components/capture/mode-strip.tsx"
+   ]
+  },
+  {
+   "key": "Captured.",
+   "msgid": "Captured.",
+   "files": [
+    "src/components/capture/counter.tsx"
+   ]
+  },
+  {
+   "key": "Captures that haven't synced are deleted from this phone. Synced drafts from this batch go to the trash.",
+   "msgid": "Captures that haven't synced are deleted from this phone. Synced drafts from this batch go to the trash.",
+   "files": [
+    "src/components/capture/capture-screen.tsx"
+   ]
+  },
+  {
+   "key": "Capturing into {path}. Change place",
+   "msgid": "Capturing into {path}. Change place",
+   "files": [
+    "src/components/capture/place-chip.tsx"
+   ]
+  },
+  {
+   "key": "Choose photos",
+   "msgid": "Choose photos",
+   "files": [
+    "src/components/capture/file-fallback.tsx"
+   ]
+  },
+  {
+   "key": "Choose the room or the box these photos are of, above.",
+   "msgid": "Choose the room or the box these photos are of, above.",
+   "files": [
+    "src/components/capture/room-tray.tsx"
+   ]
+  },
+  {
+   "key": "Choose what was read",
+   "msgid": "Choose what was read",
+   "files": [
+    "src/components/capture/reading-target.tsx"
+   ]
+  },
+  {
+   "key": "Claim it",
+   "msgid": "Claim it",
+   "files": [
+    "src/components/capture/recognised.tsx"
+   ]
+  },
+  {
+   "key": "Compares your position with your locations on this phone. It is never sent or kept.",
+   "msgid": "Compares your position with your locations on this phone. It is never sent or kept.",
+   "files": [
+    "src/components/capture/place-chip.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't check which things have a meter",
+   "msgid": "Couldn't check which things have a meter",
+   "files": [
+    "src/components/capture/reading-target.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't save that capture",
+   "msgid": "Couldn't save that capture",
+   "files": [
+    "src/components/capture/capture-screen.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't undo the synced ones",
+   "msgid": "Couldn't undo the synced ones",
+   "files": [
+    "src/components/capture/capture-screen.tsx"
+   ]
+  },
+  {
+   "key": "Discard",
+   "msgid": "Discard",
+   "files": [
+    "src/components/capture/shared-sheet.tsx",
+    "src/components/hints/tour-keep.tsx",
+    "src/components/inbox/bulk-bar.tsx",
+    "src/components/inbox/item-card.tsx",
+    "src/components/inbox/reading-review.tsx",
+    "src/components/inbox/room-review.tsx",
+    "src/components/scan/session/session-screen.tsx",
+    "src/components/sheet/staging.tsx",
+    "src/components/things/meters-section.tsx",
+    "src/map/floor-plan/notices.tsx",
+    "src/map/map-view.tsx",
+    "src/routes/_app/admin.jobs.tsx"
+   ]
+  },
+  {
+   "key": "Each one is saved and findable on this phone now. AI fills in details after sync; anything that needs you lands in the Inbox.",
+   "msgid": "Each one is saved and findable on this phone now. AI fills in details after sync; anything that needs you lands in the Inbox.",
+   "files": [
+    "src/components/capture/summary.tsx"
+   ]
+  },
+  {
+   "key": "Each one is saved and findable on this phone now. Unnamed ones wait in the Inbox for a name.",
+   "msgid": "Each one is saved and findable on this phone now. Unnamed ones wait in the Inbox for a name.",
+   "files": [
+    "src/components/capture/summary.tsx"
+   ]
+  },
+  {
+   "key": "Enter the number on the meter, like 53000, or leave it empty.",
+   "msgid": "Enter the number on the meter, like 53000, or leave it empty.",
+   "files": [
+    "src/components/capture/capture-screen.tsx"
+   ]
+  }
+ ]
+}

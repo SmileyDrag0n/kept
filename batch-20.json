@@ -1,0 +1,2072 @@
+{
+ "batch": "20",
+ "areas": [
+  "src/components/scan/session",
+  "src/components/schedules",
+  "src/components/search",
+  "src/components/services",
+  "src/components/sharelinks",
+  "src/components/sheet"
+ ],
+ "messages": [
+  {
+   "key": "Stop the walk",
+   "msgid": "Stop the walk",
+   "files": [
+    "src/components/scan/session/camera.tsx"
+   ]
+  },
+  {
+   "key": "Summary",
+   "msgid": "Summary",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "That's a place's label. Count it from its own page.",
+   "msgid": "That's a place's label. Count it from its own page.",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "The camera is off in this demo. Play a recorded walk past the sample labels.",
+   "msgid": "The camera is off in this demo. Play a recorded walk past the sample labels.",
+   "files": [
+    "src/components/scan/session/camera.tsx"
+   ]
+  },
+  {
+   "key": "The camera isn't available",
+   "msgid": "The camera isn't available",
+   "files": [
+    "src/components/scan/session/camera.tsx"
+   ]
+  },
+  {
+   "key": "This phone couldn't keep the session. Keep the screen open.",
+   "msgid": "This phone couldn't keep the session. Keep the screen open.",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "This session is full: finish it, then start another.",
+   "msgid": "This session is full: finish it, then start another.",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Torch",
+   "msgid": "Torch",
+   "files": [
+    "src/components/scan/session/camera.tsx"
+   ]
+  },
+  {
+   "key": "Torch off",
+   "msgid": "Torch off",
+   "files": [
+    "src/components/scan/session/camera.tsx"
+   ]
+  },
+  {
+   "key": "Type codes, or use a USB or Bluetooth barcode scanner.",
+   "msgid": "Type codes, or use a USB or Bluetooth barcode scanner.",
+   "files": [
+    "src/components/scan/session/camera.tsx"
+   ]
+  },
+  {
+   "key": "Undo last read",
+   "msgid": "Undo last read",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Undo the whole session",
+   "msgid": "Undo the whole session",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Undone.",
+   "msgid": "Undone.",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Unmatched ({0})",
+   "msgid": "Unmatched ({0})",
+   "notes": [
+    "placeholder {0}: n(sum.unmatched.length)"
+   ],
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "View only ({0})",
+   "msgid": "View only ({0})",
+   "notes": [
+    "placeholder {0}: n(sum.viewOnly.length)"
+   ],
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "View only here",
+   "msgid": "View only here",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Waiting to save. It will save when you're online.",
+   "msgid": "Waiting to save. It will save when you're online.",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Walk a place or a box: what you scan is seen; the summary shows what's missing.",
+   "msgid": "Walk a place or a box: what you scan is seen; the summary shows what's missing.",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "What it read is not saved.",
+   "msgid": "What it read is not saved.",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "What to count",
+   "msgid": "What to count",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "What to do",
+   "msgid": "What to do",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Where things go",
+   "msgid": "Where things go",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "With {0} ({1})",
+   "msgid": "With {0} ({1})",
+   "notes": [
+    "placeholder {0}: g.person",
+    "placeholder {1}: n(g.things.length)"
+   ],
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "You're a viewer: nothing is saved",
+   "msgid": "You're a viewer: nothing is saved",
+   "files": [
+    "src/components/scan/session/session-screen.tsx",
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {Every month} other {Every # months}}",
+   "msgid": "{0, plural, one {Every month} other {Every # months}}",
+   "notes": [
+    "placeholder {0}: every.months",
+    "placeholder {0}: s.everyMonths"
+   ],
+   "files": [
+    "src/components/schedules/labels.tsx",
+    "src/i18n/uk-plurals.test.ts"
+   ],
+   "ukStructure": "{0, plural, =1 {Щомісяця} one {Кожні # місяць} few {Кожні # місяці} many {Кожні # місяців} other {Кожні # місяці}}"
+  },
+  {
+   "key": "{0}, {1}",
+   "msgid": "{0}, {1}",
+   "notes": [
+    "placeholder {0}: meter.label",
+    "placeholder {0}: meterName(meter)",
+    "placeholder {1}: unitOf(meter.unit)"
+   ],
+   "files": [
+    "src/components/schedules/complete-sheet.tsx",
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "{days} or at {at}",
+   "msgid": "{days} or at {at}",
+   "files": [
+    "src/components/schedules/labels.tsx"
+   ]
+  },
+  {
+   "key": "{months, plural, one {Every {every} or # month} other {Every {every} or # months}}",
+   "msgid": "{months, plural, one {Every {every} or # month} other {Every {every} or # months}}",
+   "files": [
+    "src/components/schedules/labels.tsx"
+   ],
+   "ukStructure": "{months, plural, one {Кожні {every} або # місяць} few {Кожні {every} або # місяці} many {Кожні {every} або # місяців} other {Кожні {every} або # місяці}}"
+  },
+  {
+   "key": "{n, plural, one {In # day} other {In # days}}",
+   "msgid": "{n, plural, one {In # day} other {In # days}}",
+   "files": [
+    "src/components/schedules/labels.tsx"
+   ],
+   "ukStructure": "{n, plural, one {Через # день} few {Через # дні} many {Через # днів} other {Через # дні}}"
+  },
+  {
+   "key": "10% of the interval past the due reading, unless you change it.",
+   "msgid": "10% of the interval past the due reading, unless you change it.",
+   "files": [
+    "src/components/schedules/snooze-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A date",
+   "msgid": "A date",
+   "files": [
+    "src/components/schedules/snooze-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A reading",
+   "msgid": "A reading",
+   "files": [
+    "src/components/schedules/snooze-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A room or spot, like the kitchen for its boiler, or a thing.",
+   "msgid": "A room or spot, like the kitchen for its boiler, or a thing.",
+   "files": [
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A whole number of days.",
+   "msgid": "A whole number of days.",
+   "files": [
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A whole number of months, 1 or more.",
+   "msgid": "A whole number of months, 1 or more.",
+   "files": [
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Add line items or an invoice",
+   "msgid": "Add line items or an invoice",
+   "files": [
+    "src/components/schedules/complete-sheet.tsx"
+   ]
+  },
+  {
+   "key": "At {at}",
+   "msgid": "At {at}",
+   "files": [
+    "src/components/schedules/labels.tsx"
+   ]
+  },
+  {
+   "key": "Boiler service",
+   "msgid": "Boiler service",
+   "files": [
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Choose what it's for.",
+   "msgid": "Choose what it's for.",
+   "files": [
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Complete {0}",
+   "msgid": "Complete {0}",
+   "notes": [
+    "placeholder {0}: s.name",
+    "placeholder {0}: schedule.name"
+   ],
+   "files": [
+    "src/components/schedules/complete-sheet.tsx",
+    "src/components/schedules/schedule-row.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't complete it",
+   "msgid": "Couldn't complete it",
+   "files": [
+    "src/components/schedules/complete-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't delete it",
+   "msgid": "Couldn't delete it",
+   "files": [
+    "src/components/schedules/schedule-row.tsx",
+    "src/components/services/service-sheet.tsx",
+    "src/components/templates/place-template-list.tsx",
+    "src/components/templates/template-list.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't skip it",
+   "msgid": "Couldn't skip it",
+   "files": [
+    "src/components/schedules/schedule-row.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't snooze it",
+   "msgid": "Couldn't snooze it",
+   "files": [
+    "src/components/schedules/snooze-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't unsnooze it",
+   "msgid": "Couldn't unsnooze it",
+   "files": [
+    "src/components/schedules/schedule-row.tsx"
+   ]
+  },
+  {
+   "key": "Delete {0}?",
+   "msgid": "Delete {0}?",
+   "notes": [
+    "placeholder {0}: s.name"
+   ],
+   "files": [
+    "src/components/schedules/schedule-row.tsx"
+   ]
+  },
+  {
+   "key": "Deleted {0}",
+   "msgid": "Deleted {0}",
+   "notes": [
+    "placeholder {0}: s.name",
+    "placeholder {0}: v.name"
+   ],
+   "files": [
+    "src/components/schedules/schedule-row.tsx",
+    "src/components/search/saved-views.tsx"
+   ]
+  },
+  {
+   "key": "schedule state\u0004Done",
+   "context": "schedule state",
+   "msgid": "Done",
+   "files": [
+    "src/components/schedules/labels.tsx"
+   ]
+  },
+  {
+   "key": "Done {day}",
+   "msgid": "Done {day}",
+   "files": [
+    "src/components/schedules/labels.tsx"
+   ]
+  },
+  {
+   "key": "Done: {0}",
+   "msgid": "Done: {0}",
+   "notes": [
+    "placeholder {0}: s.name"
+   ],
+   "files": [
+    "src/components/schedules/complete-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Enter a number, like 10000.",
+   "msgid": "Enter a number, like 10000.",
+   "files": [
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Enter a number, like 60250.",
+   "msgid": "Enter a number, like 60250.",
+   "files": [
+    "src/components/schedules/complete-sheet.tsx",
+    "src/components/schedules/snooze-sheet.tsx",
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Every … {0}",
+   "msgid": "Every … {0}",
+   "notes": [
+    "placeholder {0}: unitOf(meter.unit)"
+   ],
+   "files": [
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Every … months",
+   "msgid": "Every … months",
+   "files": [
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Every {every}",
+   "msgid": "Every {every}",
+   "files": [
+    "src/components/schedules/labels.tsx"
+   ]
+  },
+  {
+   "key": "For",
+   "msgid": "For",
+   "files": [
+    "src/components/schedules/schedule-sheet.tsx",
+    "src/routes/_app/schedules.tsx"
+   ]
+  },
+  {
+   "key": "Give it a name, like \"Boiler service\".",
+   "msgid": "Give it a name, like \"Boiler service\".",
+   "files": [
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Its reminders stop. The services it recorded stay on their thing or place.",
+   "msgid": "Its reminders stop. The services it recorded stay on their thing or place.",
+   "files": [
+    "src/components/schedules/schedule-row.tsx"
+   ]
+  },
+  {
+   "key": "Last done",
+   "msgid": "Last done",
+   "files": [
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Last done {day}",
+   "msgid": "Last done {day}",
+   "files": [
+    "src/components/schedules/labels.tsx"
+   ]
+  },
+  {
+   "key": "Log a service",
+   "msgid": "Log a service",
+   "files": [
+    "src/components/schedules/schedule-row.tsx",
+    "src/components/services/log-service-sheet.tsx",
+    "src/components/vehicles/services-tab.tsx"
+   ]
+  },
+  {
+   "key": "No due date yet",
+   "msgid": "No due date yet",
+   "files": [
+    "src/components/schedules/labels.tsx"
+   ]
+  },
+  {
+   "key": "Once",
+   "msgid": "Once",
+   "files": [
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Once, on {day}",
+   "msgid": "Once, on {day}",
+   "files": [
+    "src/components/schedules/labels.tsx"
+   ]
+  },
+  {
+   "key": "Optional: count on a meter too, whichever comes first.",
+   "msgid": "Optional: count on a meter too, whichever comes first.",
+   "files": [
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Optional.",
+   "msgid": "Optional.",
+   "files": [
+    "src/components/schedules/complete-sheet.tsx",
+    "src/components/things/pending-files.tsx"
+   ]
+  },
+  {
+   "key": "Optional. It was due at {dueAt}.",
+   "msgid": "Optional. It was due at {dueAt}.",
+   "files": [
+    "src/components/schedules/complete-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Optional. The count starts here; today if you leave it.",
+   "msgid": "Optional. The count starts here; today if you leave it.",
+   "files": [
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Pick a day after today.",
+   "msgid": "Pick a day after today.",
+   "files": [
+    "src/components/schedules/snooze-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Pick the day it was done.",
+   "msgid": "Pick the day it was done.",
+   "files": [
+    "src/components/schedules/complete-sheet.tsx",
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Pick the day it's due.",
+   "msgid": "Pick the day it's due.",
+   "files": [
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Repeats",
+   "msgid": "Repeats",
+   "files": [
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Saved {0}",
+   "msgid": "Saved {0}",
+   "notes": [
+    "placeholder {0}: name.trim()"
+   ],
+   "files": [
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Search rooms, spots and things",
+   "msgid": "Search rooms, spots and things",
+   "files": [
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Set how often: every so many months or units, or a date.",
+   "msgid": "Set how often: every so many months or units, or a date.",
+   "files": [
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Skip once",
+   "msgid": "Skip once",
+   "files": [
+    "src/components/schedules/schedule-row.tsx"
+   ]
+  },
+  {
+   "key": "Skipping {0} once",
+   "msgid": "Skipping {0} once",
+   "notes": [
+    "placeholder {0}: s.name"
+   ],
+   "files": [
+    "src/components/schedules/schedule-row.tsx"
+   ]
+  },
+  {
+   "key": "Skipping once",
+   "msgid": "Skipping once",
+   "files": [
+    "src/components/schedules/labels.tsx"
+   ]
+  },
+  {
+   "key": "Snooze {0}",
+   "msgid": "Snooze {0}",
+   "notes": [
+    "placeholder {0}: schedule.name"
+   ],
+   "files": [
+    "src/components/schedules/snooze-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Snooze until",
+   "msgid": "Snooze until",
+   "files": [
+    "src/components/schedules/snooze-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Snooze until, {0}",
+   "msgid": "Snooze until, {0}",
+   "notes": [
+    "placeholder {0}: unitOf(s.meter?.unit)"
+   ],
+   "files": [
+    "src/components/schedules/snooze-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Snoozed until {at}",
+   "msgid": "Snoozed until {at}",
+   "files": [
+    "src/components/schedules/labels.tsx"
+   ]
+  },
+  {
+   "key": "Snoozed until {day}",
+   "msgid": "Snoozed until {day}",
+   "files": [
+    "src/components/schedules/labels.tsx"
+   ]
+  },
+  {
+   "key": "Snoozed until {said}",
+   "msgid": "Snoozed until {said}",
+   "files": [
+    "src/components/schedules/snooze-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Unsnooze",
+   "msgid": "Unsnooze",
+   "files": [
+    "src/components/schedules/schedule-row.tsx"
+   ]
+  },
+  {
+   "key": "Unsnoozed {0}",
+   "msgid": "Unsnoozed {0}",
+   "notes": [
+    "placeholder {0}: s.name"
+   ],
+   "files": [
+    "src/components/schedules/schedule-row.tsx"
+   ]
+  },
+  {
+   "key": "Upcoming",
+   "msgid": "Upcoming",
+   "files": [
+    "src/components/schedules/labels.tsx"
+   ]
+  },
+  {
+   "key": "{count} found",
+   "msgid": "{count} found",
+   "files": [
+    "src/components/search/palette.tsx"
+   ]
+  },
+  {
+   "key": "{countText}+",
+   "msgid": "{countText}+",
+   "files": [
+    "src/components/search/results.tsx"
+   ]
+  },
+  {
+   "key": "Ask the assistant",
+   "msgid": "Ask the assistant",
+   "files": [
+    "src/components/search/palette.tsx"
+   ]
+  },
+  {
+   "key": "Ask the assistant about “{0}”",
+   "msgid": "Ask the assistant about “{0}”",
+   "notes": [
+    "placeholder {0}: text.trim()"
+   ],
+   "files": [
+    "src/components/search/palette.tsx"
+   ]
+  },
+  {
+   "key": "Best match first",
+   "msgid": "Best match first",
+   "files": [
+    "src/components/search/results.tsx"
+   ]
+  },
+  {
+   "key": "close",
+   "msgid": "close",
+   "files": [
+    "src/components/search/palette.tsx"
+   ]
+  },
+  {
+   "key": "Delete {0}",
+   "msgid": "Delete {0}",
+   "notes": [
+    "placeholder {0}: v.name",
+    "placeholder {0}: x.name"
+   ],
+   "files": [
+    "src/components/search/saved-views.tsx",
+    "src/components/templates/place-template-list.tsx",
+    "src/components/templates/template-list.tsx"
+   ]
+  },
+  {
+   "key": "Delete the saved search {name}?",
+   "msgid": "Delete the saved search {name}?",
+   "files": [
+    "src/components/search/saved-views.tsx"
+   ]
+  },
+  {
+   "key": "Did you mean",
+   "msgid": "Did you mean",
+   "files": [
+    "src/components/search/results.tsx",
+    "src/components/tags/picker.tsx"
+   ]
+  },
+  {
+   "key": "Documents need a connection",
+   "msgid": "Documents need a connection",
+   "files": [
+    "src/components/search/documents.tsx"
+   ]
+  },
+  {
+   "key": "Every result, with filters",
+   "msgid": "Every result, with filters",
+   "files": [
+    "src/components/search/palette.tsx"
+   ]
+  },
+  {
+   "key": "Everything is searched again when you're back online.",
+   "msgid": "Everything is searched again when you're back online.",
+   "files": [
+    "src/components/search/offline-results.tsx"
+   ]
+  },
+  {
+   "key": "In {addToName}",
+   "msgid": "In {addToName}",
+   "files": [
+    "src/components/search/palette.tsx"
+   ]
+  },
+  {
+   "key": "It goes for everyone it's shared with. The things it finds stay.",
+   "msgid": "It goes for everyone it's shared with. The things it finds stay.",
+   "files": [
+    "src/components/search/saved-views.tsx"
+   ]
+  },
+  {
+   "key": "Jump to",
+   "msgid": "Jump to",
+   "files": [
+    "src/components/search/palette.tsx"
+   ]
+  },
+  {
+   "key": "matched by meaning",
+   "msgid": "matched by meaning",
+   "files": [
+    "src/components/search/semantic-note.tsx"
+   ]
+  },
+  {
+   "key": "matched: <0>{0}</0>",
+   "msgid": "matched: <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: e.thing.matchedAlias"
+   ],
+   "files": [
+    "src/components/search/palette.tsx"
+   ]
+  },
+  {
+   "key": "matched: <0><1/></0>",
+   "msgid": "matched: <0><1/></0>",
+   "files": [
+    "src/components/search/results.tsx"
+   ]
+  },
+  {
+   "key": "move",
+   "msgid": "move",
+   "files": [
+    "src/components/search/palette.tsx"
+   ]
+  },
+  {
+   "key": "No match for ‘<0>{q}</0>’",
+   "msgid": "No match for ‘<0>{q}</0>’",
+   "files": [
+    "src/components/search/results.tsx"
+   ]
+  },
+  {
+   "key": "Nothing matches these filters",
+   "msgid": "Nothing matches these filters",
+   "files": [
+    "src/components/search/results.tsx"
+   ]
+  },
+  {
+   "key": "Nothing on this phone matches ‘<0>{q}</0>’",
+   "msgid": "Nothing on this phone matches ‘<0>{q}</0>’",
+   "files": [
+    "src/components/search/offline-results.tsx"
+   ]
+  },
+  {
+   "key": "Offline, search uses the words, the location, the type and the tags. The other filters apply when you're back online.",
+   "msgid": "Offline, search uses the words, the location, the type and the tags. The other filters apply when you're back online.",
+   "files": [
+    "src/components/search/offline-results.tsx"
+   ]
+  },
+  {
+   "key": "open",
+   "msgid": "open",
+   "files": [
+    "src/components/search/palette.tsx"
+   ]
+  },
+  {
+   "key": "Saved searches",
+   "msgid": "Saved searches",
+   "files": [
+    "src/components/search/saved-views.tsx"
+   ]
+  },
+  {
+   "key": "Search for “{q}”",
+   "msgid": "Search for “{q}”",
+   "files": [
+    "src/components/search/palette.tsx"
+   ]
+  },
+  {
+   "key": "Search or jump to",
+   "msgid": "Search or jump to",
+   "files": [
+    "src/components/search/palette.tsx"
+   ]
+  },
+  {
+   "key": "Search things, or jump to a place",
+   "msgid": "Search things, or jump to a place",
+   "files": [
+    "src/components/search/palette.tsx"
+   ]
+  },
+  {
+   "key": "Searched by name only: no embeddings model is set, so \"laptop\" won't find a MacBook Pro. <0>Settings → AI</0>",
+   "msgid": "Searched by name only: no embeddings model is set, so \"laptop\" won't find a MacBook Pro. <0>Settings → AI</0>",
+   "files": [
+    "src/components/search/semantic-note.tsx"
+   ]
+  },
+  {
+   "key": "Searching…",
+   "msgid": "Searching…",
+   "files": [
+    "src/components/search/palette.tsx"
+   ]
+  },
+  {
+   "key": "Semantic search is off on this server, keyword results",
+   "msgid": "Semantic search is off on this server, keyword results",
+   "files": [
+    "src/components/search/semantic-note.tsx"
+   ]
+  },
+  {
+   "key": "Semantic search is waiting for the AI provider, keyword results",
+   "msgid": "Semantic search is waiting for the AI provider, keyword results",
+   "files": [
+    "src/components/search/semantic-note.tsx"
+   ]
+  },
+  {
+   "key": "Semantic search paused until {until}, keyword results",
+   "msgid": "Semantic search paused until {until}, keyword results",
+   "files": [
+    "src/components/search/semantic-note.tsx"
+   ]
+  },
+  {
+   "key": "Semantic search paused, keyword results",
+   "msgid": "Semantic search paused, keyword results",
+   "files": [
+    "src/components/search/semantic-note.tsx"
+   ]
+  },
+  {
+   "key": "Shops and services",
+   "msgid": "Shops and services",
+   "files": [
+    "src/components/search/results.tsx"
+   ]
+  },
+  {
+   "key": "Show all",
+   "msgid": "Show all",
+   "files": [
+    "src/components/search/documents.tsx",
+    "src/components/search/results.tsx"
+   ]
+  },
+  {
+   "key": "The things it finds stay.",
+   "msgid": "The things it finds stay.",
+   "files": [
+    "src/components/search/saved-views.tsx"
+   ]
+  },
+  {
+   "key": "Their text isn't kept on this phone. They're searched again when you're back online.",
+   "msgid": "Their text isn't kept on this phone. They're searched again when you're back online.",
+   "files": [
+    "src/components/search/documents.tsx"
+   ]
+  },
+  {
+   "key": "Things found",
+   "msgid": "Things found",
+   "files": [
+    "src/components/search/offline-results.tsx",
+    "src/components/search/results.tsx"
+   ]
+  },
+  {
+   "key": "Try fewer words, another spelling, or clear a filter.",
+   "msgid": "Try fewer words, another spelling, or clear a filter.",
+   "files": [
+    "src/components/search/results.tsx"
+   ]
+  },
+  {
+   "key": "{count, plural, one {# line} other {# lines}}",
+   "msgid": "{count, plural, one {# line} other {# lines}}",
+   "files": [
+    "src/components/services/invoice-suggestions.tsx"
+   ],
+   "ukStructure": "{count, plural, one {# рядок} few {# рядки} many {# рядків} other {# рядки}}"
+  },
+  {
+   "key": "{left} left",
+   "msgid": "{left} left",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "× {0}",
+   "msgid": "× {0}",
+   "notes": [
+    "placeholder {0}: fmt.num(Number(l.quantity))",
+    "placeholder {0}: fmt.num(thing.quantity)"
+   ],
+   "files": [
+    "src/components/services/invoice-suggestions.tsx",
+    "src/components/things/header.tsx"
+   ]
+  },
+  {
+   "key": "A new vendor: it's added to your list when you save.",
+   "msgid": "A new vendor: it's added to your list when you save.",
+   "files": [
+    "src/components/services/vendor-field.tsx"
+   ]
+  },
+  {
+   "key": "Add a line",
+   "msgid": "Add a line",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "AI is paused here, so the invoice waits to be read. Type the lines, or come back later.",
+   "msgid": "AI is paused here, so the invoice waits to be read. Type the lines, or come back later.",
+   "files": [
+    "src/components/services/invoice-suggestions.tsx"
+   ]
+  },
+  {
+   "key": "At most 50 lines.",
+   "msgid": "At most 50 lines.",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Canadian dollars (CAD)",
+   "msgid": "Canadian dollars (CAD)",
+   "files": [
+    "src/components/services/invoice-suggestions.tsx"
+   ]
+  },
+  {
+   "key": "Completes",
+   "msgid": "Completes",
+   "files": [
+    "src/components/services/log-service-sheet.tsx",
+    "src/components/services/service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Confirm all",
+   "msgid": "Confirm all",
+   "files": [
+    "src/components/services/invoice-suggestions.tsx"
+   ]
+  },
+  {
+   "key": "Cost each",
+   "msgid": "Cost each",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't read the invoice",
+   "msgid": "Couldn't read the invoice",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't save the service",
+   "msgid": "Couldn't save the service",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Delete this service?",
+   "msgid": "Delete this service?",
+   "files": [
+    "src/components/services/service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Due {0}",
+   "msgid": "Due {0}",
+   "notes": [
+    "placeholder {0}: fmt.day(`${next.dueOn}T12:00:00`)"
+   ],
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Due at {0} {1}",
+   "msgid": "Due at {0} {1}",
+   "notes": [
+    "placeholder {0}: fmt.num(Number(next.dueValue))",
+    "placeholder {1}: unitOf(s.meter.unit)"
+   ],
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Edit the service",
+   "msgid": "Edit the service",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Enter a number, like 2 or 380.",
+   "msgid": "Enter a number, like 2 or 380.",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Fluid",
+   "msgid": "Fluid",
+   "files": [
+    "src/components/services/labels.ts"
+   ]
+  },
+  {
+   "key": "Higher than the reading after it ({after} {unit}). Check the value and the date it was taken.",
+   "msgid": "Higher than the reading after it ({after} {unit}). Check the value and the date it was taken.",
+   "files": [
+    "src/components/services/fields.tsx",
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "Invoice",
+   "msgid": "Invoice",
+   "files": [
+    "src/components/services/log-service-sheet.tsx",
+    "src/components/services/service-sheet.tsx",
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Invoice page {0}",
+   "msgid": "Invoice page {0}",
+   "notes": [
+    "placeholder {0}: i + 1"
+   ],
+   "files": [
+    "src/components/services/log-service-sheet.tsx",
+    "src/components/services/service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Its lines and invoice go too. Schedules it completed count from the service before. You can undo this.",
+   "msgid": "Its lines and invoice go too. Schedules it completed count from the service before. You can undo this.",
+   "files": [
+    "src/components/services/service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Kept as a draft on its Services tab until you save it.",
+   "msgid": "Kept as a draft on its Services tab until you save it.",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Kept couldn't read the invoice. Type the lines.",
+   "msgid": "Kept couldn't read the invoice. Type the lines.",
+   "files": [
+    "src/components/services/invoice-suggestions.tsx"
+   ]
+  },
+  {
+   "key": "Labour",
+   "msgid": "Labour",
+   "files": [
+    "src/components/services/labels.ts"
+   ]
+  },
+  {
+   "key": "Line {0}",
+   "msgid": "Line {0}",
+   "notes": [
+    "placeholder {0}: i + 1"
+   ],
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Line items",
+   "msgid": "Line items",
+   "files": [
+    "src/components/services/log-service-sheet.tsx",
+    "src/components/services/service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Logged by",
+   "msgid": "Logged by",
+   "files": [
+    "src/components/services/service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Lower than the reading before it ({before} {unit}). Check the value, or record that the meter was replaced first.",
+   "msgid": "Lower than the reading before it ({before} {unit}). Check the value, or record that the meter was replaced first.",
+   "files": [
+    "src/components/services/fields.tsx",
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "Matches “{match}”",
+   "msgid": "Matches “{match}”",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "No match: this name is added as a new vendor",
+   "msgid": "No match: this name is added as a new vendor",
+   "files": [
+    "src/components/services/vendor-field.tsx"
+   ]
+  },
+  {
+   "key": "no matching line",
+   "msgid": "no matching line",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Not done this time",
+   "msgid": "Not done this time",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Not from stock",
+   "msgid": "Not from stock",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Only {left} left of {name}.",
+   "msgid": "Only {left} left of {name}.",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Only {left} left.",
+   "msgid": "Only {left} left.",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Optional. Saving takes the quantity off its count.",
+   "msgid": "Optional. Saving takes the quantity off its count.",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Part",
+   "msgid": "Part",
+   "files": [
+    "src/components/services/labels.ts"
+   ]
+  },
+  {
+   "key": "Photo added. It joins the odometer proof strip.",
+   "msgid": "Photo added. It joins the odometer proof strip.",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Photo or file",
+   "msgid": "Photo or file",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Read by AI: {0}, and they don't add up to the total",
+   "msgid": "Read by AI: {0}, and they don't add up to the total",
+   "notes": [
+    "placeholder {0}: /** * The invoice, read by AI, on Log a service (the designs' * frame 65; D19, D131, D189). A draft service record's suggestions (the server's * `ServiceRecordV5.suggestions`): its lines, total, currency, vendor and date, shown violet and * dashed, never applied until the person says so: **Confirm all** takes them into the form, and * each line's **Edit** takes that one line into the typed lines to change it. * * Above them, the read's state: \"Reading the invoice…\" while the extraction runs, \"Read by AI: 3 * lines, total matches\" when it's done, or why there's nothing (it failed, AI is paused here). * A bare `$` (`currency_unclear`) suggests no currency: the form asks \"US dollars or Canadian * dollars?\" with neither chosen (D189). */ import { SERVICE_LINE_KINDS, type ServiceLineKind } from '@kept/shared'; import { plural } from '@lingui/core/macro'; import { Trans, useLingui } from '@lingui/react/macro'; import { useId } from 'react'; import type { ServiceRecordV5, SuggestedLine } from '@/api/vehicles/types'; import { SuggestedMark } from '@/components/inbox/suggested-field'; import { useMoney } from '@/components/things/values'; import { Button } from '@/components/ui/button'; import { useFormat } from '@/lib/format'; import { useServiceLineLabels } from './labels'; /** What a draft's read suggests, picked out of `suggestions`. */ export type InvoiceRead = { state: 'none' | 'reading' | 'read' | 'failed' | 'paused'; lines: SuggestedLine[]; total: string | null; currency: string | null; vendor: string | null; servicedOn: string | null; totalMismatch: boolean; currencyUnclear: boolean; }; const READING = new Set(['queued', 'running']); const PAUSED = new Set(['paused_budget', 'waiting_provider']); const isKind = (k: unknown): k is ServiceLineKind => typeof k === 'string' && (SERVICE_LINE_KINDS as readonly string[]).includes(k); /** The read of a draft, or `none` for a record without one. */ export function invoiceReadOf(rec: ServiceRecordV5 | null | undefined): InvoiceRead { const out: InvoiceRead = { state: 'none', lines: [], total: null, currency: null, vendor: null, servicedOn: null, totalMismatch: !!rec?.flags.includes('total_mismatch'), currencyUnclear: !!rec?.flags.includes('currency_unclear'), }; const ex = rec?.extraction; if (rec?.reviewState !== 'draft' || !ex) return out; if (READING.has(ex.status)) return { ...out, state: 'reading' }; if (PAUSED.has(ex.status)) return { ...out, state: 'paused' }; if (ex.status === 'failed') return { ...out, state: 'failed' }; if (ex.status !== 'succeeded') return out; out.state = 'read'; for (const s of rec.suggestions ?? []) { const v = s.value; if (s.field === 'line' && v && typeof v === 'object') { const l = v as Record<string, unknown>; if (typeof l.description !== 'string' || !l.description.trim()) continue; out.lines.push({ description: l.description, ...(isKind(l.kind) ? { kind: l.kind } : {}), ...(typeof l.quantity === 'string' ? { quantity: l.quantity } : {}), ...(typeof l.unitCost === 'string' ? { unitCost: l.unitCost } : {}), }); } else if (s.field === 'total' && typeof v === 'string') out.total = v; else if (s.field === 'currency' && typeof v === 'string') out.currency = v; else if (s.field === 'servicedOn' && typeof v === 'string') out.servicedOn = v; else if (s.field === 'vendor') { const name = typeof v === 'string' ? v : (v as { name?: unknown } | null)?.name; if (typeof name === 'string' && name.trim()) out.vendor = name; } } return out; } /** The read's state line, above the suggestions. */ export function InvoiceReadStatus({ read }: { read: InvoiceRead }) { const count = read.lines.length; if (read.state === 'none') return null; return ( <p role=\"status\" className=\"m-0 text-small text-ink-2\"> {read.state === 'reading' ? ( <Trans>Reading the invoice…</Trans> ) : read.state === 'failed' ? ( <Trans>Kept couldn't read the invoice. Type the lines.</Trans> ) : read.state === 'paused' ? ( <Trans> AI is paused here, so the invoice waits to be read. Type the lines, or come back later. </Trans> ) : count === 0 ? ( <Trans>Read by AI: no lines found. Type them.</Trans> ) : read.totalMismatch ? ( <Trans> Read by AI: {plural(count, { one: '# line', other: '# lines' })}, and they don't add up to the total </Trans> ) : ( <Trans> Read by AI: {plural(count, { one: '# line', other: '# lines' })}, total matches </Trans> )} </p> ); } /** * The suggested lines and total, violet and dashed (D131), with Confirm all and each line's Edit. * `pending` are the indexes of `read.lines` not yet taken into the form. */ export function InvoiceSuggestions({ read, pending, showMoney, onConfirmAll, onEditLine, }: { read: InvoiceRead; pending: readonly number[]; showMoney: boolean; onConfirmAll: () => void; onEditLine: (index: number) => void; }) { const { t } = useLingui(); const fmt = useFormat(); const money = useMoney(); const kinds = useServiceLineLabels(); if (read.state !== 'read' || pending.length === 0) return null; const amount = (a: string) => (read.currency ? money(a, read.currency) : fmt.num(Number(a))); const lineAmount = (l: SuggestedLine) => l.unitCost ? String(Number(l.unitCost) * Number(l.quantity || '1')) : null; return ( // biome-ignore lint/a11y/useSemanticElements: a labelled group of suggestions and their choices <div role=\"group\" aria-label={t`Suggested line items from the invoice`} className=\"grid gap-2 rounded-[10px] border border-dashed border-violet bg-violet-soft/60 px-3 py-2.5\" > <span className=\"inline-flex items-center gap-1 font-semibold text-[12.5px] text-violet\"> <SuggestedMark className=\"size-3.5\" /> <Trans>Suggested line items from the invoice</Trans> </span> <ul className=\"m-0 grid list-none gap-1.5 p-0\"> {pending.map((i) => { const l = read.lines[i]; if (!l) return null; const a = showMoney ? lineAmount(l) : null; return ( <li key={i} className=\"grid grid-cols-[1fr_auto] items-start gap-x-3 gap-y-0.5\"> <span className=\"font-medium text-ink [overflow-wrap:anywhere]\"> <bdi dir=\"auto\">{l.description}</bdi> {l.quantity && l.quantity !== '1' ? ( <span className=\"text-ink-2 tabular-nums\"> {' '} <Trans>× {fmt.num(Number(l.quantity))}</Trans> </span> ) : null} </span> <span className=\"text-end tabular-nums\">{a ? amount(a) : null}</span> <span className=\"text-small text-ink-2\">{l.kind ? kinds[l.kind] : null}</span> <Button size=\"small\" variant=\"ghost\" className=\"justify-self-end\" aria-label={t`Edit ${l.description}`} onPress={() => onEditLine(i)} > <Trans>Edit</Trans> </Button> </li> ); })} </ul> {showMoney && read.total ? ( <div className=\"flex justify-between gap-3 border-line border-t pt-1.5 font-semibold\"> <span> <Trans>Total</Trans> </span> <span className=\"tabular-nums\">{amount(read.total)}</span> </div> ) : null} <div className=\"flex flex-wrap gap-2\"> <Button size=\"small\" onPress={onConfirmAll}> <Trans>Confirm all</Trans> </Button> </div> </div> ); } /** A bare `$` on the invoice (D189): which dollars, with neither chosen. */ export function DollarQuestion({ value, onPick, }: { value: string | null; onPick: (code: 'USD' | 'CAD') => void; }) { const id = useId(); return ( // biome-ignore lint/a11y/useSemanticElements: two choices under one question <div role=\"group\" aria-labelledby={id} className=\"grid gap-1.5\"> <p id={id} className=\"m-0 text-small text-warn\"> <Trans>The invoice shows $. Is it US dollars or Canadian dollars?</Trans> </p> <div className=\"flex flex-wrap gap-2\"> <Button size=\"small\" variant={value === 'USD' ? 'primary' : 'secondary'} aria-pressed={value === 'USD'} onPress={() => onPick('USD')} > <Trans>US dollars (USD)</Trans> </Button> <Button size=\"small\" variant={value === 'CAD' ? 'primary' : 'secondary'} aria-pressed={value === 'CAD'} onPress={() => onPick('CAD')} > <Trans>Canadian dollars (CAD)</Trans> </Button> </div> </div> ); } "
+   ],
+   "files": [
+    "src/components/services/invoice-suggestions.tsx"
+   ]
+  },
+  {
+   "key": "Read by AI: {0}, total matches",
+   "msgid": "Read by AI: {0}, total matches",
+   "notes": [
+    "placeholder {0}: /** * The invoice, read by AI, on Log a service (the designs' * frame 65; D19, D131, D189). A draft service record's suggestions (the server's * `ServiceRecordV5.suggestions`): its lines, total, currency, vendor and date, shown violet and * dashed, never applied until the person says so: **Confirm all** takes them into the form, and * each line's **Edit** takes that one line into the typed lines to change it. * * Above them, the read's state: \"Reading the invoice…\" while the extraction runs, \"Read by AI: 3 * lines, total matches\" when it's done, or why there's nothing (it failed, AI is paused here). * A bare `$` (`currency_unclear`) suggests no currency: the form asks \"US dollars or Canadian * dollars?\" with neither chosen (D189). */ import { SERVICE_LINE_KINDS, type ServiceLineKind } from '@kept/shared'; import { plural } from '@lingui/core/macro'; import { Trans, useLingui } from '@lingui/react/macro'; import { useId } from 'react'; import type { ServiceRecordV5, SuggestedLine } from '@/api/vehicles/types'; import { SuggestedMark } from '@/components/inbox/suggested-field'; import { useMoney } from '@/components/things/values'; import { Button } from '@/components/ui/button'; import { useFormat } from '@/lib/format'; import { useServiceLineLabels } from './labels'; /** What a draft's read suggests, picked out of `suggestions`. */ export type InvoiceRead = { state: 'none' | 'reading' | 'read' | 'failed' | 'paused'; lines: SuggestedLine[]; total: string | null; currency: string | null; vendor: string | null; servicedOn: string | null; totalMismatch: boolean; currencyUnclear: boolean; }; const READING = new Set(['queued', 'running']); const PAUSED = new Set(['paused_budget', 'waiting_provider']); const isKind = (k: unknown): k is ServiceLineKind => typeof k === 'string' && (SERVICE_LINE_KINDS as readonly string[]).includes(k); /** The read of a draft, or `none` for a record without one. */ export function invoiceReadOf(rec: ServiceRecordV5 | null | undefined): InvoiceRead { const out: InvoiceRead = { state: 'none', lines: [], total: null, currency: null, vendor: null, servicedOn: null, totalMismatch: !!rec?.flags.includes('total_mismatch'), currencyUnclear: !!rec?.flags.includes('currency_unclear'), }; const ex = rec?.extraction; if (rec?.reviewState !== 'draft' || !ex) return out; if (READING.has(ex.status)) return { ...out, state: 'reading' }; if (PAUSED.has(ex.status)) return { ...out, state: 'paused' }; if (ex.status === 'failed') return { ...out, state: 'failed' }; if (ex.status !== 'succeeded') return out; out.state = 'read'; for (const s of rec.suggestions ?? []) { const v = s.value; if (s.field === 'line' && v && typeof v === 'object') { const l = v as Record<string, unknown>; if (typeof l.description !== 'string' || !l.description.trim()) continue; out.lines.push({ description: l.description, ...(isKind(l.kind) ? { kind: l.kind } : {}), ...(typeof l.quantity === 'string' ? { quantity: l.quantity } : {}), ...(typeof l.unitCost === 'string' ? { unitCost: l.unitCost } : {}), }); } else if (s.field === 'total' && typeof v === 'string') out.total = v; else if (s.field === 'currency' && typeof v === 'string') out.currency = v; else if (s.field === 'servicedOn' && typeof v === 'string') out.servicedOn = v; else if (s.field === 'vendor') { const name = typeof v === 'string' ? v : (v as { name?: unknown } | null)?.name; if (typeof name === 'string' && name.trim()) out.vendor = name; } } return out; } /** The read's state line, above the suggestions. */ export function InvoiceReadStatus({ read }: { read: InvoiceRead }) { const count = read.lines.length; if (read.state === 'none') return null; return ( <p role=\"status\" className=\"m-0 text-small text-ink-2\"> {read.state === 'reading' ? ( <Trans>Reading the invoice…</Trans> ) : read.state === 'failed' ? ( <Trans>Kept couldn't read the invoice. Type the lines.</Trans> ) : read.state === 'paused' ? ( <Trans> AI is paused here, so the invoice waits to be read. Type the lines, or come back later. </Trans> ) : count === 0 ? ( <Trans>Read by AI: no lines found. Type them.</Trans> ) : read.totalMismatch ? ( <Trans> Read by AI: {plural(count, { one: '# line', other: '# lines' })}, and they don't add up to the total </Trans> ) : ( <Trans> Read by AI: {plural(count, { one: '# line', other: '# lines' })}, total matches </Trans> )} </p> ); } /** * The suggested lines and total, violet and dashed (D131), with Confirm all and each line's Edit. * `pending` are the indexes of `read.lines` not yet taken into the form. */ export function InvoiceSuggestions({ read, pending, showMoney, onConfirmAll, onEditLine, }: { read: InvoiceRead; pending: readonly number[]; showMoney: boolean; onConfirmAll: () => void; onEditLine: (index: number) => void; }) { const { t } = useLingui(); const fmt = useFormat(); const money = useMoney(); const kinds = useServiceLineLabels(); if (read.state !== 'read' || pending.length === 0) return null; const amount = (a: string) => (read.currency ? money(a, read.currency) : fmt.num(Number(a))); const lineAmount = (l: SuggestedLine) => l.unitCost ? String(Number(l.unitCost) * Number(l.quantity || '1')) : null; return ( // biome-ignore lint/a11y/useSemanticElements: a labelled group of suggestions and their choices <div role=\"group\" aria-label={t`Suggested line items from the invoice`} className=\"grid gap-2 rounded-[10px] border border-dashed border-violet bg-violet-soft/60 px-3 py-2.5\" > <span className=\"inline-flex items-center gap-1 font-semibold text-[12.5px] text-violet\"> <SuggestedMark className=\"size-3.5\" /> <Trans>Suggested line items from the invoice</Trans> </span> <ul className=\"m-0 grid list-none gap-1.5 p-0\"> {pending.map((i) => { const l = read.lines[i]; if (!l) return null; const a = showMoney ? lineAmount(l) : null; return ( <li key={i} className=\"grid grid-cols-[1fr_auto] items-start gap-x-3 gap-y-0.5\"> <span className=\"font-medium text-ink [overflow-wrap:anywhere]\"> <bdi dir=\"auto\">{l.description}</bdi> {l.quantity && l.quantity !== '1' ? ( <span className=\"text-ink-2 tabular-nums\"> {' '} <Trans>× {fmt.num(Number(l.quantity))}</Trans> </span> ) : null} </span> <span className=\"text-end tabular-nums\">{a ? amount(a) : null}</span> <span className=\"text-small text-ink-2\">{l.kind ? kinds[l.kind] : null}</span> <Button size=\"small\" variant=\"ghost\" className=\"justify-self-end\" aria-label={t`Edit ${l.description}`} onPress={() => onEditLine(i)} > <Trans>Edit</Trans> </Button> </li> ); })} </ul> {showMoney && read.total ? ( <div className=\"flex justify-between gap-3 border-line border-t pt-1.5 font-semibold\"> <span> <Trans>Total</Trans> </span> <span className=\"tabular-nums\">{amount(read.total)}</span> </div> ) : null} <div className=\"flex flex-wrap gap-2\"> <Button size=\"small\" onPress={onConfirmAll}> <Trans>Confirm all</Trans> </Button> </div> </div> ); } /** A bare `$` on the invoice (D189): which dollars, with neither chosen. */ export function DollarQuestion({ value, onPick, }: { value: string | null; onPick: (code: 'USD' | 'CAD') => void; }) { const id = useId(); return ( // biome-ignore lint/a11y/useSemanticElements: two choices under one question <div role=\"group\" aria-labelledby={id} className=\"grid gap-1.5\"> <p id={id} className=\"m-0 text-small text-warn\"> <Trans>The invoice shows $. Is it US dollars or Canadian dollars?</Trans> </p> <div className=\"flex flex-wrap gap-2\"> <Button size=\"small\" variant={value === 'USD' ? 'primary' : 'secondary'} aria-pressed={value === 'USD'} onPress={() => onPick('USD')} > <Trans>US dollars (USD)</Trans> </Button> <Button size=\"small\" variant={value === 'CAD' ? 'primary' : 'secondary'} aria-pressed={value === 'CAD'} onPress={() => onPick('CAD')} > <Trans>Canadian dollars (CAD)</Trans> </Button> </div> </div> ); } "
+   ],
+   "files": [
+    "src/components/services/invoice-suggestions.tsx"
+   ]
+  },
+  {
+   "key": "Read by AI: no lines found. Type them.",
+   "msgid": "Read by AI: no lines found. Type them.",
+   "files": [
+    "src/components/services/invoice-suggestions.tsx"
+   ]
+  },
+  {
+   "key": "Reading the invoice…",
+   "msgid": "Reading the invoice…",
+   "files": [
+    "src/components/services/invoice-suggestions.tsx"
+   ]
+  },
+  {
+   "key": "Remove {0}",
+   "msgid": "Remove {0}",
+   "notes": [
+    "placeholder {0}: f.name",
+    "placeholder {0}: inv.name"
+   ],
+   "files": [
+    "src/components/services/log-service-sheet.tsx",
+    "src/components/things/pending-files.tsx"
+   ]
+  },
+  {
+   "key": "Remove this line",
+   "msgid": "Remove this line",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "restarts at {0} {1}",
+   "msgid": "restarts at {0} {1}",
+   "notes": [
+    "placeholder {0}: fmt.num(Number(typedValue))",
+    "placeholder {1}: unitOf(meter.unit)"
+   ],
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Saving restarts its count",
+   "msgid": "Saving restarts its count",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Say what it was.",
+   "msgid": "Say what it was.",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Search shops",
+   "msgid": "Search shops",
+   "files": [
+    "src/components/services/vendor-field.tsx",
+    "src/components/things/pickers.tsx"
+   ]
+  },
+  {
+   "key": "Service",
+   "msgid": "Service",
+   "files": [
+    "src/components/services/service-sheet.tsx",
+    "src/components/vehicles/recent-services.tsx",
+    "src/components/vehicles/services-tab.tsx",
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "Suggested line items from the invoice",
+   "msgid": "Suggested line items from the invoice",
+   "files": [
+    "src/components/services/invoice-suggestions.tsx"
+   ]
+  },
+  {
+   "key": "The invoice didn't attach. Add it again from the service.",
+   "msgid": "The invoice didn't attach. Add it again from the service.",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "The invoice shows $. Is it US dollars or Canadian dollars?",
+   "msgid": "The invoice shows $. Is it US dollars or Canadian dollars?",
+   "files": [
+    "src/components/services/invoice-suggestions.tsx"
+   ]
+  },
+  {
+   "key": "The lines add up to {0}; that's the total unless you type one.",
+   "msgid": "The lines add up to {0}; that's the total unless you type one.",
+   "notes": [
+    "placeholder {0}: money(String(lineSum), currency)"
+   ],
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "The lines add up to {0}. Check the total or the lines.",
+   "msgid": "The lines add up to {0}. Check the total or the lines.",
+   "notes": [
+    "placeholder {0}: money(String(mismatch), currency)"
+   ],
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "They have prices you can't see, so they stay as they are.",
+   "msgid": "They have prices you can't see, so they stay as they are.",
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "US dollars (USD)",
+   "msgid": "US dollars (USD)",
+   "files": [
+    "src/components/services/invoice-suggestions.tsx"
+   ]
+  },
+  {
+   "key": "was estimated ~{0}",
+   "msgid": "was estimated ~{0}",
+   "notes": [
+    "placeholder {0}: fmt.day(`${next.estimatedOn}T12:00:00`)"
+   ],
+   "files": [
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, =0 {Not opened yet} one {Opened once} other {Opened # times}}",
+   "msgid": "{0, plural, =0 {Not opened yet} one {Opened once} other {Opened # times}}",
+   "notes": [
+    "placeholder {0}: l.views",
+    "placeholder {0}: link.views"
+   ],
+   "files": [
+    "src/components/sharelinks/list.tsx",
+    "src/i18n/uk-plurals.test.ts"
+   ],
+   "ukStructure": "{0, plural, =0 {Ще не відкривали} =1 {Відкрито один раз} one {Відкрито # раз} few {Відкрито # рази} many {Відкрито # разів} other {Відкрито # рази}}"
+  },
+  {
+   "key": "30 days",
+   "msgid": "30 days",
+   "files": [
+    "src/components/sharelinks/words.tsx"
+   ]
+  },
+  {
+   "key": "90 days",
+   "msgid": "90 days",
+   "files": [
+    "src/components/sharelinks/words.tsx"
+   ]
+  },
+  {
+   "key": "A day",
+   "msgid": "A day",
+   "files": [
+    "src/components/sharelinks/words.tsx"
+   ]
+  },
+  {
+   "key": "A link shows the first {0} of them, A to Z.",
+   "msgid": "A link shows the first {0} of them, A to Z.",
+   "notes": [
+    "placeholder {0}: f.num(page.cap)"
+   ],
+   "files": [
+    "src/components/sharelinks/shared-view.tsx"
+   ]
+  },
+  {
+   "key": "A week",
+   "msgid": "A week",
+   "files": [
+    "src/components/sharelinks/words.tsx"
+   ]
+  },
+  {
+   "key": "A year",
+   "msgid": "A year",
+   "files": [
+    "src/components/sharelinks/words.tsx"
+   ]
+  },
+  {
+   "key": "Anyone who opens it sees \"This link has expired\" from now on. It can't be turned back on.",
+   "msgid": "Anyone who opens it sees \"This link has expired\" from now on. It can't be turned back on.",
+   "files": [
+    "src/components/sharelinks/list.tsx"
+   ]
+  },
+  {
+   "key": "Anyone with the link sees <0>{name}</0> and everything in it. No account needed.",
+   "msgid": "Anyone with the link sees <0>{name}</0> and everything in it. No account needed.",
+   "files": [
+    "src/components/sharelinks/share-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Anyone with the link sees what this search finds in <0>{locationName}</0> when they open it. No account needed.",
+   "msgid": "Anyone with the link sees what this search finds in <0>{locationName}</0> when they open it. No account needed.",
+   "files": [
+    "src/components/sharelinks/share-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Anyone with this link can open it until {until}.",
+   "msgid": "Anyone with this link can open it until {until}.",
+   "files": [
+    "src/components/sharelinks/share-sheet.tsx"
+   ]
+  },
+  {
+   "key": "by where",
+   "msgid": "by where",
+   "files": [
+    "src/components/sharelinks/shared-view.tsx"
+   ]
+  },
+  {
+   "key": "Copy it now. Kept shows this link once; make a new one if it's lost.",
+   "msgid": "Copy it now. Kept shows this link once; make a new one if it's lost.",
+   "files": [
+    "src/components/sharelinks/share-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Expired {until}",
+   "msgid": "Expired {until}",
+   "files": [
+    "src/components/sharelinks/list.tsx"
+   ]
+  },
+  {
+   "key": "Filter it to one location you run to share this list.",
+   "msgid": "Filter it to one location you run to share this list.",
+   "files": [
+    "src/components/sharelinks/share-search.tsx"
+   ]
+  },
+  {
+   "key": "Give the list a name.",
+   "msgid": "Give the list a name.",
+   "files": [
+    "src/components/sharelinks/share-sheet.tsx"
+   ]
+  },
+  {
+   "key": "It stopped because <0>{0}</0> no longer runs this location.",
+   "msgid": "It stopped because <0>{0}</0> no longer runs this location.",
+   "notes": [
+    "placeholder {0}: l.createdBy.displayName"
+   ],
+   "files": [
+    "src/components/sharelinks/list.tsx"
+   ]
+  },
+  {
+   "key": "Last opened {opened}",
+   "msgid": "Last opened {opened}",
+   "files": [
+    "src/components/sharelinks/list.tsx"
+   ]
+  },
+  {
+   "key": "Make link",
+   "msgid": "Make link",
+   "files": [
+    "src/components/sharelinks/share-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Name on the page",
+   "msgid": "Name on the page",
+   "files": [
+    "src/components/sharelinks/share-sheet.tsx"
+   ]
+  },
+  {
+   "key": "No longer here",
+   "msgid": "No longer here",
+   "files": [
+    "src/components/sharelinks/list.tsx"
+   ]
+  },
+  {
+   "key": "No share links here",
+   "msgid": "No share links here",
+   "files": [
+    "src/components/sharelinks/list.tsx"
+   ]
+  },
+  {
+   "key": "Open a box or a place and choose Share a read-only link, or share a search's list from Search.",
+   "msgid": "Open a box or a place and choose Share a read-only link, or share a search's list from Search.",
+   "files": [
+    "src/components/sharelinks/list.tsx"
+   ]
+  },
+  {
+   "key": "Preview as recipient",
+   "msgid": "Preview as recipient",
+   "files": [
+    "src/components/sharelinks/list.tsx"
+   ]
+  },
+  {
+   "key": "Quantity {quantity}",
+   "msgid": "Quantity {quantity}",
+   "files": [
+    "src/components/sharelinks/shared-view.tsx"
+   ]
+  },
+  {
+   "key": "Read-only links to a box, a place or a list, for someone without an account. Make one from a box's or a place's page, or from Search.",
+   "msgid": "Read-only links to a box, a place or a list, for someone without an account. Make one from a box's or a place's page, or from Search.",
+   "files": [
+    "src/components/sharelinks/list.tsx"
+   ]
+  },
+  {
+   "key": "Remove the state and price filters to share this list.",
+   "msgid": "Remove the state and price filters to share this list.",
+   "files": [
+    "src/components/sharelinks/share-search.tsx"
+   ]
+  },
+  {
+   "key": "Revoke this link?",
+   "msgid": "Revoke this link?",
+   "files": [
+    "src/components/sharelinks/list.tsx"
+   ]
+  },
+  {
+   "key": "Revoked {revokedOn}",
+   "msgid": "Revoked {revokedOn}",
+   "files": [
+    "src/components/sharelinks/list.tsx"
+   ]
+  },
+  {
+   "key": "Search share links",
+   "msgid": "Search share links",
+   "files": [
+    "src/components/sharelinks/list.tsx"
+   ]
+  },
+  {
+   "key": "Search this list",
+   "msgid": "Search this list",
+   "files": [
+    "src/components/sharelinks/shared-view.tsx"
+   ]
+  },
+  {
+   "key": "See this location's share links",
+   "msgid": "See this location's share links",
+   "files": [
+    "src/components/sharelinks/share-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Share a read-only link",
+   "msgid": "Share a read-only link",
+   "files": [
+    "src/components/sharelinks/share-sheet.tsx",
+    "src/components/things/action-menu.tsx",
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Share this list",
+   "msgid": "Share this list",
+   "files": [
+    "src/components/sharelinks/share-search.tsx"
+   ]
+  },
+  {
+   "key": "Shared by <0>{0}</0>",
+   "msgid": "Shared by <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: l.createdBy.displayName"
+   ],
+   "files": [
+    "src/components/sharelinks/list.tsx"
+   ]
+  },
+  {
+   "key": "They see names, photos, types, where things are, quantities, condition and notes. Never prices, serial numbers, secrets, people, loans or documents.",
+   "msgid": "They see names, photos, types, where things are, quantities, condition and notes. Never prices, serial numbers, secrets, people, loans or documents.",
+   "files": [
+    "src/components/sharelinks/words.tsx"
+   ]
+  },
+  {
+   "key": "This link works until {until}.",
+   "msgid": "This link works until {until}.",
+   "files": [
+    "src/components/sharelinks/shared-view.tsx"
+   ]
+  },
+  {
+   "key": "Until {until}",
+   "msgid": "Until {until}",
+   "files": [
+    "src/components/sharelinks/list.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Works for",
+   "msgid": "Works for",
+   "files": [
+    "src/components/sharelinks/share-sheet.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# change isn't saved yet.} other {# changes aren't saved yet.}}",
+   "msgid": "{0, plural, one {# change isn't saved yet.} other {# changes aren't saved yet.}}",
+   "notes": [
+    "placeholder {0}: counts.cells"
+   ],
+   "files": [
+    "src/components/sheet/staging.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# зміну ще не збережено.} few {# зміни ще не збережено.} many {# змін ще не збережено.} other {# зміни ще не збережено.}}"
+  },
+  {
+   "key": "{0, plural, one {# change} other {# changes}}",
+   "msgid": "{0, plural, one {# change} other {# changes}}",
+   "notes": [
+    "placeholder {0}: counts.cells"
+   ],
+   "files": [
+    "src/components/sheet/staging.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# зміна} few {# зміни} many {# змін} other {# зміни}}"
+  },
+  {
+   "key": "{0, plural, one {# row needs a fix} other {# rows need a fix}}",
+   "msgid": "{0, plural, one {# row needs a fix} other {# rows need a fix}}",
+   "notes": [
+    "placeholder {0}: invalid.size"
+   ],
+   "files": [
+    "src/components/sheet/staging.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# рядок потребує виправлення} few {# рядки потребують виправлення} many {# рядків потребують виправлення} other {# рядки потребують виправлення}}"
+  },
+  {
+   "key": "{0, plural, one {# row wasn't saved} other {# rows weren't saved}}",
+   "msgid": "{0, plural, one {# row wasn't saved} other {# rows weren't saved}}",
+   "notes": [
+    "placeholder {0}: failed.size",
+    "placeholder {0}: problems.size"
+   ],
+   "files": [
+    "src/components/sheet/staging.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# рядок не збережено} few {# рядки не збережено} many {# рядків не збережено} other {# рядки не збережено}}"
+  },
+  {
+   "key": "{0, plural, one {Discard # change?} other {Discard # changes?}}",
+   "msgid": "{0, plural, one {Discard # change?} other {Discard # changes?}}",
+   "notes": [
+    "placeholder {0}: counts.cells"
+   ],
+   "files": [
+    "src/components/sheet/staging.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Скасувати # зміну?} few {Скасувати # зміни?} many {Скасувати # змін?} other {Скасувати # зміни?}}"
+  },
+  {
+   "key": "{0, plural, one {Fix # row before saving} other {Fix # rows before saving}}",
+   "msgid": "{0, plural, one {Fix # row before saving} other {Fix # rows before saving}}",
+   "notes": [
+    "placeholder {0}: invalid.size"
+   ],
+   "files": [
+    "src/components/sheet/staging.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Виправте # рядок перед збереженням} few {Виправте # рядки перед збереженням} many {Виправте # рядків перед збереженням} other {Виправте # рядки перед збереженням}}"
+  },
+  {
+   "key": "{0, plural, one {on # thing} other {on # things}}",
+   "msgid": "{0, plural, one {on # thing} other {on # things}}",
+   "notes": [
+    "placeholder {0}: counts.rows"
+   ],
+   "files": [
+    "src/components/sheet/staging.tsx"
+   ],
+   "ukStructure": "{0, plural, one {на # речі} few {на # речах} many {на # речах} other {на # речах}}"
+  },
+  {
+   "key": "{0, plural, one {Save # change} other {Save # changes}}",
+   "msgid": "{0, plural, one {Save # change} other {Save # changes}}",
+   "notes": [
+    "placeholder {0}: counts.cells"
+   ],
+   "files": [
+    "src/components/sheet/staging.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Зберегти # зміну} few {Зберегти # зміни} many {Зберегти # змін} other {Зберегти # зміни}}"
+  },
+  {
+   "key": "{0, plural, one {Sent # thing to the Trash} other {Sent # things to the Trash}}",
+   "msgid": "{0, plural, one {Sent # thing to the Trash} other {Sent # things to the Trash}}",
+   "notes": [
+    "placeholder {0}: r.trashed.length"
+   ],
+   "files": [
+    "src/components/sheet/sheet-view.tsx",
+    "src/components/things/bulk-trash.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Відправлено # річ у кошик} few {Відправлено # речі в кошик} many {Відправлено # речей у кошик} other {Відправлено # речі в кошик}}"
+  },
+  {
+   "key": "{cells, plural, one {Saved # change} other {Saved # changes}}",
+   "msgid": "{cells, plural, one {Saved # change} other {Saved # changes}}",
+   "files": [
+    "src/components/sheet/staging.tsx"
+   ],
+   "ukStructure": "{cells, plural, one {Збережено # зміну} few {Збережено # зміни} many {Збережено # змін} other {Збережено # зміни}}"
+  },
+  {
+   "key": "{count, plural, one {Move # thing} other {Move # things}}",
+   "msgid": "{count, plural, one {Move # thing} other {Move # things}}",
+   "files": [
+    "src/components/sheet/bulk.tsx"
+   ],
+   "ukStructure": "{count, plural, one {Перемістити # річ} few {Перемістити # речі} many {Перемістити # речей} other {Перемістити # речі}}"
+  },
+  {
+   "key": "{count, plural, one {Set a field on # thing} other {Set a field on # things}}",
+   "msgid": "{count, plural, one {Set a field on # thing} other {Set a field on # things}}",
+   "files": [
+    "src/components/sheet/bulk.tsx"
+   ],
+   "ukStructure": "{count, plural, one {Задати поле на # речі} few {Задати поле на # речах} many {Задати поле на # речах} other {Задати поле на # речах}}"
+  },
+  {
+   "key": "{count, plural, one {Tags of # thing} other {Tags of # things}}",
+   "msgid": "{count, plural, one {Tags of # thing} other {Tags of # things}}",
+   "files": [
+    "src/components/sheet/bulk.tsx"
+   ],
+   "ukStructure": "{count, plural, one {Теги # речі} few {Теги # речей} many {Теги # речей} other {Теги # речей}}"
+  },
+  {
+   "key": "{who} changed this since you opened it.",
+   "msgid": "{who} changed this since you opened it.",
+   "files": [
+    "src/components/sheet/staging.tsx"
+   ]
+  },
+  {
+   "key": "A box",
+   "msgid": "A box",
+   "files": [
+    "src/components/sheet/sheet-view.tsx"
+   ]
+  },
+  {
+   "key": "Add or remove",
+   "msgid": "Add or remove",
+   "files": [
+    "src/components/sheet/bulk.tsx"
+   ]
+  },
+  {
+   "key": "Add tags",
+   "msgid": "Add tags",
+   "files": [
+    "src/components/sheet/bulk.tsx",
+    "src/components/tags/capture-tags.tsx"
+   ]
+  },
+  {
+   "key": "Changes",
+   "msgid": "Changes",
+   "files": [
+    "src/components/sheet/staging.tsx"
+   ]
+  },
+  {
+   "key": "Check the highlighted cells.",
+   "msgid": "Check the highlighted cells.",
+   "files": [
+    "src/components/sheet/staging.tsx"
+   ]
+  },
+  {
+   "key": "Discard my change",
+   "msgid": "Discard my change",
+   "files": [
+    "src/components/sheet/staging.tsx"
+   ]
+  },
+  {
+   "key": "Enter a whole number, 0 or more.",
+   "msgid": "Enter a whole number, 0 or more.",
+   "files": [
+    "src/components/sheet/labels.ts",
+    "src/components/things/create-sheet.tsx",
+    "src/components/things/edit-form.tsx"
+   ]
+  },
+  {
+   "key": "It's no longer here.",
+   "msgid": "It's no longer here.",
+   "files": [
+    "src/components/sheet/staging.tsx"
+   ]
+  },
+  {
+   "key": "Leave it empty to clear it.",
+   "msgid": "Leave it empty to clear it.",
+   "files": [
+    "src/components/sheet/bulk.tsx"
+   ]
+  },
+  {
+   "key": "Leave without saving?",
+   "msgid": "Leave without saving?",
+   "files": [
+    "src/components/sheet/staging.tsx"
+   ]
+  },
+  {
+   "key": "Move to Trash",
+   "msgid": "Move to Trash",
+   "files": [
+    "src/components/sheet/sheet-view.tsx",
+    "src/components/things/action-menu.tsx",
+    "src/components/things/bulk-trash-lazy.tsx",
+    "src/components/things/bulk-trash.tsx",
+    "src/components/things/trash.tsx"
+   ]
+  },
+  {
+   "key": "Not saved: {0}",
+   "msgid": "Not saved: {0}",
+   "notes": [
+    "placeholder {0}: row.name ?? ''"
+   ],
+   "files": [
+    "src/components/sheet/sheet-view.tsx"
+   ]
+  },
+  {
+   "key": "Remove tags",
+   "msgid": "Remove tags",
+   "files": [
+    "src/components/sheet/bulk.tsx"
+   ]
+  },
+  {
+   "key": "Reset",
+   "msgid": "Reset",
+   "files": [
+    "src/components/sheet/bulk.tsx",
+    "src/try/banner.tsx"
+   ]
+  },
+  {
+   "key": "Select none",
+   "msgid": "Select none",
+   "files": [
+    "src/components/sheet/sheet-view.tsx"
+   ]
+  },
+  {
+   "key": "Send at most 200 to the Trash at a time.",
+   "msgid": "Send at most 200 to the Trash at a time.",
+   "files": [
+    "src/components/sheet/sheet-view.tsx",
+    "src/components/things/bulk-trash.tsx"
+   ]
+  },
+  {
+   "key": "Short ID",
+   "msgid": "Short ID",
+   "files": [
+    "src/components/sheet/labels.ts"
+   ]
+  },
+  {
+   "key": "Someone changed this since you opened it.",
+   "msgid": "Someone changed this since you opened it.",
+   "files": [
+    "src/components/sheet/staging.tsx"
+   ]
+  },
+  {
+   "key": "Stay",
+   "msgid": "Stay",
+   "files": [
+    "src/components/sheet/staging.tsx"
+   ]
+  },
+  {
+   "key": "Tags…",
+   "msgid": "Tags…",
+   "files": [
+    "src/components/sheet/sheet-view.tsx"
+   ]
+  },
+  {
+   "key": "The move waits with your other changes until you save. To move to another location, use Move on the list.",
+   "msgid": "The move waits with your other changes until you save. To move to another location, use Move on the list.",
+   "files": [
+    "src/components/sheet/bulk.tsx"
+   ]
+  },
+  {
+   "key": "This one is counted one by one: its quantity stays 1.",
+   "msgid": "This one is counted one by one: its quantity stays 1.",
+   "files": [
+    "src/components/sheet/labels.ts"
+   ]
+  },
+  {
+   "key": "Warranty ends",
+   "msgid": "Warranty ends",
+   "files": [
+    "src/components/sheet/labels.ts"
+   ]
+  },
+  {
+   "key": "You can view this location but not change it.",
+   "msgid": "You can view this location but not change it.",
+   "files": [
+    "src/components/sheet/staging.tsx"
+   ]
+  }
+ ]
+}

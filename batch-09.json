@@ -1,0 +1,2059 @@
+{
+ "batch": "09",
+ "areas": [
+  "src/components/history"
+ ],
+ "messages": [
+  {
+   "key": "Due on",
+   "msgid": "Due on",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/schedules/schedule-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Duplicated {name}",
+   "msgid": "Duplicated {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Edited {name}",
+   "msgid": "Edited {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Email settings changed",
+   "msgid": "Email settings changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "empty",
+   "msgid": "empty",
+   "files": [
+    "src/components/history/timeline.tsx"
+   ]
+  },
+  {
+   "key": "Encryption key replaced",
+   "msgid": "Encryption key replaced",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Ended on",
+   "msgid": "Ended on",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Ended with",
+   "msgid": "Ended with",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Ends on",
+   "msgid": "Ends on",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Entered an import’s passphrase",
+   "msgid": "Entered an import’s passphrase",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Estimate",
+   "msgid": "Estimate",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/money/value-section.tsx",
+    "src/components/vehicles/readings-tab.tsx"
+   ]
+  },
+  {
+   "key": "Every (months)",
+   "msgid": "Every (months)",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Every (on the meter)",
+   "msgid": "Every (on the meter)",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Exchange rate deleted",
+   "msgid": "Exchange rate deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Exchange rate set",
+   "msgid": "Exchange rate set",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Exported a report as a CSV",
+   "msgid": "Exported a report as a CSV",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Exported AI usage",
+   "msgid": "Exported AI usage",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Field added",
+   "msgid": "Field added",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Field archived",
+   "msgid": "Field archived",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/registries/place-kinds.tsx",
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Field changed",
+   "msgid": "Field changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Field converted",
+   "msgid": "Field converted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Field restored",
+   "msgid": "Field restored",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/registries/place-kinds.tsx",
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "File imported",
+   "msgid": "File imported",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "File type",
+   "msgid": "File type",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "File uploaded",
+   "msgid": "File uploaded",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Filled in {name} from a photo",
+   "msgid": "Filled in {name} from a photo",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Finished a condition report",
+   "msgid": "Finished a condition report",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Fire",
+   "msgid": "Fire",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/incidents/labels.ts"
+   ]
+  },
+  {
+   "key": "Flood",
+   "msgid": "Flood",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/incidents/labels.ts"
+   ]
+  },
+  {
+   "key": "Fuel changed",
+   "msgid": "Fuel changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Fuel deleted",
+   "msgid": "Fuel deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Gave {name} a label",
+   "msgid": "Gave {name} a label",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Given away",
+   "msgid": "Given away",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/things/labels.ts",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Go to <0>{0}</0>",
+   "msgid": "Go to <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: service.name"
+   ],
+   "files": [
+    "src/components/history/timeline.tsx"
+   ]
+  },
+  {
+   "key": "Google sign-in settings changed",
+   "msgid": "Google sign-in settings changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Handed {name} to a new owner",
+   "msgid": "Handed {name} to a new owner",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Happened on",
+   "msgid": "Happened on",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "hidden",
+   "msgid": "hidden",
+   "files": [
+    "src/components/history/timeline.tsx"
+   ]
+  },
+  {
+   "key": "Hide",
+   "msgid": "Hide",
+   "files": [
+    "src/components/history/timeline.tsx"
+   ]
+  },
+  {
+   "key": "Hide the changes",
+   "msgid": "Hide the changes",
+   "files": [
+    "src/components/history/timeline.tsx"
+   ]
+  },
+  {
+   "key": "Icon",
+   "msgid": "Icon",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/registries/icon-choice.tsx",
+    "src/routes/_app/settings.location.$id.general.tsx"
+   ]
+  },
+  {
+   "key": "In use",
+   "msgid": "In use",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/import/choices-step.tsx",
+    "src/components/import/homebox-choices.tsx",
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Incident changed",
+   "msgid": "Incident changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Incident deleted",
+   "msgid": "Incident deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Incident recorded",
+   "msgid": "Incident recorded",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Incident's things changed",
+   "msgid": "Incident's things changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Inside {insideBox}",
+   "msgid": "Inside {insideBox}",
+   "files": [
+    "src/components/history/timeline.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Instance settings changed",
+   "msgid": "Instance settings changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Insurer reference",
+   "msgid": "Insurer reference",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Insurer's value",
+   "msgid": "Insurer's value",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "Invite changed",
+   "msgid": "Invite changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Invite created",
+   "msgid": "Invite created",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Invite revoked",
+   "msgid": "Invite revoked",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Issued on",
+   "msgid": "Issued on",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Kept",
+   "msgid": "Kept",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/history/timeline.tsx"
+   ]
+  },
+  {
+   "key": "Kept set up",
+   "msgid": "Kept set up",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Kind of file",
+   "msgid": "Kind of file",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "field name\u0004Label",
+   "context": "field name",
+   "msgid": "Label",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Label assigned",
+   "msgid": "Label assigned",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Label ID",
+   "msgid": "Label ID",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Label sent to the webhook",
+   "msgid": "Label sent to the webhook",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Label webhook changed",
+   "msgid": "Label webhook changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Label webhook connected",
+   "msgid": "Label webhook connected",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Label webhook disconnected",
+   "msgid": "Label webhook disconnected",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Labelled {name}",
+   "msgid": "Labelled {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Last seen",
+   "msgid": "Last seen",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/places/contents-list.tsx",
+    "src/components/sheet/labels.ts",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Lent",
+   "msgid": "Lent",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/map/map-view.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Lent {name} to {person}",
+   "msgid": "Lent {name} to {person}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Lent to {person}",
+   "msgid": "Lent to {person}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Let an app connect",
+   "msgid": "Let an app connect",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Lifetime",
+   "msgid": "Lifetime",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/sheet/sheet-view.tsx",
+    "src/components/warranties/coverage-bar.tsx",
+    "src/components/warranties/warranties-section.tsx",
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Linked {name}",
+   "msgid": "Linked {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Linked to a purchase",
+   "msgid": "Linked to a purchase",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "List exported as a CSV",
+   "msgid": "List exported as a CSV",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Listed an AI provider’s models",
+   "msgid": "Listed an AI provider’s models",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Loan added",
+   "msgid": "Loan added",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Loan changed",
+   "msgid": "Loan changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Loan deleted",
+   "msgid": "Loan deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Loan returned",
+   "msgid": "Loan returned",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Location created",
+   "msgid": "Location created",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Location deleted",
+   "msgid": "Location deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Location restored",
+   "msgid": "Location restored",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Location settings changed",
+   "msgid": "Location settings changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Logged a reading of {name} from a photo",
+   "msgid": "Logged a reading of {name} from a photo",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Looked up AI prices",
+   "msgid": "Looked up AI prices",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "incident kind\u0004Loss",
+   "context": "incident kind",
+   "msgid": "Loss",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/incidents/labels.ts"
+   ]
+  },
+  {
+   "key": "Lost",
+   "msgid": "Lost",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/lending/handover-return.tsx",
+    "src/components/lending/return-sheet.tsx",
+    "src/components/lending/thing-loans.tsx",
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Lost by {person}",
+   "msgid": "Lost by {person}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Made {name} a kit",
+   "msgid": "Made {name} a kit",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Made a calendar feed",
+   "msgid": "Made a calendar feed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Made a claim pack",
+   "msgid": "Made a claim pack",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Made a condition report for {name}",
+   "msgid": "Made a condition report for {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Made a moving report for {name}",
+   "msgid": "Made a moving report for {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Made a reset code for a managed account",
+   "msgid": "Made a reset code for a managed account",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Made a vehicle history report for {name}",
+   "msgid": "Made a vehicle history report for {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Made an access token",
+   "msgid": "Made an access token",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Made an insurance report for {name}",
+   "msgid": "Made an insurance report for {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Made an inventory report of {name}",
+   "msgid": "Made an inventory report of {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Made from",
+   "msgid": "Made from",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Made new backup codes",
+   "msgid": "Made new backup codes",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Made someone an instance admin",
+   "msgid": "Made someone an instance admin",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Managed account created",
+   "msgid": "Managed account created",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Marked {name} as {status}",
+   "msgid": "Marked {name} as {status}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Marked {name} as not here",
+   "msgid": "Marked {name} as not here",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Marked lost",
+   "msgid": "Marked lost",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Member joined",
+   "msgid": "Member joined",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Member left",
+   "msgid": "Member left",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Member's role changed",
+   "msgid": "Member's role changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Membership ended",
+   "msgid": "Membership ended",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Merged {name} into another place",
+   "msgid": "Merged {name} into another place",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Merged a duplicate into {name}",
+   "msgid": "Merged a duplicate into {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Merged compartments of {name}",
+   "msgid": "Merged compartments of {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "merged from <0>{name}</0>",
+   "msgid": "merged from <0>{name}</0>",
+   "files": [
+    "src/components/history/timeline.tsx"
+   ]
+  },
+  {
+   "key": "merged from a thing with no name",
+   "msgid": "merged from a thing with no name",
+   "files": [
+    "src/components/history/timeline.tsx"
+   ]
+  },
+  {
+   "key": "Meter added",
+   "msgid": "Meter added",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Meter changed",
+   "msgid": "Meter changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Meter removed",
+   "msgid": "Meter removed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Meter replaced",
+   "msgid": "Meter replaced",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/inbox/reading-review.tsx",
+    "src/components/readings/log-reading-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Meter unit changed",
+   "msgid": "Meter unit changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Minimum to keep changed",
+   "msgid": "Minimum to keep changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Missed a fill-up before it",
+   "msgid": "Missed a fill-up before it",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Most per day",
+   "msgid": "Most per day",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Move changed",
+   "msgid": "Move changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Move deleted",
+   "msgid": "Move deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Move started",
+   "msgid": "Move started",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Moved {name}",
+   "msgid": "Moved {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Moved {name} to another location",
+   "msgid": "Moved {name} to another location",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Moved in from another location",
+   "msgid": "Moved in from another location",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/history/timeline.tsx"
+   ]
+  },
+  {
+   "key": "Moving box changed",
+   "msgid": "Moving box changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Needs review",
+   "msgid": "Needs review",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/status-pill.tsx",
+    "src/components/vehicles/readings-tab.tsx"
+   ]
+  },
+  {
+   "key": "New",
+   "msgid": "New",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "New setup code issued",
+   "msgid": "New setup code issued",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Next one skipped",
+   "msgid": "Next one skipped",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "no",
+   "msgid": "no",
+   "files": [
+    "src/components/history/timeline.tsx"
+   ]
+  },
+  {
+   "key": "No history yet",
+   "msgid": "No history yet",
+   "files": [
+    "src/components/history/timeline.tsx"
+   ]
+  },
+  {
+   "key": "Notes on ending",
+   "msgid": "Notes on ending",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Notice on the meter",
+   "msgid": "Notice on the meter",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Offset",
+   "msgid": "Offset",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "OIDC sign-in settings changed",
+   "msgid": "OIDC sign-in settings changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Old encryption key removed",
+   "msgid": "Old encryption key removed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Opened an archive to import",
+   "msgid": "Opened an archive to import",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Opened on",
+   "msgid": "Opened on",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Order of the places inside",
+   "msgid": "Order of the places inside",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Original file deleted",
+   "msgid": "Original file deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "incident kind\u0004Other",
+   "context": "incident kind",
+   "msgid": "Other",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/incidents/labels.ts"
+   ]
+  },
+  {
+   "key": "Other names added",
+   "msgid": "Other names added",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Other names requested for an import",
+   "msgid": "Other names requested for an import",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Paperless connected",
+   "msgid": "Paperless connected",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Paperless connection changed",
+   "msgid": "Paperless connection changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Paperless disconnected",
+   "msgid": "Paperless disconnected",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Paperless document changed",
+   "msgid": "Paperless document changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Paperless document copied into Kept",
+   "msgid": "Paperless document copied into Kept",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Paperless document linked",
+   "msgid": "Paperless document linked",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Paperless document unlinked",
+   "msgid": "Paperless document unlinked",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Paused AI",
+   "msgid": "Paused AI",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Person added",
+   "msgid": "Person added",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Person changed",
+   "msgid": "Person changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Person deleted",
+   "msgid": "Person deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Person merged",
+   "msgid": "Person merged",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Phone",
+   "msgid": "Phone",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/registries/contact-card.tsx",
+    "src/components/registries/registry-edit-sheet.tsx",
+    "src/components/registries/registry-page.tsx"
+   ]
+  },
+  {
+   "key": "Photographed {name} for Kept to list what is in it",
+   "msgid": "Photographed {name} for Kept to list what is in it",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Place kind added",
+   "msgid": "Place kind added",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Place kind changed",
+   "msgid": "Place kind changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Place kind customised",
+   "msgid": "Place kind customised",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Police reference",
+   "msgid": "Police reference",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/incidents/incident-screen.tsx"
+   ]
+  },
+  {
+   "key": "Position",
+   "msgid": "Position",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/location-position.tsx"
+   ]
+  },
+  {
+   "key": "Price when it ended",
+   "msgid": "Price when it ended",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Printed labels",
+   "msgid": "Printed labels",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Printer added",
+   "msgid": "Printer added",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Printer calibration changed",
+   "msgid": "Printer calibration changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Printer deleted",
+   "msgid": "Printer deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Purchase added",
+   "msgid": "Purchase added",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Purchase changed",
+   "msgid": "Purchase changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Purchase deleted",
+   "msgid": "Purchase deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Purchase line added",
+   "msgid": "Purchase line added",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Purchase line changed",
+   "msgid": "Purchase line changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Purchase line deleted",
+   "msgid": "Purchase line deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Purchase price",
+   "msgid": "Purchase price",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "Put {name} back from a service of {service}",
+   "msgid": "Put {name} back from a service of {service}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Put {name} on {host}",
+   "msgid": "Put {name} on {host}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Put {name} on the map",
+   "msgid": "Put {name} on the map",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Put {name} on the map in {room}",
+   "msgid": "Put {name} on the map in {room}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Put secrets in an export",
+   "msgid": "Put secrets in an export",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Put the photos of {name} in a new order",
+   "msgid": "Put the photos of {name} in a new order",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Put the places in {name} in a new order",
+   "msgid": "Put the places in {name} in a new order",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Quantity",
+   "msgid": "Quantity",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/import/labels.ts",
+    "src/components/services/log-service-sheet.tsx",
+    "src/components/sheet/labels.ts",
+    "src/components/templates/template-sheet.tsx",
+    "src/components/things/create-sheet.tsx",
+    "src/components/things/edit-form.tsx",
+    "src/components/things/overview.tsx",
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Ran an import",
+   "msgid": "Ran an import",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Read a floor plan",
+   "msgid": "Read a floor plan",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Read a meter from a photo",
+   "msgid": "Read a meter from a photo",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Read a receipt",
+   "msgid": "Read a receipt",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Read a tip",
+   "msgid": "Read a tip",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Read the photo of {name} again",
+   "msgid": "Read the photo of {name} again",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Reading changed",
+   "msgid": "Reading changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Reading discarded",
+   "msgid": "Reading discarded",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "Reading kept",
+   "msgid": "Reading kept",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Reading logged",
+   "msgid": "Reading logged",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/readings/log-reading-sheet.tsx",
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "Readings converted",
+   "msgid": "Readings converted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Receipt read again",
+   "msgid": "Receipt read again",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Recovery kit downloaded",
+   "msgid": "Recovery kit downloaded",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Recovery kit noted as kept",
+   "msgid": "Recovery kit noted as kept",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "Register by",
+   "msgid": "Register by",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Registered with the maker",
+   "msgid": "Registered with the maker",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Remind before expiry",
+   "msgid": "Remind before expiry",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Removed a file from {name}",
+   "msgid": "Removed a file from {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Removed a member",
+   "msgid": "Removed a member",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Removed a notification channel",
+   "msgid": "Removed a notification channel",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Removed a passkey",
+   "msgid": "Removed a passkey",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Removed a room from a condition report",
+   "msgid": "Removed a room from a condition report",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Removed an AI price",
+   "msgid": "Removed an AI price",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Removed an AI provider",
+   "msgid": "Removed an AI provider",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Removed an instance admin",
+   "msgid": "Removed an instance admin",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Removed the AI spending cap",
+   "msgid": "Removed the AI spending cap",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Removed the Homebox code {code} from {name}",
+   "msgid": "Removed the Homebox code {code} from {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Removed the Homebox codes in {name}",
+   "msgid": "Removed the Homebox codes in {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Removed the mailbox",
+   "msgid": "Removed the mailbox",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Removed with it",
+   "msgid": "Removed with it",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Renamed a passkey",
+   "msgid": "Renamed a passkey",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Repaired an import",
+   "msgid": "Repaired an import",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Required",
+   "msgid": "Required",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/registries/field-list.tsx",
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Reset a password from the command line",
+   "msgid": "Reset a password from the command line",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Reset someone’s two-step sign-in",
+   "msgid": "Reset someone’s two-step sign-in",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Resized {name}",
+   "msgid": "Resized {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Restored {name}",
+   "msgid": "Restored {name}",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/routes/_app/trash.tsx"
+   ]
+  },
+  {
+   "key": "Restored from a backup",
+   "msgid": "Restored from a backup",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Resumed AI",
+   "msgid": "Resumed AI",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Retried a failed job",
+   "msgid": "Retried a failed job",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Returned",
+   "msgid": "Returned",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/lending/person-loans.tsx",
+    "src/components/lending/return-sheet.tsx",
+    "src/routes/_app/lending.tsx"
+   ]
+  },
+  {
+   "key": "Returned to its owner",
+   "msgid": "Returned to its owner",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Revoked a calendar feed",
+   "msgid": "Revoked a calendar feed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Revoked a claim pack link",
+   "msgid": "Revoked a claim pack link",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Revoked an access token",
+   "msgid": "Revoked an access token",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Role",
+   "msgid": "Role",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/routes/_app/settings.location.$id.invite.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Saved view added",
+   "msgid": "Saved view added",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Saved view changed",
+   "msgid": "Saved view changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Saved view deleted",
+   "msgid": "Saved view deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Saw {name}",
+   "msgid": "Saw {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Schedule added",
+   "msgid": "Schedule added",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Schedule changed",
+   "msgid": "Schedule changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Schedule deleted",
+   "msgid": "Schedule deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Schedule snoozed",
+   "msgid": "Schedule snoozed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Scheduled a report",
+   "msgid": "Scheduled a report",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Secret changed",
+   "msgid": "Secret changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Secret cleared",
+   "msgid": "Secret cleared",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Secret copied",
+   "msgid": "Secret copied",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Secret policy changed",
+   "msgid": "Secret policy changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Secret revealed",
+   "msgid": "Secret revealed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Semantic search source changed",
+   "msgid": "Semantic search source changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Service changed",
+   "msgid": "Service changed",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Service deleted",
+   "msgid": "Service deleted",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/services/service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Service draft started from an invoice",
+   "msgid": "Service draft started from an invoice",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Service logged",
+   "msgid": "Service logged",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Set a managed account’s password",
+   "msgid": "Set a managed account’s password",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Set an AI price",
+   "msgid": "Set an AI price",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Set aside a label sheet that was not printed",
+   "msgid": "Set aside a label sheet that was not printed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Set the AI spending cap",
+   "msgid": "Set the AI spending cap",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Set up an AI provider",
+   "msgid": "Set up an AI provider",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Set up the mailbox",
+   "msgid": "Set up the mailbox",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Set up two-factor again",
+   "msgid": "Set up two-factor again",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Share link made",
+   "msgid": "Share link made",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Share link revoked",
+   "msgid": "Share link revoked",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Shared",
+   "msgid": "Shared",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/sharelinks/list.tsx"
+   ]
+  },
+  {
+   "key": "Shared a claim pack link",
+   "msgid": "Shared a claim pack link",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Sheet template added",
+   "msgid": "Sheet template added",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Sheet template changed",
+   "msgid": "Sheet template changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Sheet template deleted",
+   "msgid": "Sheet template deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Show",
+   "msgid": "Show",
+   "files": [
+    "src/components/history/timeline.tsx",
+    "src/components/labels/label-setup.tsx",
+    "src/graph/graph-view.tsx",
+    "src/map/whats-in.tsx",
+    "src/routes/_app/admin.currencies.tsx"
+   ]
+  },
+  {
+   "key": "Show the changes",
+   "msgid": "Show the changes",
+   "files": [
+    "src/components/history/timeline.tsx"
+   ]
+  },
+  {
+   "key": "Signed out a session",
+   "msgid": "Signed out a session",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Signed someone out everywhere",
+   "msgid": "Signed someone out everywhere",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Since",
+   "msgid": "Since",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/routes/_app/lending.tsx"
+   ]
+  },
+  {
+   "key": "Skip the next one",
+   "msgid": "Skip the next one",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Snooze cleared",
+   "msgid": "Snooze cleared",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Snoozed until",
+   "msgid": "Snoozed until",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Snoozed until the reading",
+   "msgid": "Snoozed until the reading",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Sold",
+   "msgid": "Sold",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "something",
+   "msgid": "something",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Source",
+   "msgid": "Source",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/money/value-section.tsx",
+    "src/components/vehicles/readings-tab.tsx"
+   ]
+  },
+  {
+   "key": "Split {name}",
+   "msgid": "Split {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Split a compartment of {name}",
+   "msgid": "Split a compartment of {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Started a condition report",
+   "msgid": "Started a condition report",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  }
+ ]
+}

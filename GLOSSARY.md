@@ -1,0 +1,329 @@
+# Russian glossary for Kept's web app
+
+Status: **APPROVED 2026-12-10**, every open choice settled. New terms from batch reviews are
+added at the end, under "Added in review".
+
+Sources: word counts over the 7331 English msgids (`node .tmp/ru/terms.mjs`), the Ukrainian
+catalogue for how each concept was handled (`node .tmp/ru/pair.mjs <word>`), and the screens
+the strings come from. Translated from English, not from Ukrainian.
+
+## Style (decided)
+
+- **вы**, lowercase. Buttons and menu items: infinitive («Сохранить», «Добавить вещь»).
+  Instructions inside a sentence: imperative («Выберите место»).
+- «Ёлочки», an em dash with spaces ( — ), Russian's comma `", "`. Numbers, dates, money from
+  the formatter only.
+- `{name}` stays in the nominative: «Владелец: {name}», «Удалить {name}?», never «Вещь {name}а».
+  When a sentence would decline it, use a colon or a noun before it: «Одолжено: {name}».
+- Short: nothing cut with "…" at 375 px. Prefer the shorter natural wording.
+- **ё always** where it belongs: ещё, всё, счёт, удалён, перемещён, сохранён, учёт, отчёт,
+  её, своё, приём, объём, расчёт, найдёт, пойдёт.
+- Units (#509): кВт·ч, мм, см, м, л, кг, дюйм(а/ов), миля/мили/миль, «миль на галлон».
+- Plurals: `one` / `few` / `many` / `other`, all four, always. `one` also covers 21, 31, 101,
+  so it carries `#`; exactly one as a word goes in `=1`. `other` is the fraction form, same as
+  `few` for nouns: «1,5 вещи», «2,5 раза».
+- **Kept** stays in Latin letters and is never declined: «в Kept», «Kept сохраняет».
+  Product names stay as they are: Home Assistant, Paperless-ngx, Homebox, Telegram.
+
+## Things and where they are
+
+| English | Russian | Notes |
+|---|---|---|
+| thing | **вещь** (вещи, вещей) | The core noun. «1 вещь, 2 вещи, 5 вещей, 21 вещь». Never «предмет» or «объект». |
+| item | **позиция** (a line on a receipt or list); **элемент** (a generic UI item) | Kept says "thing" for what it stores, so "item" is rare. |
+| location | **локация** | Home, Garage, Personal: a shared space with its own members. Feminine: «Личная», «новая локация». Short, matches what people see in apps; «место» is taken by place. |
+| place | **место** (места, мест) | A room, shelf or box inside a location (the place tree). |
+| room | комната | |
+| box | коробка | |
+| container | контейнер | |
+| shelf | полка | |
+| rack (equipment, 19-inch, U positions) | **стойка** | «В стойке», «Ширина стойки», «Юниты». Batch 01. |
+| rack (shelving unit) | стеллаж | |
+| drawer | ящик | |
+| floor | этаж | |
+| Personal (the location) | **Личная** | Agrees with «локация». |
+| household | **дом**; **домохозяйство** where «дом» would read as the building | Not «семья». The label preset "Household" (lib/labels.ts) → «Дом». |
+| inside / in it | внутри / в нём | |
+| contents | содержимое | |
+| quantity | количество | Short form «Кол-во» only if a column would cut. |
+
+## Describing a thing
+
+| English | Russian | Notes |
+|---|---|---|
+| type | **тип** | A thing's type (Phone, Furniture). |
+| kind | **вид** | "changed kind" etc., kept apart from type. |
+| field | **поле** | A type's field. «# поле, # поля, # полей». |
+| field label / name | название поля | The printed label is «этикетка», never mix. |
+| types & fields (the registry) | **типы и поля** | The registry screens; no separate word for "registry". |
+| secret (field) | секретное поле / секрет | "is secret now" → «теперь секретное». |
+| template | шаблон | |
+| tag | тег (теги) | |
+| note(s) | заметка, заметки | |
+| photo | фото (не склоняется) | |
+| file | файл | |
+| document | документ | |
+| condition | состояние | "Condition report" → «Отчёт о состоянии». |
+| brand | бренд; **марка** for vehicles | |
+| model | модель | |
+| serial number | серийный номер | Short «S/N» only where it would cut. |
+| short ID | короткий ID | Stays Latin and LTR inside `.ltr`. |
+| code | код | QR code → QR-код. |
+| value | **стоимость** | What it is worth now. |
+| price | **цена** | What was paid. |
+| cost | **затраты** | Service cost, AI call cost; keeps «стоимость» for value. |
+| currency | валюта | |
+| kit | набор | |
+| consumables | **расходники** | Stock that runs out: batteries, filters. |
+| stock (consumable level) | запас | |
+
+## Buying and protecting
+
+| English | Russian | Notes |
+|---|---|---|
+| purchase | покупка | |
+| receipt | чек | |
+| warranty | гарантия | |
+| insurance | **страховка** | Shorter than «страхование»; "insurance cover" → «страховое покрытие». |
+| claim (against a warranty or insurer) | **обращение** | Neutral for both warranty and insurance. Not «претензия». |
+| claim pack | **пакет для страховой** | The report + originals sent to an insurer. |
+| claim (a label code, "Claim it") | **привязать** | Scan and capture: attach the code to a thing. Different word on purpose. |
+| incident | **происшествие** | Burglary, fire, flood. More natural than «инцидент». |
+| stolen / destroyed / lost | украдено / уничтожено / потеряно | |
+| sold / given away / thrown away | продано / отдано / выброшено | |
+| ended (a thing's life) | **списано** | A thing that is gone (списать, списанные вещи). Not «завершено». |
+| report | отчёт | |
+| export / import | экспорт / импорт (nouns); экспортировать / импортировать | |
+| readable copy | **читаемая копия** | The HTML copy inside an export. |
+
+## People and access
+
+| English | Russian | Notes |
+|---|---|---|
+| account | **аккаунт** | Shorter than «учётная запись». |
+| managed account | **управляемый аккаунт** | Peter, Alfred's son. |
+| owner | владелец | Role and owner of a location. |
+| admin | **администратор**; «админ» only where a chip would cut | Role in a location. |
+| instance admin | администратор сервера | |
+| instance | сервер | "Instance options" → «Параметры сервера». |
+| member | участник | Role. |
+| viewer | **наблюдатель** | Role: can see, not change. |
+| person / people | человек / люди | |
+| contact | контакт | Murdock. |
+| invite | приглашение (noun); пригласить (button) | |
+| sign in / sign out | войти / выйти (buttons); вход (noun) | "Sign-in link" → «ссылка для входа». |
+| password | пароль | |
+| passkey | **ключ доступа** | As Apple and Google say it in Russian. |
+| two-factor | двухфакторная аутентификация; «2FA» where it would cut | |
+| authenticator (app) | приложение-аутентификатор | |
+| recovery kit | набор для восстановления | |
+| backup code | резервный код | |
+| token | токен | API token → API-токен. |
+| share link | ссылка для доступа | |
+| private | личное / закрытое by context | |
+
+## Moving, labels and printing
+
+| English | Russian | Notes |
+|---|---|---|
+| move (verb) | **переместить** | Move a thing to a place. |
+| move (noun: moving house) | **переезд** | "Moves" → «Переезды». |
+| moving box | коробка для переезда | |
+| contents sheet | **опись** | What Russian movers call it; much shorter than «лист содержимого». |
+| label (printed) | **этикетка** | |
+| label maker / printer | принтер этикеток | |
+| tape | **лента** | «Лента 12 мм». |
+| print (button) | **напечатать**; печать (noun, menu heading) | |
+| scan | сканировать (button); сканирование (noun) | |
+| capture | **добавление** | The quick-add flow. Kept apart from scan, as the uk catalogue test does: never «скан» in a Capture string. |
+| map | **план** | The home's floor plan with racks and shapes. Not «карта». "Graph & 3D map" → «Граф и 3D-план». |
+| shape | **фигура** | Map shapes (guitar, sofa). Not «форма», which reads as a UI form. |
+| graph (view) | граф | "List, Grid, Graph or Map" → «Список, Сетка, Граф или План». |
+
+## Lending
+
+| English | Russian | Notes |
+|---|---|---|
+| lend | одолжить | |
+| lent to {name} | **одолжено: {name}** | Keeps the name in the nominative. |
+| on loan | одолжено | |
+| loan(s), lending (section) | **одолженное** | «Займы» means money; avoid. |
+| return(ed) | вернуть / возвращено | |
+
+## Vehicles, meters, schedules
+
+| English | Russian | Notes |
+|---|---|---|
+| vehicle | **транспорт** (headings); транспортное средство (in sentences, when needed) | |
+| odometer | одометр | |
+| reading | **показание** (показания) | Meter and odometer readings. |
+| meter | счётчик | |
+| fuel / fill | топливо / заправка | |
+| service (vehicle) | **обслуживание**; «ТО» where it would cut | "Log service" → «Записать обслуживание». |
+| schedule | график | |
+| reminder | напоминание | |
+| due / overdue | к сроку, срок / **просрочено** | "Due in 3 days" → «Через 3 дня» where it fits. |
+
+## The app
+
+| English | Russian | Notes |
+|---|---|---|
+| assistant | **помощник**; AI assistant → ИИ-помощник | |
+| AI | ИИ | |
+| AI provider | провайдер ИИ | |
+| inbox | входящие | |
+| search | поиск (field, heading); найти (button) | |
+| filter | фильтр | |
+| history | история | |
+| settings | настройки | |
+| trash | корзина | |
+| archive / archived | архивировать / в архиве | |
+| backup | резервная копия | |
+| webhook | вебхук | |
+| notification | уведомление | |
+| offline / online | офлайн / онлайн | |
+| device | устройство | |
+| server | сервер | |
+| region | регион | |
+| digits | цифры | |
+
+## Buttons and actions (infinitive)
+
+| English | Russian | Notes |
+|---|---|---|
+| Add | Добавить | |
+| Save | Сохранить | |
+| Edit / Change | Изменить | |
+| Delete | **Удалить** | Destroys it or sends it to the Trash. |
+| Remove | **Убрать** | Takes it off a list, filter, place or group; nothing is destroyed. Uses «Удалить» only where English "Remove" really deletes. |
+| Cancel | **Отмена** | The one noun-button, the standard dialog button; keeps «Отменить» for Undo. |
+| Undo | Отменить | |
+| Restore | Восстановить | |
+| Open / Close | Открыть / Закрыть | |
+| Copy | Скопировать | |
+| Share | Поделиться | |
+| Choose / Pick | Выбрать | |
+| Confirm | Подтвердить | |
+| Try again | Повторить | |
+| Back / Next / Done | Назад / Далее / Готово | |
+| Keep | Оставить (keep as is) / Сохранить (keep a record) | By context. |
+| Download | Скачать | |
+| Upload | Загрузить | |
+| Turn on / off | Включить / Выключить; on / off (state) → вкл. / выкл. | |
+
+## Messages
+
+- "Couldn't …" (124×) → «Не удалось …»: «Не удалось сохранить план».
+- "… saved / deleted / moved" toasts: short participles agreeing with the noun:
+  «Вещь сохранена», «Место удалено», «Перемещено». With no noun: neuter «Сохранено».
+- "Nothing … yet" → «… пока нет»: «Вещей пока нет».
+- "Needs a connection" → «Нужно подключение».
+- Loading states: «Загрузка…» (the ellipsis character, as in English).
+
+## Added in review
+
+| English | Russian | Notes |
+|---|---|---|
+| Needs a connection (offline) | **нужен интернет** | The device is offline. Not «подключение» (reads as linking an account or device), never «связать». Batch 01. |
+| thread (assistant conversation) | **беседа** | «Новая беседа», «Ваши беседы». Batch 01. |
+| Activity (the undo/audit feed) | **журнал** | «Отменить можно в журнале». Batch 01. |
+| Counts / Box checks | **подсчёты** / **проверка коробок** | Batch 01. |
+| email (address) | **почта**, «адрес почты» | «Изменить почту». Batch 01. |
+| Name (shared label) | **название** | One msgid across 39 files; «Имя» only where a msgid is about a person alone. Batch 01. |
+| From / To (ranges) | **от / до** | Dates, times, currencies. Batch 01. |
+| provider | провайдер | AI and warranty provider share the msgid. Batch 01. |
+| width in inches | `{width}″` | Avoids дюйм/дюйма/дюймов after a bare number. Batch 01. |
+| a person in a past-tense sentence | no gendered verb | Use a label or passive: «Кто одолжил», «Кому одолжено», «Изменено: {name}», «… уже перемещено ({by})», «Включить может {who}». Batch 01. |
+| N days without a plural argument | «{days} дн.» | Batch 01. |
+| two-factor (short UI) | **2FA** in buttons, headings, states; full term in sentences | «Включить 2FA», «2FA выключена». Batch 02. |
+| link / unlink (a sign-in method) | **привязать / отвязать** | «Не привязано». Batch 02. |
+| Leave {name} | **покинуть локацию {name}** | The noun keeps the name nominative. Batch 02. |
+| Paperwork / Insights / Highlights | **документы / аналитика / новинки** | Batch 02. |
+| sidebar groups Main / Tools / Tracking | **главное / инструменты / учёт** | Batch 02. |
+| Email-in | **приём почты** | Batch 02. |
+| presets Essentials / Household | **«Основное» / «Дом»** | Batch 02. |
+| Suggest where I am (setting) | **«Подсказывать, где я»** | Batch 02; check the setting's own msgid. |
+| theme Light / Dark / System | **светлая / тёмная / как в системе** | Batch 02. |
+| units Metric / Imperial | **метрические / имперские** | Batch 02. |
+| position (GPS) | **координаты** | Batch 02. |
+| embeddings | **эмбеддинги** | Batch 02. |
+| Settings → AI → Advanced | **Настройки → ИИ → Дополнительно** | Paths quoted in text; check the tabs' msgids. Batch 02. |
+| AI call / request | **вызов** / **запрос** | «# вызов ИИ»; one request can hold several call attempts. Batch 03. |
+| cap, limit | **лимит** | «лимит расходов» (money), «лимит токенов». Batch 03. |
+| budget | **бюджет** | Batch 03. |
+| provider's price listing / price table | **прайс-лист** / **таблица цен** | Batch 03. |
+| AI usage | **расход ИИ** | «Мой расход ИИ». Batch 03. |
+| warranty kinds | гарантия производителя / магазина, расширенная гарантия, **защита по карте**, страховое покрытие | Batch 03. |
+| reasoning effort | высокий / средний / низкий / минимальный | Batch 03. |
+| nameplate | **табличка** | Batch 03. |
+| call outcomes | OK → «Успешно»; Cut off (truncated) → **«Ответ неполный»**; Invalid answer → «Неверный ответ» | Batch 03 review. |
+| Kept as a sentence subject | masculine | «Kept придержал вызов». Confirmed in batch 03 review. |
+| Test connection (button) | «Проверить подключение» | Quoted in batch 03; keep the button identical. |
+| box check statuses | not here → **нет на месте**; seen → **на месте**; ticked → **отмечено** | Counts after a colon: «Нет на месте: #». Batch 04. |
+| capture counts | «Добавлено: #», «Синхронизировано: #»; into {where} → «(место: {where})» | Batch 04. |
+| capture batch / draft / Discard | **серия** / **черновик** / **отбросить** | Batch 04. |
+| One fewer / One more (stepper) | убавить / прибавить | Batch 04. |
+| paid by {payer} | платит {payer} | Batch 04. |
+| call outcomes (more) | Rate-limited → «Ограничение частоты»; Timed out → «Время истекло»; Refused → «Отклонено» | Batch 04. |
+| Try again | **Повторить** | Shared msgid. Batch 04. |
+| reasoning effort / re-run extraction | глубина рассуждений / распознать заново | Batch 04. |
+| capture modes | **Вещь · Чек · Этикетка · Показание · Комната**; in text: режим «Вещь» | Tab strip like a camera app's. Confirmed in batch 04 review. |
+| Admin (nav) in paths | «Администрирование → ИИ» | Quoted in batch 04; keep the nav item identical. |
+| Meters (section) / Inbox | «Счётчики» / «Входящие» | Batch 04. |
+| condition report | **акт осмотра** | walk-through → обход; Move-in / Move-out → Заезд / Выезд. Batch 05. |
+| condition grades | Хорошо / **Средне** / Плохо / Повреждено | Batch 05. |
+| Started by / Finished by {name} | «Кто начал:» / «Кто завершил:» | No gendered verb. Batch 05. |
+| claim statuses | Открыто / В ремонте / Решено / Отклонено | Batch 05. |
+| item whereabouts in a claim | Still here → «Пока у меня»; Gone for repair → «Отдано в ремонт» | Batch 05. |
+| claim vendor row "At" / job card | «Куда» / акт | Batch 05. |
+| Try Kept (demo) | **демо Kept** | Check the "Try Kept" button. Batch 05. |
+| Keep / Keep as (received files) | Сохранить / Сохранить как | Batch 05. |
+| shutter aria "Take photo: …" | «Снять: …» | Batch 05. |
+| codes | format rule → правило формата; pattern → шаблон; asset ID → ID актива; asset sticker → инвентарная наклейка | Batch 05. |
+| Capture (section, quoted) | «Добавление» | Matches the msgid "Capture". Fixed in batch 08. |
+| Revoke / Revoked | **отозвать** / отозван | Tokens and apps. Batch 06. |
+| Read only / Read and change | только чтение / чтение и изменение | Token scopes. Batch 06. |
+| Connected apps | подключённые приложения | Batch 06. |
+| iOS Shortcuts | app «Быстрые команды», a shortcut «быстрая команда»; actions «Получить содержимое URL», «Запросить ввод»; fields «Тело запроса», «Заголовки», «Текущая дата» | Russian iOS names. Batch 06. |
+| PIN | **PIN-код** | Batch 06. |
+| app lock / Keep offline | блокировка приложения / хранить офлайн | Batch 06. |
+| count labels | «Не хватает: #», «Нашлось снова: #», «Новых пропаж: #»; Counted by → «Кто считал:»; "by {name}" → «автор: {name}» | Batch 06. |
+| planned count | плановый подсчёт | Batch 06. |
+| consumable levels | «Осталось: #»; Low / Enough → мало / достаточно; Keep at least → «Держать не меньше» | Batch 06. |
+| Things you run out of (toggle) | «Расходники» | Same as the page. Batch 06. |
+| document kinds | Договор / Осмотр / Страховка / Аренда / Лицензия; expiring document → документ со сроком; term → срок | Batch 06. |
+| sections quoted in text | What to track → «Что отслеживать»; Scan → «Сканировать»; Settings → Connections → «Настройки → Подключения» | Check the nav items. Batch 06. |
+| saved view | **подборка** | «Сохранить подборку», «Сохранённые подборки». Batch 07. |
+| Display options / Layout / Group | параметры вида / раскладка / группировать | Batch 07. |
+| filter operators | is any of → «любое из»; is none of → «ни одно из»; has all of → «содержит все» | Batch 07. |
+| vendor | **продавец** | Store, online shop, service centre, station. Not «производитель» (that's a brand). Confirmed in batch 07 review. |
+| filters | Borrowed → «Взятое»; Not sure where → «Неясно где»; Waiting for a place → «Ждут места»; Not seen for a long time → «Давно не видели» | Batch 07. |
+| passphrase | **фраза-пароль** | «фразу-пароль», «фразой-паролем», «Фразы-пароли». Batch 07 review. |
+| fill (fuel log entry) / charge / station | **заправка** / зарядка / **АЗС** | Station is АЗС so «заправка» stays the event. Confirmed in batch 07 review. |
+| consumption / Full / Partial | расход / «Полный бак» / «Неполная» | Batch 07. |
+| fuel units | л, гал, кВт·ч, л/100 км, миль/гал, миль/кВт·ч | Batch 07. |
+| the tour / tip / chapter | **экскурсия** / подсказка / глава | Got it → «Понятно»; Show me → «Показать». Batch 08. |
+| Needs you (home group) | «Ждёт вас» | Batch 08. |
+| map Pins / Arrange / Floors | метки / расстановка / этажи | Batch 08. |
+| buttons named in hints | Accept → «Принять»; Complete (schedule) → «Готово»; Mark returned → «Отметить возврат»; Start a session → «Начать сеанс»; scan modes «Подсчёт», «Упаковать в», «Переместить в» | Keep the buttons identical. Batch 08. |
+| history rows | passive, no subject («Бренд изменён»); names after a colon; «Взято у: {person}», «Кто вернул: {person}», «Одолжено: {name}, кому: {person}»; Can't undo … → «с тех пор это меняли ({who})» | Batch 08. |
+| incident kinds | Сломано / Кража со взломом / Уничтожено / Утилизировано; Appraisal → оценка; Covered → покрыто | Batch 08. |
+| template | шаблон | Batch 08. |
+| gear (rack) | оборудование | Batch 08. |
+| loan (a log row) | **одалживание** | «Одалживание добавлено»; returned → «Одолженное возвращено». Never «займ». Batch 09. |
+| incident kinds (more) | Fire → пожар; Flood → затопление; Loss → утрата; Other → другое | Batch 09. |
+| Police / Insurer reference | номер дела в полиции / у страховщика | Batch 09. |
+| valuations | Estimate → примерная оценка; Insurer's value → оценка страховщика; Appraisal → оценка | Batch 09. |
+| Lifetime (warranty) / Offset (meter) / compartment | пожизненная / смещение / отсек | Batch 09. |
+| Snooze | отложить | «График отложен», «Отложено до». Batch 09. |
+| msgid "Kept" | «Kept» | One msgid for the app as actor and the "accepted" review state; upstream note for the PR. Batch 09. |
+| Homebox item / location | **предмет** / локация Homebox | Apart from Kept's «вещь». Batch 10. |
+| first home (checklist) | первая локация | «Создать первую локацию». Batch 10. |
+| Get started / Shortcuts / Recent activity / All activity | С чего начать / Быстрые действия / Недавнее / Весь журнал | Home. Batch 10. |
+| home tiles | due → «На подходе»; expiring → «Истекает»; low → «Мало»; Uncertain → «Неясно где»; Long unseen → «Давно не видели»; Borrowed in → «Взятое» | Batch 10. |
+| install steps | «На экран «Домой»», «Установить приложение», «Добавить на главный экран», «Файл › Добавить в Dock» | OS menu names, not checked on a device. Batch 10. |
+| import tiles | to add → новая вещь / новые вещи / новых вещей; in it → внутри | The number stands apart from the noun. Batch 10. |
+| "Quantity in Homebox: 0" | stays English | The server writes it into the notes. Batch 10. |
+| msgid "Value" | стоимость | Also a header value's placeholder in the label webhook form; upstream note for the PR. Batch 10. |
+| Money / Contents (tab) / Sending (status) | «Деньги» / «Содержимое» / «Отправляется» | Quoted; keep their msgids identical. Batch 10. |
+

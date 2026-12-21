@@ -1,0 +1,2065 @@
+{
+ "batch": "15",
+ "areas": [
+  "src/components/money",
+  "src/components/moving",
+  "src/components/notifications",
+  "src/components/notifications/settings"
+ ],
+ "messages": [
+  {
+   "key": "{count, plural, one {the only valuation} other {latest of # valuations}}",
+   "msgid": "{count, plural, one {the only valuation} other {latest of # valuations}}",
+   "files": [
+    "src/components/money/value-section.tsx"
+   ],
+   "ukStructure": "{count, plural, =1 {єдина оцінка} one {остання з # оцінки} few {остання з # оцінок} other {остання з # оцінок}}"
+  },
+  {
+   "key": "{source} by <0>{by}</0>, {on}, {latestOf}",
+   "msgid": "{source} by <0>{by}</0>, {on}, {latestOf}",
+   "files": [
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "1 {from} is worth",
+   "msgid": "1 {from} is worth",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "A number above 0, with at most 8 decimals, like 48.65.",
+   "msgid": "A number above 0, with at most 8 decimals, like 48.65.",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "A value needs a currency.",
+   "msgid": "A value needs a currency.",
+   "files": [
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "A value needs a date.",
+   "msgid": "A value needs a date.",
+   "files": [
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "Add a rate",
+   "msgid": "Add a rate",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "Add a valuation",
+   "msgid": "Add a valuation",
+   "files": [
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "Add one when you want totals in several currencies turned into one, like USD to EGP.",
+   "msgid": "Add one when you want totals in several currencies turned into one, like USD to EGP.",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "An estimate, an appraisal or the insurer's figure: the latest one is its value.",
+   "msgid": "An estimate, an appraisal or the insurer's figure: the latest one is its value.",
+   "files": [
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "Applies from",
+   "msgid": "Applies from",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "Bought {0} for {1}",
+   "msgid": "Bought {0} for {1}",
+   "notes": [
+    "placeholder {0}: bought.on",
+    "placeholder {1}: bought.price"
+   ],
+   "files": [
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "Bought {0} for {1}, <0>{2}</0>",
+   "msgid": "Bought {0} for {1}, <0>{2}</0>",
+   "notes": [
+    "placeholder {0}: bought.on",
+    "placeholder {1}: bought.price",
+    "placeholder {2}: bought.from"
+   ],
+   "files": [
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "Change the rate",
+   "msgid": "Change the rate",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "Change the rate from {day}",
+   "msgid": "Change the rate from {day}",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "Choose the currency you convert from.",
+   "msgid": "Choose the currency you convert from.",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "Choose the currency you convert to.",
+   "msgid": "Choose the currency you convert to.",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "Choose two different currencies.",
+   "msgid": "Choose two different currencies.",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "current",
+   "msgid": "current",
+   "files": [
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "Delete the {pair} rate from {day}?",
+   "msgid": "Delete the {pair} rate from {day}?",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "Delete the rate from {day}",
+   "msgid": "Delete the rate from {day}",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "Edit the valuation",
+   "msgid": "Edit the valuation",
+   "files": [
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "From {0} to {1}. To change the pair or the day, add a new rate.",
+   "msgid": "From {0} to {1}. To change the pair or the day, add a new rate.",
+   "notes": [
+    "placeholder {0}: existing.fromCcy",
+    "placeholder {1}: existing.toCcy"
+   ],
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "From {day}, by <0>{who}</0>",
+   "msgid": "From {day}, by <0>{who}</0>",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "How much one unit is worth in the other.",
+   "msgid": "How much one unit is worth in the other.",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "Kept converts totals only with a rate you entered here, for that pair or its inverse. It never estimates one, and never goes through a third currency: without a rate, totals stay per currency.",
+   "msgid": "Kept converts totals only with a rate you entered here, for that pair or its inverse. It never estimates one, and never goes through a third currency: without a rate, totals stay per currency.",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "Loading the value",
+   "msgid": "Loading the value",
+   "files": [
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "No exchange rates yet",
+   "msgid": "No exchange rates yet",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "No value recorded",
+   "msgid": "No value recorded",
+   "files": [
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "Only an owner or admin of this account changes its rates.",
+   "msgid": "Only an owner or admin of this account changes its rates.",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "Pick the day it applies from.",
+   "msgid": "Pick the day it applies from.",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "Rate",
+   "msgid": "Rate",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "Rate added",
+   "msgid": "Rate added",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "Rate changed",
+   "msgid": "Rate changed",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "Rate deleted",
+   "msgid": "Rate deleted",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "Remove this valuation?",
+   "msgid": "Remove this valuation?",
+   "files": [
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "The value falls back to the one before it. You can undo this for 7 days.",
+   "msgid": "The value falls back to the one before it. You can undo this for 7 days.",
+   "files": [
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "Totals from that day use the rate before it, or show per currency.",
+   "msgid": "Totals from that day use the rate before it, or show per currency.",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "Until a newer rate for the same pair.",
+   "msgid": "Until a newer rate for the same pair.",
+   "files": [
+    "src/components/money/exchange-rates.tsx"
+   ]
+  },
+  {
+   "key": "Valuation removed",
+   "msgid": "Valuation removed",
+   "files": [
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "Valuation saved",
+   "msgid": "Valuation saved",
+   "files": [
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "Valuations",
+   "msgid": "Valuations",
+   "files": [
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# box is going in the van.} other {# boxes are going in the van.}}",
+   "msgid": "{0, plural, one {# box is going in the van.} other {# boxes are going in the van.}}",
+   "notes": [
+    "placeholder {0}: packed.length"
+   ],
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# коробка їде у фургоні.} few {# коробки їдуть у фургоні.} many {# коробок їдуть у фургоні.} other {# коробки їдуть у фургоні.}}"
+  },
+  {
+   "key": "{0, plural, one {# box still to unpack} other {# boxes still to unpack}}",
+   "msgid": "{0, plural, one {# box still to unpack} other {# boxes still to unpack}}",
+   "notes": [
+    "placeholder {0}: missing.length"
+   ],
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# коробку ще треба розпакувати} few {# коробки ще треба розпакувати} many {# коробок ще треба розпакувати} other {# коробки ще треба розпакувати}}"
+  },
+  {
+   "key": "{0, plural, one {# box} other {# boxes}}",
+   "msgid": "{0, plural, one {# box} other {# boxes}}",
+   "notes": [
+    "placeholder {0}: c.total"
+   ],
+   "files": [
+    "src/components/moving/moves-screen.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# коробка} few {# коробки} many {# коробок} other {# коробки}}"
+  },
+  {
+   "key": "{0, plural, one {Holds # thing} other {Holds # things}}",
+   "msgid": "{0, plural, one {Holds # thing} other {Holds # things}}",
+   "notes": [
+    "placeholder {0}: l.inside"
+   ],
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Містить # річ} few {Містить # речі} many {Містить # речей} other {Містить # речі}}"
+  },
+  {
+   "key": "{0, plural, one {Inside: # thing} other {Inside: # things}}",
+   "msgid": "{0, plural, one {Inside: # thing} other {Inside: # things}}",
+   "notes": [
+    "placeholder {0}: lines.length"
+   ],
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Усередині: # річ} few {Усередині: # речі} many {Усередині: # речей} other {Усередині: # речі}}"
+  },
+  {
+   "key": "{name} added",
+   "msgid": "{name} added",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "{name} goes to {where}",
+   "msgid": "{name} goes to {where}",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "{name} unpacked into {where}",
+   "msgid": "{name} unpacked into {where}",
+   "files": [
+    "src/components/moving/box-write.tsx"
+   ]
+  },
+  {
+   "key": "{name}: {0}",
+   "msgid": "{name}: {0}",
+   "notes": [
+    "placeholder {0}: states[state]"
+   ],
+   "files": [
+    "src/components/moving/box-write.tsx"
+   ]
+  },
+  {
+   "key": "{title} taken out of the move. The box stays where it is.",
+   "msgid": "{title} taken out of the move. The box stays where it is.",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "A page per box: its number, the room it goes to, what's inside and its code. Tape it to the box; scanning the code opens the box in Kept.",
+   "msgid": "A page per box: its number, the room it goes to, what's inside and its code. Tape it to the box; scanning the code opens the box in Kept.",
+   "files": [
+    "src/components/moving/contents-sheets.tsx"
+   ]
+  },
+  {
+   "key": "Add a box",
+   "msgid": "Add a box",
+   "files": [
+    "src/components/moving/move-screen.tsx",
+    "src/components/moving/sheets.tsx"
+   ]
+  },
+  {
+   "key": "Add a box first.",
+   "msgid": "Add a box first.",
+   "files": [
+    "src/components/moving/contents-sheets.tsx"
+   ]
+  },
+  {
+   "key": "Add the box",
+   "msgid": "Add the box",
+   "files": [
+    "src/components/moving/sheets.tsx"
+   ]
+  },
+  {
+   "key": "Already unpacked into <0>{0}</0>.",
+   "msgid": "Already unpacked into <0>{0}</0>.",
+   "notes": [
+    "placeholder {0}: box.destination.name"
+   ],
+   "files": [
+    "src/components/moving/unpack-answer.tsx"
+   ]
+  },
+  {
+   "key": "Already unpacked.",
+   "msgid": "Already unpacked.",
+   "files": [
+    "src/components/moving/unpack-answer.tsx"
+   ]
+  },
+  {
+   "key": "As of {asOf}. Changes you make wait on this phone and sync when you're online.",
+   "msgid": "As of {asOf}. Changes you make wait on this phone and sync when you're online.",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "As this phone last saw it.",
+   "msgid": "As this phone last saw it.",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "Back to packed",
+   "msgid": "Back to packed",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "Box {number}",
+   "msgid": "Box {number}",
+   "files": [
+    "src/components/moving/labels.ts"
+   ]
+  },
+  {
+   "key": "Boxes",
+   "msgid": "Boxes",
+   "files": [
+    "src/components/moving/move-screen.tsx",
+    "src/graph/graph-view.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "by room",
+   "msgid": "by room",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "by state",
+   "msgid": "by state",
+   "files": [
+    "src/components/moving/move-screen.tsx",
+    "src/components/sharelinks/list.tsx",
+    "src/components/webhooks/list.tsx",
+    "src/routes/_app/expiring.tsx"
+   ]
+  },
+  {
+   "key": "Check that a code on the sheets scans. Yes records today as their print date, so the boxes show their label.",
+   "msgid": "Check that a code on the sheets scans. Yes records today as their print date, so the boxes show their label.",
+   "files": [
+    "src/components/moving/sheets-printed.tsx"
+   ]
+  },
+  {
+   "key": "Choose",
+   "msgid": "Choose",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "Choose a room",
+   "msgid": "Choose a room",
+   "files": [
+    "src/components/moving/box-write.tsx"
+   ]
+  },
+  {
+   "key": "Contents sheet",
+   "msgid": "Contents sheet",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "Contents sheets",
+   "msgid": "Contents sheets",
+   "files": [
+    "src/components/moving/move-screen.tsx",
+    "src/components/moving/sheets.tsx"
+   ]
+  },
+  {
+   "key": "Delete the move",
+   "msgid": "Delete the move",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "Delete this move?",
+   "msgid": "Delete this move?",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "Each box gets a number. Print its label, pack it, and scan it at the other end.",
+   "msgid": "Each box gets a number. Print its label, pack it, and scan it at the other end.",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "Every box is unpacked",
+   "msgid": "Every box is unpacked",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "Everything in the box goes with it.",
+   "msgid": "Everything in the box goes with it.",
+   "files": [
+    "src/components/moving/box-write.tsx"
+   ]
+  },
+  {
+   "key": "Give the move a name.",
+   "msgid": "Give the move a name.",
+   "files": [
+    "src/components/moving/moves-screen.tsx"
+   ]
+  },
+  {
+   "key": "Goes to",
+   "msgid": "Goes to",
+   "files": [
+    "src/components/moving/box-screen.tsx",
+    "src/components/moving/box-write.tsx"
+   ]
+  },
+  {
+   "key": "Goes to <0>{0}</0>",
+   "msgid": "Goes to <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: box.destination.name"
+   ],
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "Going to",
+   "msgid": "Going to",
+   "files": [
+    "src/components/moving/moves-screen.tsx"
+   ]
+  },
+  {
+   "key": "In a location you can't see",
+   "msgid": "In a location you can't see",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "In progress",
+   "msgid": "In progress",
+   "files": [
+    "src/components/moving/labels.ts"
+   ]
+  },
+  {
+   "key": "In transit",
+   "msgid": "In transit",
+   "files": [
+    "src/components/moving/labels.ts"
+   ]
+  },
+  {
+   "key": "It gets the next number. Put things in it from its page, or with the scanner.",
+   "msgid": "It gets the next number. Put things in it from its page, or with the scanner.",
+   "files": [
+    "src/components/moving/sheets.tsx"
+   ]
+  },
+  {
+   "key": "It has already synced. Choose the room again.",
+   "msgid": "It has already synced. Choose the room again.",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "It has already synced. Undo it from the thing's history.",
+   "msgid": "It has already synced. Undo it from the thing's history.",
+   "files": [
+    "src/components/moving/box-write.tsx",
+    "src/components/tray/tray.tsx"
+   ]
+  },
+  {
+   "key": "It was unpacked into a location you can't see.",
+   "msgid": "It was unpacked into a location you can't see.",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "Loading the move",
+   "msgid": "Loading the move",
+   "files": [
+    "src/components/moving/move-screen.tsx",
+    "src/components/moving/unpack-answer.tsx"
+   ]
+  },
+  {
+   "key": "Loading what's inside",
+   "msgid": "Loading what's inside",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "Mark all in transit",
+   "msgid": "Mark all in transit",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "Mark every packed box in transit?",
+   "msgid": "Mark every packed box in transit?",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "Mark in transit",
+   "msgid": "Mark in transit",
+   "files": [
+    "src/components/moving/box-screen.tsx",
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "Mark the move done",
+   "msgid": "Mark the move done",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "Mark the move done when you're settled in.",
+   "msgid": "Mark the move done when you're settled in.",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "Move deleted. Its boxes stay where they are.",
+   "msgid": "Move deleted. Its boxes stay where they are.",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "Moves",
+   "msgid": "Moves",
+   "files": [
+    "src/components/moving/moves-screen.tsx"
+   ]
+  },
+  {
+   "key": "Moving house? Pack into numbered boxes, print a label and a contents sheet for each, and scan a box at the other end to unpack it into its room.",
+   "msgid": "Moving house? Pack into numbered boxes, print a label and a contents sheet for each, and scan a box at the other end to unpack it into its room.",
+   "files": [
+    "src/components/moving/moves-screen.tsx"
+   ]
+  },
+  {
+   "key": "Moving to a new home? Add it as a location first, so each box can be unpacked into its rooms.",
+   "msgid": "Moving to a new home? Add it as a location first, so each box can be unpacked into its rooms.",
+   "files": [
+    "src/components/moving/moves-screen.tsx"
+   ]
+  },
+  {
+   "key": "Name or location",
+   "msgid": "Name or location",
+   "files": [
+    "src/components/moving/moves-screen.tsx"
+   ]
+  },
+  {
+   "key": "No boxes yet",
+   "msgid": "No boxes yet",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "No moves yet",
+   "msgid": "No moves yet",
+   "files": [
+    "src/components/moving/moves-screen.tsx"
+   ]
+  },
+  {
+   "key": "No room chosen yet",
+   "msgid": "No room chosen yet",
+   "files": [
+    "src/components/moving/box-screen.tsx",
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "Not a box of this move",
+   "msgid": "Not a box of this move",
+   "files": [
+    "src/components/moving/box-screen.tsx",
+    "src/components/moving/unpack-answer.tsx"
+   ]
+  },
+  {
+   "key": "Nothing in it yet",
+   "msgid": "Nothing in it yet",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "Now in <0>{0}</0>",
+   "msgid": "Now in <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: box.where"
+   ],
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "Number",
+   "msgid": "Number",
+   "files": [
+    "src/components/moving/move-screen.tsx",
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Number, name or room",
+   "msgid": "Number, name or room",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "Offline: these are the moves this phone has opened.",
+   "msgid": "Offline: these are the moves this phone has opened.",
+   "files": [
+    "src/components/moving/moves-screen.tsx"
+   ]
+  },
+  {
+   "key": "On this phone; it syncs when you're online.",
+   "msgid": "On this phone; it syncs when you're online.",
+   "files": [
+    "src/components/moving/box-screen.tsx",
+    "src/components/moving/box-write.tsx",
+    "src/components/tags/api.ts",
+    "src/components/tray/tray.tsx"
+   ]
+  },
+  {
+   "key": "Open it",
+   "msgid": "Open it",
+   "files": [
+    "src/components/moving/move-screen.tsx",
+    "src/components/moving/unpack-answer.tsx",
+    "src/components/registries/registry-list.tsx",
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "Open it again",
+   "msgid": "Open it again",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "Open the box to add things here, or pack with the scanner.",
+   "msgid": "Open the box to add things here, or pack with the scanner.",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "Open this move once with a connection, and it is on this phone after that.",
+   "msgid": "Open this move once with a connection, and it is on this phone after that.",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "Pack boxes",
+   "msgid": "Pack boxes",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "Pack with the scanner",
+   "msgid": "Pack with the scanner",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "Packed",
+   "msgid": "Packed",
+   "files": [
+    "src/components/moving/labels.ts"
+   ]
+  },
+  {
+   "key": "Packing up",
+   "msgid": "Packing up",
+   "files": [
+    "src/components/moving/moves-screen.tsx"
+   ]
+  },
+  {
+   "key": "Print its label",
+   "msgid": "Print its label",
+   "files": [
+    "src/components/moving/box-screen.tsx",
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Room it goes to",
+   "msgid": "Room it goes to",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "Room it goes to (optional)",
+   "msgid": "Room it goes to (optional)",
+   "files": [
+    "src/components/moving/sheets.tsx"
+   ]
+  },
+  {
+   "key": "Rooms of {fromName}",
+   "msgid": "Rooms of {fromName}",
+   "files": [
+    "src/components/moving/moves-screen.tsx"
+   ]
+  },
+  {
+   "key": "Scan another box",
+   "msgid": "Scan another box",
+   "files": [
+    "src/components/moving/unpack-answer.tsx"
+   ]
+  },
+  {
+   "key": "Scan result",
+   "msgid": "Scan result",
+   "files": [
+    "src/components/moving/unpack-answer.tsx",
+    "src/components/scan/barcode-sheet.tsx",
+    "src/components/scan/claim-sheet.tsx",
+    "src/components/scan/label-link.tsx",
+    "src/components/scan/outcome-sheet.tsx",
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "Scan to unpack",
+   "msgid": "Scan to unpack",
+   "files": [
+    "src/components/moving/move-screen.tsx",
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "Search boxes",
+   "msgid": "Search boxes",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "Search moves",
+   "msgid": "Search moves",
+   "files": [
+    "src/components/moving/moves-screen.tsx"
+   ]
+  },
+  {
+   "key": "Since {when}",
+   "msgid": "Since {when}",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "Since {when}, by <0>{by}</0>",
+   "msgid": "Since {when}, by <0>{by}</0>",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "Started",
+   "msgid": "Started",
+   "files": [
+    "src/components/moving/moves-screen.tsx"
+   ]
+  },
+  {
+   "key": "Take {title} out of the move?",
+   "msgid": "Take {title} out of the move?",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "Take it out",
+   "msgid": "Take it out",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "Take it out of the move",
+   "msgid": "Take it out of the move",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "The box and what's in it stay where they are.",
+   "msgid": "The box and what's in it stay where they are.",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "The boxes and everything in them stay where they are; only their numbers and states go.",
+   "msgid": "The boxes and everything in them stay where they are; only their numbers and states go.",
+   "files": [
+    "src/components/moving/move-screen.tsx"
+   ]
+  },
+  {
+   "key": "This location has no rooms yet.",
+   "msgid": "This location has no rooms yet.",
+   "files": [
+    "src/components/moving/room-picker.tsx"
+   ]
+  },
+  {
+   "key": "This move is marked done. Open it again to change its boxes.",
+   "msgid": "This move is marked done. Open it again to change its boxes.",
+   "files": [
+    "src/components/moving/move-screen.tsx",
+    "src/components/moving/unpack-answer.tsx"
+   ]
+  },
+  {
+   "key": "To the new house",
+   "msgid": "To the new house",
+   "files": [
+    "src/components/moving/moves-screen.tsx"
+   ]
+  },
+  {
+   "key": "Unpack",
+   "msgid": "Unpack",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "Unpack {title}",
+   "msgid": "Unpack {title}",
+   "files": [
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "Unpack into {where}",
+   "msgid": "Unpack into {where}",
+   "files": [
+    "src/components/moving/box-write.tsx"
+   ]
+  },
+  {
+   "key": "Unpacked",
+   "msgid": "Unpacked",
+   "files": [
+    "src/components/moving/labels.ts"
+   ]
+  },
+  {
+   "key": "Waiting to sync",
+   "msgid": "Waiting to sync",
+   "files": [
+    "src/components/moving/move-screen.tsx",
+    "src/components/readings/pending.tsx"
+   ]
+  },
+  {
+   "key": "{unreadText} unread",
+   "msgid": "{unreadText} unread",
+   "files": [
+    "src/components/notifications/centre.tsx"
+   ]
+  },
+  {
+   "key": "{who} joined {where}",
+   "msgid": "{who} joined {where}",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "{who} no longer has access to {where}",
+   "msgid": "{who} no longer has access to {where}",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "AI",
+   "msgid": "AI",
+   "files": [
+    "src/components/notifications/centre.tsx",
+    "src/components/notifications/settings/kinds.tsx",
+    "src/components/on-demand-route-error.tsx",
+    "src/components/settings-tabs.tsx",
+    "src/routes/_app/admin.tsx",
+    "src/routes/_app/settings.ai.tsx"
+   ]
+  },
+  {
+   "key": "AI reached this month's cap",
+   "msgid": "AI reached this month's cap",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "AI used 80% of this month's cap",
+   "msgid": "AI used 80% of this month's cap",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Complete {heading}",
+   "msgid": "Complete {heading}",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Copy a reminder",
+   "msgid": "Copy a reminder",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Copy a reminder for {heading}",
+   "msgid": "Copy a reminder for {heading}",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't mark it read",
+   "msgid": "Couldn't mark it read",
+   "files": [
+    "src/components/notifications/centre.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't open it",
+   "msgid": "Couldn't open it",
+   "files": [
+    "src/components/notifications/centre.tsx",
+    "src/components/ops/ops-words.ts",
+    "src/components/things/original-file.ts"
+   ]
+  },
+  {
+   "key": "Downloads",
+   "msgid": "Downloads",
+   "files": [
+    "src/components/notifications/centre.tsx"
+   ]
+  },
+  {
+   "key": "Due and coming up",
+   "msgid": "Due and coming up",
+   "files": [
+    "src/components/notifications/centre.tsx"
+   ]
+  },
+  {
+   "key": "Due at {value}",
+   "msgid": "Due at {value}",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "It's no longer there.",
+   "msgid": "It's no longer there.",
+   "files": [
+    "src/components/notifications/centre.tsx",
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Last month's AI use, sent to your email.",
+   "msgid": "Last month's AI use, sent to your email.",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Mark all read",
+   "msgid": "Mark all read",
+   "files": [
+    "src/components/notifications/centre.tsx"
+   ]
+  },
+  {
+   "key": "Needs a connection: completing, snoozing, returning and marking read wait until you're back online.",
+   "msgid": "Needs a connection: completing, snoozing, returning and marking read wait until you're back online.",
+   "files": [
+    "src/components/notifications/centre.tsx"
+   ]
+  },
+  {
+   "key": "No longer due",
+   "msgid": "No longer due",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Nothing new",
+   "msgid": "Nothing new",
+   "files": [
+    "src/components/notifications/centre.tsx"
+   ]
+  },
+  {
+   "key": "Open {heading}",
+   "msgid": "Open {heading}",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Past {at}",
+   "msgid": "Past {at}",
+   "files": [
+    "src/components/notifications/notification-row.tsx",
+    "src/components/schedules/labels.tsx"
+   ]
+  },
+  {
+   "key": "Reading needed, {on}",
+   "msgid": "Reading needed, {on}",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Reminders that are due, loans that are overdue, and news about your locations, with the next step one tap away.",
+   "msgid": "Reminders that are due, loans that are overdue, and news about your locations, with the next step one tap away.",
+   "files": [
+    "src/components/notifications/centre.tsx"
+   ]
+  },
+  {
+   "key": "Renew {heading}",
+   "msgid": "Renew {heading}",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Role: {role}",
+   "msgid": "Role: {role}",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Snooze {heading}",
+   "msgid": "Snooze {heading}",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Unread",
+   "msgid": "Unread",
+   "files": [
+    "src/components/notifications/centre.tsx"
+   ]
+  },
+  {
+   "key": "Unread:",
+   "msgid": "Unread:",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Warranty registration, {on}",
+   "msgid": "Warranty registration, {on}",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Warranty, {on}",
+   "msgid": "Warranty, {on}",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Was due {day}",
+   "msgid": "Was due {day}",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Was due back {day}",
+   "msgid": "Was due back {day}",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Was: {role}",
+   "msgid": "Was: {role}",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Your account",
+   "msgid": "Your account",
+   "files": [
+    "src/components/notifications/notification-row.tsx",
+    "src/components/registries/account-switcher.tsx"
+   ]
+  },
+  {
+   "key": "Your claim pack is ready",
+   "msgid": "Your claim pack is ready",
+   "files": [
+    "src/components/notifications/notification-row.tsx",
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Your data export is ready",
+   "msgid": "Your data export is ready",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Your export is ready",
+   "msgid": "Your export is ready",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Your insurance report is ready",
+   "msgid": "Your insurance report is ready",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Your monthly AI summary",
+   "msgid": "Your monthly AI summary",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Your personal AI",
+   "msgid": "Your personal AI",
+   "files": [
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "{browser} on {os}",
+   "msgid": "{browser} on {os}",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "{how} ({n})",
+   "msgid": "{how} ({n})",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "{MAX_CALENDAR_FEEDS, plural, one {# link is the most. Revoke one to make another.} other {# links are the most. Revoke one to make another.}}",
+   "msgid": "{MAX_CALENDAR_FEEDS, plural, one {# link is the most. Revoke one to make another.} other {# links are the most. Revoke one to make another.}}",
+   "files": [
+    "src/components/notifications/settings/calendar.tsx"
+   ],
+   "ukStructure": "{MAX_CALENDAR_FEEDS, plural, one {# посилання — це максимум. Відкличте одне, щоб додати інше.} few {# посилання — це максимум. Відкличте одне, щоб додати інше.} many {# посилань — це максимум. Відкличте одне, щоб додати інше.} other {# посилання — це максимум. Відкличте одне, щоб додати інше.}}"
+  },
+  {
+   "key": "{MAX_WEBHOOK_CHANNELS, plural, one {You have # webhook, the most Kept allows.} other {You have # webhooks, the most Kept allows.}}",
+   "msgid": "{MAX_WEBHOOK_CHANNELS, plural, one {You have # webhook, the most Kept allows.} other {You have # webhooks, the most Kept allows.}}",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ],
+   "ukStructure": "{MAX_WEBHOOK_CHANNELS, plural, one {У вас # вебхук — це максимум, який дозволяє Kept.} few {У вас # вебхуки — це максимум, який дозволяє Kept.} many {У вас # вебхуків — це максимум, який дозволяє Kept.} other {У вас # вебхуки — це максимум, який дозволяє Kept.}}"
+  },
+  {
+   "key": "{what} by {how} in {where}",
+   "msgid": "{what} by {how} in {where}",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "{what} by {how} in {where}, set for this location only",
+   "msgid": "{what} by {how} in {where}, set for this location only",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "{where} follows all locations again",
+   "msgid": "{where} follows all locations again",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "A device",
+   "msgid": "A device",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "A private link your calendar app subscribes to: what's due and what runs out, as all-day events, from a month back to 13 months ahead. Titles and dates only, never money.",
+   "msgid": "A private link your calendar app subscribes to: what's due and what runs out, as all-day events, from a month back to 13 months ahead. Titles and dates only, never money.",
+   "files": [
+    "src/components/notifications/settings/calendar.tsx"
+   ]
+  },
+  {
+   "key": "Access token",
+   "msgid": "Access token",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Add a webhook",
+   "msgid": "Add a webhook",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Add Apprise",
+   "msgid": "Add Apprise",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Add more channels",
+   "msgid": "Add more channels",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Add ntfy",
+   "msgid": "Add ntfy",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Add Telegram",
+   "msgid": "Add Telegram",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "AI monthly summary",
+   "msgid": "AI monthly summary",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "AI spending caps",
+   "msgid": "AI spending caps",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "all locations",
+   "msgid": "all locations",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "All locations",
+   "msgid": "All locations",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Allow notifications for Kept in this browser's settings, then try again.",
+   "msgid": "Allow notifications for Kept in this browser's settings, then try again.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Applies to every location, ones you add later too. Pick a location to change it there only.",
+   "msgid": "Applies to every location, ones you add later too. Pick a location to change it there only.",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Apprise URLs",
+   "msgid": "Apprise URLs",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Bot token",
+   "msgid": "Bot token",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Browser",
+   "msgid": "Browser",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Calendar feed",
+   "msgid": "Calendar feed",
+   "files": [
+    "src/components/notifications/settings/notification-settings.tsx"
+   ]
+  },
+  {
+   "key": "Calendar links",
+   "msgid": "Calendar links",
+   "files": [
+    "src/components/notifications/settings/calendar.tsx"
+   ]
+  },
+  {
+   "key": "Calendars subscribed to it stop updating. A new link can be made any time.",
+   "msgid": "Calendars subscribed to it stop updating. A new link can be made any time.",
+   "files": [
+    "src/components/notifications/settings/calendar.tsx"
+   ]
+  },
+  {
+   "key": "Chat ID",
+   "msgid": "Chat ID",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Copy the link",
+   "msgid": "Copy the link",
+   "files": [
+    "src/components/notifications/settings/calendar.tsx"
+   ]
+  },
+  {
+   "key": "Copy the link now",
+   "msgid": "Copy the link now",
+   "files": [
+    "src/components/notifications/settings/calendar.tsx"
+   ]
+  },
+  {
+   "key": "Copy the secret",
+   "msgid": "Copy the secret",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Copy the signing secret now",
+   "msgid": "Copy the signing secret now",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't create a link",
+   "msgid": "Couldn't create a link",
+   "files": [
+    "src/components/notifications/settings/calendar.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't revoke it",
+   "msgid": "Couldn't revoke it",
+   "files": [
+    "src/components/notifications/settings/calendar.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't save that",
+   "msgid": "Couldn't save that",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx",
+    "src/components/notifications/settings/notification-settings.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't send a test",
+   "msgid": "Couldn't send a test",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't turn notifications on",
+   "msgid": "Couldn't turn notifications on",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't turn them off",
+   "msgid": "Couldn't turn them off",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Create a link",
+   "msgid": "Create a link",
+   "files": [
+    "src/components/notifications/settings/calendar.tsx"
+   ]
+  },
+  {
+   "key": "Daily digest",
+   "msgid": "Daily digest",
+   "files": [
+    "src/components/notifications/settings/notification-settings.tsx"
+   ]
+  },
+  {
+   "key": "Digest and quiet hours",
+   "msgid": "Digest and quiet hours",
+   "files": [
+    "src/components/notifications/settings/notification-settings.tsx"
+   ]
+  },
+  {
+   "key": "Documents running out",
+   "msgid": "Documents running out",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Due dates",
+   "msgid": "Due dates",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Email and the notification centre still reach you.",
+   "msgid": "Email and the notification centre still reach you.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Enable",
+   "msgid": "Enable",
+   "files": [
+    "src/components/notifications/settings/channels.tsx",
+    "src/routes/_app/admin.users.tsx"
+   ]
+  },
+  {
+   "key": "Enter the full address, starting with https://",
+   "msgid": "Enter the full address, starting with https://",
+   "files": [
+    "src/components/notifications/settings/channels.tsx",
+    "src/components/webhooks/edit.tsx"
+   ]
+  },
+  {
+   "key": "Every Monday",
+   "msgid": "Every Monday",
+   "files": [
+    "src/components/notifications/settings/scheduled-reports.tsx"
+   ]
+  },
+  {
+   "key": "Everything lands in the notification centre. These reach you outside Kept as well.",
+   "msgid": "Everything lands in the notification centre. These reach you outside Kept as well.",
+   "files": [
+    "src/components/notifications/settings/notification-settings.tsx"
+   ]
+  },
+  {
+   "key": "Failing since {since}",
+   "msgid": "Failing since {since}",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "For your own automations: Kept posts a signed message when something is due, with ids and dates only, never names.",
+   "msgid": "For your own automations: Kept posts a signed message when something is due, with ids and dates only, never names.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "For your whole account: set it under All locations.",
+   "msgid": "For your whole account: set it under All locations.",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "From @BotFather in Telegram, when you make the bot.",
+   "msgid": "From @BotFather in Telegram, when you make the bot.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "How Kept reaches you",
+   "msgid": "How Kept reaches you",
+   "files": [
+    "src/components/notifications/settings/notification-settings.tsx"
+   ]
+  },
+  {
+   "key": "How to install",
+   "msgid": "How to install",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "In Kept",
+   "msgid": "In Kept",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "In Kept is off, so nothing is sent.",
+   "msgid": "In Kept is off, so nothing is sent.",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Insurance report of <0>{name}</0>",
+   "msgid": "Insurance report of <0>{name}</0>",
+   "files": [
+    "src/components/notifications/settings/scheduled-reports.tsx"
+   ]
+  },
+  {
+   "key": "Inventory of <0>{name}</0>",
+   "msgid": "Inventory of <0>{name}</0>",
+   "files": [
+    "src/components/notifications/settings/scheduled-reports.tsx"
+   ]
+  },
+  {
+   "key": "It answered {code}.",
+   "msgid": "It answered {code}.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "It couldn't be reached.",
+   "msgid": "It couldn't be reached.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Kept keeps these settings encrypted and never shows them again.",
+   "msgid": "Kept keeps these settings encrypted and never shows them again.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Kept sends at most 5 tests an hour, across all your channels and devices. Try again later.",
+   "msgid": "Kept sends at most 5 tests an hour, across all your channels and devices. Try again later.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Kept shows it only this once. Anyone with it can read the titles and dates.",
+   "msgid": "Kept shows it only this once. Anyone with it can read the titles and dates.",
+   "files": [
+    "src/components/notifications/settings/calendar.tsx"
+   ]
+  },
+  {
+   "key": "Kept shows it only this once. Your receiver checks each message's Kept-Signature header with it.",
+   "msgid": "Kept shows it only this once. Your receiver checks each message's Kept-Signature header with it.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Kept stops emailing it. You can print it any time.",
+   "msgid": "Kept stops emailing it. You can print it any time.",
+   "files": [
+    "src/components/notifications/settings/scheduled-reports.tsx"
+   ]
+  },
+  {
+   "key": "Kept stops posting to it. Its secret can't be used again.",
+   "msgid": "Kept stops posting to it. Its secret can't be used again.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Kept stops sending to it, and forgets its settings.",
+   "msgid": "Kept stops sending to it, and forgets its settings.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Last fetched {fetched}",
+   "msgid": "Last fetched {fetched}",
+   "files": [
+    "src/components/notifications/settings/calendar.tsx"
+   ]
+  },
+  {
+   "key": "Last sent {0}",
+   "msgid": "Last sent {0}",
+   "notes": [
+    "placeholder {0}: f.day(s.lastRunOn)"
+   ],
+   "files": [
+    "src/components/notifications/settings/scheduled-reports.tsx"
+   ]
+  },
+  {
+   "key": "Letters, digits, - and _. On ntfy.sh anyone who knows it can read it, so make it hard to guess.",
+   "msgid": "Letters, digits, - and _. On ntfy.sh anyone who knows it can read it, so make it hard to guess.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Link made {made}",
+   "msgid": "Link made {made}",
+   "files": [
+    "src/components/notifications/settings/calendar.tsx"
+   ]
+  },
+  {
+   "key": "Locations that require two-factor are left out of the feed. Google Calendar fetches the link from Google's servers, so it works there only when Kept can be reached from the internet.",
+   "msgid": "Locations that require two-factor are left out of the feed. Google Calendar fetches the link from Google's servers, so it works there only when Kept can be reached from the internet.",
+   "files": [
+    "src/components/notifications/settings/calendar.tsx"
+   ]
+  },
+  {
+   "key": "Mail isn't configured on this server, so no email goes out yet.",
+   "msgid": "Mail isn't configured on this server, so no email goes out yet.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Mail isn't configured on this server.",
+   "msgid": "Mail isn't configured on this server.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Members joining and leaving",
+   "msgid": "Members joining and leaving",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Meters not read lately",
+   "msgid": "Meters not read lately",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Not fetched yet",
+   "msgid": "Not fetched yet",
+   "files": [
+    "src/components/notifications/settings/calendar.tsx"
+   ]
+  },
+  {
+   "key": "Not sent here.",
+   "msgid": "Not sent here.",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Not sent this way",
+   "msgid": "Not sent this way",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Nothing is pushed or emailed in these hours; it waits until they end.",
+   "msgid": "Nothing is pushed or emailed in these hours; it waits until they end.",
+   "files": [
+    "src/components/notifications/settings/notification-settings.tsx"
+   ]
+  },
+  {
+   "key": "Notifications are blocked",
+   "msgid": "Notifications are blocked",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Notifications are blocked for Kept in this browser's settings. Allow them there, then come back.",
+   "msgid": "Notifications are blocked for Kept in this browser's settings. Allow them there, then come back.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Notifications are on for this device",
+   "msgid": "Notifications are on for this device",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "ntfy.sh, or the address of your own ntfy server.",
+   "msgid": "ntfy.sh, or the address of your own ntfy server.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "On iPhone and iPad, notifications work only from the installed app. Add Kept to your Home Screen, open it from there and turn them on. Until then, email reaches you.",
+   "msgid": "On iPhone and iPad, notifications work only from the installed app. Add Kept to your Home Screen, open it from there and turn them on. Until then, email reaches you.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "On the 1st of every month",
+   "msgid": "On the 1st of every month",
+   "files": [
+    "src/components/notifications/settings/scheduled-reports.tsx"
+   ]
+  },
+  {
+   "key": "Once a month: what AI did for you and what it used.",
+   "msgid": "Once a month: what AI did for you and what it used.",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "One or more, separated by spaces or commas, like discord://… or mailto://…. Apprise's documentation lists every service.",
+   "msgid": "One or more, separated by spaces or commas, like discord://… or mailto://…. Apprise's documentation lists every service.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Optional, to tell them apart.",
+   "msgid": "Optional, to tell them apart.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Optional, to tell your webhooks apart.",
+   "msgid": "Optional, to tell your webhooks apart.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Optional: for a topic that needs one.",
+   "msgid": "Optional: for a topic that needs one.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Overdue loans",
+   "msgid": "Overdue loans",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Paused: {name} is off here.",
+   "msgid": "Paused: {name} is off here.",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Push",
+   "msgid": "Push",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Push is off in this demo.",
+   "msgid": "Push is off in this demo.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Push is on",
+   "msgid": "Push is on",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Push isn't set up on this server. Email and the notification centre still work.",
+   "msgid": "Push isn't set up on this server. Email and the notification centre still work.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Push needs HTTPS. Over plain HTTP, email and the notification centre still work.",
+   "msgid": "Push needs HTTPS. Over plain HTTP, email and the notification centre still work.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  }
+ ]
+}

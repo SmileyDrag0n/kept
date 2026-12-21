@@ -1,0 +1,2090 @@
+{
+ "batch": "23",
+ "areas": [
+  "src/components/warranties",
+  "src/components/webhooks",
+  "src/graph",
+  "src/lib",
+  "src/map"
+ ],
+ "messages": [
+  {
+   "key": "{0, plural, one {# year} other {# years}}",
+   "msgid": "{0, plural, one {# year} other {# years}}",
+   "notes": [
+    "placeholder {0}: months / 12"
+   ],
+   "files": [
+    "src/components/warranties/labels.ts"
+   ],
+   "ukStructure": "{0, plural, one {# рік} few {# роки} many {# років} other {# роки}}"
+  },
+  {
+   "key": "{0} from {started}",
+   "msgid": "{0} from {started}",
+   "notes": [
+    "placeholder {0}: term(w.termMonths)"
+   ],
+   "files": [
+    "src/components/warranties/warranties-section.tsx"
+   ]
+  },
+  {
+   "key": "{0}: {1} (from the brand)",
+   "msgid": "{0}: {1} (from the brand)",
+   "notes": [
+    "placeholder {0}: defaults.from.name",
+    "placeholder {1}: term(defaults.termMonths)"
+   ],
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "{0}: {1} (from the type)",
+   "msgid": "{0}: {1} (from the type)",
+   "notes": [
+    "placeholder {0}: defaults.from.name",
+    "placeholder {1}: term(defaults.termMonths)"
+   ],
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "{months, plural, one {# month} other {# months}}",
+   "msgid": "{months, plural, one {# month} other {# months}}",
+   "files": [
+    "src/components/warranties/labels.ts"
+   ],
+   "ukStructure": "{months, plural, one {# місяць} few {# місяці} many {# місяців} other {# місяці}}"
+  },
+  {
+   "key": "A phone number, an email or a web page.",
+   "msgid": "A phone number, an email or a web page.",
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A term",
+   "msgid": "A term",
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A warranty covers one thing: split this one first to add one.",
+   "msgid": "A warranty covers one thing: split this one first to add one.",
+   "files": [
+    "src/components/warranties/warranties-section.tsx"
+   ]
+  },
+  {
+   "key": "A warranty needs a start date.",
+   "msgid": "A warranty needs a start date.",
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A whole number of months, from 1 to 600.",
+   "msgid": "A whole number of months, from 1 to 600.",
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Add a warranty",
+   "msgid": "Add a warranty",
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "An end date on or after the start.",
+   "msgid": "An end date on or after the start.",
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Attach the card or certificate",
+   "msgid": "Attach the card or certificate",
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Bought {first}, covered from {from} to {until}; today is {pct} of the way",
+   "msgid": "Bought {first}, covered from {from} to {until}; today is {pct} of the way",
+   "files": [
+    "src/components/warranties/coverage-bar.tsx"
+   ]
+  },
+  {
+   "key": "claims:",
+   "msgid": "claims:",
+   "files": [
+    "src/components/warranties/warranties-section.tsx"
+   ]
+  },
+  {
+   "key": "Covered for life, from {from}",
+   "msgid": "Covered for life, from {from}",
+   "files": [
+    "src/components/warranties/coverage-bar.tsx"
+   ]
+  },
+  {
+   "key": "Covered from {from} to {until}; today is {pct} of the way",
+   "msgid": "Covered from {from} to {until}; today is {pct} of the way",
+   "files": [
+    "src/components/warranties/coverage-bar.tsx"
+   ]
+  },
+  {
+   "key": "Covered to {0}",
+   "msgid": "Covered to {0}",
+   "notes": [
+    "placeholder {0}: end ?? ''"
+   ],
+   "files": [
+    "src/components/warranties/warranties-section.tsx"
+   ]
+  },
+  {
+   "key": "Covered until",
+   "msgid": "Covered until",
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Credit card cover",
+   "msgid": "Credit card cover",
+   "files": [
+    "src/components/warranties/labels.ts"
+   ]
+  },
+  {
+   "key": "Document {0}",
+   "msgid": "Document {0}",
+   "notes": [
+    "placeholder {0}: fmt.num(n)"
+   ],
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Edit the warranty",
+   "msgid": "Edit the warranty",
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Ended {0}",
+   "msgid": "Ended {0}",
+   "notes": [
+    "placeholder {0}: end ?? ''"
+   ],
+   "files": [
+    "src/components/warranties/warranties-section.tsx"
+   ]
+  },
+  {
+   "key": "for life, from {started}",
+   "msgid": "for life, from {started}",
+   "files": [
+    "src/components/warranties/warranties-section.tsx"
+   ]
+  },
+  {
+   "key": "from {started}",
+   "msgid": "from {started}",
+   "files": [
+    "src/components/warranties/warranties-section.tsx"
+   ]
+  },
+  {
+   "key": "From the purchase date; change it if it started later.",
+   "msgid": "From the purchase date; change it if it started later.",
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "How long",
+   "msgid": "How long",
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Loading the defaults",
+   "msgid": "Loading the defaults",
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Loading the warranties",
+   "msgid": "Loading the warranties",
+   "files": [
+    "src/components/warranties/warranties-section.tsx"
+   ]
+  },
+  {
+   "key": "Longest cover",
+   "msgid": "Longest cover",
+   "files": [
+    "src/components/warranties/warranties-section.tsx"
+   ]
+  },
+  {
+   "key": "Manufacturer warranty",
+   "msgid": "Manufacturer warranty",
+   "files": [
+    "src/components/warranties/labels.ts"
+   ]
+  },
+  {
+   "key": "No default term on this brand or type.",
+   "msgid": "No default term on this brand or type.",
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "No warranties yet",
+   "msgid": "No warranties yet",
+   "files": [
+    "src/components/warranties/warranties-section.tsx"
+   ]
+  },
+  {
+   "key": "Not registered yet, register by {deadline}",
+   "msgid": "Not registered yet, register by {deadline}",
+   "files": [
+    "src/components/warranties/warranties-section.tsx"
+   ]
+  },
+  {
+   "key": "Optional. Kept reminds you before this day.",
+   "msgid": "Optional. Kept reminds you before this day.",
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Remove this warranty?",
+   "msgid": "Remove this warranty?",
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "The maker, the shop or the insurer.",
+   "msgid": "The maker, the shop or the insurer.",
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "The maker's, the shop's, an extended one: each with its own end date.",
+   "msgid": "The maker's, the shop's, an extended one: each with its own end date.",
+   "files": [
+    "src/components/warranties/warranties-section.tsx"
+   ]
+  },
+  {
+   "key": "Until a date",
+   "msgid": "Until a date",
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx",
+    "src/routes/_app/settings.location.$id.invite.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Warranties",
+   "msgid": "Warranties",
+   "files": [
+    "src/components/warranties/warranties-section.tsx",
+    "src/routes/_app/expiring.tsx"
+   ]
+  },
+  {
+   "key": "Warranties, {0}",
+   "msgid": "Warranties, {0}",
+   "notes": [
+    "placeholder {0}: fmt.num(count)"
+   ],
+   "files": [
+    "src/components/warranties/warranties-section.tsx"
+   ]
+  },
+  {
+   "key": "Warranty saved",
+   "msgid": "Warranty saved",
+   "files": [
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "{at}, HTTP <0>{0}</0>, {1, plural, one {# attempt} other {# attempts}}",
+   "msgid": "{at}, HTTP <0>{0}</0>, {1, plural, one {# attempt} other {# attempts}}",
+   "notes": [
+    "placeholder {0}: d.httpStatus",
+    "placeholder {1}: d.attempts"
+   ],
+   "files": [
+    "src/components/webhooks/deliveries.tsx"
+   ],
+   "ukStructure": "{at}, HTTP <0>{0}</0>, {1, plural, one {# спроба} few {# спроби} many {# спроб} other {# спроби}}"
+  },
+  {
+   "key": "{at}, no answer, {0, plural, one {# attempt} other {# attempts}}",
+   "msgid": "{at}, no answer, {0, plural, one {# attempt} other {# attempts}}",
+   "notes": [
+    "placeholder {0}: d.attempts"
+   ],
+   "files": [
+    "src/components/webhooks/deliveries.tsx"
+   ],
+   "ukStructure": "{at}, немає відповіді, {0, plural, one {# спроба} few {# спроби} many {# спроб} other {# спроби}}"
+  },
+  {
+   "key": "A meter reading is logged",
+   "msgid": "A meter reading is logged",
+   "files": [
+    "src/components/webhooks/words.tsx"
+   ]
+  },
+  {
+   "key": "A reminder is due",
+   "msgid": "A reminder is due",
+   "files": [
+    "src/components/webhooks/words.tsx"
+   ]
+  },
+  {
+   "key": "A signed message to your own server when things change here. It carries ids and the names of changed fields, never names, places or values.",
+   "msgid": "A signed message to your own server when things change here. It carries ids and the names of changed fields, never names, places or values.",
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "A thing comes back from Trash",
+   "msgid": "A thing comes back from Trash",
+   "files": [
+    "src/components/webhooks/words.tsx"
+   ]
+  },
+  {
+   "key": "A thing goes to Trash",
+   "msgid": "A thing goes to Trash",
+   "files": [
+    "src/components/webhooks/words.tsx"
+   ]
+  },
+  {
+   "key": "A thing is added",
+   "msgid": "A thing is added",
+   "files": [
+    "src/components/webhooks/words.tsx"
+   ]
+  },
+  {
+   "key": "A thing is changed",
+   "msgid": "A thing is changed",
+   "files": [
+    "src/components/webhooks/words.tsx"
+   ]
+  },
+  {
+   "key": "A thing is moved",
+   "msgid": "A thing is moved",
+   "files": [
+    "src/components/webhooks/words.tsx"
+   ]
+  },
+  {
+   "key": "A thing's state changes, such as lost or sold",
+   "msgid": "A thing's state changes, such as lost or sold",
+   "files": [
+    "src/components/webhooks/words.tsx"
+   ]
+  },
+  {
+   "key": "Add one to tell a home server, Home Assistant or a script when a thing is added, moved or changed in this location.",
+   "msgid": "Add one to tell a home server, Home Assistant or a script when a thing is added, moved or changed in this location.",
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "Add webhook",
+   "msgid": "Add webhook",
+   "files": [
+    "src/components/webhooks/edit.tsx",
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "Added by <0>{0}</0>",
+   "msgid": "Added by <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: w.createdBy.displayName"
+   ],
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "Change webhook",
+   "msgid": "Change webhook",
+   "files": [
+    "src/components/webhooks/edit.tsx"
+   ]
+  },
+  {
+   "key": "Check a delivery (Node.js)",
+   "msgid": "Check a delivery (Node.js)",
+   "files": [
+    "src/components/webhooks/edit.tsx"
+   ]
+  },
+  {
+   "key": "Copy code",
+   "msgid": "Copy code",
+   "files": [
+    "src/components/webhooks/edit.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Copy it now. You won't see it again; rotate it if it's lost.",
+   "msgid": "Copy it now. You won't see it again; rotate it if it's lost.",
+   "files": [
+    "src/components/webhooks/edit.tsx"
+   ]
+  },
+  {
+   "key": "Copy secret",
+   "msgid": "Copy secret",
+   "files": [
+    "src/components/webhooks/edit.tsx"
+   ]
+  },
+  {
+   "key": "Delete this webhook?",
+   "msgid": "Delete this webhook?",
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "Delivered",
+   "msgid": "Delivered",
+   "files": [
+    "src/components/webhooks/words.tsx"
+   ]
+  },
+  {
+   "key": "Deliveries",
+   "msgid": "Deliveries",
+   "files": [
+    "src/components/webhooks/deliveries.tsx",
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "Deliveries from the last 30 days appear here. Send a test to try it.",
+   "msgid": "Deliveries from the last 30 days appear here. Send a test to try it.",
+   "files": [
+    "src/components/webhooks/deliveries.tsx"
+   ]
+  },
+  {
+   "key": "Each message carries ids and the names of the fields that changed, never names, places or values. Your server fetches what it needs with its own token.",
+   "msgid": "Each message carries ids and the names of the fields that changed, never names, places or values. Your server fetches what it needs with its own token.",
+   "files": [
+    "src/components/webhooks/edit.tsx"
+   ]
+  },
+  {
+   "key": "Failed, trying again",
+   "msgid": "Failed, trying again",
+   "files": [
+    "src/components/webhooks/words.tsx"
+   ]
+  },
+  {
+   "key": "Failing",
+   "msgid": "Failing",
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "Failing since {failingSince}",
+   "msgid": "Failing since {failingSince}",
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "Gave up",
+   "msgid": "Gave up",
+   "files": [
+    "src/components/webhooks/words.tsx"
+   ]
+  },
+  {
+   "key": "Kept can't reach that address. Check it for typos.",
+   "msgid": "Kept can't reach that address. Check it for typos.",
+   "files": [
+    "src/components/webhooks/edit.tsx"
+   ]
+  },
+  {
+   "key": "Kept signs every delivery with this secret, so your server can tell it came from Kept.",
+   "msgid": "Kept signs every delivery with this secret, so your server can tell it came from Kept.",
+   "files": [
+    "src/components/webhooks/edit.tsx"
+   ]
+  },
+  {
+   "key": "Kept stops sending to it, and its deliveries are forgotten.",
+   "msgid": "Kept stops sending to it, and its deliveries are forgotten.",
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "Last: {lastWords} {lastAt}",
+   "msgid": "Last: {lastWords} {lastAt}",
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "Last: {lastWords} {lastAt}, HTTP <0>{0}</0>",
+   "msgid": "Last: {lastWords} {lastAt}, HTTP <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: last.httpStatus"
+   ],
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "Loading deliveries",
+   "msgid": "Loading deliveries",
+   "files": [
+    "src/components/webhooks/deliveries.tsx"
+   ]
+  },
+  {
+   "key": "Make a new signing secret?",
+   "msgid": "Make a new signing secret?",
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "New secret",
+   "msgid": "New secret",
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "New webhook",
+   "msgid": "New webhook",
+   "files": [
+    "src/components/webhooks/edit.tsx"
+   ]
+  },
+  {
+   "key": "No webhooks here",
+   "msgid": "No webhooks here",
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "Nothing sent yet",
+   "msgid": "Nothing sent yet",
+   "files": [
+    "src/components/webhooks/deliveries.tsx"
+   ]
+  },
+  {
+   "key": "Off: the person who made it is no longer an admin here.",
+   "msgid": "Off: the person who made it is no longer an admin here.",
+   "files": [
+    "src/components/webhooks/words.tsx"
+   ]
+  },
+  {
+   "key": "Pick at least one event.",
+   "msgid": "Pick at least one event.",
+   "files": [
+    "src/components/webhooks/edit.tsx"
+   ]
+  },
+  {
+   "key": "Search by address",
+   "msgid": "Search by address",
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "Search webhooks",
+   "msgid": "Search webhooks",
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "Send a test",
+   "msgid": "Send a test",
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "Send to",
+   "msgid": "Send to",
+   "files": [
+    "src/components/webhooks/edit.tsx"
+   ]
+  },
+  {
+   "key": "Send to {0}",
+   "msgid": "Send to {0}",
+   "notes": [
+    "placeholder {0}: w.url"
+   ],
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "Signing secret",
+   "msgid": "Signing secret",
+   "files": [
+    "src/components/webhooks/edit.tsx"
+   ]
+  },
+  {
+   "key": "Test sent: your server answered {code}",
+   "msgid": "Test sent: your server answered {code}",
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "That address is on a private network, which this server doesn't allow.",
+   "msgid": "That address is on a private network, which this server doesn't allow.",
+   "files": [
+    "src/components/webhooks/edit.tsx"
+   ]
+  },
+  {
+   "key": "The current secret stops working at once. Deliveries fail to verify until your server has the new one.",
+   "msgid": "The current secret stops working at once. Deliveries fail to verify until your server has the new one.",
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "The old secret stopped working. Put this one on your server; every delivery from now on is signed with it.",
+   "msgid": "The old secret stopped working. Put this one on your server; every delivery from now on is signed with it.",
+   "files": [
+    "src/components/webhooks/edit.tsx"
+   ]
+  },
+  {
+   "key": "Trying again {next}",
+   "msgid": "Trying again {next}",
+   "files": [
+    "src/components/webhooks/deliveries.tsx"
+   ]
+  },
+  {
+   "key": "Turned off by an admin.",
+   "msgid": "Turned off by an admin.",
+   "files": [
+    "src/components/webhooks/words.tsx"
+   ]
+  },
+  {
+   "key": "Waiting to send",
+   "msgid": "Waiting to send",
+   "files": [
+    "src/components/webhooks/words.tsx"
+   ]
+  },
+  {
+   "key": "Webhook deleted",
+   "msgid": "Webhook deleted",
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "Webhook off",
+   "msgid": "Webhook off",
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "Webhook on",
+   "msgid": "Webhook on",
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "Webhook saved",
+   "msgid": "Webhook saved",
+   "files": [
+    "src/components/webhooks/edit.tsx"
+   ]
+  },
+  {
+   "key": "Your server didn't answer",
+   "msgid": "Your server didn't answer",
+   "files": [
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "Your server's address. Kept sends a signed POST there.",
+   "msgid": "Your server's address. Kept sends a signed POST there.",
+   "files": [
+    "src/components/webhooks/edit.tsx"
+   ]
+  },
+  {
+   "key": "{0} in <0>{1}</0>",
+   "msgid": "{0} in <0>{1}</0>",
+   "notes": [
+    "placeholder {0}: words.things(tagged.length)",
+    "placeholder {1}: tree.root.name"
+   ],
+   "files": [
+    "src/graph/card.tsx"
+   ]
+  },
+  {
+   "key": "{0} inside",
+   "msgid": "{0} inside",
+   "notes": [
+    "placeholder {0}: words.things(n.things)"
+   ],
+   "files": [
+    "src/graph/card.tsx"
+   ]
+  },
+  {
+   "key": "{count, plural, one {# due soon} other {# due soon}}",
+   "msgid": "{count, plural, one {# due soon} other {# due soon}}",
+   "files": [
+    "src/graph/words.ts"
+   ],
+   "ukStructure": "{count, plural, one {# термін незабаром} few {# термін незабаром} many {# термін незабаром} other {# термін незабаром}}"
+  },
+  {
+   "key": "{count, plural, one {# lent out} other {# lent out}}",
+   "msgid": "{count, plural, one {# lent out} other {# lent out}}",
+   "files": [
+    "src/graph/words.ts"
+   ],
+   "ukStructure": "{count, plural, one {# позичено іншим} few {# позичено іншим} many {# позичено іншим} other {# позичено іншим}}"
+  },
+  {
+   "key": "{count, plural, one {# low on stock} other {# low on stock}}",
+   "msgid": "{count, plural, one {# low on stock} other {# low on stock}}",
+   "files": [
+    "src/graph/words.ts"
+   ],
+   "ukStructure": "{count, plural, one {# закінчується} few {# закінчуються} many {# закінчуються} other {# закінчуються}}"
+  },
+  {
+   "key": "{count, plural, one {# more in {where}} other {# more in {where}}}",
+   "msgid": "{count, plural, one {# more in {where}} other {# more in {where}}}",
+   "files": [
+    "src/graph/words.ts"
+   ],
+   "ukStructure": "{count, plural, one {ще # у {where}} few {ще # у {where}} many {ще # у {where}} other {ще # у {where}}}"
+  },
+  {
+   "key": "{more, plural, one {# more thing is counted in its place but not drawn.} other {# more things are counted in their places but not drawn.}}",
+   "msgid": "{more, plural, one {# more thing is counted in its place but not drawn.} other {# more things are counted in their places but not drawn.}}",
+   "files": [
+    "src/graph/graph-view.tsx"
+   ],
+   "ukStructure": "{more, plural, one {ще # річ зараховується у своєму місці, але не намальована.} few {ще # речі зараховуються у своїх місцях, але не намальовані.} many {ще # речей зараховуються у своїх місцях, але не намальовані.} other {ще # речі зараховуються у своїх місцях, але не намальовані.}}"
+  },
+  {
+   "key": "2D or 3D",
+   "msgid": "2D or 3D",
+   "files": [
+    "src/graph/graph-view.tsx"
+   ]
+  },
+  {
+   "key": "All floors",
+   "msgid": "All floors",
+   "files": [
+    "src/graph/floors-3d.tsx",
+    "src/map/map-view.tsx",
+    "src/map/whats-in.tsx"
+   ]
+  },
+  {
+   "key": "due soon",
+   "msgid": "due soon",
+   "files": [
+    "src/graph/words.ts"
+   ]
+  },
+  {
+   "key": "Go in",
+   "msgid": "Go in",
+   "files": [
+    "src/graph/card.tsx"
+   ]
+  },
+  {
+   "key": "Graph of {0}",
+   "msgid": "Graph of {0}",
+   "notes": [
+    "placeholder {0}: words.name(focus)",
+    "placeholder {0}: words.name(tree.root)"
+   ],
+   "files": [
+    "src/graph/floors-3d.tsx",
+    "src/graph/focus-2d.tsx"
+   ]
+  },
+  {
+   "key": "In <0>{0}</0>",
+   "msgid": "In <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: words.name(focus)"
+   ],
+   "files": [
+    "src/graph/graph-view.tsx"
+   ]
+  },
+  {
+   "key": "In this graph",
+   "msgid": "In this graph",
+   "files": [
+    "src/graph/graph-view.tsx"
+   ]
+  },
+  {
+   "key": "Inside it",
+   "msgid": "Inside it",
+   "files": [
+    "src/graph/card.tsx"
+   ]
+  },
+  {
+   "key": "It turns slowly until you touch it. Drag to turn it; pick a room to bring it forward.",
+   "msgid": "It turns slowly until you touch it. Drag to turn it; pick a room to bring it forward.",
+   "files": [
+    "src/graph/graph-view.tsx"
+   ]
+  },
+  {
+   "key": "lent out",
+   "msgid": "lent out",
+   "files": [
+    "src/graph/words.ts"
+   ]
+  },
+  {
+   "key": "Look from higher",
+   "msgid": "Look from higher",
+   "files": [
+    "src/graph/floors-3d.tsx"
+   ]
+  },
+  {
+   "key": "Look from lower",
+   "msgid": "Look from lower",
+   "files": [
+    "src/graph/floors-3d.tsx"
+   ]
+  },
+  {
+   "key": "low on stock",
+   "msgid": "low on stock",
+   "files": [
+    "src/graph/words.ts"
+   ]
+  },
+  {
+   "key": "Rooms on no floor",
+   "msgid": "Rooms on no floor",
+   "files": [
+    "src/graph/floors-3d.tsx"
+   ]
+  },
+  {
+   "key": "Selected",
+   "msgid": "Selected",
+   "files": [
+    "src/graph/card.tsx"
+   ]
+  },
+  {
+   "key": "Show on the map",
+   "msgid": "Show on the map",
+   "files": [
+    "src/graph/card.tsx"
+   ]
+  },
+  {
+   "key": "Show the whole house",
+   "msgid": "Show the whole house",
+   "files": [
+    "src/graph/floors-3d.tsx",
+    "src/graph/focus-2d.tsx"
+   ]
+  },
+  {
+   "key": "Size shows how much is inside. Pick twice to go in; the path above takes you back.",
+   "msgid": "Size shows how much is inside. Pick twice to go in; the path above takes you back.",
+   "files": [
+    "src/graph/graph-view.tsx"
+   ]
+  },
+  {
+   "key": "Stop turning",
+   "msgid": "Stop turning",
+   "files": [
+    "src/graph/floors-3d.tsx"
+   ]
+  },
+  {
+   "key": "Tagged",
+   "msgid": "Tagged",
+   "files": [
+    "src/graph/card.tsx"
+   ]
+  },
+  {
+   "key": "The graph is drawn from Kept’s server. The list has everything offline.",
+   "msgid": "The graph is drawn from Kept’s server. The list has everything offline.",
+   "files": [
+    "src/graph/graph-view.tsx"
+   ]
+  },
+  {
+   "key": "Turn left",
+   "msgid": "Turn left",
+   "files": [
+    "src/graph/floors-3d.tsx",
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Turn right",
+   "msgid": "Turn right",
+   "files": [
+    "src/graph/floors-3d.tsx",
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Turn slowly",
+   "msgid": "Turn slowly",
+   "files": [
+    "src/graph/floors-3d.tsx"
+   ]
+  },
+  {
+   "key": "Where you are in the graph",
+   "msgid": "Where you are in the graph",
+   "files": [
+    "src/graph/graph-view.tsx"
+   ]
+  },
+  {
+   "key": "Adds fuel, things you run out of, passwords and codes, moving house, and \"Connect ChatGPT or Claude\".",
+   "msgid": "Adds fuel, things you run out of, passwords and codes, moving house, and \"Connect ChatGPT or Claude\".",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Adds receipts and warranties, reminders, lending, paperwork and vehicles.",
+   "msgid": "Adds receipts and warranties, reminders, lending, paperwork and vehicles.",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Admin",
+   "msgid": "Admin",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Admins",
+   "msgid": "Admins",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Admins manage members, viewers and settings. Only the owner changes admins.",
+   "msgid": "Admins manage members, viewers and settings. Only the owner changes admins.",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "AI assistant",
+   "msgid": "AI assistant",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "AI capture",
+   "msgid": "AI capture",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Apartment",
+   "msgid": "Apartment",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Balcony",
+   "msgid": "Balcony",
+   "files": [
+    "src/lib/labels.ts",
+    "src/map/floor-plan/panel.tsx",
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Bathroom",
+   "msgid": "Bathroom",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Bedroom",
+   "msgid": "Bedroom",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "preset\u0004Complete",
+   "context": "preset",
+   "msgid": "Complete",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Connect ChatGPT or Claude",
+   "msgid": "Connect ChatGPT or Claude",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Essentials",
+   "msgid": "Essentials",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Finding things: rooms, boxes, labels and search.",
+   "msgid": "Finding things: rooms, boxes, labels and search.",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Garage",
+   "msgid": "Garage",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Hallway",
+   "msgid": "Hallway",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "House",
+   "msgid": "House",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Household",
+   "msgid": "Household",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Kitchen",
+   "msgid": "Kitchen",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Labels and QR codes",
+   "msgid": "Labels and QR codes",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Living room",
+   "msgid": "Living room",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Member",
+   "msgid": "Member",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Members add, move and edit things. They can't change settings or people.",
+   "msgid": "Members add, move and edit things. They can't change settings or people.",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Money and spending",
+   "msgid": "Money and spending",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Moving house",
+   "msgid": "Moving house",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Office",
+   "msgid": "Office",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Owner",
+   "msgid": "Owner",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Owns this location and decides who runs it.",
+   "msgid": "Owns this location and decides who runs it.",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Personal",
+   "msgid": "Personal",
+   "files": [
+    "src/lib/labels.ts",
+    "src/lib/personal-name.ts"
+   ]
+  },
+  {
+   "key": "Receipts and warranties",
+   "msgid": "Receipts and warranties",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Second bedroom",
+   "msgid": "Second bedroom",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Second floor",
+   "msgid": "Second floor",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Storage room",
+   "msgid": "Storage room",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Storage unit",
+   "msgid": "Storage unit",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Things you run out of",
+   "msgid": "Things you run out of",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Tool wall",
+   "msgid": "Tool wall",
+   "files": [
+    "src/lib/labels.ts",
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Vacation home",
+   "msgid": "Vacation home",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Viewer",
+   "msgid": "Viewer",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Viewers",
+   "msgid": "Viewers",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Viewers look around and copy links. They can't change anything.",
+   "msgid": "Viewers look around and copy links. They can't change anything.",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "You own it",
+   "msgid": "You own it",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "You're a member",
+   "msgid": "You're a member",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "You're a viewer",
+   "msgid": "You're a viewer",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "You're an admin",
+   "msgid": "You're an admin",
+   "files": [
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# floor} other {# floors}}",
+   "msgid": "{0, plural, one {# floor} other {# floors}}",
+   "notes": [
+    "placeholder {0}: sum.floors"
+   ],
+   "files": [
+    "src/map/whats-in.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# поверх} few {# поверхи} many {# поверхів} other {# поверхи}}"
+  },
+  {
+   "key": "{0, plural, one {Add # room} other {Add # rooms}}",
+   "msgid": "{0, plural, one {Add # room} other {Add # rooms}}",
+   "notes": [
+    "placeholder {0}: addCount(review)"
+   ],
+   "files": [
+    "src/map/map-view.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Додати # кімнату} few {Додати # кімнати} many {Додати # кімнат} other {Додати # кімнати}}"
+  },
+  {
+   "key": "{c} due inside",
+   "msgid": "{c} due inside",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "{c} lent out inside",
+   "msgid": "{c} lent out inside",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "{c} running low inside",
+   "msgid": "{c} running low inside",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "{left, plural, one {Room for one more.} other {Room for # more.}}",
+   "msgid": "{left, plural, one {Room for one more.} other {Room for # more.}}",
+   "files": [
+    "src/map/put-on.tsx"
+   ],
+   "ukStructure": "{left, plural, =1 {Місце ще для одного.} one {Місце ще для #.} few {Місце ще для #.} many {Місце ще для #.} other {Місце ще для #.}}"
+  },
+  {
+   "key": "{left} left, keep at least {min}",
+   "msgid": "{left} left, keep at least {min}",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "{max, plural, one {Full: it holds one monitor.} other {Full: it holds # monitors.}}",
+   "msgid": "{max, plural, one {Full: it holds one monitor.} other {Full: it holds # monitors.}}",
+   "files": [
+    "src/map/put-on.tsx"
+   ],
+   "ukStructure": "{max, plural, =1 {Повно: він тримає один монітор.} one {Повно: він тримає # монітор.} few {Повно: він тримає # монітори.} many {Повно: він тримає # моніторів.} other {Повно: він тримає # монітори.}}"
+  },
+  {
+   "key": "{n, plural, one {# place in it} other {# places in it}}",
+   "msgid": "{n, plural, one {# place in it} other {# places in it}}",
+   "files": [
+    "src/map/card.tsx"
+   ],
+   "ukStructure": "{n, plural, one {# місце в ньому} few {# місця в ньому} many {# місць у ньому} other {# місця в ньому}}"
+  },
+  {
+   "key": "{n, plural, one {# thing inside} other {# things inside}}",
+   "msgid": "{n, plural, one {# thing inside} other {# things inside}}",
+   "files": [
+    "src/map/card.tsx"
+   ],
+   "ukStructure": "{n, plural, one {# річ усередині} few {# речі всередині} many {# речей усередині} other {# речі всередині}}"
+  },
+  {
+   "key": "{n, plural, one {Added # room from the plan} other {Added # rooms from the plan}}",
+   "msgid": "{n, plural, one {Added # room from the plan} other {Added # rooms from the plan}}",
+   "files": [
+    "src/map/map-view.tsx"
+   ],
+   "ukStructure": "{n, plural, one {Додано # кімнату з плану} few {Додано # кімнати з плану} many {Додано # кімнат з плану} other {Додано # кімнати з плану}}"
+  },
+  {
+   "key": "{n, plural, one {Put # on it} other {Put # on it}}",
+   "msgid": "{n, plural, one {Put # on it} other {Put # on it}}",
+   "files": [
+    "src/map/put-on.tsx"
+   ],
+   "ukStructure": "{n, plural, one {Покласти # на нього} few {Покласти # на нього} many {Покласти # на нього} other {Покласти # на нього}}"
+  },
+  {
+   "key": "{n} inside",
+   "msgid": "{n} inside",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "{shape}, on {on}",
+   "msgid": "{shape}, on {on}",
+   "files": [
+    "src/map/put-on.tsx"
+   ]
+  },
+  {
+   "key": "{what}: due {when}",
+   "msgid": "{what}: due {when}",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "{what}: overdue since {when}",
+   "msgid": "{what}: overdue since {when}",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "+{n} more",
+   "msgid": "+{n} more",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "<0>{0}</0> due",
+   "msgid": "<0>{0}</0> due",
+   "notes": [
+    "placeholder {0}: f.num(sum.due)"
+   ],
+   "files": [
+    "src/map/whats-in.tsx"
+   ]
+  },
+  {
+   "key": "<0>{0}</0> lent",
+   "msgid": "<0>{0}</0> lent",
+   "notes": [
+    "placeholder {0}: f.num(sum.lent)"
+   ],
+   "files": [
+    "src/map/whats-in.tsx"
+   ]
+  },
+  {
+   "key": "<0>{0}</0> low",
+   "msgid": "<0>{0}</0> low",
+   "notes": [
+    "placeholder {0}: f.num(sum.low)"
+   ],
+   "files": [
+    "src/map/whats-in.tsx"
+   ]
+  },
+  {
+   "key": "<0>{place}</0> isn’t drawn on the map. It’s in <1>{holder}</1>.",
+   "msgid": "<0>{place}</0> isn’t drawn on the map. It’s in <1>{holder}</1>.",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "<0>{place}</0> isn’t on the map",
+   "msgid": "<0>{place}</0> isn’t on the map",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "<0>{room}</0> isn’t on a floor yet. Move it into a floor to put it on one.",
+   "msgid": "<0>{room}</0> isn’t on a floor yet. Move it into a floor to put it on one.",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "<0>{room}</0>, from the plan, not added, {w} by {d}",
+   "msgid": "<0>{room}</0>, from the plan, not added, {w} by {d}",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "<0>{room}</0>, from the plan, not added, {w} by {d} metres",
+   "msgid": "<0>{room}</0>, from the plan, not added, {w} by {d} metres",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "3D",
+   "msgid": "3D",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "AC outdoor unit",
+   "msgid": "AC outdoor unit",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Add a floor",
+   "msgid": "Add a floor",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Add on {0}",
+   "msgid": "Add on {0}",
+   "notes": [
+    "placeholder {0}: host.name"
+   ],
+   "files": [
+    "src/map/put-on.tsx"
+   ]
+  },
+  {
+   "key": "Add on it",
+   "msgid": "Add on it",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Aquarium",
+   "msgid": "Aquarium",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Area",
+   "msgid": "Area",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Armchair",
+   "msgid": "Armchair",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Arrange tool",
+   "msgid": "Arrange tool",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Basket",
+   "msgid": "Basket",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Bed",
+   "msgid": "Bed",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Bedside table",
+   "msgid": "Bedside table",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Bike",
+   "msgid": "Bike",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Bistro set",
+   "msgid": "Bistro set",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Bookshelf",
+   "msgid": "Bookshelf",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Boombox",
+   "msgid": "Boombox",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "By room",
+   "msgid": "By room",
+   "files": [
+    "src/map/whats-in.tsx"
+   ]
+  },
+  {
+   "key": "map shape\u0004Camera",
+   "context": "map shape",
+   "msgid": "Camera",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "click to change floor",
+   "msgid": "click to change floor",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "click to open",
+   "msgid": "click to open",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Coffee machine",
+   "msgid": "Coffee machine",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Coffee table",
+   "msgid": "Coffee table",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Concrete",
+   "msgid": "Concrete",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Corner sofa",
+   "msgid": "Corner sofa",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Couldn’t add the floor",
+   "msgid": "Couldn’t add the floor",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Couldn’t add the room",
+   "msgid": "Couldn’t add the room",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Couldn’t save the map",
+   "msgid": "Couldn’t save the map",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Count this room",
+   "msgid": "Count this room",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Crate",
+   "msgid": "Crate",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Cube shelf",
+   "msgid": "Cube shelf",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Cube storage",
+   "msgid": "Cube storage",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Cubes across",
+   "msgid": "Cubes across",
+   "files": [
+    "src/map/size.tsx"
+   ]
+  },
+  {
+   "key": "Cubes up",
+   "msgid": "Cubes up",
+   "files": [
+    "src/map/size.tsx"
+   ]
+  },
+  {
+   "key": "Dashed rooms are from the plan and not added yet. Drag to move one; drag its corner to resize it.",
+   "msgid": "Dashed rooms are from the plan and not added yet. Drag to move one; drag its corner to resize it.",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Deck",
+   "msgid": "Deck",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Desk",
+   "msgid": "Desk",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Desk chair",
+   "msgid": "Desk chair",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Desk speaker",
+   "msgid": "Desk speaker",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Desktop PC",
+   "msgid": "Desktop PC",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Detailed models",
+   "msgid": "Detailed models",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Dining chair",
+   "msgid": "Dining chair",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Dining table",
+   "msgid": "Dining table",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Discard this plan?",
+   "msgid": "Discard this plan?",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Dishwasher",
+   "msgid": "Dishwasher",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Down to {0}",
+   "msgid": "Down to {0}",
+   "notes": [
+    "placeholder {0}: l.name"
+   ],
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Drag anything to move it. Drop small things on a counter, desk, shelf or box; wall things go on the nearest wall. To move a room, hold its floor, then drag. Drag its amber corner to resize it.",
+   "msgid": "Drag anything to move it. Drop small things on a counter, desk, shelf or box; wall things go on the nearest wall. To move a room, hold its floor, then drag. Drag its amber corner to resize it.",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Drag on empty ground to draw a new room on this floor.",
+   "msgid": "Drag on empty ground to draw a new room on this floor.",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Draw a room",
+   "msgid": "Draw a room",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Drill",
+   "msgid": "Drill",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Dual monitor arm",
+   "msgid": "Dual monitor arm",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Earbuds",
+   "msgid": "Earbuds",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Electronics",
+   "msgid": "Electronics",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Enter inches, like {example}.",
+   "msgid": "Enter inches, like {example}.",
+   "files": [
+    "src/map/size.tsx"
+   ]
+  },
+  {
+   "key": "Everything here is on the map.",
+   "msgid": "Everything here is on the map.",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Everything small in {roomName} is on something already.",
+   "msgid": "Everything small in {roomName} is on something already.",
+   "files": [
+    "src/map/put-on.tsx"
+   ]
+  },
+  {
+   "key": "External drive",
+   "msgid": "External drive",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Filing cabinet",
+   "msgid": "Filing cabinet",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Find a place to put it",
+   "msgid": "Find a place to put it",
+   "files": [
+    "src/map/put-on.tsx"
+   ]
+  },
+  {
+   "key": "Find a shape",
+   "msgid": "Find a shape",
+   "files": [
+    "src/map/shapes.tsx"
+   ]
+  },
+  {
+   "key": "Find a shape: TV, shelf, box…",
+   "msgid": "Find a shape: TV, shelf, box…",
+   "files": [
+    "src/map/shapes.tsx"
+   ]
+  },
+  {
+   "key": "Find a thing in {0}",
+   "msgid": "Find a thing in {0}",
+   "notes": [
+    "placeholder {0}: r.name"
+   ],
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Find a thing or a short ID",
+   "msgid": "Find a thing or a short ID",
+   "files": [
+    "src/map/whats-in.tsx"
+   ]
+  },
+  {
+   "key": "Find a thing to add",
+   "msgid": "Find a thing to add",
+   "files": [
+    "src/map/put-on.tsx"
+   ]
+  },
+  {
+   "key": "Find a thing to put on the map",
+   "msgid": "Find a thing to put on the map",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Find in {roomName}",
+   "msgid": "Find in {roomName}",
+   "files": [
+    "src/map/put-on.tsx"
+   ]
+  },
+  {
+   "key": "Find inside",
+   "msgid": "Find inside",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Find inside {0}",
+   "msgid": "Find inside {0}",
+   "notes": [
+    "placeholder {0}: it.name"
+   ],
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Floor {n}",
+   "msgid": "Floor {n}",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Floor lamp",
+   "msgid": "Floor lamp",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Fridge",
+   "msgid": "Fridge",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "From a plan",
+   "msgid": "From a plan",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "From the floor to its middle",
+   "msgid": "From the floor to its middle",
+   "files": [
+    "src/map/height.tsx"
+   ]
+  },
+  {
+   "key": "Furniture, plants and the AC units are free models from Poly Haven (CC0), shrunk for phones. Turn off Detailed models to download none.",
+   "msgid": "Furniture, plants and the AC units are free models from Poly Haven (CC0), shrunk for phones. Turn off Detailed models to download none.",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Game console",
+   "msgid": "Game console",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Game controller",
+   "msgid": "Game controller",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Grass",
+   "msgid": "Grass",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  }
+ ]
+}

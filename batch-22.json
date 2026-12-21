@@ -1,0 +1,2128 @@
+{
+ "batch": "22",
+ "areas": [
+  "src/components/things",
+  "src/components/tray",
+  "src/components/ui",
+  "src/components/vehicles"
+ ],
+ "messages": [
+  {
+   "key": "Read by AI: check it",
+   "msgid": "Read by AI: check it",
+   "files": [
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Reading ({0})",
+   "msgid": "Reading ({0})",
+   "notes": [
+    "placeholder {0}: unitOf(meter.unit)"
+   ],
+   "files": [
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "Reading updated",
+   "msgid": "Reading updated",
+   "files": [
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "Readings of {0}",
+   "msgid": "Readings of {0}",
+   "notes": [
+    "placeholder {0}: name(meter)"
+   ],
+   "files": [
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "Receipt {0}",
+   "msgid": "Receipt {0}",
+   "notes": [
+    "placeholder {0}: fmt.num(n)",
+    "placeholder {0}: i + 1"
+   ],
+   "files": [
+    "src/components/things/purchase-section.tsx",
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Receipt replaced",
+   "msgid": "Receipt replaced",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Receipt total",
+   "msgid": "Receipt total",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Receipts, manuals and warranty cards live here, as the originals.",
+   "msgid": "Receipts, manuals and warranty cards live here, as the originals.",
+   "files": [
+    "src/components/things/paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Related to",
+   "msgid": "Related to",
+   "files": [
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Remove {0}?",
+   "msgid": "Remove {0}?",
+   "notes": [
+    "placeholder {0}: isolate(label)"
+   ],
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Remove {label}",
+   "msgid": "Remove {label}",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Remove the link to {0}",
+   "msgid": "Remove the link to {0}",
+   "notes": [
+    "placeholder {0}: l.thing.name ?? ''"
+   ],
+   "files": [
+    "src/components/things/links.tsx"
+   ]
+  },
+  {
+   "key": "Remove this {0}",
+   "msgid": "Remove this {0}",
+   "notes": [
+    "placeholder {0}: roles[a.role]"
+   ],
+   "files": [
+    "src/components/things/paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Remove this {0}?",
+   "msgid": "Remove this {0}?",
+   "notes": [
+    "placeholder {0}: roles[a.role]"
+   ],
+   "files": [
+    "src/components/things/paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Remove this purchase?",
+   "msgid": "Remove this purchase?",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Replaced by",
+   "msgid": "Replaced by",
+   "files": [
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Replaces",
+   "msgid": "Replaces",
+   "files": [
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Reveal",
+   "msgid": "Reveal",
+   "files": [
+    "src/components/things/secrets.tsx"
+   ]
+  },
+  {
+   "key": "Revealed, logged",
+   "msgid": "Revealed, logged",
+   "files": [
+    "src/components/things/secrets.tsx"
+   ]
+  },
+  {
+   "key": "Room, spot or box",
+   "msgid": "Room, spot or box",
+   "files": [
+    "src/components/things/pickers.tsx"
+   ]
+  },
+  {
+   "key": "Save and next",
+   "msgid": "Save and next",
+   "files": [
+    "src/components/things/edit-form.tsx"
+   ]
+  },
+  {
+   "key": "Saved the label image",
+   "msgid": "Saved the label image",
+   "files": [
+    "src/components/things/label-preview.tsx"
+   ]
+  },
+  {
+   "key": "Saved, but the photo didn't upload",
+   "msgid": "Saved, but the photo didn't upload",
+   "files": [
+    "src/components/things/create-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Saved. Preview unavailable",
+   "msgid": "Saved. Preview unavailable",
+   "files": [
+    "src/components/things/upload.tsx"
+   ]
+  },
+  {
+   "key": "Search rooms, spots and boxes",
+   "msgid": "Search rooms, spots and boxes",
+   "files": [
+    "src/components/things/pickers.tsx"
+   ]
+  },
+  {
+   "key": "Secret, you can't reveal this one",
+   "msgid": "Secret, you can't reveal this one",
+   "files": [
+    "src/components/things/secrets.tsx"
+   ]
+  },
+  {
+   "key": "Seen {0}",
+   "msgid": "Seen {0}",
+   "notes": [
+    "placeholder {0}: fmt.relative(thing.lastSeenAt)"
+   ],
+   "files": [
+    "src/components/things/header.tsx"
+   ]
+  },
+  {
+   "key": "Send to Trash",
+   "msgid": "Send to Trash",
+   "files": [
+    "src/components/things/bulk-trash.tsx"
+   ]
+  },
+  {
+   "key": "Separate several with commas.",
+   "msgid": "Separate several with commas.",
+   "files": [
+    "src/components/things/edit-form.tsx"
+   ]
+  },
+  {
+   "key": "Set a value",
+   "msgid": "Set a value",
+   "files": [
+    "src/components/things/secrets.tsx"
+   ]
+  },
+  {
+   "key": "Show the label",
+   "msgid": "Show the label",
+   "files": [
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Sold for",
+   "msgid": "Sold for",
+   "files": [
+    "src/components/things/lifecycle-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Sold to",
+   "msgid": "Sold to",
+   "files": [
+    "src/components/things/lifecycle-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Some of them hold things",
+   "msgid": "Some of them hold things",
+   "files": [
+    "src/components/things/bulk-trash.tsx"
+   ]
+  },
+  {
+   "key": "Spare part for",
+   "msgid": "Spare part for",
+   "files": [
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Split {0} off",
+   "msgid": "Split {0} off",
+   "notes": [
+    "placeholder {0}: fmt.num(n)"
+   ],
+   "files": [
+    "src/components/things/split-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Stop scanning",
+   "msgid": "Stop scanning",
+   "files": [
+    "src/components/things/move-scan.tsx"
+   ]
+  },
+  {
+   "key": "Suggested",
+   "msgid": "Suggested",
+   "files": [
+    "src/components/things/overview.tsx",
+    "src/map/shapes.tsx"
+   ]
+  },
+  {
+   "key": "Take {0} off this receipt?",
+   "msgid": "Take {0} off this receipt?",
+   "notes": [
+    "placeholder {0}: isolate(thing.name ?? '')"
+   ],
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Take it off",
+   "msgid": "Take it off",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Take them out, then trash it",
+   "msgid": "Take them out, then trash it",
+   "files": [
+    "src/components/things/trash.tsx"
+   ]
+  },
+  {
+   "key": "Taken off the receipt",
+   "msgid": "Taken off the receipt",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "That label is in another location. Choose that location first, or clear Location.",
+   "msgid": "That label is in another location. Choose that location first, or clear Location.",
+   "files": [
+    "src/components/things/move-scan.tsx"
+   ]
+  },
+  {
+   "key": "That label is on more than one thing or place.",
+   "msgid": "That label is on more than one thing or place.",
+   "files": [
+    "src/components/things/move-scan.tsx"
+   ]
+  },
+  {
+   "key": "That label isn't a place or a box in your Kept.",
+   "msgid": "That label isn't a place or a box in your Kept.",
+   "files": [
+    "src/components/things/move-scan.tsx"
+   ]
+  },
+  {
+   "key": "That's a thing, not a place or a box.",
+   "msgid": "That's a thing, not a place or a box.",
+   "files": [
+    "src/components/things/move-scan.tsx"
+   ]
+  },
+  {
+   "key": "The file is still on its way. Try again in a moment.",
+   "msgid": "The file is still on its way. Try again in a moment.",
+   "files": [
+    "src/components/things/original-file.ts"
+   ]
+  },
+  {
+   "key": "The first photo is the cover, shown in lists and at the top of the page.",
+   "msgid": "The first photo is the cover, shown in lists and at the top of the page.",
+   "files": [
+    "src/components/things/photo-edit.tsx"
+   ]
+  },
+  {
+   "key": "The first photo is the cover, shown in lists and at the top of the page. Drag a photo, or use its buttons, to change the order.",
+   "msgid": "The first photo is the cover, shown in lists and at the top of the page. Drag a photo, or use its buttons, to change the order.",
+   "files": [
+    "src/components/things/photo-edit.tsx"
+   ]
+  },
+  {
+   "key": "The label as it prints: {0}",
+   "msgid": "The label as it prints: {0}",
+   "notes": [
+    "placeholder {0}: label.code"
+   ],
+   "files": [
+    "src/components/things/label-preview.tsx"
+   ]
+  },
+  {
+   "key": "The new receipt is added, but the old one couldn't be removed",
+   "msgid": "The new receipt is added, but the old one couldn't be removed",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "The new type's own fields show after you save.",
+   "msgid": "The new type's own fields show after you save.",
+   "files": [
+    "src/components/things/edit-form.tsx"
+   ]
+  },
+  {
+   "key": "The original is kept. This format can't be previewed yet.",
+   "msgid": "The original is kept. This format can't be previewed yet.",
+   "files": [
+    "src/components/things/photos.tsx"
+   ]
+  },
+  {
+   "key": "The receipt and its other things stay as they are.",
+   "msgid": "The receipt and its other things stay as they are.",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "The recovery kit comes first",
+   "msgid": "The recovery kit comes first",
+   "files": [
+    "src/components/things/secrets.tsx"
+   ]
+  },
+  {
+   "key": "The server is busy making previews. Try again in a moment; nothing was lost.",
+   "msgid": "The server is busy making previews. Try again in a moment; nothing was lost.",
+   "files": [
+    "src/components/things/upload.tsx"
+   ]
+  },
+  {
+   "key": "Their other changes are already in. For each field below, choose which version to keep.",
+   "msgid": "Their other changes are already in. For each field below, choose which version to keep.",
+   "files": [
+    "src/components/things/conflict-sheet.tsx"
+   ]
+  },
+  {
+   "key": "There are {0}. The ones you take off get their own row, keeping the same purchase.",
+   "msgid": "There are {0}. The ones you take off get their own row, keeping the same purchase.",
+   "notes": [
+    "placeholder {0}: fmt.num(thing.quantity)"
+   ],
+   "files": [
+    "src/components/things/split-sheet.tsx"
+   ]
+  },
+  {
+   "key": "These are the purchase’s receipts: every thing bought on it shows them. A receipt added under Paperwork is this thing’s own and shows only there.",
+   "msgid": "These are the purchase’s receipts: every thing bought on it shows them. A receipt added under Paperwork is this thing’s own and shows only there.",
+   "files": [
+    "src/components/things/purchase-section.tsx"
+   ]
+  },
+  {
+   "key": "These values will be archived",
+   "msgid": "These values will be archived",
+   "files": [
+    "src/components/things/retype-sheet.tsx"
+   ]
+  },
+  {
+   "key": "They stay in the Trash for 30 days. Undo brings them all back.",
+   "msgid": "They stay in the Trash for 30 days. Undo brings them all back.",
+   "files": [
+    "src/components/things/bulk-trash.tsx"
+   ]
+  },
+  {
+   "key": "They stay on the thing under Archived fields, and come back if you re-type again.",
+   "msgid": "They stay on the thing under Archived fields, and come back if you re-type again.",
+   "files": [
+    "src/components/things/retype-sheet.tsx"
+   ]
+  },
+  {
+   "key": "They're somewhere else",
+   "msgid": "They're somewhere else",
+   "files": [
+    "src/components/things/split-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Things in the same place",
+   "msgid": "Things in the same place",
+   "files": [
+    "src/components/things/stepper.tsx"
+   ]
+  },
+  {
+   "key": "This code stays with {0} for good, so a reprinted label still finds it.",
+   "msgid": "This code stays with {0} for good, so a reprinted label still finds it.",
+   "notes": [
+    "placeholder {0}: thing.name ?? ''"
+   ],
+   "files": [
+    "src/components/things/label-sheet.tsx"
+   ]
+  },
+  {
+   "key": "This file can't be shared from the installed app",
+   "msgid": "This file can't be shared from the installed app",
+   "files": [
+    "src/components/things/original-file.ts"
+   ]
+  },
+  {
+   "key": "This needs a value.",
+   "msgid": "This needs a value.",
+   "files": [
+    "src/components/things/edit-form.tsx"
+   ]
+  },
+  {
+   "key": "This phone format can't be previewed yet. The original is kept.",
+   "msgid": "This phone format can't be previewed yet. The original is kept.",
+   "files": [
+    "src/components/things/upload.tsx"
+   ]
+  },
+  {
+   "key": "This purchase is kept in another location; change it there.",
+   "msgid": "This purchase is kept in another location; change it there.",
+   "files": [
+    "src/components/things/purchase-section.tsx"
+   ]
+  },
+  {
+   "key": "This thing is…",
+   "msgid": "This thing is…",
+   "files": [
+    "src/components/things/links.tsx"
+   ]
+  },
+  {
+   "key": "Thrown away",
+   "msgid": "Thrown away",
+   "files": [
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "too deep by {by}",
+   "msgid": "too deep by {by}",
+   "notes": [
+    "After another side: Too wide by 4 cm and too deep by 1 cm"
+   ],
+   "files": [
+    "src/components/things/size.tsx"
+   ]
+  },
+  {
+   "key": "Too deep by {by}",
+   "msgid": "Too deep by {by}",
+   "files": [
+    "src/components/things/size.tsx"
+   ]
+  },
+  {
+   "key": "too high by {by}",
+   "msgid": "too high by {by}",
+   "notes": [
+    "After another side: Too wide by 4 cm and too high by 2 cm"
+   ],
+   "files": [
+    "src/components/things/size.tsx"
+   ]
+  },
+  {
+   "key": "Too high by {by}",
+   "msgid": "Too high by {by}",
+   "files": [
+    "src/components/things/size.tsx"
+   ]
+  },
+  {
+   "key": "too wide by {by}",
+   "msgid": "too wide by {by}",
+   "notes": [
+    "After another side: Too deep by 1 cm and too wide by 4 cm"
+   ],
+   "files": [
+    "src/components/things/size.tsx"
+   ]
+  },
+  {
+   "key": "Too wide by {by}",
+   "msgid": "Too wide by {by}",
+   "files": [
+    "src/components/things/size.tsx"
+   ]
+  },
+  {
+   "key": "Trash them with it",
+   "msgid": "Trash them with it",
+   "files": [
+    "src/components/things/trash.tsx"
+   ]
+  },
+  {
+   "key": "Trash what's inside too",
+   "msgid": "Trash what's inside too",
+   "files": [
+    "src/components/things/bulk-trash.tsx"
+   ]
+  },
+  {
+   "key": "Turn {0} into a room or spot?",
+   "msgid": "Turn {0} into a room or spot?",
+   "notes": [
+    "placeholder {0}: thing.name ?? ''"
+   ],
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Unarchive",
+   "msgid": "Unarchive",
+   "files": [
+    "src/components/things/action-menu.tsx",
+    "src/components/things/header.tsx"
+   ]
+  },
+  {
+   "key": "Used up by",
+   "msgid": "Used up by",
+   "files": [
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Uses up",
+   "msgid": "Uses up",
+   "files": [
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Usually in",
+   "msgid": "Usually in",
+   "files": [
+    "src/components/things/header.tsx"
+   ]
+  },
+  {
+   "key": "What happened to it",
+   "msgid": "What happened to it",
+   "files": [
+    "src/components/things/lifecycle-sheet.tsx"
+   ]
+  },
+  {
+   "key": "What's inside stays inside. Its link and label keep working.",
+   "msgid": "What's inside stays inside. Its link and label keep working.",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Where it usually is",
+   "msgid": "Where it usually is",
+   "files": [
+    "src/components/things/header.tsx"
+   ]
+  },
+  {
+   "key": "Which {0} to keep",
+   "msgid": "Which {0} to keep",
+   "notes": [
+    "placeholder {0}: label(c.field)"
+   ],
+   "files": [
+    "src/components/things/conflict-sheet.tsx"
+   ]
+  },
+  {
+   "key": "You can restore it from Trash for 30 days.",
+   "msgid": "You can restore it from Trash for 30 days.",
+   "files": [
+    "src/components/things/trash.tsx"
+   ]
+  },
+  {
+   "key": "You can't move things into that location.",
+   "msgid": "You can't move things into that location.",
+   "files": [
+    "src/components/things/move-scan.tsx"
+   ]
+  },
+  {
+   "key": "Yours",
+   "msgid": "Yours",
+   "files": [
+    "src/components/things/conflict-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Zoom in",
+   "msgid": "Zoom in",
+   "files": [
+    "src/components/things/photo-viewer.tsx",
+    "src/graph/floors-3d.tsx",
+    "src/graph/focus-2d.tsx",
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Zoom out",
+   "msgid": "Zoom out",
+   "files": [
+    "src/components/things/photo-viewer.tsx",
+    "src/graph/floors-3d.tsx",
+    "src/graph/focus-2d.tsx",
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {Moved # thing to {1}} other {Moved # things to {2}}}",
+   "msgid": "{0, plural, one {Moved # thing to {1}} other {Moved # things to {2}}}",
+   "notes": [
+    "placeholder {0}: ids.length",
+    "placeholder {1}: to.name",
+    "placeholder {2}: to.name"
+   ],
+   "files": [
+    "src/components/tray/tray.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Переміщено # річ до {1}} few {Переміщено # речі до {2}} many {Переміщено # речей до {2}} other {Переміщено # речі до {2}}}"
+  },
+  {
+   "key": "{count, plural, one {Carrying #} other {Carrying #}}",
+   "msgid": "{count, plural, one {Carrying #} other {Carrying #}}",
+   "files": [
+    "src/components/tray/tray-footer.tsx",
+    "src/components/tray/tray.tsx"
+   ],
+   "ukStructure": "{count, plural, one {У руках: #} few {У руках: #} many {У руках: #} other {У руках: #}}"
+  },
+  {
+   "key": "Choose a place",
+   "msgid": "Choose a place",
+   "files": [
+    "src/components/tray/tray-footer.tsx",
+    "src/components/tray/tray.tsx"
+   ]
+  },
+  {
+   "key": "In the tray",
+   "msgid": "In the tray",
+   "files": [
+    "src/components/tray/tray.tsx"
+   ]
+  },
+  {
+   "key": "Nothing in the tray. Pick things up from their menu, or scan them.",
+   "msgid": "Nothing in the tray. Pick things up from their menu, or scan them.",
+   "files": [
+    "src/components/tray/tray.tsx"
+   ]
+  },
+  {
+   "key": "Put them back",
+   "msgid": "Put them back",
+   "files": [
+    "src/components/tray/tray.tsx"
+   ]
+  },
+  {
+   "key": "Take out of tray",
+   "msgid": "Take out of tray",
+   "files": [
+    "src/components/tray/tray.tsx"
+   ]
+  },
+  {
+   "key": "The tray stays with you, offline too.",
+   "msgid": "The tray stays with you, offline too.",
+   "files": [
+    "src/components/tray/tray.tsx"
+   ]
+  },
+  {
+   "key": "Choose a date",
+   "msgid": "Choose a date",
+   "files": [
+    "src/components/ui/date-picker.tsx"
+   ]
+  },
+  {
+   "key": "Copied",
+   "msgid": "Copied",
+   "files": [
+    "src/components/ui/copy-button.tsx"
+   ]
+  },
+  {
+   "key": "Hide password",
+   "msgid": "Hide password",
+   "files": [
+    "src/components/ui/password-field.tsx"
+   ]
+  },
+  {
+   "key": "Select the text and copy it by hand.",
+   "msgid": "Select the text and copy it by hand.",
+   "files": [
+    "src/components/ui/copy-button.tsx"
+   ]
+  },
+  {
+   "key": "Show password",
+   "msgid": "Show password",
+   "files": [
+    "src/components/ui/password-field.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# earlier term} other {# earlier terms}}",
+   "msgid": "{0, plural, one {# earlier term} other {# earlier terms}}",
+   "notes": [
+    "placeholder {0}: d.history.length"
+   ],
+   "files": [
+    "src/components/vehicles/documents-tab.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# раніший термін} few {# раніші терміни} many {# раніших термінів} other {# раніші терміни}}"
+  },
+  {
+   "key": "{0, plural, one {# full month} other {# full months}}",
+   "msgid": "{0, plural, one {# full month} other {# full months}}",
+   "notes": [
+    "placeholder {0}: full.length"
+   ],
+   "files": [
+    "src/components/vehicles/costs-tab.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# повний місяць} few {# повні місяці} many {# повних місяців} other {# повні місяці}}"
+  },
+  {
+   "key": "{0, plural, one {# reading changes} other {# readings change}}",
+   "msgid": "{0, plural, one {# reading changes} other {# readings change}}",
+   "notes": [
+    "placeholder {0}: p.readings"
+   ],
+   "files": [
+    "src/components/vehicles/change-unit.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Зміниться # показник} few {Зміняться # показники} many {Зміниться # показників} other {Зміниться # показника}}"
+  },
+  {
+   "key": "{0, plural, one {# schedule on it changes} other {# schedules on it change}}",
+   "msgid": "{0, plural, one {# schedule on it changes} other {# schedules on it change}}",
+   "notes": [
+    "placeholder {0}: p.schedules"
+   ],
+   "files": [
+    "src/components/vehicles/change-unit.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Зміниться # графік на ньому} few {Зміняться # графіки на ньому} many {Зміниться # графіків на ньому} other {Зміниться # графіка на ньому}}"
+  },
+  {
+   "key": "{0, plural, one {Reading is # day old} other {Reading is # days old}}",
+   "msgid": "{0, plural, one {Reading is # day old} other {Reading is # days old}}",
+   "notes": [
+    "placeholder {0}: estimate.ageDays"
+   ],
+   "files": [
+    "src/components/vehicles/words.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Показнику # день} few {Показнику # дні} many {Показнику # днів} other {Показнику # дні}}"
+  },
+  {
+   "key": "{0}, by <0>{1}</0>",
+   "msgid": "{0}, by <0>{1}</0>",
+   "notes": [
+    "placeholder {0}: fmt.dateTime(p.takenAt)",
+    "placeholder {1}: p.by.displayName"
+   ],
+   "files": [
+    "src/components/vehicles/proof-strip.tsx"
+   ]
+  },
+  {
+   "key": "{ageDays, plural, one {Estimates use the reading from # day ago.} other {Estimates use the reading from # days ago.}}",
+   "msgid": "{ageDays, plural, one {Estimates use the reading from # day ago.} other {Estimates use the reading from # days ago.}}",
+   "files": [
+    "src/components/vehicles/overview.tsx"
+   ],
+   "ukStructure": "{ageDays, plural, one {Оцінки використовують показник від # дня тому.} few {Оцінки використовують показник від # днів тому.} many {Оцінки використовують показник від # днів тому.} other {Оцінки використовують показник від # днів тому.}}"
+  },
+  {
+   "key": "{ageDays, plural, one {Last reading # day ago, {day}} other {Last reading # days ago, {day}}}",
+   "msgid": "{ageDays, plural, one {Last reading # day ago, {day}} other {Last reading # days ago, {day}}}",
+   "files": [
+    "src/components/vehicles/overview.tsx"
+   ],
+   "ukStructure": "{ageDays, plural, one {Останній показник # день тому, {day}} few {Останній показник # дні тому, {day}} many {Останній показник # днів тому, {day}} other {Останній показник # дні тому, {day}}}"
+  },
+  {
+   "key": "{ageDays, plural, one {read # day ago} other {read # days ago}}",
+   "msgid": "{ageDays, plural, one {read # day ago} other {read # days ago}}",
+   "files": [
+    "src/components/vehicles/words.tsx"
+   ],
+   "ukStructure": "{ageDays, plural, one {показник # день тому} few {показник # дні тому} many {показник # днів тому} other {показник # дні тому}}"
+  },
+  {
+   "key": "{ago, plural, one {{name} ran out # day ago} other {{name} ran out # days ago}}",
+   "msgid": "{ago, plural, one {{name} ran out # day ago} other {{name} ran out # days ago}}",
+   "files": [
+    "src/components/vehicles/words.tsx"
+   ],
+   "ukStructure": "{ago, plural, one {{name} закінчився # день тому} few {{name} закінчився # дні тому} many {{name} закінчився # днів тому} other {{name} закінчився # дні тому}}"
+  },
+  {
+   "key": "{days, plural, one {{name} due in # day, on {day}} other {{name} due in # days, on {day}}}",
+   "msgid": "{days, plural, one {{name} due in # day, on {day}} other {{name} due in # days, on {day}}}",
+   "files": [
+    "src/components/vehicles/overview.tsx"
+   ],
+   "ukStructure": "{days, plural, one {{name}: строк через # день, {day}} few {{name}: строк через # дні, {day}} many {{name}: строк через # днів, {day}} other {{name}: строк через # дні, {day}}}"
+  },
+  {
+   "key": "{days, plural, one {{name} due in # day} other {{name} due in # days}}",
+   "msgid": "{days, plural, one {{name} due in # day} other {{name} due in # days}}",
+   "files": [
+    "src/components/vehicles/words.tsx"
+   ],
+   "ukStructure": "{days, plural, one {{name}: строк через # день} few {{name}: строк через # дні} many {{name}: строк через # днів} other {{name}: строк через # дні}}"
+  },
+  {
+   "key": "{days, plural, one {About {perDay} {unit} a day over the last # day} other {About {perDay} {unit} a day over the last # days}}",
+   "msgid": "{days, plural, one {About {perDay} {unit} a day over the last # day} other {About {perDay} {unit} a day over the last # days}}",
+   "files": [
+    "src/components/vehicles/words.tsx"
+   ],
+   "ukStructure": "{days, plural, one {Близько {perDay} {unit} на день за останній # день} few {Близько {perDay} {unit} на день за останні # дні} many {Близько {perDay} {unit} на день за останні # днів} other {Близько {perDay} {unit} на день за останні # дні}}"
+  },
+  {
+   "key": "{days, plural, one {Due in # day} other {Due in # days}}",
+   "msgid": "{days, plural, one {Due in # day} other {Due in # days}}",
+   "files": [
+    "src/components/vehicles/documents-tab.tsx",
+    "src/components/vehicles/overview.tsx"
+   ],
+   "ukStructure": "{days, plural, one {Строк через # день} few {Строк через # дні} many {Строк через # днів} other {Строк через # дні}}"
+  },
+  {
+   "key": "{kindName}: {0} rows",
+   "msgid": "{kindName}: {0} rows",
+   "notes": [
+    "placeholder {0}: file.rows.length"
+   ],
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "{lead, plural, one {Reminds # day before} other {Reminds # days before}}",
+   "msgid": "{lead, plural, one {Reminds # day before} other {Reminds # days before}}",
+   "files": [
+    "src/components/vehicles/documents-tab.tsx"
+   ],
+   "ukStructure": "{lead, plural, one {Нагадує за # день} few {Нагадує за # дні} many {Нагадує за # днів} other {Нагадує за # дні}}"
+  },
+  {
+   "key": "{n, plural, one {# reading converted} other {# readings converted}}",
+   "msgid": "{n, plural, one {# reading converted} other {# readings converted}}",
+   "files": [
+    "src/components/vehicles/change-unit.tsx"
+   ],
+   "ukStructure": "{n, plural, one {Перераховано # показник} few {Перераховано # показники} many {Перераховано # показників} other {Перераховано # показника}}"
+  },
+  {
+   "key": "{n, plural, one {Added # schedule} other {Added # schedules}}",
+   "msgid": "{n, plural, one {Added # schedule} other {Added # schedules}}",
+   "files": [
+    "src/components/vehicles/starter-schedules.tsx"
+   ],
+   "ukStructure": "{n, plural, one {Додано # графік} few {Додано # графіки} many {Додано # графіків} other {Додано # графіки}}"
+  },
+  {
+   "key": "{name} ran out on {day}",
+   "msgid": "{name} ran out on {day}",
+   "files": [
+    "src/components/vehicles/overview.tsx"
+   ]
+  },
+  {
+   "key": "{name} runs out today",
+   "msgid": "{name} runs out today",
+   "files": [
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "{name}, {unit}",
+   "msgid": "{name}, {unit}",
+   "files": [
+    "src/components/vehicles/readings-tab.tsx"
+   ]
+  },
+  {
+   "key": "{name}, at {at}",
+   "msgid": "{name}, at {at}",
+   "files": [
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "{name}, at {at}, reading needed",
+   "msgid": "{name}, at {at}, reading needed",
+   "files": [
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "{name}, due {day}",
+   "msgid": "{name}, due {day}",
+   "files": [
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "{name}, estimated ~{day}",
+   "msgid": "{name}, estimated ~{day}",
+   "files": [
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "{name}, reading needed",
+   "msgid": "{name}, reading needed",
+   "files": [
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "{nudgeDays, plural, one {A fresh one keeps ~{next} honest; Kept nudges you at # day.} other {A fresh one keeps ~{next} honest; Kept nudges you at # days.}}",
+   "msgid": "{nudgeDays, plural, one {A fresh one keeps ~{next} honest; Kept nudges you at # day.} other {A fresh one keeps ~{next} honest; Kept nudges you at # days.}}",
+   "files": [
+    "src/components/vehicles/overview.tsx"
+   ],
+   "ukStructure": "{nudgeDays, plural, one {Новий тримає ~{next} в тонусі; Kept нагадає вам за # день.} few {Новий тримає ~{next} у тонусі; Kept нагадає вам за # дні.} many {Новий тримає ~{next} у тонусі; Kept нагадає вам за # днів.} other {Новий тримає ~{next} у тонусі; Kept нагадає вам за # дні.}}"
+  },
+  {
+   "key": "{nudgeDays, plural, one {Kept nudges you at # day.} other {Kept nudges you at # days.}}",
+   "msgid": "{nudgeDays, plural, one {Kept nudges you at # day.} other {Kept nudges you at # days.}}",
+   "files": [
+    "src/components/vehicles/overview.tsx"
+   ],
+   "ukStructure": "{nudgeDays, plural, one {Kept нагадає вам за # день.} few {Kept нагадає вам за # дні.} many {Kept нагадає вам за # днів.} other {Kept нагадає вам за # дні.}}"
+  },
+  {
+   "key": "A car, a motorbike or a generator: Kept keeps its odometer, what's due, fuel and running costs.",
+   "msgid": "A car, a motorbike or a generator: Kept keeps its odometer, what's due, fuel and running costs.",
+   "files": [
+    "src/components/vehicles/list.tsx"
+   ]
+  },
+  {
+   "key": "a cost below zero",
+   "msgid": "a cost below zero",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "A PDF of <0>{0}</0>'s history: the odometer readings with their photos, every service with its lines and invoices, the fuel summary and the documents.",
+   "msgid": "A PDF of <0>{0}</0>'s history: the odometer readings with their photos, every service with its lines and invoices, the fuel summary and the documents.",
+   "notes": [
+    "placeholder {0}: thing.name"
+   ],
+   "files": [
+    "src/components/vehicles/history-report-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Accepted",
+   "msgid": "Accepted",
+   "files": [
+    "src/components/vehicles/readings-tab.tsx"
+   ]
+  },
+  {
+   "key": "Add {0}. Already here: {1}. Can't add: {2}.",
+   "msgid": "Add {0}. Already here: {1}. Can't add: {2}.",
+   "notes": [
+    "placeholder {0}: result.created",
+    "placeholder {1}: result.skipped",
+    "placeholder {2}: result.issues.length"
+   ],
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "Add an odometer in its Details, and its readings show here.",
+   "msgid": "Add an odometer in its Details, and its readings show here.",
+   "files": [
+    "src/components/vehicles/readings-tab.tsx"
+   ]
+  },
+  {
+   "key": "Add starter schedules",
+   "msgid": "Add starter schedules",
+   "files": [
+    "src/components/vehicles/starter-schedules.tsx"
+   ]
+  },
+  {
+   "key": "Air filter",
+   "msgid": "Air filter",
+   "files": [
+    "src/components/vehicles/starter-schedules.tsx"
+   ]
+  },
+  {
+   "key": "All {0}",
+   "msgid": "All {0}",
+   "notes": [
+    "placeholder {0}: fmt.num(count)"
+   ],
+   "files": [
+    "src/components/vehicles/overview.tsx"
+   ]
+  },
+  {
+   "key": "All of it",
+   "msgid": "All of it",
+   "files": [
+    "src/components/vehicles/history-report-sheet.tsx"
+   ]
+  },
+  {
+   "key": "All readings",
+   "msgid": "All readings",
+   "files": [
+    "src/components/vehicles/readings-tab.tsx"
+   ]
+  },
+  {
+   "key": "An owner or admin decides whether viewers see money here.",
+   "msgid": "An owner or admin decides whether viewers see money here.",
+   "files": [
+    "src/components/vehicles/costs-tab.tsx"
+   ]
+  },
+  {
+   "key": "Bicycle",
+   "msgid": "Bicycle",
+   "files": [
+    "src/components/vehicles/list.tsx"
+   ]
+  },
+  {
+   "key": "Brake fluid",
+   "msgid": "Brake fluid",
+   "files": [
+    "src/components/vehicles/starter-schedules.tsx"
+   ]
+  },
+  {
+   "key": "Check",
+   "msgid": "Check",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "Completed: {0}",
+   "msgid": "Completed: {0}",
+   "notes": [
+    "placeholder {0}: record.completes.map((c) => c.name).join(fmt.sep)"
+   ],
+   "files": [
+    "src/components/vehicles/recent-services.tsx"
+   ]
+  },
+  {
+   "key": "Convert the readings",
+   "msgid": "Convert the readings",
+   "files": [
+    "src/components/vehicles/change-unit.tsx"
+   ]
+  },
+  {
+   "key": "Cost:",
+   "msgid": "Cost:",
+   "files": [
+    "src/components/vehicles/documents-tab.tsx"
+   ]
+  },
+  {
+   "key": "Costs",
+   "msgid": "Costs",
+   "files": [
+    "src/components/vehicles/history-report-sheet.tsx",
+    "src/components/vehicles/vehicle-tabs.tsx"
+   ]
+  },
+  {
+   "key": "Costs appear only for readers who can see money.",
+   "msgid": "Costs appear only for readers who can see money.",
+   "files": [
+    "src/components/vehicles/history-report-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Costs appear only if you can see money. You can't in this location, so this one has none.",
+   "msgid": "Costs appear only if you can see money. You can't in this location, so this one has none.",
+   "files": [
+    "src/components/vehicles/history-report-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Costs are hidden in this location",
+   "msgid": "Costs are hidden in this location",
+   "files": [
+    "src/components/vehicles/costs-tab.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't add them",
+   "msgid": "Couldn't add them",
+   "files": [
+    "src/components/vehicles/starter-schedules.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't change the unit",
+   "msgid": "Couldn't change the unit",
+   "files": [
+    "src/components/vehicles/change-unit.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't discard the draft",
+   "msgid": "Couldn't discard the draft",
+   "files": [
+    "src/components/vehicles/services-tab.tsx"
+   ]
+  },
+  {
+   "key": "Daily limit: {0} becomes {1}",
+   "msgid": "Daily limit: {0} becomes {1}",
+   "notes": [
+    "placeholder {0}: num(p.maxPerDay.before)",
+    "placeholder {1}: num(p.maxPerDay.after)"
+   ],
+   "files": [
+    "src/components/vehicles/change-unit.tsx"
+   ]
+  },
+  {
+   "key": "Dates are written",
+   "msgid": "Dates are written",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "Day first",
+   "msgid": "Day first",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "Decimal mark",
+   "msgid": "Decimal mark",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "Discard draft",
+   "msgid": "Discard draft",
+   "files": [
+    "src/components/vehicles/services-tab.tsx"
+   ]
+  },
+  {
+   "key": "Discard this draft?",
+   "msgid": "Discard this draft?",
+   "files": [
+    "src/components/vehicles/services-tab.tsx"
+   ]
+  },
+  {
+   "key": "Distance, {period}",
+   "msgid": "Distance, {period}",
+   "files": [
+    "src/components/vehicles/costs-tab.tsx"
+   ]
+  },
+  {
+   "key": "Documents of {name}",
+   "msgid": "Documents of {name}",
+   "files": [
+    "src/components/vehicles/documents-tab.tsx"
+   ]
+  },
+  {
+   "key": "Draft discarded",
+   "msgid": "Draft discarded",
+   "files": [
+    "src/components/vehicles/services-tab.tsx"
+   ]
+  },
+  {
+   "key": "Drafts only",
+   "msgid": "Drafts only",
+   "files": [
+    "src/components/vehicles/services-tab.tsx"
+   ]
+  },
+  {
+   "key": "Due soon",
+   "msgid": "Due soon",
+   "files": [
+    "src/components/vehicles/list.tsx",
+    "src/graph/words.ts",
+    "src/map/map-view.tsx",
+    "src/map/whats-in.tsx"
+   ]
+  },
+  {
+   "key": "estimate at ~{perDay} {unit} a day",
+   "msgid": "estimate at ~{perDay} {unit} a day",
+   "files": [
+    "src/components/vehicles/readings-tab.tsx"
+   ]
+  },
+  {
+   "key": "estimated ~{day}",
+   "msgid": "estimated ~{day}",
+   "files": [
+    "src/components/vehicles/estimates.tsx",
+    "src/components/vehicles/readings-tab.tsx"
+   ]
+  },
+  {
+   "key": "Estimates use today's reading.",
+   "msgid": "Estimates use today's reading.",
+   "files": [
+    "src/components/vehicles/overview.tsx"
+   ]
+  },
+  {
+   "key": "Every reading, the replacement offset, the daily limit and the schedules on this odometer change to {toLabel}.",
+   "msgid": "Every reading, the replacement offset, the daily limit and the schedules on this odometer change to {toLabel}.",
+   "files": [
+    "src/components/vehicles/change-unit.tsx"
+   ]
+  },
+  {
+   "key": "Finish logging",
+   "msgid": "Finish logging",
+   "files": [
+    "src/components/vehicles/services-tab.tsx"
+   ]
+  },
+  {
+   "key": "From {fromLabel} to {toLabel}",
+   "msgid": "From {fromLabel} to {toLabel}",
+   "files": [
+    "src/components/vehicles/change-unit.tsx"
+   ]
+  },
+  {
+   "key": "from a fill by {name}",
+   "msgid": "from a fill by {name}",
+   "files": [
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "from a photo by {name}",
+   "msgid": "from a photo by {name}",
+   "files": [
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "from a service by {name}",
+   "msgid": "from a service by {name}",
+   "files": [
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "From and to",
+   "msgid": "From and to",
+   "files": [
+    "src/components/vehicles/history-report-sheet.tsx"
+   ]
+  },
+  {
+   "key": "from the readings",
+   "msgid": "from the readings",
+   "files": [
+    "src/components/vehicles/costs-tab.tsx"
+   ]
+  },
+  {
+   "key": "Fuel is in",
+   "msgid": "Fuel is in",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "Fuel, monthly average",
+   "msgid": "Fuel, monthly average",
+   "files": [
+    "src/components/vehicles/costs-tab.tsx"
+   ]
+  },
+  {
+   "key": "Gallons",
+   "msgid": "Gallons",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "Generator",
+   "msgid": "Generator",
+   "files": [
+    "src/components/vehicles/list.tsx"
+   ]
+  },
+  {
+   "key": "History report",
+   "msgid": "History report",
+   "files": [
+    "src/components/vehicles/history-report-sheet.tsx",
+    "src/components/vehicles/vehicle-tabs.tsx"
+   ]
+  },
+  {
+   "key": "Import from LubeLogger",
+   "msgid": "Import from LubeLogger",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "Imported {0} records",
+   "msgid": "Imported {0} records",
+   "notes": [
+    "placeholder {0}: result.created"
+   ],
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "In LubeLogger, export this vehicle's fuel, service or odometer records as CSV, then choose the file here. One file at a time; importing the same one again adds nothing.",
+   "msgid": "In LubeLogger, export this vehicle's fuel, service or odometer records as CSV, then choose the file here. One file at a time; importing the same one again adds nothing.",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "Include",
+   "msgid": "Include",
+   "files": [
+    "src/components/vehicles/history-report-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Issued {issued}",
+   "msgid": "Issued {issued}",
+   "files": [
+    "src/components/vehicles/documents-tab.tsx"
+   ]
+  },
+  {
+   "key": "It goes in the history, and you can undo it.",
+   "msgid": "It goes in the history, and you can undo it.",
+   "files": [
+    "src/components/vehicles/change-unit.tsx"
+   ]
+  },
+  {
+   "key": "It has those already",
+   "msgid": "It has those already",
+   "files": [
+    "src/components/vehicles/starter-schedules.tsx"
+   ]
+  },
+  {
+   "key": "Its invoice and what was read from it go too. This can't be undone.",
+   "msgid": "Its invoice and what was read from it go too. This can't be undone.",
+   "files": [
+    "src/components/vehicles/services-tab.tsx"
+   ]
+  },
+  {
+   "key": "Kept can't read this file.",
+   "msgid": "Kept can't read this file.",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "Kept can't read this file. Export it from LubeLogger again as CSV.",
+   "msgid": "Kept can't read this file. Export it from LubeLogger again as CSV.",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "Kept refused it",
+   "msgid": "Kept refused it",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "Last reading",
+   "msgid": "Last reading",
+   "files": [
+    "src/components/vehicles/list.tsx"
+   ]
+  },
+  {
+   "key": "Last reading today, {day}",
+   "msgid": "Last reading today, {day}",
+   "files": [
+    "src/components/vehicles/overview.tsx"
+   ]
+  },
+  {
+   "key": "Latest reading: {0} {fromLabel} becomes {1} {toLabel}",
+   "msgid": "Latest reading: {0} {fromLabel} becomes {1} {toLabel}",
+   "notes": [
+    "placeholder {0}: num(p.example.before)",
+    "placeholder {1}: num(p.example.after)"
+   ],
+   "files": [
+    "src/components/vehicles/change-unit.tsx"
+   ]
+  },
+  {
+   "key": "Line kind",
+   "msgid": "Line kind",
+   "files": [
+    "src/components/vehicles/services-tab.tsx"
+   ]
+  },
+  {
+   "key": "Loading the costs",
+   "msgid": "Loading the costs",
+   "files": [
+    "src/components/vehicles/costs-tab.tsx"
+   ]
+  },
+  {
+   "key": "Loading the documents",
+   "msgid": "Loading the documents",
+   "files": [
+    "src/components/vehicles/documents-tab.tsx"
+   ]
+  },
+  {
+   "key": "Loading the services",
+   "msgid": "Loading the services",
+   "files": [
+    "src/components/vehicles/recent-services.tsx"
+   ]
+  },
+  {
+   "key": "Log a service with its invoice, and it shows here with what it cost.",
+   "msgid": "Log a service with its invoice, and it shows here with what it cost.",
+   "files": [
+    "src/components/vehicles/recent-services.tsx",
+    "src/components/vehicles/services-tab.tsx"
+   ]
+  },
+  {
+   "key": "Month first",
+   "msgid": "Month first",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "Motorbike",
+   "msgid": "Motorbike",
+   "files": [
+    "src/components/vehicles/list.tsx"
+   ]
+  },
+  {
+   "key": "New unit",
+   "msgid": "New unit",
+   "files": [
+    "src/components/vehicles/change-unit.tsx"
+   ]
+  },
+  {
+   "key": "Newer",
+   "msgid": "Newer",
+   "files": [
+    "src/components/vehicles/proof-strip.tsx"
+   ]
+  },
+  {
+   "key": "Next due",
+   "msgid": "Next due",
+   "files": [
+    "src/components/vehicles/list.tsx"
+   ]
+  },
+  {
+   "key": "no amount of fuel",
+   "msgid": "no amount of fuel",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "no date Kept can read",
+   "msgid": "no date Kept can read",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "no description",
+   "msgid": "no description",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "No documents yet: the licence, the insurance, the registration card.",
+   "msgid": "No documents yet: the licence, the insurance, the registration card.",
+   "files": [
+    "src/components/vehicles/overview.tsx"
+   ]
+  },
+  {
+   "key": "No full months yet.",
+   "msgid": "No full months yet.",
+   "files": [
+    "src/components/vehicles/costs-tab.tsx"
+   ]
+  },
+  {
+   "key": "No meter on this vehicle",
+   "msgid": "No meter on this vehicle",
+   "files": [
+    "src/components/vehicles/readings-tab.tsx"
+   ]
+  },
+  {
+   "key": "no odometer reading",
+   "msgid": "no odometer reading",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "No reading",
+   "msgid": "No reading",
+   "files": [
+    "src/components/vehicles/list.tsx"
+   ]
+  },
+  {
+   "key": "No reading yet",
+   "msgid": "No reading yet",
+   "files": [
+    "src/components/vehicles/list.tsx"
+   ]
+  },
+  {
+   "key": "No readings yet.",
+   "msgid": "No readings yet.",
+   "files": [
+    "src/components/vehicles/change-unit.tsx",
+    "src/components/vehicles/readings-tab.tsx"
+   ]
+  },
+  {
+   "key": "No readings yet. Log the first one to start the estimates.",
+   "msgid": "No readings yet. Log the first one to start the estimates.",
+   "files": [
+    "src/components/vehicles/overview.tsx"
+   ]
+  },
+  {
+   "key": "No services yet",
+   "msgid": "No services yet",
+   "files": [
+    "src/components/vehicles/recent-services.tsx",
+    "src/components/vehicles/services-tab.tsx"
+   ]
+  },
+  {
+   "key": "No vehicles yet",
+   "msgid": "No vehicles yet",
+   "files": [
+    "src/components/vehicles/list.tsx"
+   ]
+  },
+  {
+   "key": "not compared with full months",
+   "msgid": "not compared with full months",
+   "files": [
+    "src/components/vehicles/costs-tab.tsx"
+   ]
+  },
+  {
+   "key": "Nothing scheduled yet. Add the usual ones from the Schedules tab.",
+   "msgid": "Nothing scheduled yet. Add the usual ones from the Schedules tab.",
+   "files": [
+    "src/components/vehicles/overview.tsx"
+   ]
+  },
+  {
+   "key": "Oil change",
+   "msgid": "Oil change",
+   "files": [
+    "src/components/vehicles/starter-schedules.tsx"
+   ]
+  },
+  {
+   "key": "Older",
+   "msgid": "Older",
+   "files": [
+    "src/components/vehicles/proof-strip.tsx"
+   ]
+  },
+  {
+   "key": "Only the unit's name changes. The readings stay as they are.",
+   "msgid": "Only the unit's name changes. The readings stay as they are.",
+   "files": [
+    "src/components/vehicles/change-unit.tsx"
+   ]
+  },
+  {
+   "key": "or read its registration card in LABEL mode",
+   "msgid": "or read its registration card in LABEL mode",
+   "files": [
+    "src/components/vehicles/list.tsx"
+   ]
+  },
+  {
+   "key": "over {distance} driven",
+   "msgid": "over {distance} driven",
+   "files": [
+    "src/components/vehicles/costs-tab.tsx"
+   ]
+  },
+  {
+   "key": "Over {staleDays} days old",
+   "msgid": "Over {staleDays} days old",
+   "files": [
+    "src/components/vehicles/list.tsx"
+   ]
+  },
+  {
+   "key": "Over {unknownDays} days old",
+   "msgid": "Over {unknownDays} days old",
+   "files": [
+    "src/components/vehicles/list.tsx"
+   ]
+  },
+  {
+   "key": "Overview",
+   "msgid": "Overview",
+   "files": [
+    "src/components/vehicles/vehicle-tabs.tsx"
+   ]
+  },
+  {
+   "key": "Part of a fill: change it there",
+   "msgid": "Part of a fill: change it there",
+   "files": [
+    "src/components/vehicles/readings-tab.tsx"
+   ]
+  },
+  {
+   "key": "Part of a service: change it there",
+   "msgid": "Part of a service: change it there",
+   "files": [
+    "src/components/vehicles/readings-tab.tsx"
+   ]
+  },
+  {
+   "key": "Per {0}",
+   "msgid": "Per {0}",
+   "notes": [
+    "placeholder {0}: unitOf(report.distance?.unit)"
+   ],
+   "files": [
+    "src/components/vehicles/costs-tab.tsx"
+   ]
+  },
+  {
+   "key": "Proof photo",
+   "msgid": "Proof photo",
+   "files": [
+    "src/components/vehicles/proof-strip.tsx"
+   ]
+  },
+  {
+   "key": "Proof photo, {0}",
+   "msgid": "Proof photo, {0}",
+   "notes": [
+    "placeholder {0}: fmt.day(p.takenAt)"
+   ],
+   "files": [
+    "src/components/vehicles/proof-strip.tsx"
+   ]
+  },
+  {
+   "key": "Proof photo, {0}, {1}",
+   "msgid": "Proof photo, {0}, {1}",
+   "notes": [
+    "placeholder {0}: readingOf(p)",
+    "placeholder {1}: fmt.day(p.takenAt)"
+   ],
+   "files": [
+    "src/components/vehicles/proof-strip.tsx"
+   ]
+  },
+  {
+   "key": "Proof photos",
+   "msgid": "Proof photos",
+   "files": [
+    "src/components/vehicles/history-report-sheet.tsx",
+    "src/components/vehicles/proof-strip.tsx"
+   ]
+  },
+  {
+   "key": "Read in LABEL mode: VIN, plate and licence expiry",
+   "msgid": "Read in LABEL mode: VIN, plate and licence expiry",
+   "files": [
+    "src/components/vehicles/documents-tab.tsx"
+   ]
+  },
+  {
+   "key": "Read lately",
+   "msgid": "Read lately",
+   "files": [
+    "src/components/vehicles/list.tsx"
+   ]
+  },
+  {
+   "key": "Read the card",
+   "msgid": "Read the card",
+   "files": [
+    "src/components/vehicles/documents-tab.tsx"
+   ]
+  },
+  {
+   "key": "read today",
+   "msgid": "read today",
+   "files": [
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "Reading, {unit}",
+   "msgid": "Reading, {unit}",
+   "files": [
+    "src/components/vehicles/readings-tab.tsx"
+   ]
+  },
+  {
+   "key": "Readings over time",
+   "msgid": "Readings over time",
+   "files": [
+    "src/components/vehicles/readings-tab.tsx"
+   ]
+  },
+  {
+   "key": "Readings over time. Arrow keys move between readings.",
+   "msgid": "Readings over time. Arrow keys move between readings.",
+   "files": [
+    "src/components/vehicles/readings-tab.tsx"
+   ]
+  },
+  {
+   "key": "Recent services",
+   "msgid": "Recent services",
+   "files": [
+    "src/components/vehicles/overview.tsx"
+   ]
+  },
+  {
+   "key": "Relabel only",
+   "msgid": "Relabel only",
+   "files": [
+    "src/components/vehicles/change-unit.tsx"
+   ]
+  },
+  {
+   "key": "Replacement offset: {0} becomes {1}",
+   "msgid": "Replacement offset: {0} becomes {1}",
+   "notes": [
+    "placeholder {0}: num(p.offset.before)",
+    "placeholder {1}: num(p.offset.after)"
+   ],
+   "files": [
+    "src/components/vehicles/change-unit.tsx"
+   ]
+  },
+  {
+   "key": "Row {0}: {1}",
+   "msgid": "Row {0}: {1}",
+   "notes": [
+    "placeholder {0}: i.row",
+    "placeholder {1}: reason(i.code)"
+   ],
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "Saved only",
+   "msgid": "Saved only",
+   "files": [
+    "src/components/vehicles/services-tab.tsx"
+   ]
+  },
+  {
+   "key": "Search lines, vendor, notes",
+   "msgid": "Search lines, vendor, notes",
+   "files": [
+    "src/components/vehicles/services-tab.tsx"
+   ]
+  },
+  {
+   "key": "Search services",
+   "msgid": "Search services",
+   "files": [
+    "src/components/vehicles/services-tab.tsx"
+   ]
+  },
+  {
+   "key": "Search vehicles",
+   "msgid": "Search vehicles",
+   "files": [
+    "src/components/vehicles/list.tsx"
+   ]
+  },
+  {
+   "key": "Services have money in them. A reading alone can be logged offline.",
+   "msgid": "Services have money in them. A reading alone can be logged offline.",
+   "files": [
+    "src/components/vehicles/services-tab.tsx"
+   ]
+  },
+  {
+   "key": "Start from the usual four: oil change, tyre rotation, brake fluid and air filter. Change or remove any of them later.",
+   "msgid": "Start from the usual four: oil change, tyre rotation, brake fluid and air filter. Change or remove any of them later.",
+   "files": [
+    "src/components/vehicles/starter-schedules.tsx"
+   ]
+  },
+  {
+   "key": "Starter schedules",
+   "msgid": "Starter schedules",
+   "files": [
+    "src/components/vehicles/starter-schedules.tsx"
+   ]
+  },
+  {
+   "key": "The dashboard",
+   "msgid": "The dashboard",
+   "files": [
+    "src/components/vehicles/proof-strip.tsx"
+   ]
+  },
+  {
+   "key": "The dashboard reading {value}",
+   "msgid": "The dashboard reading {value}",
+   "files": [
+    "src/components/vehicles/proof-strip.tsx"
+   ]
+  },
+  {
+   "key": "The latest reading is too old to estimate from, so there are no estimated dates. Log a reading to bring them back.",
+   "msgid": "The latest reading is too old to estimate from, so there are no estimated dates. Log a reading to bring them back.",
+   "files": [
+    "src/components/vehicles/overview.tsx"
+   ]
+  },
+  {
+   "key": "the odometer goes backwards",
+   "msgid": "the odometer goes backwards",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "The readings were always in {toLabel}. Every value stays as it is.",
+   "msgid": "The readings were always in {toLabel}. Every value stays as it is.",
+   "files": [
+    "src/components/vehicles/change-unit.tsx"
+   ]
+  },
+  {
+   "key": "The start has to be on or before the end.",
+   "msgid": "The start has to be on or before the end.",
+   "files": [
+    "src/components/vehicles/history-report-sheet.tsx"
+   ]
+  },
+  {
+   "key": "The vehicles list comes from the server. Log a reading still works offline.",
+   "msgid": "The vehicles list comes from the server. Log a reading still works offline.",
+   "files": [
+    "src/components/vehicles/list.tsx"
+   ]
+  },
+  {
+   "key": "This isn't a LubeLogger export of fuel, services or odometer.",
+   "msgid": "This isn't a LubeLogger export of fuel, services or odometer.",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "this vehicle has no odometer",
+   "msgid": "this vehicle has no odometer",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "Typed",
+   "msgid": "Typed",
+   "files": [
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "typed by {name}",
+   "msgid": "typed by {name}",
+   "files": [
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "Tyre rotation",
+   "msgid": "Tyre rotation",
+   "files": [
+    "src/components/vehicles/starter-schedules.tsx"
+   ]
+  },
+  {
+   "key": "Unit changed to {toLabel}",
+   "msgid": "Unit changed to {toLabel}",
+   "files": [
+    "src/components/vehicles/change-unit.tsx"
+   ]
+  },
+  {
+   "key": "Unknown: reading needed",
+   "msgid": "Unknown: reading needed",
+   "files": [
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "Valid",
+   "msgid": "Valid",
+   "files": [
+    "src/components/vehicles/documents-tab.tsx",
+    "src/components/vehicles/overview.tsx"
+   ]
+  },
+  {
+   "key": "Valid to {0}",
+   "msgid": "Valid to {0}",
+   "notes": [
+    "placeholder {0}: fmt.day(d.expiresOn)"
+   ],
+   "files": [
+    "src/components/vehicles/overview.tsx"
+   ]
+  },
+  {
+   "key": "What it will do",
+   "msgid": "What it will do",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "What to change",
+   "msgid": "What to change",
+   "files": [
+    "src/components/vehicles/change-unit.tsx"
+   ]
+  },
+  {
+   "key": "Whichever comes first. These are common defaults, not your maker's advice: check the handbook and edit them to match.",
+   "msgid": "Whichever comes first. These are common defaults, not your maker's advice: check the handbook and edit them to match.",
+   "files": [
+    "src/components/vehicles/starter-schedules.tsx"
+   ]
+  },
+  {
+   "key": "Year first",
+   "msgid": "Year first",
+   "files": [
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  }
+ ]
+}

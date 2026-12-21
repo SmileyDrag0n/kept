@@ -1,0 +1,2076 @@
+{
+ "batch": "14",
+ "areas": [
+  "src/components/labels",
+  "src/components/legacy",
+  "src/components/lending",
+  "src/components/mailin"
+ ],
+ "messages": [
+  {
+   "key": "Gap across",
+   "msgid": "Gap across",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Gap down",
+   "msgid": "Gap down",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Give it a name.",
+   "msgid": "Give it a name.",
+   "files": [
+    "src/components/labels/printer-editor.tsx",
+    "src/components/labels/sheet-editor.tsx",
+    "src/components/places/add-here-sheet.tsx",
+    "src/components/templates/template-sheet.tsx",
+    "src/components/things/create-sheet.tsx",
+    "src/routes/_app/settings.location.$id.general.tsx"
+   ]
+  },
+  {
+   "key": "in",
+   "msgid": "in",
+   "files": [
+    "src/components/labels/label-setup.tsx",
+    "src/components/labels/printer-editor.tsx",
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Label {at}, row {rn}, column {cn2}",
+   "msgid": "Label {at}, row {rn}, column {cn2}",
+   "files": [
+    "src/components/labels/start-cell.tsx"
+   ]
+  },
+  {
+   "key": "Label {at}, row {rn}, column {cn2}: {cd}",
+   "msgid": "Label {at}, row {rn}, column {cn2}: {cd}",
+   "files": [
+    "src/components/labels/start-cell.tsx"
+   ]
+  },
+  {
+   "key": "Label {at}, row {rn}, column {cn2}: {nm}, {cd}",
+   "msgid": "Label {at}, row {rn}, column {cn2}: {nm}, {cd}",
+   "files": [
+    "src/components/labels/start-cell.tsx"
+   ]
+  },
+  {
+   "key": "Label height",
+   "msgid": "Label height",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Label maker{separator}QR code, short ID and name",
+   "msgid": "Label maker{separator}QR code, short ID and name",
+   "files": [
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "Label maker{separator}short ID large, and the name",
+   "msgid": "Label maker{separator}short ID large, and the name",
+   "files": [
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "Label preview",
+   "msgid": "Label preview",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Label printer, one label per thing",
+   "msgid": "Label printer, one label per thing",
+   "files": [
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "Label stock",
+   "msgid": "Label stock",
+   "files": [
+    "src/components/labels/stock-picker.tsx",
+    "src/routes/_print/label-test.tsx"
+   ]
+  },
+  {
+   "key": "Label width",
+   "msgid": "Label width",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Labels this size print the QR code and the short ID.",
+   "msgid": "Labels this size print the QR code and the short ID.",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Labels this size print the QR code, the short ID, the name and the place.",
+   "msgid": "Labels this size print the QR code, the short ID, the name and the place.",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Labels this small print the short ID only: a QR code wouldn't scan.",
+   "msgid": "Labels this small print the short ID only: a QR code wouldn't scan.",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Leave the scale at 100 % unless the test page's 100 mm ruler measures otherwise: if it measures 99 mm, enter 101 %.",
+   "msgid": "Leave the scale at 100 % unless the test page's 100 mm ruler measures otherwise: if it measures 99 mm, enter 101 %.",
+   "files": [
+    "src/components/labels/printer-editor.tsx"
+   ]
+  },
+  {
+   "key": "Left and right are the paper's own sides, whatever the language: hold the sheet as it goes into the printer.",
+   "msgid": "Left and right are the paper's own sides, whatever the language: hold the sheet as it goes into the printer.",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Left margin",
+   "msgid": "Left margin",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Letter",
+   "msgid": "Letter",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Made {made}",
+   "msgid": "Made {made}",
+   "files": [
+    "src/components/labels/printed-ok.tsx"
+   ]
+  },
+  {
+   "key": "Made {when} on {stock}. Open it to print it or confirm it printed, or print a new sheet below.",
+   "msgid": "Made {when} on {stock}. Open it to print it or confirm it printed, or print a new sheet below.",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Margins",
+   "msgid": "Margins",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Marked as printed",
+   "msgid": "Marked as printed",
+   "files": [
+    "src/components/labels/printed-ok.tsx",
+    "src/components/moving/sheets-printed.tsx"
+   ]
+  },
+  {
+   "key": "mm",
+   "msgid": "mm",
+   "files": [
+    "src/components/labels/label-setup.tsx",
+    "src/components/labels/printer-editor.tsx",
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "More moves it down.",
+   "msgid": "More moves it down.",
+   "files": [
+    "src/components/labels/printer-editor.tsx"
+   ]
+  },
+  {
+   "key": "More moves it right.",
+   "msgid": "More moves it right.",
+   "files": [
+    "src/components/labels/printer-editor.tsx"
+   ]
+  },
+  {
+   "key": "Move across",
+   "msgid": "Move across",
+   "files": [
+    "src/components/labels/printer-editor.tsx"
+   ]
+  },
+  {
+   "key": "Move down",
+   "msgid": "Move down",
+   "files": [
+    "src/components/labels/printer-editor.tsx"
+   ]
+  },
+  {
+   "key": "Moved {x} across, {y} down",
+   "msgid": "Moved {x} across, {y} down",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "New printer",
+   "msgid": "New printer",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "New sheet template",
+   "msgid": "New sheet template",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "No correction",
+   "msgid": "No correction",
+   "files": [
+    "src/components/labels/label-setup.tsx",
+    "src/routes/_print/label-test.tsx",
+    "src/routes/_print/labels.$batchId.tsx"
+   ]
+  },
+  {
+   "key": "No printers yet",
+   "msgid": "No printers yet",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "No sheet templates yet",
+   "msgid": "No sheet templates yet",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "No, print again",
+   "msgid": "No, print again",
+   "files": [
+    "src/components/labels/printed-ok.tsx"
+   ]
+  },
+  {
+   "key": "None of these has an ID yet.",
+   "msgid": "None of these has an ID yet.",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Not confirmed as printed",
+   "msgid": "Not confirmed as printed",
+   "files": [
+    "src/components/labels/printed-ok.tsx"
+   ]
+  },
+  {
+   "key": "Nothing here can be labelled now",
+   "msgid": "Nothing here can be labelled now",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Nothing to print",
+   "msgid": "Nothing to print",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Once these labels have printed, confirm it here, so Kept stops counting them as unprinted.",
+   "msgid": "Once these labels have printed, confirm it here, so Kept stops counting them as unprinted.",
+   "files": [
+    "src/components/labels/printed-ok.tsx"
+   ]
+  },
+  {
+   "key": "Open that sheet",
+   "msgid": "Open that sheet",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Opens the print dialog at {stockTitle}, scale 100%. Afterwards Kept asks \"Printed OK?\" and records the print date.",
+   "msgid": "Opens the print dialog at {stockTitle}, scale 100%. Afterwards Kept asks \"Printed OK?\" and records the print date.",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Opens the print dialog: choose your label printer and this label size. Afterwards Kept asks \"Printed OK?\" and records the print date.",
+   "msgid": "Opens the print dialog: choose your label printer and this label size. Afterwards Kept asks \"Printed OK?\" and records the print date.",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Other size",
+   "msgid": "Other size",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Page",
+   "msgid": "Page",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Page {page}",
+   "msgid": "Page {page}",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Page height",
+   "msgid": "Page height",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Page width",
+   "msgid": "Page width",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Paper",
+   "msgid": "Paper",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Preview",
+   "msgid": "Preview",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Print a test page",
+   "msgid": "Print a test page",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Print pending labels ({n})",
+   "msgid": "Print pending labels ({n})",
+   "files": [
+    "src/components/labels/pending-prompt.tsx"
+   ]
+  },
+  {
+   "key": "Print the test page on plain paper, hold it against a label sheet in front of a light, and see how far the crosshairs sit from the middle of the labels. If they print 1 mm too far right, move the print −1 mm across.",
+   "msgid": "Print the test page on plain paper, hold it against a label sheet in front of a light, and see how far the crosshairs sit from the middle of the labels. If they print 1 mm too far right, move the print −1 mm across.",
+   "files": [
+    "src/components/labels/printer-editor.tsx"
+   ]
+  },
+  {
+   "key": "Print these",
+   "msgid": "Print these",
+   "files": [
+    "src/components/labels/pending-prompt.tsx"
+   ]
+  },
+  {
+   "key": "Printed OK?",
+   "msgid": "Printed OK?",
+   "files": [
+    "src/components/labels/printed-ok.tsx",
+    "src/components/moving/sheets-printed.tsx"
+   ]
+  },
+  {
+   "key": "Printer saved",
+   "msgid": "Printer saved",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Printers",
+   "msgid": "Printers",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Printing {countText}",
+   "msgid": "Printing {countText}",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Prints",
+   "msgid": "Prints",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "QR code and short ID",
+   "msgid": "QR code and short ID",
+   "files": [
+    "src/components/labels/label-setup.tsx",
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "QR code, short ID, name and place",
+   "msgid": "QR code, short ID, name and place",
+   "files": [
+    "src/components/labels/label-setup.tsx",
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "Rename",
+   "msgid": "Rename",
+   "files": [
+    "src/components/labels/batch-builder.tsx",
+    "src/components/sign-in-security.household.tsx",
+    "src/routes/_app/p.$id.tsx",
+    "src/routes/_app/settings.location.$id.general.tsx"
+   ]
+  },
+  {
+   "key": "Rename {0}",
+   "msgid": "Rename {0}",
+   "notes": [
+    "placeholder {0}: isolate(name)"
+   ],
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Right margin",
+   "msgid": "Right margin",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Scale across",
+   "msgid": "Scale across",
+   "files": [
+    "src/components/labels/printer-editor.tsx"
+   ]
+  },
+  {
+   "key": "Scale down",
+   "msgid": "Scale down",
+   "files": [
+    "src/components/labels/printer-editor.tsx"
+   ]
+  },
+  {
+   "key": "Scaled {x} % across, {y} % down",
+   "msgid": "Scaled {x} % across, {y} % down",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Search printers",
+   "msgid": "Search printers",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Search sheet templates",
+   "msgid": "Search sheet templates",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Sheet {n} of {total}",
+   "msgid": "Sheet {n} of {total}",
+   "files": [
+    "src/components/labels/sheet.tsx"
+   ]
+  },
+  {
+   "key": "Sheet preview",
+   "msgid": "Sheet preview",
+   "files": [
+    "src/components/labels/sheet-editor.tsx",
+    "src/components/labels/start-cell.tsx"
+   ]
+  },
+  {
+   "key": "Sheet template saved",
+   "msgid": "Sheet template saved",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Sheet templates",
+   "msgid": "Sheet templates",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Short ID only",
+   "msgid": "Short ID only",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Shorten them, or pick a bigger label. Printed as they are, they won't fit.",
+   "msgid": "Shorten them, or pick a bigger label. Printed as they are, they won't fit.",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Start at label",
+   "msgid": "Start at label",
+   "files": [
+    "src/components/labels/start-cell.tsx"
+   ]
+  },
+  {
+   "key": "Start at label {start} (row {r}, column {c}). Tap any cell to start there.",
+   "msgid": "Start at label {start} (row {r}, column {c}). Tap any cell to start there.",
+   "files": [
+    "src/components/labels/start-cell.tsx"
+   ]
+  },
+  {
+   "key": "Start from",
+   "msgid": "Start from",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Stick them on boxes now and name them later: the first scan asks what each one is. This location has {left} unclaimed of at most {cap}.",
+   "msgid": "Stick them on boxes now and name them later: the first scan asks what each one is. This location has {left} unclaimed of at most {cap}.",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Test page",
+   "msgid": "Test page",
+   "files": [
+    "src/components/labels/label-setup.tsx",
+    "src/components/labels/sheet.tsx",
+    "src/components/on-demand-route-error.tsx",
+    "src/routes/_print/label-test.tsx"
+   ]
+  },
+  {
+   "key": "The code only",
+   "msgid": "The code only",
+   "files": [
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "The figures add up to the page.",
+   "msgid": "The figures add up to the page.",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "The figures come within {half} of the page: a maker's rounding.",
+   "msgid": "The figures come within {half} of the page: a maker's rounding.",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "The figures don't add up",
+   "msgid": "The figures don't add up",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "The figures don't add up to the page. Check the one that is off.",
+   "msgid": "The figures don't add up to the page. Check the one that is off.",
+   "files": [
+    "src/components/labels/label-setup.tsx",
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "The link",
+   "msgid": "The link",
+   "files": [
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "The printer, as the household knows it.",
+   "msgid": "The printer, as the household knows it.",
+   "files": [
+    "src/components/labels/printer-editor.tsx"
+   ]
+  },
+  {
+   "key": "The QR code holds",
+   "msgid": "The QR code holds",
+   "files": [
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "the short ID only",
+   "msgid": "the short ID only",
+   "files": [
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "These labels are already on a sheet that isn’t confirmed printed",
+   "msgid": "These labels are already on a sheet that isn’t confirmed printed",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "These labels take {n} sheets; the next ones start at label 1.",
+   "msgid": "These labels take {n} sheets; the next ones start at label 1.",
+   "files": [
+    "src/components/labels/start-cell.tsx"
+   ]
+  },
+  {
+   "key": "They get their IDs when the phone that captured them syncs. Print them then, from \"Print pending labels\" on that phone.",
+   "msgid": "They get their IDs when the phone that captured them syncs. Print them then, from \"Print pending labels\" on that phone.",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Things captured on this phone got their IDs when it synced. Print their labels now.",
+   "msgid": "Things captured on this phone got their IDs when it synced. Print their labels now.",
+   "files": [
+    "src/components/labels/pending-prompt.tsx"
+   ]
+  },
+  {
+   "key": "Top margin",
+   "msgid": "Top margin",
+   "files": [
+    "src/components/labels/sheet-editor.tsx"
+   ]
+  },
+  {
+   "key": "Viewers see the sheets and printers; members, admins and owners change them.",
+   "msgid": "Viewers see the sheets and printers; members, admins and owners change them.",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "What to label",
+   "msgid": "What to label",
+   "files": [
+    "src/components/labels/batch-builder.tsx"
+   ]
+  },
+  {
+   "key": "Yes, printed OK",
+   "msgid": "Yes, printed OK",
+   "files": [
+    "src/components/labels/printed-ok.tsx",
+    "src/components/moving/sheets-printed.tsx"
+   ]
+  },
+  {
+   "key": "Your own label sheets, beside the built-in ones when printing in every location of this account. Enter the figures from the sheet's packet or the maker's template.",
+   "msgid": "Your own label sheets, beside the built-in ones when printing in every location of this account. Enter the figures from the sheet's packet or the maker's template.",
+   "files": [
+    "src/components/labels/label-setup.tsx"
+   ]
+  },
+  {
+   "key": "Your own sheets and printers",
+   "msgid": "Your own sheets and printers",
+   "files": [
+    "src/components/labels/stock-picker.tsx"
+   ]
+  },
+  {
+   "key": "Old Homebox label",
+   "msgid": "Old Homebox label",
+   "files": [
+    "src/components/legacy/legacy-resolve.tsx",
+    "src/components/scan/outcome-sheet.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# day overdue} other {# days overdue}}",
+   "msgid": "{0, plural, one {# day overdue} other {# days overdue}}",
+   "notes": [
+    "placeholder {0}: -n"
+   ],
+   "files": [
+    "src/components/lending/loan-text.tsx",
+    "src/components/schedules/labels.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# день прострочено} few {# дні прострочено} many {# днів прострочено} other {# дні прострочено}}"
+  },
+  {
+   "key": "{0, plural, one {# lost} other {# lost}}",
+   "msgid": "{0, plural, one {# lost} other {# lost}}",
+   "notes": [
+    "placeholder {0}: h.counts.lost"
+   ],
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# втрачено} few {# втрачено} many {# втрачено} other {# втрачено}}"
+  },
+  {
+   "key": "{0} is back",
+   "msgid": "{0} is back",
+   "notes": [
+    "placeholder {0}: isolate(name)"
+   ],
+   "files": [
+    "src/components/lending/loan-row.tsx",
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "{0} is lent out. Mark it returned first, or go ahead anyway?",
+   "msgid": "{0} is lent out. Mark it returned first, or go ahead anyway?",
+   "notes": [
+    "placeholder {0}: isolate(w.name)"
+   ],
+   "files": [
+    "src/components/lending/on-loan.ts"
+   ]
+  },
+  {
+   "key": "{0} went back to {1}",
+   "msgid": "{0} went back to {1}",
+   "notes": [
+    "placeholder {0}: isolate(name)",
+    "placeholder {1}: isolate(loan.person.name)",
+    "placeholder {1}: isolate(person)"
+   ],
+   "files": [
+    "src/components/lending/loan-row.tsx",
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "{back} of {all} came back",
+   "msgid": "{back} of {all} came back",
+   "files": [
+    "src/components/lending/handover-return.tsx",
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "{late, plural, one {# day overdue} other {# days overdue}}",
+   "msgid": "{late, plural, one {# day overdue} other {# days overdue}}",
+   "files": [
+    "src/components/lending/loan-row.tsx",
+    "src/components/notifications/notification-row.tsx"
+   ],
+   "ukStructure": "{late, plural, one {# день прострочено} few {# дні прострочено} many {# днів прострочено} other {# дні прострочено}}"
+  },
+  {
+   "key": "{lines, plural, one {Lent to {0}} other {Lent to {1}: # things}}",
+   "msgid": "{lines, plural, one {Lent to {0}} other {Lent to {1}: # things}}",
+   "notes": [
+    "placeholder {0}: isolate(r.loan.person.name)",
+    "placeholder {1}: isolate(r.loan.person.name)"
+   ],
+   "files": [
+    "src/components/lending/lend-sheet.tsx"
+   ],
+   "ukStructure": "{lines, plural, =1 {Позичено {0}} one {Позичено {1}: # річ} few {Позичено {1}: # речі} many {Позичено {1}: # речей} other {Позичено {1}: # речі}}"
+  },
+  {
+   "key": "{n, plural, one {Due in # day} other {Due in # days}}",
+   "msgid": "{n, plural, one {Due in # day} other {Due in # days}}",
+   "files": [
+    "src/components/lending/loan-text.tsx"
+   ],
+   "ukStructure": "{n, plural, one {Строк через # день} few {Строк через # дні} many {Строк через # днів} other {Строк через # дні}}"
+  },
+  {
+   "key": "{since} to {back}, returned",
+   "msgid": "{since} to {back}, returned",
+   "files": [
+    "src/components/lending/loan-row.tsx"
+   ]
+  },
+  {
+   "key": "+ New person: {typed}",
+   "msgid": "+ New person: {typed}",
+   "files": [
+    "src/components/lending/person-picker.tsx"
+   ]
+  },
+  {
+   "key": "<0>{0}</0>, where it was",
+   "msgid": "<0>{0}</0>, where it was",
+   "notes": [
+    "placeholder {0}: subjectText(loan.previousPlace)"
+   ],
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "A borrowed thing",
+   "msgid": "A borrowed thing",
+   "files": [
+    "src/components/lending/borrow-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A new person: added to your people when you save. Kept never contacts them.",
+   "msgid": "A new person: added to your people when you save. Kept never contacts them.",
+   "files": [
+    "src/components/lending/person-picker.tsx"
+   ]
+  },
+  {
+   "key": "Add a photo",
+   "msgid": "Add a photo",
+   "files": [
+    "src/components/lending/thing-loans.tsx",
+    "src/components/things/create-sheet.tsx",
+    "src/components/things/photos.tsx"
+   ]
+  },
+  {
+   "key": "and what is inside it",
+   "msgid": "and what is inside it",
+   "files": [
+    "src/components/lending/lend-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Back from {0}",
+   "msgid": "Back from {0}",
+   "notes": [
+    "placeholder {0}: isolate(loan?.person.name ?? '')",
+    "placeholder {0}: isolate(person)"
+   ],
+   "files": [
+    "src/components/lending/handover-return.tsx",
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Borrowed from {0}",
+   "msgid": "Borrowed from {0}",
+   "notes": [
+    "placeholder {0}: isolate(r.loan.person.name)"
+   ],
+   "files": [
+    "src/components/lending/borrow-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Borrowed from {personLink}",
+   "msgid": "Borrowed from {personLink}",
+   "files": [
+    "src/components/lending/loan-row.tsx"
+   ]
+  },
+  {
+   "key": "Came back",
+   "msgid": "Came back",
+   "files": [
+    "src/components/lending/handover-return.tsx",
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "came back {0}",
+   "msgid": "came back {0}",
+   "notes": [
+    "placeholder {0}: conditions[l.condition.in].toLocaleLowerCase()"
+   ],
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Change the due date",
+   "msgid": "Change the due date",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Choose where it goes.",
+   "msgid": "Choose where it goes.",
+   "files": [
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Choose where it is.",
+   "msgid": "Choose where it is.",
+   "files": [
+    "src/components/lending/borrow-sheet.tsx",
+    "src/components/things/create-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Clear it for no due date.",
+   "msgid": "Clear it for no due date.",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Condition at lending",
+   "msgid": "Condition at lending",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Condition going out",
+   "msgid": "Condition going out",
+   "files": [
+    "src/components/lending/lend-sheet.tsx",
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Condition it came back in",
+   "msgid": "Condition it came back in",
+   "files": [
+    "src/components/lending/handover-return.tsx",
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Condition photos",
+   "msgid": "Condition photos",
+   "files": [
+    "src/components/lending/lend-sheet.tsx",
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Contact",
+   "msgid": "Contact",
+   "files": [
+    "src/components/lending/person-picker.tsx",
+    "src/components/registries/contact-card.tsx"
+   ]
+  },
+  {
+   "key": "contact, no account",
+   "msgid": "contact, no account",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Copy a polite reminder",
+   "msgid": "Copy a polite reminder",
+   "files": [
+    "src/components/lending/loan-row.tsx",
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't copy it. Here it is to copy by hand:",
+   "msgid": "Couldn't copy it. Here it is to copy by hand:",
+   "files": [
+    "src/components/lending/loan-row.tsx",
+    "src/components/lending/loan-text.tsx",
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't mark it returned",
+   "msgid": "Couldn't mark it returned",
+   "files": [
+    "src/components/lending/loan-row.tsx",
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Due date changed",
+   "msgid": "Due date changed",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Due today",
+   "msgid": "Due today",
+   "files": [
+    "src/components/lending/loan-text.tsx",
+    "src/components/schedules/labels.tsx",
+    "src/components/vehicles/documents-tab.tsx",
+    "src/components/vehicles/overview.tsx"
+   ]
+  },
+  {
+   "key": "Each keeps its own record. Something already lent or in repair stays here.",
+   "msgid": "Each keeps its own record. Something already lent or in repair stays here.",
+   "files": [
+    "src/components/lending/lend-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Everything inside goes too",
+   "msgid": "Everything inside goes too",
+   "files": [
+    "src/components/lending/lend-sheet.tsx"
+   ]
+  },
+  {
+   "key": "For a loan recorded by mistake: it's as if it never happened. You can undo this for 7 days.",
+   "msgid": "For a loan recorded by mistake: it's as if it never happened. You can undo this for 7 days.",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "From {who} since {since}",
+   "msgid": "From {who} since {since}",
+   "files": [
+    "src/components/lending/loan-text.tsx"
+   ]
+  },
+  {
+   "key": "From {who} since {since}, due back {due}",
+   "msgid": "From {who} since {since}, due back {due}",
+   "files": [
+    "src/components/lending/loan-text.tsx"
+   ]
+  },
+  {
+   "key": "Give it back to {0}",
+   "msgid": "Give it back to {0}",
+   "notes": [
+    "placeholder {0}: isolate(loan.person.name)"
+   ],
+   "files": [
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Given back by",
+   "msgid": "Given back by",
+   "files": [
+    "src/components/lending/taken-back-by.tsx"
+   ]
+  },
+  {
+   "key": "given back by <0>{taker}</0>",
+   "msgid": "given back by <0>{taker}</0>",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Given back to {0}",
+   "msgid": "Given back to {0}",
+   "notes": [
+    "placeholder {0}: isolate(loan.person.name)"
+   ],
+   "files": [
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Has from us",
+   "msgid": "Has from us",
+   "files": [
+    "src/components/lending/person-loans.tsx"
+   ]
+  },
+  {
+   "key": "Hi {person}, a friendly reminder about the {thing} I lent you on {since}. Could you bring it back when you're done with it? Thank you!",
+   "msgid": "Hi {person}, a friendly reminder about the {thing} I lent you on {since}. Could you bring it back when you're done with it? Thank you!",
+   "files": [
+    "src/components/lending/polite-reminder.ts"
+   ]
+  },
+  {
+   "key": "Hi {person}, a friendly reminder about the {thing} I lent you on {since}. It was due back on {due}. Could you bring it back when you can? Thank you!",
+   "msgid": "Hi {person}, a friendly reminder about the {thing} I lent you on {since}. It was due back on {due}. Could you bring it back when you can? Thank you!",
+   "files": [
+    "src/components/lending/polite-reminder.ts"
+   ]
+  },
+  {
+   "key": "How many came back",
+   "msgid": "How many came back",
+   "files": [
+    "src/components/lending/handover-return.tsx",
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "How many came back: 1 to {0}.",
+   "msgid": "How many came back: 1 to {0}.",
+   "notes": [
+    "placeholder {0}: fmt.num(Number(l.quantity))",
+    "placeholder {0}: fmt.num(Number(loan.quantity))"
+   ],
+   "files": [
+    "src/components/lending/handover-return.tsx",
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "It belongs to {0}: it leaves your counts and totals, and stays in its history.",
+   "msgid": "It belongs to {0}: it leaves your counts and totals, and stays in its history.",
+   "notes": [
+    "placeholder {0}: bdi(loan.person.name)"
+   ],
+   "files": [
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "It is marked lost, never deleted: its history stays.",
+   "msgid": "It is marked lost, never deleted: its history stays.",
+   "files": [
+    "src/components/lending/handover-return.tsx",
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "It stays with them; reminders go on.",
+   "msgid": "It stays with them; reminders go on.",
+   "files": [
+    "src/components/lending/handover-return.tsx"
+   ]
+  },
+  {
+   "key": "It's in repair: lend it once it's back.",
+   "msgid": "It's in repair: lend it once it's back.",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Kept never contacts them.",
+   "msgid": "Kept never contacts them.",
+   "files": [
+    "src/components/lending/person-picker.tsx"
+   ]
+  },
+  {
+   "key": "Kept never messages {0}; the reminder text is yours to send.",
+   "msgid": "Kept never messages {0}; the reminder text is yours to send.",
+   "notes": [
+    "placeholder {0}: bdi(person)"
+   ],
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Kept reminds you on {0}. It never messages {1}; the reminder text is yours to send.",
+   "msgid": "Kept reminds you on {0}. It never messages {1}; the reminder text is yours to send.",
+   "notes": [
+    "placeholder {0}: fmt.day(loan.dueOn)",
+    "placeholder {1}: bdi(person)"
+   ],
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Lend {0}",
+   "msgid": "Lend {0}",
+   "notes": [
+    "placeholder {0}: thing.name ?? ''"
+   ],
+   "files": [
+    "src/components/lending/lend-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Lend <0>{0}</0> too",
+   "msgid": "Lend <0>{0}</0> too",
+   "notes": [
+    "placeholder {0}: p.thing.name ?? t`Unnamed`"
+   ],
+   "files": [
+    "src/components/lending/lend-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Lend <0>{0}</0> too (in <1>{1}</1>)",
+   "msgid": "Lend <0>{0}</0> too (in <1>{1}</1>)",
+   "notes": [
+    "placeholder {0}: p.thing.name ?? t`Unnamed`",
+    "placeholder {1}: p.where.name"
+   ],
+   "files": [
+    "src/components/lending/lend-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Lend it to a member or a contact, with a due date if you like.",
+   "msgid": "Lend it to a member or a contact, with a due date if you like.",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Lend to",
+   "msgid": "Lend to",
+   "files": [
+    "src/components/lending/lend-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Lent by",
+   "msgid": "Lent by",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Lent to {0}",
+   "msgid": "Lent to {0}",
+   "notes": [
+    "placeholder {0}: isolate(r.loan.person.name)"
+   ],
+   "files": [
+    "src/components/lending/lend-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Lent to {personLink}",
+   "msgid": "Lent to {personLink}",
+   "files": [
+    "src/components/lending/loan-row.tsx"
+   ]
+  },
+  {
+   "key": "Lent to us",
+   "msgid": "Lent to us",
+   "files": [
+    "src/components/lending/person-loans.tsx"
+   ]
+  },
+  {
+   "key": "Lent with what is inside",
+   "msgid": "Lent with what is inside",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Loading loans",
+   "msgid": "Loading loans",
+   "files": [
+    "src/components/lending/person-loans.tsx"
+   ]
+  },
+  {
+   "key": "Loading the loans",
+   "msgid": "Loading the loans",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Loan",
+   "msgid": "Loan",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Loan removed",
+   "msgid": "Loan removed",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Loans with {name} that ended",
+   "msgid": "Loans with {name} that ended",
+   "files": [
+    "src/components/lending/person-loans.tsx"
+   ]
+  },
+  {
+   "key": "Mark {0} returned",
+   "msgid": "Mark {0} returned",
+   "notes": [
+    "placeholder {0}: isolate(name)"
+   ],
+   "files": [
+    "src/components/lending/loan-row.tsx",
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Mark everything returned",
+   "msgid": "Mark everything returned",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Mark it returned first, or go ahead anyway?",
+   "msgid": "Mark it returned first, or go ahead anyway?",
+   "files": [
+    "src/components/lending/on-loan.ts"
+   ]
+  },
+  {
+   "key": "Mark lost",
+   "msgid": "Mark lost",
+   "files": [
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Member of this location",
+   "msgid": "Member of this location",
+   "files": [
+    "src/components/lending/person-picker.tsx"
+   ]
+  },
+  {
+   "key": "No photos.",
+   "msgid": "No photos.",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Not back yet",
+   "msgid": "Not back yet",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Not lent out",
+   "msgid": "Not lent out",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Not returned",
+   "msgid": "Not returned",
+   "files": [
+    "src/components/lending/handover-return.tsx"
+   ]
+  },
+  {
+   "key": "Of {0}. Lending some splits them off; they merge back when returned.",
+   "msgid": "Of {0}. Lending some splits them off; they merge back when returned.",
+   "notes": [
+    "placeholder {0}: fmt.num(thing.quantity)"
+   ],
+   "files": [
+    "src/components/lending/lend-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Of {0}. The rest stays out.",
+   "msgid": "Of {0}. The rest stays out.",
+   "notes": [
+    "placeholder {0}: fmt.num(Number(l.quantity))",
+    "placeholder {0}: fmt.num(Number(loan.quantity))"
+   ],
+   "files": [
+    "src/components/lending/handover-return.tsx",
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "On loan",
+   "msgid": "On loan",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Optional. Kept reminds you when it's due back.",
+   "msgid": "Optional. Kept reminds you when it's due back.",
+   "files": [
+    "src/components/lending/borrow-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Optional. Kept reminds you, never them, two days before and when it's overdue.",
+   "msgid": "Optional. Kept reminds you, never them, two days before and when it's overdue.",
+   "files": [
+    "src/components/lending/lend-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Parts kept elsewhere",
+   "msgid": "Parts kept elsewhere",
+   "files": [
+    "src/components/lending/lend-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Parts not in the kit",
+   "msgid": "Parts not in the kit",
+   "files": [
+    "src/components/lending/lend-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Put them back with the rest",
+   "msgid": "Put them back with the rest",
+   "files": [
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Reminder copied",
+   "msgid": "Reminder copied",
+   "files": [
+    "src/components/lending/loan-row.tsx",
+    "src/components/lending/loan-text.tsx",
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Remove this loan",
+   "msgid": "Remove this loan",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Remove this loan?",
+   "msgid": "Remove this loan?",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "loan\u0004Returned",
+   "context": "loan",
+   "msgid": "Returned",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Returned late",
+   "msgid": "Returned late",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Returns to",
+   "msgid": "Returns to",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Search people",
+   "msgid": "Search people",
+   "files": [
+    "src/components/lending/person-picker.tsx",
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Send it however you like. Kept never sends it.",
+   "msgid": "Send it however you like. Kept never sends it.",
+   "files": [
+    "src/components/lending/loan-row.tsx",
+    "src/components/lending/loan-text.tsx",
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "since {from}",
+   "msgid": "since {from}",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Since {since}, due {due}",
+   "msgid": "Since {since}, due {due}",
+   "files": [
+    "src/components/lending/loan-row.tsx"
+   ]
+  },
+  {
+   "key": "Since {since}, no due date",
+   "msgid": "Since {since}, no due date",
+   "files": [
+    "src/components/lending/loan-row.tsx"
+   ]
+  },
+  {
+   "key": "Somewhere else",
+   "msgid": "Somewhere else",
+   "files": [
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Stayed here: {0}",
+   "msgid": "Stayed here: {0}",
+   "notes": [
+    "placeholder {0}: stayed.map((x) => isolate(x.name ?? '')).join(', ')"
+   ],
+   "files": [
+    "src/components/lending/lend-sheet.tsx"
+   ]
+  },
+  {
+   "key": "taken back by <0>{taker}</0>",
+   "msgid": "taken back by <0>{taker}</0>",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "the thing",
+   "msgid": "the thing",
+   "files": [
+    "src/components/lending/polite-reminder.ts"
+   ]
+  },
+  {
+   "key": "This is with {0}",
+   "msgid": "This is with {0}",
+   "notes": [
+    "placeholder {0}: isolate(w?.person ?? '')"
+   ],
+   "files": [
+    "src/components/lending/on-loan.ts"
+   ]
+  },
+  {
+   "key": "Type (optional)",
+   "msgid": "Type (optional)",
+   "files": [
+    "src/components/lending/borrow-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Update its condition",
+   "msgid": "Update its condition",
+   "files": [
+    "src/components/lending/handover-return.tsx",
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "uses Kept",
+   "msgid": "uses Kept",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Uses Kept",
+   "msgid": "Uses Kept",
+   "files": [
+    "src/components/lending/person-picker.tsx"
+   ]
+  },
+  {
+   "key": "Went with",
+   "msgid": "Went with",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "What {name} has from us",
+   "msgid": "What {name} has from us",
+   "files": [
+    "src/components/lending/person-loans.tsx"
+   ]
+  },
+  {
+   "key": "What {name} lent us",
+   "msgid": "What {name} lent us",
+   "files": [
+    "src/components/lending/person-loans.tsx"
+   ]
+  },
+  {
+   "key": "What goes with it",
+   "msgid": "What goes with it",
+   "files": [
+    "src/components/lending/lend-sheet.tsx"
+   ]
+  },
+  {
+   "key": "What is it called?",
+   "msgid": "What is it called?",
+   "files": [
+    "src/components/lending/borrow-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Where it was",
+   "msgid": "Where it was",
+   "files": [
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Who had it",
+   "msgid": "Who had it",
+   "files": [
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Who is it going to?",
+   "msgid": "Who is it going to?",
+   "files": [
+    "src/components/lending/lend-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Who lent it to you?",
+   "msgid": "Who lent it to you?",
+   "files": [
+    "src/components/lending/borrow-sheet.tsx"
+   ]
+  },
+  {
+   "key": "With {who} (in {box}) since {since}",
+   "msgid": "With {who} (in {box}) since {since}",
+   "files": [
+    "src/components/lending/loan-text.tsx"
+   ]
+  },
+  {
+   "key": "With {who} (in {box}) since {since}, due {due}",
+   "msgid": "With {who} (in {box}) since {since}, due {due}",
+   "files": [
+    "src/components/lending/loan-text.tsx"
+   ]
+  },
+  {
+   "key": "With {who} since {since}",
+   "msgid": "With {who} since {since}",
+   "files": [
+    "src/components/lending/loan-text.tsx"
+   ]
+  },
+  {
+   "key": "With {who} since {since}, due {due}",
+   "msgid": "With {who} since {since}, due {due}",
+   "files": [
+    "src/components/lending/loan-text.tsx"
+   ]
+  },
+  {
+   "key": "<0>{0}</0>, folder <1>{1}</1>",
+   "msgid": "<0>{0}</0>, folder <1>{1}</1>",
+   "notes": [
+    "placeholder {0}: box.host",
+    "placeholder {1}: box.folder"
+   ],
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "An app password, if your provider has them.",
+   "msgid": "An app password, if your provider has them.",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Change the mailbox",
+   "msgid": "Change the mailbox",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Check now",
+   "msgid": "Check now",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx",
+    "src/components/ops/status-tiles.tsx",
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "Checked {0}",
+   "msgid": "Checked {0}",
+   "notes": [
+    "placeholder {0}: fmt.relative(box.lastPolledAt)"
+   ],
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Connect a mailbox",
+   "msgid": "Connect a mailbox",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Connected by {0}",
+   "msgid": "Connected by {0}",
+   "notes": [
+    "placeholder {0}: box.createdBy.displayName"
+   ],
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't be read",
+   "msgid": "Couldn't be read",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Draft receipt",
+   "msgid": "Draft receipt",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Enter a whole number.",
+   "msgid": "Enter a whole number.",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx",
+    "src/map/size.tsx"
+   ]
+  },
+  {
+   "key": "Folder",
+   "msgid": "Folder",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx",
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "For example imap.gmail.com or imap.fastmail.com.",
+   "msgid": "For example imap.gmail.com or imap.fastmail.com.",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "IMAP server",
+   "msgid": "IMAP server",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Kept checks a folder in a mailbox you already have, every 10 minutes. Each message's photos and PDFs, or its text when it has none, become a draft receipt in the Inbox. Only mail that arrives after you connect is read, and nothing in the mailbox is changed.",
+   "msgid": "Kept checks a folder in a mailbox you already have, every 10 minutes. Each message's photos and PDFs, or its text when it has none, become a draft receipt in the Inbox. Only mail that arrives after you connect is read, and nothing in the mailbox is changed.",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Kept couldn't connect",
+   "msgid": "Kept couldn't connect",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx",
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Kept couldn't reach that server. Check the host and port.",
+   "msgid": "Kept couldn't reach that server. Check the host and port.",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Kept couldn't sign in to the mailbox.",
+   "msgid": "Kept couldn't sign in to the mailbox.",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Kept stopped checking this mailbox",
+   "msgid": "Kept stopped checking this mailbox",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Kept stops checking it. The receipts it already made stay.",
+   "msgid": "Kept stops checking it. The receipts it already made stay.",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Mailbox",
+   "msgid": "Mailbox",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Mailbox connected",
+   "msgid": "Mailbox connected",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Mailbox removed",
+   "msgid": "Mailbox removed",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Mailbox saved",
+   "msgid": "Mailbox saved",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Make a folder for receipts and send them there with a filter.",
+   "msgid": "Make a folder for receipts and send them there with a filter.",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Messages that arrive in the folder show here once Kept has read them.",
+   "msgid": "Messages that arrive in the folder show here once Kept has read them.",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "No mail read yet",
+   "msgid": "No mail read yet",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "No receipt in it",
+   "msgid": "No receipt in it",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Not checked yet. Kept checks every 10 minutes.",
+   "msgid": "Not checked yet. Kept checks every 10 minutes.",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Only from these senders",
+   "msgid": "Only from these senders",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Open the Inbox",
+   "msgid": "Open the Inbox",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Optional, comma-separated. A filter against noise, not a security check: a From address can be forged.",
+   "msgid": "Optional, comma-separated. A filter against noise, not a security check: a From address can be forged.",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Port",
+   "msgid": "Port",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx",
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Recent mail",
+   "msgid": "Recent mail",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Remove this mailbox?",
+   "msgid": "Remove this mailbox?",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Save it again to turn it back on.",
+   "msgid": "Save it again to turn it back on.",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Saved. Leave it empty to keep it.",
+   "msgid": "Saved. Leave it empty to keep it.",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx",
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Security",
+   "msgid": "Security",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx",
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Sender not allowed",
+   "msgid": "Sender not allowed",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "That folder doesn't exist in the mailbox.",
+   "msgid": "That folder doesn't exist in the mailbox.",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "The last check failed",
+   "msgid": "The last check failed",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "The mailbox refused the user name or password.",
+   "msgid": "The mailbox refused the user name or password.",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "The mailbox works",
+   "msgid": "The mailbox works",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "The person who connected it no longer administers this location.",
+   "msgid": "The person who connected it no longer administers this location.",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "The server took too long to answer.",
+   "msgid": "The server took too long to answer.",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "The server's encryption didn't check out. Check the host and the security.",
+   "msgid": "The server's encryption didn't check out. Check the host and the security.",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "Too large",
+   "msgid": "Too large",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  },
+  {
+   "key": "User name",
+   "msgid": "User name",
+   "files": [
+    "src/components/mailin/mailbox-settings.tsx"
+   ]
+  }
+ ]
+}

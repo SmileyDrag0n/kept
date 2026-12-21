@@ -1,0 +1,2291 @@
+{
+ "batch": "03",
+ "areas": [
+  "src/components/admin",
+  "src/components/agenda",
+  "src/components/ai"
+ ],
+ "messages": [
+  {
+   "key": "This server's key",
+   "msgid": "This server's key",
+   "files": [
+    "src/components/admin/embeddings-source.tsx",
+    "src/components/ai/call-detail.tsx",
+    "src/components/ai/call-filters.tsx",
+    "src/components/ai/settings-page.tsx"
+   ]
+  },
+  {
+   "key": "Turn off",
+   "msgid": "Turn off",
+   "files": [
+    "src/components/admin/embeddings-source.tsx",
+    "src/components/notifications/settings/channels.tsx",
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Turn semantic search off?",
+   "msgid": "Turn semantic search off?",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "Use a local model for search?",
+   "msgid": "Use a local model for search?",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "Use the local model",
+   "msgid": "Use the local model",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "Where meaning comes from",
+   "msgid": "Where meaning comes from",
+   "files": [
+    "src/components/admin/embeddings-source.tsx"
+   ]
+  },
+  {
+   "key": "{provider} warranty",
+   "msgid": "{provider} warranty",
+   "files": [
+    "src/components/agenda/agenda-row.tsx"
+   ]
+  },
+  {
+   "key": "Card cover",
+   "msgid": "Card cover",
+   "files": [
+    "src/components/agenda/agenda-row.tsx"
+   ]
+  },
+  {
+   "key": "Due",
+   "msgid": "Due",
+   "files": [
+    "src/components/agenda/agenda-row.tsx",
+    "src/components/home/attention.tsx",
+    "src/components/schedules/labels.tsx",
+    "src/components/vehicles/list.tsx",
+    "src/map/card.tsx",
+    "src/map/map-view.tsx",
+    "src/routes/_app/lending.tsx",
+    "src/routes/_app/schedules.tsx"
+   ]
+  },
+  {
+   "key": "Due {day}",
+   "msgid": "Due {day}",
+   "files": [
+    "src/components/agenda/agenda-row.tsx",
+    "src/components/notifications/notification-row.tsx",
+    "src/components/schedules/labels.tsx"
+   ]
+  },
+  {
+   "key": "Due at {value} {unit}",
+   "msgid": "Due at {value} {unit}",
+   "files": [
+    "src/components/agenda/agenda-row.tsx"
+   ]
+  },
+  {
+   "key": "Due back {day}",
+   "msgid": "Due back {day}",
+   "files": [
+    "src/components/agenda/agenda-row.tsx"
+   ]
+  },
+  {
+   "key": "Expired {day}",
+   "msgid": "Expired {day}",
+   "files": [
+    "src/components/agenda/agenda-row.tsx",
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Expires {day}",
+   "msgid": "Expires {day}",
+   "files": [
+    "src/components/agenda/agenda-row.tsx",
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Extended warranty",
+   "msgid": "Extended warranty",
+   "files": [
+    "src/components/agenda/agenda-row.tsx",
+    "src/components/warranties/labels.ts"
+   ]
+  },
+  {
+   "key": "Insurance cover",
+   "msgid": "Insurance cover",
+   "files": [
+    "src/components/agenda/agenda-row.tsx"
+   ]
+  },
+  {
+   "key": "Later",
+   "msgid": "Later",
+   "files": [
+    "src/components/agenda/agenda-row.tsx"
+   ]
+  },
+  {
+   "key": "Low since {day}",
+   "msgid": "Low since {day}",
+   "files": [
+    "src/components/agenda/agenda-row.tsx",
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Maker's warranty",
+   "msgid": "Maker's warranty",
+   "files": [
+    "src/components/agenda/agenda-row.tsx"
+   ]
+  },
+  {
+   "key": "Open Lending",
+   "msgid": "Open Lending",
+   "files": [
+    "src/components/agenda/agenda-row.tsx"
+   ]
+  },
+  {
+   "key": "Open Schedules",
+   "msgid": "Open Schedules",
+   "files": [
+    "src/components/agenda/agenda-row.tsx"
+   ]
+  },
+  {
+   "key": "Overdue",
+   "msgid": "Overdue",
+   "files": [
+    "src/components/agenda/agenda-row.tsx",
+    "src/components/home/attention.tsx",
+    "src/components/lending/thing-loans.tsx",
+    "src/components/schedules/labels.tsx",
+    "src/components/vehicles/list.tsx",
+    "src/routes/_app/lending.tsx"
+   ]
+  },
+  {
+   "key": "Ran out",
+   "msgid": "Ran out",
+   "files": [
+    "src/components/agenda/agenda-row.tsx",
+    "src/routes/_app/paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Ran out {day}",
+   "msgid": "Ran out {day}",
+   "files": [
+    "src/components/agenda/agenda-row.tsx",
+    "src/components/documents/subject-paperwork.tsx",
+    "src/components/notifications/notification-row.tsx",
+    "src/components/paperwork/rows.tsx",
+    "src/components/vehicles/documents-tab.tsx"
+   ]
+  },
+  {
+   "key": "Reading due {day}",
+   "msgid": "Reading due {day}",
+   "files": [
+    "src/components/agenda/agenda-row.tsx",
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Reading needed",
+   "msgid": "Reading needed",
+   "files": [
+    "src/components/agenda/agenda-row.tsx"
+   ]
+  },
+  {
+   "key": "Register the warranty by {day}",
+   "msgid": "Register the warranty by {day}",
+   "files": [
+    "src/components/agenda/agenda-row.tsx",
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": "Renew",
+   "msgid": "Renew",
+   "files": [
+    "src/components/agenda/agenda-row.tsx",
+    "src/components/documents/document-sheets.tsx",
+    "src/components/documents/subject-paperwork.tsx",
+    "src/components/notifications/notification-row.tsx",
+    "src/components/vehicles/documents-tab.tsx"
+   ]
+  },
+  {
+   "key": "Renew {name}",
+   "msgid": "Renew {name}",
+   "files": [
+    "src/components/agenda/agenda-row.tsx",
+    "src/components/documents/document-sheets.tsx"
+   ]
+  },
+  {
+   "key": "Runs out {day}",
+   "msgid": "Runs out {day}",
+   "files": [
+    "src/components/agenda/agenda-row.tsx",
+    "src/components/documents/subject-paperwork.tsx",
+    "src/components/notifications/notification-row.tsx",
+    "src/components/paperwork/rows.tsx",
+    "src/components/vehicles/documents-tab.tsx"
+   ]
+  },
+  {
+   "key": "Runs out soon",
+   "msgid": "Runs out soon",
+   "files": [
+    "src/components/agenda/agenda-row.tsx",
+    "src/routes/_app/paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Store warranty",
+   "msgid": "Store warranty",
+   "files": [
+    "src/components/agenda/agenda-row.tsx",
+    "src/components/warranties/labels.ts"
+   ]
+  },
+  {
+   "key": "Warranty ends {day}",
+   "msgid": "Warranty ends {day}",
+   "files": [
+    "src/components/agenda/agenda-row.tsx",
+    "src/components/notifications/notification-row.tsx"
+   ]
+  },
+  {
+   "key": ", attempt {0} of request <0>{1}</0>",
+   "msgid": ", attempt {0} of request <0>{1}</0>",
+   "notes": [
+    "placeholder {0}: fmt.num(call.attempt)",
+    "placeholder {1}: call.requestId"
+   ],
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": ", from the price table",
+   "msgid": ", from the price table",
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": ", from the price table (version {0})",
+   "msgid": ", from the price table (version {0})",
+   "notes": [
+    "placeholder {0}: fmt.num(call.cost.priceVersion)"
+   ],
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": ", from the price table, added later",
+   "msgid": ", from the price table, added later",
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": ", reported by the provider",
+   "msgid": ", reported by the provider",
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "\"Test connection\"",
+   "msgid": "\"Test connection\"",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "({0} of them reasoning)",
+   "msgid": "({0} of them reasoning)",
+   "notes": [
+    "placeholder {0}: n(call.tokens.reasoning)"
+   ],
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "(the default)",
+   "msgid": "(the default)",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# AI call} other {# AI calls}}",
+   "msgid": "{0, plural, one {# AI call} other {# AI calls}}",
+   "notes": [
+    "placeholder {0}: a.callsPerAction"
+   ],
+   "files": [
+    "src/components/ai/what-uses-ai.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# виклик ШІ} few {# виклики ШІ} many {# викликів ШІ} other {# виклики ШІ}}"
+  },
+  {
+   "key": "{0, plural, one {# call costed} other {# calls costed}}",
+   "msgid": "{0, plural, one {# call costed} other {# calls costed}}",
+   "notes": [
+    "placeholder {0}: out.recosted"
+   ],
+   "files": [
+    "src/components/ai/prices.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# виклик коштував} few {# виклики коштували} many {# викликів коштували} other {# виклики коштували}}"
+  },
+  {
+   "key": "{0, plural, one {# call had no price, so it isn't in the estimate.} other {# calls had no price, so they aren't in the estimate.}}",
+   "msgid": "{0, plural, one {# call had no price, so it isn't in the estimate.} other {# calls had no price, so they aren't in the estimate.}}",
+   "notes": [
+    "placeholder {0}: p.unknownCostCalls"
+   ],
+   "files": [
+    "src/components/ai/what-uses-ai.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# виклик не мав ціни, тож його немає в оцінці.} few {# виклики не мали ціни, тож їх немає в оцінці.} many {# викликів не мали ціни, тож їх немає в оцінці.} other {# виклики не мали ціни, тож їх немає в оцінці.}}"
+  },
+  {
+   "key": "{0, plural, one {# call this month has no price and isn't counted. Add prices, or set a token cap too.} other {# calls this month have no price and aren't counted. Add prices, or set a token cap too.}}",
+   "msgid": "{0, plural, one {# call this month has no price and isn't counted. Add prices, or set a token cap too.} other {# calls this month have no price and aren't counted. Add prices, or set a token cap too.}}",
+   "notes": [
+    "placeholder {0}: cap.used.unknownCostCalls"
+   ],
+   "files": [
+    "src/components/ai/cap-bars.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# виклик цього місяця не має ціни й не враховується. Додайте ціни або також установіть обмеження токенів.} few {# виклики цього місяця не мають ціни й не враховуються. Додайте ціни або також установіть обмеження токенів.} many {# викликів цього місяця не мають ціни й не враховуються. Додайте ціни або також установіть обмеження токенів.} other {# виклики цього місяця не мають ціни й не враховуються. Додайте ціни або також установіть обмеження токенів.}}"
+  },
+  {
+   "key": "{0, plural, one {# call with unknown cost} other {# calls with unknown cost}}",
+   "msgid": "{0, plural, one {# call with unknown cost} other {# calls with unknown cost}}",
+   "notes": [
+    "placeholder {0}: totals.unknownCostCalls"
+   ],
+   "files": [
+    "src/components/ai/usage-totals.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# виклик із невідомою вартістю} few {# виклики з невідомою вартістю} many {# викликів із невідомою вартістю} other {# виклики з невідомою вартістю}}"
+  },
+  {
+   "key": "{0, plural, one {# image} other {# images}}",
+   "msgid": "{0, plural, one {# image} other {# images}}",
+   "notes": [
+    "placeholder {0}: call.images.count"
+   ],
+   "files": [
+    "src/components/ai/call-detail.tsx",
+    "src/components/ai/call-list.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# зображення} few {# зображення} many {# зображень} other {# зображення}}"
+  },
+  {
+   "key": "{0, plural, one {# location} other {# locations}}",
+   "msgid": "{0, plural, one {# location} other {# locations}}",
+   "notes": [
+    "placeholder {0}: a.locations"
+   ],
+   "files": [
+    "src/components/ai/caps.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# локація} few {# локації} many {# локацій} other {# локації}}"
+  },
+  {
+   "key": "{0, plural, one {# photo is being named} other {# photos are being named}}",
+   "msgid": "{0, plural, one {# photo is being named} other {# photos are being named}}",
+   "notes": [
+    "placeholder {0}: out.resumed"
+   ],
+   "files": [
+    "src/components/ai/resume-sheet.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# фото отримує назву} few {# фото отримують назву} many {# фото отримують назву} other {# фото отримують назву}}"
+  },
+  {
+   "key": "{0, plural, one {# price proposed from the listing. Nothing is saved until you save it.} other {# prices proposed from the listing. Nothing is saved until you save them.}}",
+   "msgid": "{0, plural, one {# price proposed from the listing. Nothing is saved until you save it.} other {# prices proposed from the listing. Nothing is saved until you save them.}}",
+   "notes": [
+    "placeholder {0}: proposed.length"
+   ],
+   "files": [
+    "src/components/ai/prices.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# ціну запропоновано з переліку. Нічого не збережено, поки ви не збережете.} few {# ціни запропоновано з переліку. Нічого не збережено, поки ви не збережете.} many {# цін запропоновано з переліку. Нічого не збережено, поки ви не збережете.} other {# ціни запропоновано з переліку. Нічого не збережено, поки ви не збережете.}}"
+  },
+  {
+   "key": "{0} a day",
+   "msgid": "{0} a day",
+   "notes": [
+    "placeholder {0}: fmt.num(day)"
+   ],
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "{0} a month",
+   "msgid": "{0} a month",
+   "notes": [
+    "placeholder {0}: fmt.num(month)"
+   ],
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "{0} an image",
+   "msgid": "{0} an image",
+   "notes": [
+    "placeholder {0}: money(r.perImage, price.currency)"
+   ],
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "{0} cached",
+   "msgid": "{0} cached",
+   "notes": [
+    "placeholder {0}: n(call.tokens.cached)"
+   ],
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "{0} in, {1} out",
+   "msgid": "{0} in, {1} out",
+   "notes": [
+    "placeholder {0}: n(call.tokens.input)",
+    "placeholder {0}: tokens(totals.tokens.input)",
+    "placeholder {1}: n(call.tokens.output)",
+    "placeholder {1}: tokens(totals.tokens.output)"
+   ],
+   "files": [
+    "src/components/ai/call-detail.tsx",
+    "src/components/ai/usage-totals.tsx"
+   ]
+  },
+  {
+   "key": "{0} of {1} tokens, {2}% so far",
+   "msgid": "{0} of {1} tokens, {2}% so far",
+   "notes": [
+    "placeholder {0}: tokens(cap.used.tokens)",
+    "placeholder {1}: tokens(cap.tokensPerMonth)",
+    "placeholder {2}: fmt.num(percent)"
+   ],
+   "files": [
+    "src/components/ai/cap-bars.tsx"
+   ]
+  },
+  {
+   "key": "{0} of {1}, {2}% so far",
+   "msgid": "{0} of {1}, {2}% so far",
+   "notes": [
+    "placeholder {0}: money(used, cap.monthlyCap.currency)",
+    "placeholder {1}: money(cap.monthlyCap.amount, cap.monthlyCap.currency)",
+    "placeholder {2}: fmt.num(percent)"
+   ],
+   "files": [
+    "src/components/ai/cap-bars.tsx"
+   ]
+  },
+  {
+   "key": "{0} sent",
+   "msgid": "{0} sent",
+   "notes": [
+    "placeholder {0}: bytes(call.images.bytes)"
+   ],
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "{0} to {1}",
+   "msgid": "{0} to {1}",
+   "notes": [
+    "placeholder {0}: fmt.dateTime(price.effectiveFrom)",
+    "placeholder {1}: fmt.dateTime(price.supersededAt ?? '')"
+   ],
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "{0} tokens",
+   "msgid": "{0} tokens",
+   "notes": [
+    "placeholder {0}: tokens(total)"
+   ],
+   "files": [
+    "src/components/ai/call-list.tsx"
+   ]
+  },
+  {
+   "key": "{0} tokens a minute",
+   "msgid": "{0} tokens a minute",
+   "notes": [
+    "placeholder {0}: fmt.num(minute)"
+   ],
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "{0} tokens so far",
+   "msgid": "{0} tokens so far",
+   "notes": [
+    "placeholder {0}: tokens(cap.used.tokens)"
+   ],
+   "files": [
+    "src/components/ai/cap-bars.tsx"
+   ]
+  },
+  {
+   "key": "{0} unknown",
+   "msgid": "{0} unknown",
+   "notes": [
+    "placeholder {0}: fmt.num(g.unknownCostCalls)"
+   ],
+   "files": [
+    "src/components/ai/usage-charts.tsx"
+   ]
+  },
+  {
+   "key": "{0}% used",
+   "msgid": "{0}% used",
+   "notes": [
+    "placeholder {0}: fmt.num(percent)"
+   ],
+   "files": [
+    "src/components/ai/cap-bars.tsx"
+   ]
+  },
+  {
+   "key": "{held, plural, one {# held back by Kept} other {# held back by Kept}}",
+   "msgid": "{held, plural, one {# held back by Kept} other {# held back by Kept}}",
+   "files": [
+    "src/components/ai/usage-totals.tsx"
+   ],
+   "ukStructure": "{held, plural, one {# утримано Kept} few {# утримано Kept} many {# утримано Kept} other {# утримано Kept}}"
+  },
+  {
+   "key": "{name}'s terms, checked {0}",
+   "msgid": "{name}'s terms, checked {0}",
+   "notes": [
+    "placeholder {0}: fmt.day(`${terms.checked}T12:00:00Z`)"
+   ],
+   "files": [
+    "src/components/ai/data-use-note.tsx"
+   ]
+  },
+  {
+   "key": "{provider} isn't answering, retrying at {at}",
+   "msgid": "{provider} isn't answering, retrying at {at}",
+   "files": [
+    "src/components/ai/status-line.tsx"
+   ]
+  },
+  {
+   "key": "{provider} rejected the key. Replace key",
+   "msgid": "{provider} rejected the key. Replace key",
+   "files": [
+    "src/components/ai/status-line.tsx"
+   ]
+  },
+  {
+   "key": "{providerName} has no embeddings model, so search can't match by meaning: \"laptop\" won't find a MacBook Pro. Search by meaning needs a provider with one, such as OpenAI or Google, chosen under Advanced.",
+   "msgid": "{providerName} has no embeddings model, so search can't match by meaning: \"laptop\" won't find a MacBook Pro. Search by meaning needs a provider with one, such as OpenAI or Google, chosen under Advanced.",
+   "files": [
+    "src/components/ai/search-by-name.tsx"
+   ]
+  },
+  {
+   "key": "{who} in the account",
+   "msgid": "{who} in the account",
+   "files": [
+    "src/components/ai/cap-bars.tsx"
+   ]
+  },
+  {
+   "key": "{who} on this server's key",
+   "msgid": "{who} on this server's key",
+   "files": [
+    "src/components/ai/cap-bars.tsx"
+   ]
+  },
+  {
+   "key": "{who}'s account",
+   "msgid": "{who}'s account",
+   "files": [
+    "src/components/ai/cap-bars.tsx"
+   ]
+  },
+  {
+   "key": "{who}'s monthly cap reached",
+   "msgid": "{who}'s monthly cap reached",
+   "files": [
+    "src/components/ai/paused-banner.tsx"
+   ]
+  },
+  {
+   "key": "{who}'s monthly token limit reached",
+   "msgid": "{who}'s monthly token limit reached",
+   "files": [
+    "src/components/ai/paused-banner.tsx"
+   ]
+  },
+  {
+   "key": "<0>{0}</0>, {person}",
+   "msgid": "<0>{0}</0>, {person}",
+   "notes": [
+    "placeholder {0}: call.location.name"
+   ],
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "<0>{model}</0> is no longer offered by {provName}. Pick another.",
+   "msgid": "<0>{model}</0> is no longer offered by {provName}. Pick another.",
+   "files": [
+    "src/components/ai/model-picker.tsx"
+   ]
+  },
+  {
+   "key": "<0>{payer}</0>'s account (the server's key would have been next)",
+   "msgid": "<0>{payer}</0>'s account (the server's key would have been next)",
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "<0>{payer}</0>'s personal key",
+   "msgid": "<0>{payer}</0>'s personal key",
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "<0>{payer}</0>'s personal key (their account's key would have been next)",
+   "msgid": "<0>{payer}</0>'s personal key (their account's key would have been next)",
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "<0>{who}</0> has used {0} of {1} this month.",
+   "msgid": "<0>{who}</0> has used {0} of {1} this month.",
+   "notes": [
+    "placeholder {0}: money(usedMoney, cap.monthlyCap.currency)",
+    "placeholder {1}: money(cap.monthlyCap.amount, cap.monthlyCap.currency)"
+   ],
+   "files": [
+    "src/components/ai/resume-sheet.tsx"
+   ]
+  },
+  {
+   "key": "<0>{who}</0> has used {0} of {1} tokens this month.",
+   "msgid": "<0>{who}</0> has used {0} of {1} tokens this month.",
+   "notes": [
+    "placeholder {0}: fmt.num(cap.used.tokens)",
+    "placeholder {1}: fmt.num(cap.tokensPerMonth ?? 0)"
+   ],
+   "files": [
+    "src/components/ai/resume-sheet.tsx"
+   ]
+  },
+  {
+   "key": "~{0} tokens",
+   "msgid": "~{0} tokens",
+   "notes": [
+    "placeholder {0}: tokens(a.tokensTypical)"
+   ],
+   "files": [
+    "src/components/ai/what-uses-ai.tsx"
+   ]
+  },
+  {
+   "key": "~{0} tokens each",
+   "msgid": "~{0} tokens each",
+   "notes": [
+    "placeholder {0}: n(call.images.tokensEach)"
+   ],
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "~{0} tokens, image included",
+   "msgid": "~{0} tokens, image included",
+   "notes": [
+    "placeholder {0}: tokens(a.tokensTypical)"
+   ],
+   "files": [
+    "src/components/ai/what-uses-ai.tsx"
+   ]
+  },
+  {
+   "key": "1 or more calls (each tool it uses adds one)",
+   "msgid": "1 or more calls (each tool it uses adds one)",
+   "files": [
+    "src/components/ai/what-uses-ai.tsx"
+   ]
+  },
+  {
+   "key": "a cap or budget was reached",
+   "msgid": "a cap or budget was reached",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "a deleted person",
+   "msgid": "a deleted person",
+   "files": [
+    "src/components/ai/call-detail.tsx",
+    "src/components/ai/call-list.tsx"
+   ]
+  },
+  {
+   "key": "A deleted person",
+   "msgid": "A deleted person",
+   "files": [
+    "src/components/ai/call-filters.tsx"
+   ]
+  },
+  {
+   "key": "a few tokens",
+   "msgid": "a few tokens",
+   "files": [
+    "src/components/ai/what-uses-ai.tsx"
+   ]
+  },
+  {
+   "key": "A local model on this server, no per-call cost",
+   "msgid": "A local model on this server, no per-call cost",
+   "files": [
+    "src/components/ai/key-scope.tsx"
+   ]
+  },
+  {
+   "key": "A model you chose is no longer offered by {0}",
+   "msgid": "A model you chose is no longer offered by {0}",
+   "notes": [
+    "placeholder {0}: providerName(provider.kind)"
+   ],
+   "files": [
+    "src/components/ai/settings-page.tsx"
+   ]
+  },
+  {
+   "key": "A nameplate: {0} tokens, {1}",
+   "msgid": "A nameplate: {0} tokens, {1}",
+   "notes": [
+    "placeholder {0}: tokens(f.extract_label)",
+    "placeholder {1}: approx(f.extract_label.cost, REFERENCE_FIGURES.currency)"
+   ],
+   "files": [
+    "src/components/ai/recommended.tsx"
+   ]
+  },
+  {
+   "key": "a personal key",
+   "msgid": "a personal key",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "A personal key",
+   "msgid": "A personal key",
+   "files": [
+    "src/components/ai/call-filters.tsx"
+   ]
+  },
+  {
+   "key": "A receipt: {0} tokens, {1}",
+   "msgid": "A receipt: {0} tokens, {1}",
+   "notes": [
+    "placeholder {0}: tokens(f.extract_receipt)",
+    "placeholder {1}: approx(f.extract_receipt.cost, REFERENCE_FIGURES.currency)"
+   ],
+   "files": [
+    "src/components/ai/recommended.tsx"
+   ]
+  },
+  {
+   "key": "A server on your own network (an address like 192.168.x.x) needs private addresses allowed on this server.",
+   "msgid": "A server on your own network (an address like 192.168.x.x) needs private addresses allowed on this server.",
+   "files": [
+    "src/components/ai/advanced.tsx"
+   ]
+  },
+  {
+   "key": "A server you run yourself keeps what you let it keep.",
+   "msgid": "A server you run yourself keeps what you let it keep.",
+   "files": [
+    "src/components/ai/data-use-note.tsx"
+   ]
+  },
+  {
+   "key": "Account",
+   "msgid": "Account",
+   "files": [
+    "src/components/ai/usage-page.tsx",
+    "src/components/on-demand-route-error.tsx",
+    "src/components/registries/account-switcher.tsx",
+    "src/components/settings-tabs.tsx",
+    "src/routes/_app/settings.account.tsx"
+   ]
+  },
+  {
+   "key": "Add a price",
+   "msgid": "Add a price",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "add a price to see cost",
+   "msgid": "add a price to see cost",
+   "files": [
+    "src/components/ai/what-uses-ai.tsx"
+   ]
+  },
+  {
+   "key": "Add a price to see cost. Until then Kept counts tokens only.",
+   "msgid": "Add a price to see cost. Until then Kept counts tokens only.",
+   "files": [
+    "src/components/ai/what-uses-ai.tsx"
+   ]
+  },
+  {
+   "key": "Admin settings",
+   "msgid": "Admin settings",
+   "files": [
+    "src/components/ai/advanced.tsx"
+   ]
+  },
+  {
+   "key": "Advanced",
+   "msgid": "Advanced",
+   "files": [
+    "src/components/ai/advanced.tsx"
+   ]
+  },
+  {
+   "key": "history kind\u0004AI",
+   "context": "history kind",
+   "msgid": "AI",
+   "files": [
+    "src/components/ai/ai-history-row.tsx"
+   ]
+  },
+  {
+   "key": "AI call",
+   "msgid": "AI call",
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "AI calls",
+   "msgid": "AI calls",
+   "files": [
+    "src/components/ai/call-list.tsx",
+    "src/components/export/export-sheet.tsx"
+   ]
+  },
+  {
+   "key": "AI for <0>{who}</0> was paused by hand. Resume it, and the photos waiting are named now, oldest first.",
+   "msgid": "AI for <0>{who}</0> was paused by hand. Resume it, and the photos waiting are named now, oldest first.",
+   "files": [
+    "src/components/ai/resume-sheet.tsx"
+   ]
+  },
+  {
+   "key": "AI found nothing in this photo",
+   "msgid": "AI found nothing in this photo",
+   "files": [
+    "src/components/ai/extraction-status.tsx",
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "AI here is then limited only by the other caps that apply.",
+   "msgid": "AI here is then limited only by the other caps that apply.",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "AI in <0>{locationName}</0> is paid by <1>{owner}</1>'s account.",
+   "msgid": "AI in <0>{locationName}</0> is paid by <1>{owner}</1>'s account.",
+   "files": [
+    "src/components/ai/status-line.tsx"
+   ]
+  },
+  {
+   "key": "AI in <0>{locationName}</0> is paid by its owner's account.",
+   "msgid": "AI in <0>{locationName}</0> is paid by its owner's account.",
+   "files": [
+    "src/components/ai/status-line.tsx"
+   ]
+  },
+  {
+   "key": "AI in <0>{locationName}</0> uses a personal key.",
+   "msgid": "AI in <0>{locationName}</0> uses a personal key.",
+   "files": [
+    "src/components/ai/status-line.tsx"
+   ]
+  },
+  {
+   "key": "AI in <0>{locationName}</0> uses this server's key.",
+   "msgid": "AI in <0>{locationName}</0> uses this server's key.",
+   "files": [
+    "src/components/ai/status-line.tsx"
+   ]
+  },
+  {
+   "key": "AI is off in <0>{locationName}</0>: no AI provider is connected.",
+   "msgid": "AI is off in <0>{locationName}</0>: no AI provider is connected.",
+   "files": [
+    "src/components/ai/status-line.tsx"
+   ]
+  },
+  {
+   "key": "AI is paused",
+   "msgid": "AI is paused",
+   "files": [
+    "src/components/ai/paused-banner.tsx"
+   ]
+  },
+  {
+   "key": "AI isn't working here",
+   "msgid": "AI isn't working here",
+   "files": [
+    "src/components/ai/status-line.tsx"
+   ]
+  },
+  {
+   "key": "AI isn't working here, ask {who}",
+   "msgid": "AI isn't working here, ask {who}",
+   "files": [
+    "src/components/ai/status-line.tsx"
+   ]
+  },
+  {
+   "key": "AI paused until {when}",
+   "msgid": "AI paused until {when}",
+   "files": [
+    "src/components/ai/paused-banner.tsx"
+   ]
+  },
+  {
+   "key": "AI resumed",
+   "msgid": "AI resumed",
+   "files": [
+    "src/components/ai/resume-sheet.tsx"
+   ]
+  },
+  {
+   "key": "AI settings",
+   "msgid": "AI settings",
+   "files": [
+    "src/components/ai/paused-banner.tsx"
+   ]
+  },
+  {
+   "key": "AI usage",
+   "msgid": "AI usage",
+   "files": [
+    "src/components/ai/settings-page.tsx",
+    "src/components/notifications/notification-row.tsx",
+    "src/routes/_app/settings.ai.usage.tsx"
+   ]
+  },
+  {
+   "key": "AI usage in {name}",
+   "msgid": "AI usage in {name}",
+   "files": [
+    "src/components/ai/ai-here.tsx"
+   ]
+  },
+  {
+   "key": "AI was paused by hand",
+   "msgid": "AI was paused by hand",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "AI will read the photo again",
+   "msgid": "AI will read the photo again",
+   "files": [
+    "src/components/ai/extraction-status.tsx"
+   ]
+  },
+  {
+   "key": "AI, {provider}, {tokens} tokens",
+   "msgid": "AI, {provider}, {tokens} tokens",
+   "files": [
+    "src/components/ai/ai-line.tsx"
+   ]
+  },
+  {
+   "key": "Aliases for imported things",
+   "msgid": "Aliases for imported things",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "An account on this server's key",
+   "msgid": "An account on this server's key",
+   "files": [
+    "src/components/ai/cap-bars.tsx"
+   ]
+  },
+  {
+   "key": "An account's key",
+   "msgid": "An account's key",
+   "files": [
+    "src/components/ai/call-filters.tsx"
+   ]
+  },
+  {
+   "key": "An odometer: {0} tokens, {1}",
+   "msgid": "An odometer: {0} tokens, {1}",
+   "notes": [
+    "placeholder {0}: tokens(f.extract_reading)",
+    "placeholder {1}: approx(f.extract_reading.cost, REFERENCE_FIGURES.currency)"
+   ],
+   "files": [
+    "src/components/ai/recommended.tsx"
+   ]
+  },
+  {
+   "key": "and {0} of {1} tokens",
+   "msgid": "and {0} of {1} tokens",
+   "notes": [
+    "placeholder {0}: tokens(cap.used.tokens)",
+    "placeholder {1}: tokens(cap.tokensPerMonth)"
+   ],
+   "files": [
+    "src/components/ai/cap-bars.tsx"
+   ]
+  },
+  {
+   "key": "Answered in {0}",
+   "msgid": "Answered in {0}",
+   "notes": [
+    "placeholder {0}: seconds(call.latencyMs)"
+   ],
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "Anthropic says it doesn't use API inputs or outputs to train its models by default, and deletes them within 30 days unless its usage policy or the law needs them kept longer.",
+   "msgid": "Anthropic says it doesn't use API inputs or outputs to train its models by default, and deletes them within 30 days unless its usage policy or the law needs them kept longer.",
+   "files": [
+    "src/components/ai/data-use-note.tsx"
+   ]
+  },
+  {
+   "key": "Ask <0>{manager}</0> to resume",
+   "msgid": "Ask <0>{manager}</0> to resume",
+   "files": [
+    "src/components/ai/paused-banner.tsx"
+   ]
+  },
+  {
+   "key": "Ask an instance admin.",
+   "msgid": "Ask an instance admin.",
+   "files": [
+    "src/components/ai/advanced.tsx"
+   ]
+  },
+  {
+   "key": "assistant",
+   "msgid": "assistant",
+   "files": [
+    "src/components/ai/cap-bars.tsx"
+   ]
+  },
+  {
+   "key": "Assistant follow-up",
+   "msgid": "Assistant follow-up",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Assistant question",
+   "msgid": "Assistant question",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "At your last 30 days' pace: {0} a month ({1, plural, one {# call} other {# calls}})",
+   "msgid": "At your last 30 days' pace: {0} a month ({1, plural, one {# call} other {# calls}})",
+   "notes": [
+    "placeholder {0}: p.cost.map((c) => approx(c.amount, c.currency)).join(' + ')",
+    "placeholder {1}: p.calls"
+   ],
+   "files": [
+    "src/components/ai/what-uses-ai.tsx"
+   ],
+   "ukStructure": "За темпом останніх 30 днів: {0} на місяць ({1, plural, one {# виклик} few {# виклики} many {# викликів} other {# виклики}})"
+  },
+  {
+   "key": "At your last 30 days' pace: ~{0} tokens a month ({1, plural, one {# call} other {# calls}})",
+   "msgid": "At your last 30 days' pace: ~{0} tokens a month ({1, plural, one {# call} other {# calls}})",
+   "notes": [
+    "placeholder {0}: tokens(p.tokens)",
+    "placeholder {1}: p.calls"
+   ],
+   "files": [
+    "src/components/ai/what-uses-ai.tsx"
+   ],
+   "ukStructure": "За темпом останніх 30 днів: ~{0} токенів на місяць ({1, plural, one {# виклик} few {# виклики} many {# викликів} other {# виклики}})"
+  },
+  {
+   "key": "attempt {0}",
+   "msgid": "attempt {0}",
+   "notes": [
+    "placeholder {0}: fmt.num(call.attempt)"
+   ],
+   "files": [
+    "src/components/ai/call-list.tsx"
+   ]
+  },
+  {
+   "key": "Attempt {0}, {1}, {2}",
+   "msgid": "Attempt {0}, {1}, {2}",
+   "notes": [
+    "placeholder {0}: fmt.num(a.attempt)",
+    "placeholder {1}: fmt.dateTime(a.at)",
+    "placeholder {2}: outcome(a.outcome)"
+   ],
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "Base URL",
+   "msgid": "Base URL",
+   "files": [
+    "src/components/ai/advanced.tsx"
+   ]
+  },
+  {
+   "key": "Budget, {0}",
+   "msgid": "Budget, {0}",
+   "notes": [
+    "placeholder {0}: taskName(task)"
+   ],
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Budgets per task",
+   "msgid": "Budgets per task",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "by day",
+   "msgid": "by day",
+   "files": [
+    "src/components/ai/call-list.tsx",
+    "src/components/ops/backup-runs.tsx"
+   ]
+  },
+  {
+   "key": "cached {0}",
+   "msgid": "cached {0}",
+   "notes": [
+    "placeholder {0}: money(r.cachedInputPerMtok, price.currency)"
+   ],
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Cached input, per million (optional)",
+   "msgid": "Cached input, per million (optional)",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Calls",
+   "msgid": "Calls",
+   "files": [
+    "src/components/ai/usage-charts.tsx",
+    "src/components/ai/usage-totals.tsx"
+   ]
+  },
+  {
+   "key": "Calls from now have cost unknown until a new price is saved. Past calls keep theirs.",
+   "msgid": "Calls from now have cost unknown until a new price is saved. Past calls keep theirs.",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Calls so far",
+   "msgid": "Calls so far",
+   "files": [
+    "src/components/ai/usage-totals.tsx"
+   ]
+  },
+  {
+   "key": "Can't be above the account's cap",
+   "msgid": "Can't be above the account's cap",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Captures still save; naming waits.",
+   "msgid": "Captures still save; naming waits.",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Change the limit",
+   "msgid": "Change the limit",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Choose a Search model",
+   "msgid": "Choose a Search model",
+   "files": [
+    "src/components/ai/search-by-name.tsx"
+   ]
+  },
+  {
+   "key": "Choose another provider",
+   "msgid": "Choose another provider",
+   "files": [
+    "src/components/ai/search-by-name.tsx"
+   ]
+  },
+  {
+   "key": "cost hidden",
+   "msgid": "cost hidden",
+   "files": [
+    "src/components/ai/call-list.tsx"
+   ]
+  },
+  {
+   "key": "Cost this month's unpriced calls",
+   "msgid": "Cost this month's unpriced calls",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "cost unknown",
+   "msgid": "cost unknown",
+   "files": [
+    "src/components/ai/ai-line.tsx",
+    "src/components/ai/call-list.tsx",
+    "src/components/import/enrich-offer.tsx"
+   ]
+  },
+  {
+   "key": "Cost unknown: no price for this model when it ran.",
+   "msgid": "Cost unknown: no price for this model when it ran.",
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "Costed {0} calls with this price",
+   "msgid": "Costed {0} calls with this price",
+   "notes": [
+    "placeholder {0}: fmt.num(out.recosted)"
+   ],
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't get the model list from {provName}: it rejected the key or didn't answer. Check the key, or try again in a minute.",
+   "msgid": "Couldn't get the model list from {provName}: it rejected the key or didn't answer. Check the key, or try again in a minute.",
+   "files": [
+    "src/components/ai/model-picker.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't read this photo, {0}",
+   "msgid": "Couldn't read this photo, {0}",
+   "notes": [
+    "placeholder {0}: why('provider_error', latest.statusReason)",
+    "placeholder {0}: why(call.outcome, call.errorCode)"
+   ],
+   "files": [
+    "src/components/ai/ai-line.tsx",
+    "src/components/ai/extraction-status.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't share the CSV. Try again.",
+   "msgid": "Couldn't share the CSV. Try again.",
+   "files": [
+    "src/components/ai/call-list.tsx",
+    "src/components/filters/list-export.household.tsx",
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "Custom",
+   "msgid": "Custom",
+   "files": [
+    "src/components/ai/usage-page.tsx"
+   ]
+  },
+  {
+   "key": "Custom model id ({label})",
+   "msgid": "Custom model id ({label})",
+   "files": [
+    "src/components/ai/model-picker.tsx"
+   ]
+  },
+  {
+   "key": "Cut off",
+   "msgid": "Cut off",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Day",
+   "msgid": "Day",
+   "files": [
+    "src/components/ai/call-list.tsx",
+    "src/components/ai/usage-charts.tsx",
+    "src/components/ops/backup-runs.tsx"
+   ]
+  },
+  {
+   "key": "Dismiss",
+   "msgid": "Dismiss",
+   "files": [
+    "src/components/ai/prices.tsx",
+    "src/components/inbox/claim-item.tsx",
+    "src/components/inbox/sync-drop-item.tsx",
+    "src/components/sync-status.tsx",
+    "src/pwa/insecure-banner.tsx"
+   ]
+  },
+  {
+   "key": "Download the recovery kit first",
+   "msgid": "Download the recovery kit first",
+   "files": [
+    "src/components/ai/paste-key.tsx",
+    "src/components/ops/backup-target-form.tsx",
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "Each account on this server's key",
+   "msgid": "Each account on this server's key",
+   "files": [
+    "src/components/ai/cap-bars.tsx",
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Each assistant question",
+   "msgid": "Each assistant question",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Each captured photo",
+   "msgid": "Each captured photo",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Each captured photo will appear here with what it cost.",
+   "msgid": "Each captured photo will appear here with what it cost.",
+   "files": [
+    "src/components/ai/call-list.tsx"
+   ]
+  },
+  {
+   "key": "Each label or nameplate photo",
+   "msgid": "Each label or nameplate photo",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Each meter reading",
+   "msgid": "Each meter reading",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Each receipt (up to 4 pages in one call)",
+   "msgid": "Each receipt (up to 4 pages in one call)",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Each room capture of several photos",
+   "msgid": "Each room capture of several photos",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Each room photo",
+   "msgid": "Each room photo",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Empty: the input rate.",
+   "msgid": "Empty: the input rate.",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Empty: the output rate.",
+   "msgid": "Empty: the output rate.",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Enter a number.",
+   "msgid": "Enter a number.",
+   "files": [
+    "src/components/ai/caps.tsx",
+    "src/components/ai/prices.tsx",
+    "src/components/labels/sheet-editor.tsx",
+    "src/components/mailin/mailbox-settings.tsx",
+    "src/components/places/place-fields.tsx",
+    "src/components/templates/template-sheet.tsx",
+    "src/components/things/edit-form.tsx",
+    "src/components/things/size.tsx"
+   ]
+  },
+  {
+   "key": "Enter an amount above zero.",
+   "msgid": "Enter an amount above zero.",
+   "files": [
+    "src/components/ai/resume-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Every call",
+   "msgid": "Every call",
+   "files": [
+    "src/components/ai/call-list.tsx"
+   ]
+  },
+  {
+   "key": "Export CSV",
+   "msgid": "Export CSV",
+   "files": [
+    "src/components/ai/call-list.tsx",
+    "src/components/counts/count-page.tsx",
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "Fill from {0}'s listing",
+   "msgid": "Fill from {0}'s listing",
+   "notes": [
+    "placeholder {0}: providerName(provider.kind)"
+   ],
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Find a location",
+   "msgid": "Find a location",
+   "files": [
+    "src/components/ai/call-filters.tsx",
+    "src/components/filters/registry.tsx"
+   ]
+  },
+  {
+   "key": "Find a model",
+   "msgid": "Find a model",
+   "files": [
+    "src/components/ai/call-filters.tsx"
+   ]
+  },
+  {
+   "key": "Find a person",
+   "msgid": "Find a person",
+   "files": [
+    "src/components/ai/call-filters.tsx",
+    "src/components/ai/caps.tsx",
+    "src/components/filters/registry.tsx"
+   ]
+  },
+  {
+   "key": "Find a thing",
+   "msgid": "Find a thing",
+   "files": [
+    "src/components/ai/call-filters.tsx",
+    "src/components/places/rack.tsx",
+    "src/map/whats-in.tsx"
+   ]
+  },
+  {
+   "key": "Find an account by its owner",
+   "msgid": "Find an account by its owner",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "finish reason <0>{0}</0>",
+   "msgid": "finish reason <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: call.finishReason"
+   ],
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "Floor plans",
+   "msgid": "Floor plans",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "For {0}, as chosen under Advanced.",
+   "msgid": "For {0}, as chosen under Advanced.",
+   "notes": [
+    "placeholder {0}: providerName(draft.kind)"
+   ],
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "For example, 100 photos and 20 receipts a month ≈ 120 calls.",
+   "msgid": "For example, 100 photos and 20 receipts a month ≈ 120 calls.",
+   "files": [
+    "src/components/ai/what-uses-ai.tsx"
+   ]
+  },
+  {
+   "key": "free: shared, may be busy",
+   "msgid": "free: shared, may be busy",
+   "files": [
+    "src/components/ai/model-picker.tsx"
+   ]
+  },
+  {
+   "key": "From the listing",
+   "msgid": "From the listing",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "From the provider's listing of {0}. Check it, then save.",
+   "msgid": "From the provider's listing of {0}. Check it, then save.",
+   "notes": [
+    "placeholder {0}: fmt.dateTime(d.listingFetchedAt)"
+   ],
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "from this server",
+   "msgid": "from this server",
+   "files": [
+    "src/components/ai/key-scope.tsx"
+   ]
+  },
+  {
+   "key": "from you",
+   "msgid": "from you",
+   "files": [
+    "src/components/ai/key-scope.tsx"
+   ]
+  },
+  {
+   "key": "from your account",
+   "msgid": "from your account",
+   "files": [
+    "src/components/ai/key-scope.tsx"
+   ]
+  },
+  {
+   "key": "From your last 30 days, for actions you've used at least 5 times.",
+   "msgid": "From your last 30 days, for actions you've used at least 5 times.",
+   "files": [
+    "src/components/ai/what-uses-ai.tsx"
+   ]
+  },
+  {
+   "key": "from your own use once you've tried it",
+   "msgid": "from your own use once you've tried it",
+   "files": [
+    "src/components/ai/what-uses-ai.tsx"
+   ]
+  },
+  {
+   "key": "Get a Groq key",
+   "msgid": "Get a Groq key",
+   "files": [
+    "src/components/ai/recommended.tsx"
+   ]
+  },
+  {
+   "key": "Google says that on the Gemini API's paid tier it doesn't use your prompts or responses to improve its products, and logs them for a limited time to catch misuse. On the free tier it uses them to improve its products, and people may read them.",
+   "msgid": "Google says that on the Gemini API's paid tier it doesn't use your prompts or responses to improve its products, and logs them for a limited time to catch misuse. On the free tier it uses them to improve its products, and people may read them.",
+   "files": [
+    "src/components/ai/data-use-note.tsx"
+   ]
+  },
+  {
+   "key": "Groq listed it at USD {input} per million input tokens and {output} per million output tokens on {listed}. You can change it in the price table.",
+   "msgid": "Groq listed it at USD {input} per million input tokens and {output} per million output tokens on {listed}. You can change it in the price table.",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Groq says it doesn't keep inference requests by default, may keep logs for up to 30 days to fix failures or investigate abuse, and isn't permitted to train on them without your permission.",
+   "msgid": "Groq says it doesn't keep inference requests by default, may keep logs for up to 30 days to fix failures or investigate abuse, and isn't permitted to train on them without your permission.",
+   "files": [
+    "src/components/ai/data-use-note.tsx"
+   ]
+  },
+  {
+   "key": "Has an image",
+   "msgid": "Has an image",
+   "files": [
+    "src/components/ai/call-filters.tsx"
+   ]
+  },
+  {
+   "key": "Hidden in this location",
+   "msgid": "Hidden in this location",
+   "files": [
+    "src/components/ai/call-detail.tsx",
+    "src/components/device/kept-extras.tsx",
+    "src/components/money/gated.tsx",
+    "src/components/sheet/sheet-view.tsx"
+   ]
+  },
+  {
+   "key": "High",
+   "msgid": "High",
+   "files": [
+    "src/components/ai/advanced.tsx"
+   ]
+  },
+  {
+   "key": "How {name} keeps and uses what it receives is set by its own terms for API customers.",
+   "msgid": "How {name} keeps and uses what it receives is set by its own terms for API customers.",
+   "files": [
+    "src/components/ai/data-use-note.tsx"
+   ]
+  },
+  {
+   "key": "How it went",
+   "msgid": "How it went",
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "Images",
+   "msgid": "Images",
+   "files": [
+    "src/components/ai/call-detail.tsx",
+    "src/components/ai/usage-charts.tsx",
+    "src/components/ai/usage-totals.tsx"
+   ]
+  },
+  {
+   "key": "In Kept's test on {date}, it read receipts, labels and nameplates correctly for the least money of any model measured:",
+   "msgid": "In Kept's test on {date}, it read receipts, labels and nameplates correctly for the least money of any model measured:",
+   "files": [
+    "src/components/ai/recommended.tsx"
+   ]
+  },
+  {
+   "key": "Input {0}, output {1} per million tokens",
+   "msgid": "Input {0}, output {1} per million tokens",
+   "notes": [
+    "placeholder {0}: money(r.inputPerMtok, price.currency)",
+    "placeholder {1}: money(r.outputPerMtok, price.currency)"
+   ],
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Input, per million tokens",
+   "msgid": "Input, per million tokens",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "Inside the account's {0}",
+   "msgid": "Inside the account's {0}",
+   "notes": [
+    "placeholder {0}: money(accountCap.monthlyCap.amount, accountCap.monthlyCap.currency)"
+   ],
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Invalid answer",
+   "msgid": "Invalid answer",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Keep paused",
+   "msgid": "Keep paused",
+   "files": [
+    "src/components/ai/resume-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Kept (background)",
+   "msgid": "Kept (background)",
+   "files": [
+    "src/components/ai/ai-history-row.tsx",
+    "src/components/ai/call-detail.tsx",
+    "src/components/ai/call-filters.tsx",
+    "src/components/ai/call-list.tsx",
+    "src/components/ai/usage-charts.tsx"
+   ]
+  },
+  {
+   "key": "Kept can't tell which provider this key is for. Choose it under Advanced.",
+   "msgid": "Kept can't tell which provider this key is for. Choose it under Advanced.",
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "Kept estimated {0} before sending.",
+   "msgid": "Kept estimated {0} before sending.",
+   "notes": [
+    "placeholder {0}: n(call.tokens.estimate)"
+   ],
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "Kept fills in {0}'s address.",
+   "msgid": "Kept fills in {0}'s address.",
+   "notes": [
+    "placeholder {0}: kindName(kind)"
+   ],
+   "files": [
+    "src/components/ai/advanced.tsx"
+   ]
+  },
+  {
+   "key": "Kept reads the provider from the key. It sends the key to the server once and never shows it again.",
+   "msgid": "Kept reads the provider from the key. It sends the key to the server once and never shows it again.",
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "Key saved",
+   "msgid": "Key saved",
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "Key saved, <0>••••{0}</0>, never shown again",
+   "msgid": "Key saved, <0>••••{0}</0>, never shown again",
+   "notes": [
+    "placeholder {0}: provider.keyHint ?? ''"
+   ],
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "Keyword only (no embeddings model)",
+   "msgid": "Keyword only (no embeddings model)",
+   "files": [
+    "src/components/ai/key-scope.tsx"
+   ]
+  },
+  {
+   "key": "Keyword only (semantic search is off on this server)",
+   "msgid": "Keyword only (semantic search is off on this server)",
+   "files": [
+    "src/components/ai/key-scope.tsx"
+   ]
+  },
+  {
+   "key": "Label or nameplate",
+   "msgid": "Label or nameplate",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Last 3 months",
+   "msgid": "Last 3 months",
+   "files": [
+    "src/components/ai/usage-page.tsx"
+   ]
+  },
+  {
+   "key": "Last month",
+   "msgid": "Last month",
+   "files": [
+    "src/components/ai/usage-page.tsx"
+   ]
+  },
+  {
+   "key": "Limit a person",
+   "msgid": "Limit a person",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Limit an account",
+   "msgid": "Limit an account",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Limit removed",
+   "msgid": "Limit removed",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Limit saved",
+   "msgid": "Limit saved",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Limits",
+   "msgid": "Limits",
+   "files": [
+    "src/components/ai/caps.tsx",
+    "src/components/ai/settings-page.tsx"
+   ]
+  },
+  {
+   "key": "Listed {0}",
+   "msgid": "Listed {0}",
+   "notes": [
+    "placeholder {0}: fmt.dateTime(listing.fetchedAt)"
+   ],
+   "files": [
+    "src/components/ai/model-picker.tsx"
+   ]
+  },
+  {
+   "key": "Looks like a {0} key.",
+   "msgid": "Looks like a {0} key.",
+   "notes": [
+    "placeholder {0}: providerName(detected)"
+   ],
+   "files": [
+    "src/components/ai/paste-key.tsx"
+   ]
+  },
+  {
+   "key": "Low (the default)",
+   "msgid": "Low (the default)",
+   "files": [
+    "src/components/ai/advanced.tsx"
+   ]
+  },
+  {
+   "key": "Me",
+   "msgid": "Me",
+   "files": [
+    "src/components/ai/usage-page.tsx",
+    "src/components/settings-tabs.tsx"
+   ]
+  },
+  {
+   "key": "Measured by Kept on {0} with Groq, <0>{1}</0>",
+   "msgid": "Measured by Kept on {0} with Groq, <0>{1}</0>",
+   "notes": [
+    "placeholder {0}: fmt.day(`${refDate}T12:00:00Z`)",
+    "placeholder {1}: REFERENCE_FIGURES.model"
+   ],
+   "files": [
+    "src/components/ai/what-uses-ai.tsx"
+   ]
+  },
+  {
+   "key": "Medium",
+   "msgid": "Medium",
+   "files": [
+    "src/components/ai/advanced.tsx",
+    "src/components/places/contents-list.tsx",
+    "src/components/tags/tag-page.tsx"
+   ]
+  },
+  {
+   "key": "Meter reading",
+   "msgid": "Meter reading",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Minimal",
+   "msgid": "Minimal",
+   "files": [
+    "src/components/ai/advanced.tsx"
+   ]
+  },
+  {
+   "key": "ai model\u0004Model",
+   "context": "ai model",
+   "msgid": "Model",
+   "files": [
+    "src/components/ai/call-detail.tsx",
+    "src/components/ai/call-filters.tsx",
+    "src/components/ai/prices.tsx",
+    "src/components/ai/usage-page.tsx"
+   ]
+  },
+  {
+   "key": "Model or request id",
+   "msgid": "Model or request id",
+   "files": [
+    "src/components/ai/call-list.tsx"
+   ]
+  },
+  {
+   "key": "Models",
+   "msgid": "Models",
+   "files": [
+    "src/components/ai/advanced.tsx"
+   ]
+  },
+  {
+   "key": "Models saved",
+   "msgid": "Models saved",
+   "files": [
+    "src/components/ai/advanced.tsx"
+   ]
+  },
+  {
+   "key": "Money a month",
+   "msgid": "Money a month",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Monthly caps",
+   "msgid": "Monthly caps",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Monthly limit set",
+   "msgid": "Monthly limit set",
+   "files": [
+    "src/components/ai/cap-suggest.tsx"
+   ]
+  },
+  {
+   "key": "More reasoning can read harder photos, and costs more output tokens.",
+   "msgid": "More reasoning can read harder photos, and costs more output tokens.",
+   "files": [
+    "src/components/ai/advanced.tsx"
+   ]
+  },
+  {
+   "key": "My AI usage",
+   "msgid": "My AI usage",
+   "files": [
+    "src/components/ai/settings-page.tsx"
+   ]
+  },
+  {
+   "key": "Naming…",
+   "msgid": "Naming…",
+   "files": [
+    "src/components/ai/extraction-status.tsx",
+    "src/components/capture/capture-screen.tsx",
+    "src/components/inbox/inbox-list.tsx",
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "New price version",
+   "msgid": "New price version",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "New version",
+   "msgid": "New version",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "No AI calls yet",
+   "msgid": "No AI calls yet",
+   "files": [
+    "src/components/ai/call-list.tsx"
+   ]
+  },
+  {
+   "key": "No budget: the monthly caps above apply.",
+   "msgid": "No budget: the monthly caps above apply.",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "No closer key was set, so it fell back to this one.",
+   "msgid": "No closer key was set, so it fell back to this one.",
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "no cost",
+   "msgid": "no cost",
+   "files": [
+    "src/components/ai/call-list.tsx"
+   ]
+  },
+  {
+   "key": "No limit",
+   "msgid": "No limit",
+   "files": [
+    "src/components/ai/cap-suggest.tsx",
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "No location",
+   "msgid": "No location",
+   "files": [
+    "src/components/ai/usage-charts.tsx",
+    "src/routes/_app/assistant.index.tsx"
+   ]
+  },
+  {
+   "key": "No location, {person}",
+   "msgid": "No location, {person}",
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "No model list",
+   "msgid": "No model list",
+   "files": [
+    "src/components/ai/model-picker.tsx"
+   ]
+  },
+  {
+   "key": "No monthly limit. Set one under Advanced.",
+   "msgid": "No monthly limit. Set one under Advanced.",
+   "files": [
+    "src/components/ai/settings-page.tsx"
+   ]
+  },
+  {
+   "key": "No price for this model, so every call says cost unknown",
+   "msgid": "No price for this model, so every call says cost unknown",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "No price from now",
+   "msgid": "No price from now",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "No prices yet: an instance admin adds them. Until then, cost is unknown.",
+   "msgid": "No prices yet: an instance admin adds them. Until then, cost is unknown.",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "No prices yet. Without one, calls are counted in tokens and their cost is unknown.",
+   "msgid": "No prices yet. Without one, calls are counted in tokens and their cost is unknown.",
+   "files": [
+    "src/components/ai/prices.tsx"
+   ]
+  },
+  {
+   "key": "No Search model is chosen, so search can't match by meaning: \"laptop\" won't find a MacBook Pro. Choose one under Advanced → Models.",
+   "msgid": "No Search model is chosen, so search can't match by meaning: \"laptop\" won't find a MacBook Pro. Choose one under Advanced → Models.",
+   "files": [
+    "src/components/ai/search-by-name.tsx"
+   ]
+  },
+  {
+   "key": "None known",
+   "msgid": "None known",
+   "files": [
+    "src/components/ai/usage-totals.tsx"
+   ]
+  },
+  {
+   "key": "Not sent",
+   "msgid": "Not sent",
+   "files": [
+    "src/components/ai/call-list.tsx"
+   ]
+  },
+  {
+   "key": "Not sent: Kept held it back, so nothing was used.",
+   "msgid": "Not sent: Kept held it back, so nothing was used.",
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "Not set",
+   "msgid": "Not set",
+   "files": [
+    "src/components/ai/key-scope.tsx",
+    "src/components/ops/backup-target-form.tsx",
+    "src/components/places/place-fields.tsx",
+    "src/components/things/secrets.tsx"
+   ]
+  },
+  {
+   "key": "Not set: name things by hand",
+   "msgid": "Not set: name things by hand",
+   "files": [
+    "src/components/ai/key-scope.tsx"
+   ]
+  },
+  {
+   "key": "nothing in the answer could be used",
+   "msgid": "nothing in the answer could be used",
+   "files": [
+    "src/components/ai/labels.ts"
+   ]
+  },
+  {
+   "key": "Nothing is capped unless you choose. At 80% you get a warning; at the limit AI pauses until the 1st, and captures still save.",
+   "msgid": "Nothing is capped unless you choose. At 80% you get a warning; at the limit AI pauses until the 1st, and captures still save.",
+   "files": [
+    "src/components/ai/cap-suggest.tsx"
+   ]
+  },
+  {
+   "key": "Nothing is paused that you can resume.",
+   "msgid": "Nothing is paused that you can resume.",
+   "files": [
+    "src/components/ai/resume-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Nothing is sent to the provider until you resume. Captures still save, and their naming waits.",
+   "msgid": "Nothing is sent to the provider until you resume. Captures still save, and their naming waits.",
+   "files": [
+    "src/components/ai/caps.tsx"
+   ]
+  },
+  {
+   "key": "Nothing: it wasn't sent.",
+   "msgid": "Nothing: it wasn't sent.",
+   "files": [
+    "src/components/ai/call-detail.tsx"
+   ]
+  },
+  {
+   "key": "OK",
+   "msgid": "OK",
+   "files": [
+    "src/components/ai/labels.ts",
+    "src/components/ops/ops-words.ts"
+   ]
+  }
+ ]
+}

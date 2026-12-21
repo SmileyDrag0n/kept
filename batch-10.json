@@ -1,0 +1,2183 @@
+{
+ "batch": "10",
+ "areas": [
+  "src/components/history",
+  "src/components/home",
+  "src/components/import"
+ ],
+ "messages": [
+  {
+   "key": "Started an export",
+   "msgid": "Started an export",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Started an import",
+   "msgid": "Started an import",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Started on an older version anyway",
+   "msgid": "Started on an older version anyway",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Started setting up two-factor",
+   "msgid": "Started setting up two-factor",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Starter schedules added",
+   "msgid": "Starter schedules added",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Starts",
+   "msgid": "Starts",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Stolen",
+   "msgid": "Stolen",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Stopped a scheduled report",
+   "msgid": "Stopped a scheduled report",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Support phone",
+   "msgid": "Support phone",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/registries/registry-edit-sheet.tsx",
+    "src/components/registries/registry-page.tsx"
+   ]
+  },
+  {
+   "key": "Tag added",
+   "msgid": "Tag added",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Tag changed",
+   "msgid": "Tag changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Tag deleted",
+   "msgid": "Tag deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Tag merged",
+   "msgid": "Tag merged",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Taken",
+   "msgid": "Taken",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Taken out of a move",
+   "msgid": "Taken out of a move",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Tax",
+   "msgid": "Tax",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/inbox/receipt-review.tsx",
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Term (months)",
+   "msgid": "Term (months)",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Tested an AI provider",
+   "msgid": "Tested an AI provider",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "That change can't be undone",
+   "msgid": "That change can't be undone",
+   "files": [
+    "src/components/history/undo.ts"
+   ]
+  },
+  {
+   "key": "That was already undone",
+   "msgid": "That was already undone",
+   "files": [
+    "src/components/history/undo.ts"
+   ]
+  },
+  {
+   "key": "the location",
+   "msgid": "the location",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Things moved",
+   "msgid": "Things moved",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Title",
+   "msgid": "Title",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Today, {long}",
+   "msgid": "Today, {long}",
+   "files": [
+    "src/components/history/timeline.tsx",
+    "src/components/ops/backup-runs.tsx"
+   ]
+  },
+  {
+   "key": "Told the owner about a new guest",
+   "msgid": "Told the owner about a new guest",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Took {name} off {host}",
+   "msgid": "Took {name} off {host}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Took {name} off the map",
+   "msgid": "Took {name} off the map",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Trashed {name}",
+   "msgid": "Trashed {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Turned {name}",
+   "msgid": "Turned {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Turned {name} into a box",
+   "msgid": "Turned {name} into a box",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Turned {name} into a place",
+   "msgid": "Turned {name} into a place",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Turned an account back on",
+   "msgid": "Turned an account back on",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Turned an account back on from the command line",
+   "msgid": "Turned an account back on from the command line",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Turned down an app’s request to connect",
+   "msgid": "Turned down an app’s request to connect",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Turned into",
+   "msgid": "Turned into",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Turned off a currency",
+   "msgid": "Turned off a currency",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Turned off an account",
+   "msgid": "Turned off an account",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Turned off an account from the command line",
+   "msgid": "Turned off an account from the command line",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Turned off notifications on a device",
+   "msgid": "Turned off notifications on a device",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Turned off two-factor",
+   "msgid": "Turned off two-factor",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Turned on a currency",
+   "msgid": "Turned on a currency",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Turned on notifications on a device",
+   "msgid": "Turned on notifications on a device",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Turned on two-factor",
+   "msgid": "Turned on two-factor",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Type added",
+   "msgid": "Type added",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Type changed",
+   "msgid": "Type changed",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/things/retype-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Type customised",
+   "msgid": "Type customised",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Type deleted",
+   "msgid": "Type deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Type merged",
+   "msgid": "Type merged",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Undid a capture",
+   "msgid": "Undid a capture",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Undid a change to {name}",
+   "msgid": "Undid a change to {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Undo it from the history when you're back online.",
+   "msgid": "Undo it from the history when you're back online.",
+   "files": [
+    "src/components/history/undo.ts"
+   ]
+  },
+  {
+   "key": "Undo needs a connection",
+   "msgid": "Undo needs a connection",
+   "files": [
+    "src/components/history/undo.ts"
+   ]
+  },
+  {
+   "key": "Undo: {summary}",
+   "msgid": "Undo: {summary}",
+   "files": [
+    "src/components/history/timeline.tsx"
+   ]
+  },
+  {
+   "key": "Unit price",
+   "msgid": "Unit price",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Unlinked {name}",
+   "msgid": "Unlinked {name}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Unlinked an outside sign-in",
+   "msgid": "Unlinked an outside sign-in",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Unlinked from a purchase",
+   "msgid": "Unlinked from a purchase",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Uploaded a file to import",
+   "msgid": "Uploaded a file to import",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Uploaded an archive to import",
+   "msgid": "Uploaded an archive to import",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Used {name} in a service of {service}",
+   "msgid": "Used {name} in a service of {service}",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Valuation added",
+   "msgid": "Valuation added",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "Valuation changed",
+   "msgid": "Valuation changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Valuation deleted",
+   "msgid": "Valuation deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Value",
+   "msgid": "Value",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/label-webhook/connection-settings.tsx",
+    "src/components/money/value-section.tsx",
+    "src/components/things/thing-screen.tsx"
+   ]
+  },
+  {
+   "key": "Valued on",
+   "msgid": "Valued on",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/money/value-section.tsx"
+   ]
+  },
+  {
+   "key": "Vendor added",
+   "msgid": "Vendor added",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Vendor changed",
+   "msgid": "Vendor changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Vendor deleted",
+   "msgid": "Vendor deleted",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Vendor merged",
+   "msgid": "Vendor merged",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Warranty added",
+   "msgid": "Warranty added",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Warranty changed",
+   "msgid": "Warranty changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Warranty claims page",
+   "msgid": "Warranty claims page",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Warranty removed",
+   "msgid": "Warranty removed",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Webhook added",
+   "msgid": "Webhook added",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Webhook changed",
+   "msgid": "Webhook changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Webhook removed",
+   "msgid": "Webhook removed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Webhook secret replaced",
+   "msgid": "Webhook secret replaced",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Website",
+   "msgid": "Website",
+   "files": [
+    "src/components/history/labels.ts",
+    "src/components/registries/registry-edit-sheet.tsx",
+    "src/components/registries/registry-page.tsx"
+   ]
+  },
+  {
+   "key": "What to track changed",
+   "msgid": "What to track changed",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Where it came from",
+   "msgid": "Where it came from",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Whole instance exported",
+   "msgid": "Whole instance exported",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Why it needs a look",
+   "msgid": "Why it needs a look",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "With photos",
+   "msgid": "With photos",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Worked out AI costs again with new prices",
+   "msgid": "Worked out AI costs again with new prices",
+   "files": [
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "yes",
+   "msgid": "yes",
+   "files": [
+    "src/components/history/timeline.tsx"
+   ]
+  },
+  {
+   "key": "Yesterday, {long}",
+   "msgid": "Yesterday, {long}",
+   "files": [
+    "src/components/history/timeline.tsx",
+    "src/components/ops/backup-runs.tsx"
+   ]
+  },
+  {
+   "key": "{count} due",
+   "msgid": "{count} due",
+   "files": [
+    "src/components/home/location-card.tsx"
+   ]
+  },
+  {
+   "key": "{count} expiring",
+   "msgid": "{count} expiring",
+   "files": [
+    "src/components/home/location-card.tsx"
+   ]
+  },
+  {
+   "key": "{count} lent out",
+   "msgid": "{count} lent out",
+   "files": [
+    "src/components/home/location-card.tsx"
+   ]
+  },
+  {
+   "key": "{count} low",
+   "msgid": "{count} low",
+   "files": [
+    "src/components/home/location-card.tsx"
+   ]
+  },
+  {
+   "key": "{count} of {total} things have a value",
+   "msgid": "{count} of {total} things have a value",
+   "files": [
+    "src/components/home/insights-teaser.tsx"
+   ]
+  },
+  {
+   "key": "{count} overdue",
+   "msgid": "{count} overdue",
+   "files": [
+    "src/components/home/location-card.tsx"
+   ]
+  },
+  {
+   "key": "{count} uncertain",
+   "msgid": "{count} uncertain",
+   "files": [
+    "src/components/home/location-card.tsx"
+   ]
+  },
+  {
+   "key": "{done} of {total} done",
+   "msgid": "{done} of {total} done",
+   "files": [
+    "src/components/home/checklist.tsx",
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "{late, plural, one {# day late} other {# days late}}",
+   "msgid": "{late, plural, one {# day late} other {# days late}}",
+   "files": [
+    "src/components/home/attention.tsx"
+   ],
+   "ukStructure": "{late, plural, one {із запізненням # день} few {із запізненням # дні} many {із запізненням # днів} other {із запізненням # дні}}"
+  },
+  {
+   "key": "{left} left, keep {keep}",
+   "msgid": "{left} left, keep {keep}",
+   "files": [
+    "src/components/home/attention.tsx"
+   ]
+  },
+  {
+   "key": "{n, plural, one {# reading needs a look} other {# readings need a look}}",
+   "msgid": "{n, plural, one {# reading needs a look} other {# readings need a look}}",
+   "files": [
+    "src/components/home/recent-activity.tsx"
+   ],
+   "ukStructure": "{n, plural, one {# показник потребує уваги} few {# показники потребують уваги} many {# показників потребують уваги} other {# показники потребують уваги}}"
+  },
+  {
+   "key": "{name}, with {person}",
+   "msgid": "{name}, with {person}",
+   "files": [
+    "src/components/home/attention.tsx"
+   ]
+  },
+  {
+   "key": "{places, plural, one {# place} other {# places}}",
+   "msgid": "{places, plural, one {# place} other {# places}}",
+   "files": [
+    "src/components/home/location-card.tsx",
+    "src/components/places/rows.tsx"
+   ],
+   "ukStructure": "{places, plural, one {# місце} few {# місця} many {# місць} other {# місця}}"
+  },
+  {
+   "key": "{unplaced, plural, one {# thing needs a place} other {# things need a place}}",
+   "msgid": "{unplaced, plural, one {# thing needs a place} other {# things need a place}}",
+   "files": [
+    "src/components/home/location-card.tsx"
+   ],
+   "ukStructure": "{unplaced, plural, one {# річ потребує місця} few {# речі потребують місця} many {# речей потребують місця} other {# речі потребують місця}}"
+  },
+  {
+   "key": "<0>{value}</0> value",
+   "msgid": "<0>{value}</0> value",
+   "files": [
+    "src/components/home/location-card.tsx"
+   ]
+  },
+  {
+   "key": "A few you'd hate to lose track of: a charger, the drill, the passports.",
+   "msgid": "A few you'd hate to lose track of: a charger, the drill, the passports.",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "A link or a QR code; nobody needs email.",
+   "msgid": "A link or a QR code; nobody needs email.",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Add 3 things",
+   "msgid": "Add 3 things",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Add a thing",
+   "msgid": "Add a thing",
+   "files": [
+    "src/components/home/shortcuts.tsx",
+    "src/components/search/palette.tsx",
+    "src/components/things/contents.tsx",
+    "src/components/things/create-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Added",
+   "msgid": "Added",
+   "files": [
+    "src/components/home/recent-activity.tsx",
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Added 3 things",
+   "msgid": "Added 3 things",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "All activity",
+   "msgid": "All activity",
+   "files": [
+    "src/components/home/recent-activity.tsx"
+   ]
+  },
+  {
+   "key": "Amounts leave out {names}: money is hidden from you there.",
+   "msgid": "Amounts leave out {names}: money is hidden from you there.",
+   "files": [
+    "src/components/home/insights-teaser.tsx",
+    "src/components/insights/insights-screen.tsx"
+   ]
+  },
+  {
+   "key": "Android",
+   "msgid": "Android",
+   "files": [
+    "src/components/home/install-sheet.tsx",
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "Any provider that offers SMTP works, such as your email provider's app password or a sending service. Admin → Status shows Sending once it's on.",
+   "msgid": "Any provider that offers SMTP works, such as your email provider's app password or a sending service. Admin → Status shows Sending once it's on.",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Borrowed in",
+   "msgid": "Borrowed in",
+   "files": [
+    "src/components/home/attention.tsx"
+   ]
+  },
+  {
+   "key": "Browsers only allow the camera, installing the app, push notifications and location on a secure address. Two ways to get one:",
+   "msgid": "Browsers only allow the camera, installing the app, push notifications and location on a secure address. Two ways to get one:",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Checked",
+   "msgid": "Checked",
+   "files": [
+    "src/components/home/recent-activity.tsx",
+    "src/components/import/upload-step.tsx"
+   ]
+  },
+  {
+   "key": "Computer",
+   "msgid": "Computer",
+   "files": [
+    "src/components/home/install-sheet.tsx",
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "Connect an AI provider",
+   "msgid": "Connect an AI provider",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Connected AI",
+   "msgid": "Connected AI",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Create",
+   "msgid": "Create",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Create your first home",
+   "msgid": "Create your first home",
+   "files": [
+    "src/components/home/checklist.tsx",
+    "src/routes/_app/index.tsx"
+   ]
+  },
+  {
+   "key": "Created {created}",
+   "msgid": "Created {created}",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Created a home",
+   "msgid": "Created a home",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Device",
+   "msgid": "Device",
+   "files": [
+    "src/components/home/install-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Finding things with a meter",
+   "msgid": "Finding things with a meter",
+   "files": [
+    "src/components/home/quick-log.tsx"
+   ]
+  },
+  {
+   "key": "Get started",
+   "msgid": "Get started",
+   "files": [
+    "src/components/home/checklist.tsx",
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "Hide Get started for good",
+   "msgid": "Hide Get started for good",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "How",
+   "msgid": "How",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "In Chrome or Edge, click the install icon at the end of the address bar, or open the menu and choose <0>Install Kept</0>.",
+   "msgid": "In Chrome or Edge, click the install icon at the end of the address bar, or open the menu and choose <0>Install Kept</0>.",
+   "files": [
+    "src/components/home/install-sheet.tsx"
+   ]
+  },
+  {
+   "key": "In Safari on a Mac, choose <0>File › Add to Dock</0>.",
+   "msgid": "In Safari on a Mac, choose <0>File › Add to Dock</0>.",
+   "files": [
+    "src/components/home/install-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Install Kept",
+   "msgid": "Install Kept",
+   "files": [
+    "src/components/home/install-sheet.tsx",
+    "src/try/banner.tsx"
+   ]
+  },
+  {
+   "key": "Install Kept on your phone",
+   "msgid": "Install Kept on your phone",
+   "files": [
+    "src/components/home/install-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Install on your phone",
+   "msgid": "Install on your phone",
+   "files": [
+    "src/components/home/checklist.tsx",
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "Installed on your phone",
+   "msgid": "Installed on your phone",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Invite someone",
+   "msgid": "Invite someone",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Invited someone",
+   "msgid": "Invited someone",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "iPhone doesn't let web apps appear in the Share sheet. To add a receipt from another app, save it, then use Gallery in Capture.",
+   "msgid": "iPhone doesn't let web apps appear in the Share sheet. To add a receipt from another app, save it, then use Gallery in Capture.",
+   "files": [
+    "src/components/home/install-sheet.tsx"
+   ]
+  },
+  {
+   "key": "iPhone, iPad",
+   "msgid": "iPhone, iPad",
+   "files": [
+    "src/components/home/install-sheet.tsx",
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "Joined {joinedName}",
+   "msgid": "Joined {joinedName}",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Last read <0>{0} {1}</0>, {2}",
+   "msgid": "Last read <0>{0} {1}</0>, {2}",
+   "notes": [
+    "placeholder {0}: fmt.num(Number(x.meter.latest.value))",
+    "placeholder {1}: unitOf(x.meter.unit)",
+    "placeholder {2}: fmt.day(x.meter.latest.takenAt)"
+   ],
+   "files": [
+    "src/components/home/quick-log.tsx"
+   ]
+  },
+  {
+   "key": "last seen {day}",
+   "msgid": "last seen {day}",
+   "files": [
+    "src/components/home/attention.tsx"
+   ]
+  },
+  {
+   "key": "Leaves out {off}: Money is off there.",
+   "msgid": "Leaves out {off}: Money is off there.",
+   "files": [
+    "src/components/home/insights-teaser.tsx"
+   ]
+  },
+  {
+   "key": "Log a reading",
+   "msgid": "Log a reading",
+   "files": [
+    "src/components/home/quick-log.tsx",
+    "src/components/home/shortcuts.tsx",
+    "src/components/readings/log-reading-sheet.tsx",
+    "src/components/things/meters-section.tsx",
+    "src/components/vehicles/overview.tsx",
+    "src/components/vehicles/readings-tab.tsx"
+   ]
+  },
+  {
+   "key": "Long unseen",
+   "msgid": "Long unseen",
+   "files": [
+    "src/components/home/attention.tsx"
+   ]
+  },
+  {
+   "key": "Low stock",
+   "msgid": "Low stock",
+   "files": [
+    "src/components/home/attention.tsx",
+    "src/components/notifications/settings/kinds.tsx",
+    "src/graph/words.ts",
+    "src/map/map-view.tsx",
+    "src/map/whats-in.tsx"
+   ]
+  },
+  {
+   "key": "Map",
+   "msgid": "Map",
+   "files": [
+    "src/components/home/location-card.tsx",
+    "src/components/places/contents-list.tsx",
+    "src/components/sheet/sheet-view.tsx",
+    "src/map/remembered.tsx"
+   ]
+  },
+  {
+   "key": "Moved",
+   "msgid": "Moved",
+   "files": [
+    "src/components/home/recent-activity.tsx",
+    "src/components/things/move-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Needs HTTPS first",
+   "msgid": "Needs HTTPS first",
+   "files": [
+    "src/components/home/install-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Next: <0>{title}</0>",
+   "msgid": "Next: <0>{title}</0>",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "No readings yet",
+   "msgid": "No readings yet",
+   "files": [
+    "src/components/home/quick-log.tsx",
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "No rooms",
+   "msgid": "No rooms",
+   "files": [
+    "src/components/home/location-card.tsx"
+   ]
+  },
+  {
+   "key": "Not done yet",
+   "msgid": "Not done yet",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Nothing added yet.",
+   "msgid": "Nothing added yet.",
+   "files": [
+    "src/components/home/recent-activity.tsx"
+   ]
+  },
+  {
+   "key": "Nothing checked yet.",
+   "msgid": "Nothing checked yet.",
+   "files": [
+    "src/components/home/recent-activity.tsx"
+   ]
+  },
+  {
+   "key": "Nothing moved yet.",
+   "msgid": "Nothing moved yet.",
+   "files": [
+    "src/components/home/recent-activity.tsx"
+   ]
+  },
+  {
+   "key": "Nothing on this phone has a meter yet",
+   "msgid": "Nothing on this phone has a meter yet",
+   "files": [
+    "src/components/home/quick-log.tsx"
+   ]
+  },
+  {
+   "key": "Nothing yet. What you add, move and check shows here.",
+   "msgid": "Nothing yet. What you add, move and check shows here.",
+   "files": [
+    "src/components/home/recent-activity.tsx"
+   ]
+  },
+  {
+   "key": "On iPhone, notifications only reach Kept once it's on your Home Screen. Until then, reminders can come by email.",
+   "msgid": "On iPhone, notifications only reach Kept once it's on your Home Screen. Until then, reminders can come by email.",
+   "files": [
+    "src/components/home/install-sheet.tsx"
+   ]
+  },
+  {
+   "key": "On iPhone, reminders only reach the installed app.",
+   "msgid": "On iPhone, reminders only reach the installed app.",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Only you, nothing yet. Captures with no location land here",
+   "msgid": "Only you, nothing yet. Captures with no location land here",
+   "files": [
+    "src/components/home/location-card.tsx"
+   ]
+  },
+  {
+   "key": "Open Kept from its new icon.",
+   "msgid": "Open Kept from its new icon.",
+   "files": [
+    "src/components/home/install-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Open Kept once while online, so this phone has your things and their meters.",
+   "msgid": "Open Kept once while online, so this phone has your things and their meters.",
+   "files": [
+    "src/components/home/quick-log.tsx"
+   ]
+  },
+  {
+   "key": "Open the browser's menu (the three dots).",
+   "msgid": "Open the browser's menu (the three dots).",
+   "files": [
+    "src/components/home/install-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Or reach Kept through Tailscale and turn on HTTPS for your tailnet; the address ends in <0>.ts.net</0>.",
+   "msgid": "Or reach Kept through Tailscale and turn on HTTPS for your tailnet; the address ends in <0>.ts.net</0>.",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Over plain HTTP, phones block the camera, installing Kept, push notifications and location.",
+   "msgid": "Over plain HTTP, phones block the camera, installing Kept, push notifications and location.",
+   "files": [
+    "src/components/home/checklist.tsx",
+    "src/components/location-position.tsx"
+   ]
+  },
+  {
+   "key": "Over plain HTTP, phones won't install Kept. Put Kept on HTTPS first.",
+   "msgid": "Over plain HTTP, phones won't install Kept. Put Kept on HTTPS first.",
+   "files": [
+    "src/components/home/install-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Photos to review",
+   "msgid": "Photos to review",
+   "files": [
+    "src/components/home/recent-activity.tsx"
+   ]
+  },
+  {
+   "key": "Print your first label",
+   "msgid": "Print your first label",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Printed a label",
+   "msgid": "Printed a label",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Put Kept on HTTPS",
+   "msgid": "Put Kept on HTTPS",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Reads receipts and suggests details for you to confirm.",
+   "msgid": "Reads receipts and suggests details for you to confirm.",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Recent activity",
+   "msgid": "Recent activity",
+   "files": [
+    "src/components/home/recent-activity.tsx"
+   ]
+  },
+  {
+   "key": "Reminders need the installed app",
+   "msgid": "Reminders need the installed app",
+   "files": [
+    "src/components/home/install-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Rooms and spots come from its template; change them any time.",
+   "msgid": "Rooms and spots come from its template; change them any time.",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Scroll the list and tap <0>Add to Home Screen</0>.",
+   "msgid": "Scroll the list and tap <0>Add to Home Screen</0>.",
+   "files": [
+    "src/components/home/install-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Set these where Kept's other settings live (the .env file with Docker Compose; with the Helm chart, the URL in the secret named by smtp.existingSecret and the sender in smtp.from), then restart Kept:",
+   "msgid": "Set these where Kept's other settings live (the .env file with Docker Compose; with the Helm chart, the URL in the secret named by smtp.existingSecret and the sender in smtp.from), then restart Kept:",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Set up email",
+   "msgid": "Set up email",
+   "files": [
+    "src/components/home/checklist.tsx",
+    "src/components/reports/print-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Shortcuts",
+   "msgid": "Shortcuts",
+   "files": [
+    "src/components/home/shortcuts.tsx"
+   ]
+  },
+  {
+   "key": "Spent on things, {year} so far",
+   "msgid": "Spent on things, {year} so far",
+   "files": [
+    "src/components/home/insights-teaser.tsx"
+   ]
+  },
+  {
+   "key": "Start Kept's Compose file with the <0>https</0> profile. It adds a reverse proxy that gets a certificate for your domain.",
+   "msgid": "Start Kept's Compose file with the <0>https</0> profile. It adds a reverse proxy that gets a certificate for your domain.",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Staying on my home network",
+   "msgid": "Staying on my home network",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Stick it on a box, then scan it to see what's inside.",
+   "msgid": "Stick it on a box, then scan it to see what's inside.",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Tap <0>Add</0>, then open Kept from its new icon.",
+   "msgid": "Tap <0>Add</0>, then open Kept from its new icon.",
+   "files": [
+    "src/components/home/install-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Tap <0>Install app</0>, or <1>Add to Home screen</1>.",
+   "msgid": "Tap <0>Install app</0>, or <1>Add to Home screen</1>.",
+   "files": [
+    "src/components/home/install-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Tap <0>Share</0> <1/> in Safari's toolbar.",
+   "msgid": "Tap <0>Share</0> <1/> in Safari's toolbar.",
+   "files": [
+    "src/components/home/install-sheet.tsx"
+   ]
+  },
+  {
+   "key": "the sender, for example <0>Kept <kept@example.org></0>",
+   "msgid": "the sender, for example <0>Kept <kept@example.org></0>",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "Then set KEPT_PUBLIC_URL to the https address and restart Kept.",
+   "msgid": "Then set KEPT_PUBLIC_URL to the https address and restart Kept.",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "This step ticks itself the first time you open Kept from its icon.",
+   "msgid": "This step ticks itself the first time you open Kept from its icon.",
+   "files": [
+    "src/components/home/install-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Uncertain",
+   "msgid": "Uncertain",
+   "files": [
+    "src/components/home/attention.tsx"
+   ]
+  },
+  {
+   "key": "Value of what you own",
+   "msgid": "Value of what you own",
+   "files": [
+    "src/components/home/insights-teaser.tsx"
+   ]
+  },
+  {
+   "key": "What did you read?",
+   "msgid": "What did you read?",
+   "files": [
+    "src/components/home/quick-log.tsx"
+   ]
+  },
+  {
+   "key": "Without it, Kept sends no sign-in links, password resets, email invites or reminders.",
+   "msgid": "Without it, Kept sends no sign-in links, password resets, email invites or reminders.",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "your mail server, for example <0>smtps://user:password@smtp.example.org:465</0>",
+   "msgid": "your mail server, for example <0>smtps://user:password@smtp.example.org:465</0>",
+   "files": [
+    "src/components/home/checklist.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# item} other {# items}}",
+   "msgid": "{0, plural, one {# item} other {# items}}",
+   "notes": [
+    "placeholder {0}: b.items",
+    "placeholder {0}: y.items"
+   ],
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# елемент} few {# елементи} many {# елементів} other {# елементи}}"
+  },
+  {
+   "key": "{0, plural, one {# thing} other {# things}}, {1, plural, one {# place} other {# places}} and {files, plural, one {# file} other {# files}}.",
+   "msgid": "{0, plural, one {# thing} other {# things}}, {1, plural, one {# place} other {# places}} and {files, plural, one {# file} other {# files}}.",
+   "notes": [
+    "placeholder {0}: s.things",
+    "placeholder {1}: s.places"
+   ],
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# річ} few {# речі} many {# речей} other {# речі}}, {1, plural, one {# місце} few {# місця} many {# місць} other {# місця}} та {files, plural, one {# файл} few {# файли} many {# файлів} other {# файли}}."
+  },
+  {
+   "key": "{0, plural, one {Archive the # thing that had quantity 0 in Homebox} other {Archive the # things that had quantity 0 in Homebox}}",
+   "msgid": "{0, plural, one {Archive the # thing that had quantity 0 in Homebox} other {Archive the # things that had quantity 0 in Homebox}}",
+   "notes": [
+    "placeholder {0}: plan.zero.length"
+   ],
+   "files": [
+    "src/components/import/repair.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Архівувати # річ, що мала кількість 0 у Homebox} few {Архівувати # речі, що мали кількість 0 у Homebox} many {Архівувати # речей, що мали кількість 0 у Homebox} other {Архівувати # речі, що мали кількість 0 у Homebox}}"
+  },
+  {
+   "key": "{0, plural, one {attachment in it} other {attachments in it}}",
+   "msgid": "{0, plural, one {attachment in it} other {attachments in it}}",
+   "notes": [
+    "placeholder {0}: c.attachments"
+   ],
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ],
+   "ukStructure": "{0, plural, one {вкладення в ньому} few {вкладення в ньому} many {вкладень у ньому} other {вкладення в ньому}}"
+  },
+  {
+   "key": "{0, plural, one {event in the history} other {events in the history}}",
+   "msgid": "{0, plural, one {event in the history} other {events in the history}}",
+   "notes": [
+    "placeholder {0}: n('history')"
+   ],
+   "files": [
+    "src/components/import/kept-choices.tsx"
+   ],
+   "ukStructure": "{0, plural, one {подія в історії} few {події в історії} many {подій в історії} other {події в історії}}"
+  },
+  {
+   "key": "{0, plural, one {file in it} other {files in it}}",
+   "msgid": "{0, plural, one {file in it} other {files in it}}",
+   "notes": [
+    "placeholder {0}: n('files')"
+   ],
+   "files": [
+    "src/components/import/kept-choices.tsx"
+   ],
+   "ukStructure": "{0, plural, one {файл у ньому} few {файли в ньому} many {файлів у ньому} other {файли в ньому}}"
+  },
+  {
+   "key": "{0, plural, one {history event} other {history events}}",
+   "msgid": "{0, plural, one {history event} other {history events}}",
+   "notes": [
+    "placeholder {0}: s.history"
+   ],
+   "files": [
+    "src/components/import/entity-report.tsx"
+   ],
+   "ukStructure": "{0, plural, one {подія історії} few {події історії} many {подій історії} other {події історії}}"
+  },
+  {
+   "key": "{0, plural, one {item or location} other {items and locations}}",
+   "msgid": "{0, plural, one {item or location} other {items and locations}}",
+   "notes": [
+    "placeholder {0}: c.entities"
+   ],
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ],
+   "ukStructure": "{0, plural, one {елемент або локація} few {елементи та локації} many {елементів та локацій} other {елементи та локації}}"
+  },
+  {
+   "key": "{0, plural, one {label kept as printed} other {labels kept as printed}}",
+   "msgid": "{0, plural, one {label kept as printed} other {labels kept as printed}}",
+   "notes": [
+    "placeholder {0}: s.codesAdopted"
+   ],
+   "files": [
+    "src/components/import/entity-report.tsx"
+   ],
+   "ukStructure": "{0, plural, one {етикетка збережена як надрукована} few {етикетки збережені як надруковані} many {етикеток збережено як надруковані} other {етикетки збережені як надруковані}}"
+  },
+  {
+   "key": "{0, plural, one {label with a new code (the old one still opens it)} other {labels with a new code (the old ones still open them)}}",
+   "msgid": "{0, plural, one {label with a new code (the old one still opens it)} other {labels with a new code (the old ones still open them)}}",
+   "notes": [
+    "placeholder {0}: s.codesReissued"
+   ],
+   "files": [
+    "src/components/import/entity-report.tsx"
+   ],
+   "ukStructure": "{0, plural, one {етикетка з новим кодом (стара все ще відкриває її)} few {етикетки з новим кодом (старі все ще відкривають їх)} many {етикеток з новим кодом (старі все ще відкривають їх)} other {етикетки з новим кодом (старі все ще відкривають їх)}}"
+  },
+  {
+   "key": "{0, plural, one {maintenance entry} other {maintenance entries}}",
+   "msgid": "{0, plural, one {maintenance entry} other {maintenance entries}}",
+   "notes": [
+    "placeholder {0}: c.maintenance"
+   ],
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ],
+   "ukStructure": "{0, plural, one {запис обслуговування} few {записи обслуговування} many {записів обслуговування} other {записи обслуговування}}"
+  },
+  {
+   "key": "{0, plural, one {Make # type an ordinary type again} other {Make # types ordinary types again}}",
+   "msgid": "{0, plural, one {Make # type an ordinary type again} other {Make # types ordinary types again}}",
+   "notes": [
+    "placeholder {0}: plan.containerTypes.length"
+   ],
+   "files": [
+    "src/components/import/repair.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Зробити # тип звичайним знову} few {Зробити # типи звичайними знову} many {Зробити # типів звичайними знову} other {Зробити # типи звичайними знову}}"
+  },
+  {
+   "key": "{0, plural, one {old label kept} other {old labels kept}}",
+   "msgid": "{0, plural, one {old label kept} other {old labels kept}}",
+   "notes": [
+    "placeholder {0}: s.legacyCodes"
+   ],
+   "files": [
+    "src/components/import/entity-report.tsx"
+   ],
+   "ukStructure": "{0, plural, one {стара етикетка збережена} few {старі етикетки збережені} many {старих етикеток збережено} other {старі етикетки збережені}}"
+  },
+  {
+   "key": "{0, plural, one {on # item} other {on # items}}",
+   "msgid": "{0, plural, one {on # item} other {on # items}}",
+   "notes": [
+    "placeholder {0}: field.items"
+   ],
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ],
+   "ukStructure": "{0, plural, one {на # елементі} few {на # елементах} many {на # елементах} other {на # елементах}}"
+  },
+  {
+   "key": "{0, plural, one {own code} other {own codes}}",
+   "msgid": "{0, plural, one {own code} other {own codes}}",
+   "notes": [
+    "placeholder {0}: summary.legacyCodes"
+   ],
+   "files": [
+    "src/components/import/report-step.tsx"
+   ],
+   "ukStructure": "{0, plural, one {власний код} few {власні коди} many {власних кодів} other {власні коди}}"
+  },
+  {
+   "key": "{0, plural, one {photo or file} other {photos and files}}",
+   "msgid": "{0, plural, one {photo or file} other {photos and files}}",
+   "notes": [
+    "placeholder {0}: s.attachments",
+    "placeholder {0}: s.files"
+   ],
+   "files": [
+    "src/components/import/entity-report.tsx"
+   ],
+   "ukStructure": "{0, plural, one {фото або файл} few {фото та файли} many {фото та файлів} other {фото та файли}}"
+  },
+  {
+   "key": "{0, plural, one {place in it} other {places in it}}",
+   "msgid": "{0, plural, one {place in it} other {places in it}}",
+   "notes": [
+    "placeholder {0}: n('places')"
+   ],
+   "files": [
+    "src/components/import/kept-choices.tsx"
+   ],
+   "ukStructure": "{0, plural, one {місце в ньому} few {місця в ньому} many {місць у ньому} other {місця в ньому}}"
+  },
+  {
+   "key": "{0, plural, one {place to make} other {places to make}}",
+   "msgid": "{0, plural, one {place to make} other {places to make}}",
+   "notes": [
+    "placeholder {0}: s.places",
+    "placeholder {0}: summary.places"
+   ],
+   "files": [
+    "src/components/import/entity-report.tsx",
+    "src/components/import/report-step.tsx"
+   ],
+   "ukStructure": "{0, plural, one {місце для створення} few {місця для створення} many {місць для створення} other {місця для створення}}"
+  },
+  {
+   "key": "{0, plural, one {purchase to record} other {purchases to record}}",
+   "msgid": "{0, plural, one {purchase to record} other {purchases to record}}",
+   "notes": [
+    "placeholder {0}: s.purchases",
+    "placeholder {0}: summary.purchases"
+   ],
+   "files": [
+    "src/components/import/entity-report.tsx",
+    "src/components/import/report-step.tsx"
+   ],
+   "ukStructure": "{0, plural, one {покупка для запису} few {покупки для запису} many {покупок для запису} other {покупки для запису}}"
+  },
+  {
+   "key": "{0, plural, one {Put the # thing marked sold on a date alone back in use} other {Put the # things marked sold on a date alone back in use}}",
+   "msgid": "{0, plural, one {Put the # thing marked sold on a date alone back in use} other {Put the # things marked sold on a date alone back in use}}",
+   "notes": [
+    "placeholder {0}: plan.sold.length"
+   ],
+   "files": [
+    "src/components/import/repair.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Повернути # річ, позначену як продана лише датою, у використання} few {Повернути # речі, позначені як продані лише датою, у використання} many {Повернути # речей, позначених як продані лише датою, у використання} other {Повернути # речі, позначені як продані лише датою, у використання}}"
+  },
+  {
+   "key": "{0, plural, one {row skipped} other {rows skipped}}",
+   "msgid": "{0, plural, one {row skipped} other {rows skipped}}",
+   "notes": [
+    "placeholder {0}: summary.skipped"
+   ],
+   "files": [
+    "src/components/import/report-step.tsx"
+   ],
+   "ukStructure": "{0, plural, one {рядок пропущено} few {рядки пропущено} many {рядків пропущено} other {рядки пропущено}}"
+  },
+  {
+   "key": "{0, plural, one {row with cells kept as text} other {rows with cells kept as text}}",
+   "msgid": "{0, plural, one {row with cells kept as text} other {rows with cells kept as text}}",
+   "notes": [
+    "placeholder {0}: summary.asText"
+   ],
+   "files": [
+    "src/components/import/report-step.tsx"
+   ],
+   "ukStructure": "{0, plural, one {рядок із комірками, збереженими як текст} few {рядки з комірками, збереженими як текст} many {рядків із комірками, збереженими як текст} other {рядки з комірками, збереженими як текст}}"
+  },
+  {
+   "key": "{0, plural, one {secret to bring over} other {secrets to bring over}}",
+   "msgid": "{0, plural, one {secret to bring over} other {secrets to bring over}}",
+   "notes": [
+    "placeholder {0}: s.secrets"
+   ],
+   "files": [
+    "src/components/import/entity-report.tsx"
+   ],
+   "ukStructure": "{0, plural, one {секрет для перенесення} few {секрети для перенесення} many {секретів для перенесення} other {секрети для перенесення}}"
+  },
+  {
+   "key": "{0, plural, one {secret value left out of the export} other {secret values left out of the export}}",
+   "msgid": "{0, plural, one {secret value left out of the export} other {secret values left out of the export}}",
+   "notes": [
+    "placeholder {0}: s.secretsWithheld ?? 0"
+   ],
+   "files": [
+    "src/components/import/entity-report.tsx"
+   ],
+   "ukStructure": "{0, plural, one {секретне значення не ввійшло в експорт} few {секретні значення не ввійшли в експорт} many {секретних значень не ввійшло в експорт} other {секретні значення не ввійшли в експорт}}"
+  },
+  {
+   "key": "{0, plural, one {service to add} other {services to add}}",
+   "msgid": "{0, plural, one {service to add} other {services to add}}",
+   "notes": [
+    "placeholder {0}: s.services"
+   ],
+   "files": [
+    "src/components/import/entity-report.tsx"
+   ],
+   "ukStructure": "{0, plural, one {сервісне обслуговування для додавання} few {сервісні обслуговування для додавання} many {сервісних обслуговувань для додавання} other {сервісні обслуговування для додавання}}"
+  },
+  {
+   "key": "{0, plural, one {tag in it} other {tags in it}}",
+   "msgid": "{0, plural, one {tag in it} other {tags in it}}",
+   "notes": [
+    "placeholder {0}: c.tags"
+   ],
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ],
+   "ukStructure": "{0, plural, one {тег у ньому} few {теги в ньому} many {тегів у ньому} other {теги в ньому}}"
+  },
+  {
+   "key": "{0, plural, one {thing in it} other {things in it}}",
+   "msgid": "{0, plural, one {thing in it} other {things in it}}",
+   "notes": [
+    "placeholder {0}: n('things')"
+   ],
+   "files": [
+    "src/components/import/kept-choices.tsx"
+   ],
+   "ukStructure": "{0, plural, one {річ у ньому} few {речі в ньому} many {речей у ньому} other {речі в ньому}}"
+  },
+  {
+   "key": "{0, plural, one {thing to add} other {things to add}}",
+   "msgid": "{0, plural, one {thing to add} other {things to add}}",
+   "notes": [
+    "placeholder {0}: s.things",
+    "placeholder {0}: summary.things"
+   ],
+   "files": [
+    "src/components/import/entity-report.tsx",
+    "src/components/import/report-step.tsx"
+   ],
+   "ukStructure": "{0, plural, one {річ для додавання} few {речі для додавання} many {речей для додавання} other {речі для додавання}}"
+  },
+  {
+   "key": "{0, plural, one {type to add} other {types to add}}",
+   "msgid": "{0, plural, one {type to add} other {types to add}}",
+   "notes": [
+    "placeholder {0}: s.types"
+   ],
+   "files": [
+    "src/components/import/entity-report.tsx"
+   ],
+   "ukStructure": "{0, plural, one {тип для додавання} few {типи для додавання} many {типів для додавання} other {типи для додавання}}"
+  },
+  {
+   "key": "{0, plural, one {warranty to add} other {warranties to add}}",
+   "msgid": "{0, plural, one {warranty to add} other {warranties to add}}",
+   "notes": [
+    "placeholder {0}: s.warranties"
+   ],
+   "files": [
+    "src/components/import/entity-report.tsx"
+   ],
+   "ukStructure": "{0, plural, one {гарантія для додавання} few {гарантії для додавання} many {гарантій для додавання} other {гарантії для додавання}}"
+  },
+  {
+   "key": "{column} goes to",
+   "msgid": "{column} goes to",
+   "files": [
+    "src/components/import/mapping-step.tsx"
+   ]
+  },
+  {
+   "key": "{count, plural, one {# link keeps its Homebox title: Kept couldn't get one from Paperless.} other {# links keep their Homebox titles: Kept couldn't get them from Paperless.}}",
+   "msgid": "{count, plural, one {# link keeps its Homebox title: Kept couldn't get one from Paperless.} other {# links keep their Homebox titles: Kept couldn't get them from Paperless.}}",
+   "files": [
+    "src/components/import/labels.ts"
+   ],
+   "ukStructure": "{count, plural, one {# посилання зберігає назву з Homebox: Kept не зміг отримати її з Paperless.} few {# посилання зберігають назви з Homebox: Kept не зміг отримати їх із Paperless.} many {# посилань зберігають назви з Homebox: Kept не зміг отримати їх із Paperless.} other {# посилання зберігають назви з Homebox: Kept не зміг отримати їх із Paperless.}}"
+  },
+  {
+   "key": "{count, plural, one {# maintenance entry} other {# maintenance entries}}",
+   "msgid": "{count, plural, one {# maintenance entry} other {# maintenance entries}}",
+   "files": [
+    "src/components/import/track-step.tsx"
+   ],
+   "ukStructure": "{count, plural, one {# запис про обслуговування} few {# записи про обслуговування} many {# записів про обслуговування} other {# записи про обслуговування}}"
+  },
+  {
+   "key": "{count, plural, one {# warranty} other {# warranties}}",
+   "msgid": "{count, plural, one {# warranty} other {# warranties}}",
+   "files": [
+    "src/components/import/track-step.tsx"
+   ],
+   "ukStructure": "{count, plural, one {# гарантія} few {# гарантії} many {# гарантій} other {# гарантії}}"
+  },
+  {
+   "key": "{count, plural, one {Prices on # thing} other {Prices on # things}}",
+   "msgid": "{count, plural, one {Prices on # thing} other {Prices on # things}}",
+   "files": [
+    "src/components/import/track-step.tsx"
+   ],
+   "ukStructure": "{count, plural, one {Ціни на # річ} few {Ціни на # речах} many {Ціни на # речах} other {Ціни на # речах}}"
+  },
+  {
+   "key": "{done} of {of}",
+   "msgid": "{done} of {of}",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "{done} of {of} rows",
+   "msgid": "{done} of {of} rows",
+   "files": [
+    "src/components/import/progress-step.tsx",
+    "src/components/import/upload-step.tsx"
+   ]
+  },
+  {
+   "key": "{fieldName} is already {earlier}. One column each.",
+   "msgid": "{fieldName} is already {earlier}. One column each.",
+   "files": [
+    "src/components/import/mapping-step.tsx"
+   ]
+  },
+  {
+   "key": "{insured, plural, one {# item is marked insured.} other {# items are marked insured.}}",
+   "msgid": "{insured, plural, one {# item is marked insured.} other {# items are marked insured.}}",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ],
+   "ukStructure": "{insured, plural, one {# елемент позначено як застрахований.} few {# елементи позначено як застраховані.} many {# елементів позначено як застраховані.} other {# елементи позначено як застраховані.}}"
+  },
+  {
+   "key": "{joined}, and {more} more",
+   "msgid": "{joined}, and {more} more",
+   "files": [
+    "src/components/import/repair.tsx"
+   ]
+  },
+  {
+   "key": "{labels, plural, one {# old Homebox label opens its thing here now.} other {# old Homebox labels open their things here now.}}",
+   "msgid": "{labels, plural, one {# old Homebox label opens its thing here now.} other {# old Homebox labels open their things here now.}}",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ],
+   "ukStructure": "{labels, plural, one {# стара етикетка Homebox тепер відкриває свою річ тут.} few {# старі етикетки Homebox тепер відкривають свої речі тут.} many {# старих етикеток Homebox тепер відкривають свої речі тут.} other {# старі етикетки Homebox тепер відкривають свої речі тут.}}"
+  },
+  {
+   "key": "{labels, plural, one {# printed label opens its thing here now.} other {# printed labels open their things here now.}}",
+   "msgid": "{labels, plural, one {# printed label opens its thing here now.} other {# printed labels open their things here now.}}",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ],
+   "ukStructure": "{labels, plural, one {# надрукована етикетка тепер відкриває свою річ тут.} few {# надруковані етикетки тепер відкривають свої речі тут.} many {# надрукованих етикеток тепер відкривають свої речі тут.} other {# надруковані етикетки тепер відкривають свої речі тут.}}"
+  },
+  {
+   "key": "{members, plural, one {# member} other {# members}}",
+   "msgid": "{members, plural, one {# member} other {# members}}",
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ],
+   "ukStructure": "{members, plural, one {# учасник} few {# учасники} many {# учасників} other {# учасники}}"
+  },
+  {
+   "key": "{n} of {of} as boxes",
+   "msgid": "{n} of {of} as boxes",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "{rows, plural, one {# row. Say what each column is; the guesses come from the headers.} other {# rows. Say what each column is; the guesses come from the headers.}}",
+   "msgid": "{rows, plural, one {# row. Say what each column is; the guesses come from the headers.} other {# rows. Say what each column is; the guesses come from the headers.}}",
+   "files": [
+    "src/components/import/mapping-step.tsx"
+   ],
+   "ukStructure": "{rows, plural, one {# рядок. Скажіть, що означає кожна колонка; припущення походять із заголовків.} few {# рядки. Скажіть, що означає кожна колонка; припущення походять із заголовків.} many {# рядків. Скажіть, що означає кожна колонка; припущення походять із заголовків.} other {# рядки. Скажіть, що означає кожна колонка; припущення походять із заголовків.}}"
+  },
+  {
+   "key": "{things, plural, one {Import # thing} other {Import # things}}",
+   "msgid": "{things, plural, one {Import # thing} other {Import # things}}",
+   "files": [
+    "src/components/import/archive-run.tsx",
+    "src/components/import/stepper.tsx"
+   ],
+   "ukStructure": "{things, plural, one {Імпортувати # річ} few {Імпортувати # речі} many {Імпортувати # речей} other {Імпортувати # речі}}"
+  },
+  {
+   "key": "{total, plural, one {(# entry)} other {(# entries)}}",
+   "msgid": "{total, plural, one {(# entry)} other {(# entries)}}",
+   "files": [
+    "src/components/import/entity-report.tsx"
+   ],
+   "ukStructure": "{total, plural, one {(# запис)} few {(# записи)} many {(# записів)} other {(# записи)}}"
+  },
+  {
+   "key": "{total, plural, one {# row} other {# rows}}",
+   "msgid": "{total, plural, one {# row} other {# rows}}",
+   "files": [
+    "src/components/import/upload-step.tsx"
+   ],
+   "ukStructure": "{total, plural, one {# рядок} few {# рядки} many {# рядків} other {# рядки}}"
+  },
+  {
+   "key": "{zeroItems, plural, one {# item has quantity 0.} other {# items have quantity 0.}}",
+   "msgid": "{zeroItems, plural, one {# item has quantity 0.} other {# items have quantity 0.}}",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ],
+   "ukStructure": "{zeroItems, plural, one {# позиція має кількість 0.} few {# позиції мають кількість 0.} many {# позицій мають кількість 0.} other {# позиції мають кількість 0.}}"
+  },
+  {
+   "key": "<0>{0}</0> into <1>{name}</1>",
+   "msgid": "<0>{0}</0> into <1>{name}</1>",
+   "notes": [
+    "placeholder {0}: draft.fileName"
+   ],
+   "files": [
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "<0>{0}</0>: its things stop opening on an empty Contents tab. One that holds things stays a box.",
+   "msgid": "<0>{0}</0>: its things stop opening on an empty Contents tab. One that holds things stays a box.",
+   "notes": [
+    "placeholder {0}: names(plan.containerTypes.map((y) => typeName(y.name)))"
+   ],
+   "files": [
+    "src/components/import/repair.tsx"
+   ]
+  },
+  {
+   "key": "<0>{names}</0>. Things already there stay; importing the same export again adds only what's new.",
+   "msgid": "<0>{names}</0>. Things already there stay; importing the same export again adds only what's new.",
+   "files": [
+    "src/components/import/target-step.tsx"
+   ]
+  },
+  {
+   "key": "<0>{personal}</0>, your own location, tracks the same from when the import runs. The menu shows what any of your locations tracks.",
+   "msgid": "<0>{personal}</0>, your own location, tracks the same from when the import runs. The menu shows what any of your locations tracks.",
+   "files": [
+    "src/components/import/track-step.tsx"
+   ]
+  },
+  {
+   "key": "A date Homebox filled in with the day the item was made; read as empty.",
+   "msgid": "A date Homebox filled in with the day the item was made; read as empty.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "A few choices",
+   "msgid": "A few choices",
+   "files": [
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "A few choices, before the check",
+   "msgid": "A few choices, before the check",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "A field of your own types, such as Wattage",
+   "msgid": "A field of your own types, such as Wattage",
+   "files": [
+    "src/components/import/csv-help.tsx"
+   ]
+  },
+  {
+   "key": "A Homebox export",
+   "msgid": "A Homebox export",
+   "files": [
+    "src/components/import/source-step.tsx"
+   ]
+  },
+  {
+   "key": "A Homebox location, not an item, so it's skipped: places come from the items' location column.",
+   "msgid": "A Homebox location, not an item, so it's skipped: places come from the items' location column.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "A Homebox older than v0.26 makes a spreadsheet instead of an export ZIP. Import it as a spreadsheet: names, places, tags, purchases, warranties, sales and old labels come across. For photos, files and maintenance too, update a copy of Homebox to v0.26.1 or newer (v0.27.0 recommended) and export the ZIP.",
+   "msgid": "A Homebox older than v0.26 makes a spreadsheet instead of an export ZIP. Import it as a spreadsheet: names, places, tags, purchases, warranties, sales and old labels come across. For photos, files and maintenance too, update a copy of Homebox to v0.26.1 or newer (v0.27.0 recommended) and export the ZIP.",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "A Kept <0>{0}</0> export{1}{2}",
+   "msgid": "A Kept <0>{0}</0> export{1}{2}",
+   "notes": [
+    "placeholder {0}: kept.keptVersion",
+    "placeholder {1}: f.sep",
+    "placeholder {2}: f.day(kept.exportedAt)"
+   ],
+   "files": [
+    "src/components/import/kept-choices.tsx"
+   ]
+  },
+  {
+   "key": "A Kept export",
+   "msgid": "A Kept export",
+   "files": [
+    "src/components/import/source-step.tsx"
+   ]
+  },
+  {
+   "key": "A Kept export always comes in as a new location, with its photos, documents, history and printed labels.",
+   "msgid": "A Kept export always comes in as a new location, with its photos, documents, history and printed labels.",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "A Kept export always comes in as a new location.",
+   "msgid": "A Kept export always comes in as a new location.",
+   "files": [
+    "src/components/import/target-step.tsx"
+   ]
+  },
+  {
+   "key": "A Kept template can't hold money or secrets; the rest of the template is imported.",
+   "msgid": "A Kept template can't hold money or secrets; the rest of the template is imported.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "A Kept type",
+   "msgid": "A Kept type",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "A location exported from this Kept or another one. It comes in as a new location.",
+   "msgid": "A location exported from this Kept or another one. It comes in as a new location.",
+   "files": [
+    "src/components/import/source-step.tsx"
+   ]
+  },
+  {
+   "key": "A location inside an item became a box.",
+   "msgid": "A location inside an item became a box.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "A location inside an item becomes a box.",
+   "msgid": "A location inside an item becomes a box.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "A location that came in as a box, as chosen.",
+   "msgid": "A location that came in as a box, as chosen.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "A location that comes in as a box, as chosen.",
+   "msgid": "A location that comes in as a box, as chosen.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "A location you run",
+   "msgid": "A location you run",
+   "files": [
+    "src/components/import/target-step.tsx"
+   ]
+  },
+  {
+   "key": "A name or a reason",
+   "msgid": "A name or a reason",
+   "files": [
+    "src/components/import/entity-report.tsx"
+   ]
+  },
+  {
+   "key": "A new location",
+   "msgid": "A new location",
+   "files": [
+    "src/components/import/target-step.tsx"
+   ]
+  },
+  {
+   "key": "A new type",
+   "msgid": "A new type",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "A place name is longer than {max} characters; kept in the notes.",
+   "msgid": "A place name is longer than {max} characters; kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "A purchase needs a date; kept in the notes.",
+   "msgid": "A purchase needs a date; kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "A purchase needs a price; kept in the notes.",
+   "msgid": "A purchase needs a price; kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "A quote in row {quoteRow} is never closed, so the rows after it may be read wrongly. Check the file if the values look odd.",
+   "msgid": "A quote in row {quoteRow} is never closed, so the rows after it may be read wrongly. Check the file if the values look odd.",
+   "files": [
+    "src/components/import/mapping-step.tsx"
+   ]
+  },
+  {
+   "key": "A sold date with no buyer or price isn't a sale: it stays in use, with the date in its notes.",
+   "msgid": "A sold date with no buyer or price isn't a sale: it stays in use, with the date in its notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "A spreadsheet (CSV)",
+   "msgid": "A spreadsheet (CSV)",
+   "files": [
+    "src/components/import/source-step.tsx"
+   ]
+  },
+  {
+   "key": "A type you run out of keeps 0; anything else comes in archived. The notes say \"Quantity in Homebox: 0\".",
+   "msgid": "A type you run out of keeps 0; anything else comes in archived. The notes say \"Quantity in Homebox: 0\".",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "A type's field: {key}",
+   "msgid": "A type's field: {key}",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "A type's field…",
+   "msgid": "A type's field…",
+   "files": [
+    "src/components/import/mapping-step.tsx"
+   ]
+  },
+  {
+   "key": "about {tokens} tokens",
+   "msgid": "about {tokens} tokens",
+   "files": [
+    "src/components/import/enrich-offer.tsx"
+   ]
+  },
+  {
+   "key": "Add an \"Insured\" yes/no field",
+   "msgid": "Add an \"Insured\" yes/no field",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Add search words",
+   "msgid": "Add search words",
+   "files": [
+    "src/components/import/enrich-offer.tsx"
+   ]
+  },
+  {
+   "key": "Add search words with AI?",
+   "msgid": "Add search words with AI?",
+   "files": [
+    "src/components/import/enrich-offer.tsx"
+   ]
+  },
+  {
+   "key": "Add to the type",
+   "msgid": "Add to the type",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  }
+ ]
+}

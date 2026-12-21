@@ -1,0 +1,2161 @@
+{
+ "batch": "12",
+ "areas": [
+  "src/components/import",
+  "src/components/inbox"
+ ],
+ "messages": [
+  {
+   "key": "This file is {mb} MB; an import takes at most {limitMb} MB. Split it into smaller files.",
+   "msgid": "This file is {mb} MB; an import takes at most {limitMb} MB. Split it into smaller files.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "This file is empty.",
+   "msgid": "This file is empty.",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "This is Homebox's spreadsheet export",
+   "msgid": "This is Homebox's spreadsheet export",
+   "files": [
+    "src/components/import/archive-step.tsx",
+    "src/components/import/mapping-step.tsx"
+   ]
+  },
+  {
+   "key": "This location counts in <0>{locationCurrency}</0>; prices in another currency are kept as they are.",
+   "msgid": "This location counts in <0>{locationCurrency}</0>; prices in another currency are kept as they are.",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "This type is counted one by one; kept in the notes.",
+   "msgid": "This type is counted one by one; kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Ticked, they come in as boxes: things that hold things, carried with what's inside. The rest come in as places. You can change either later.",
+   "msgid": "Ticked, they come in as boxes: things that hold things, carried with what's inside. The rest come in as places. You can change either later.",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "Too many tries. Try again in an hour.",
+   "msgid": "Too many tries. Try again in an hour.",
+   "files": [
+    "src/components/import/kept-choices.tsx"
+   ]
+  },
+  {
+   "key": "Turns on {name}",
+   "msgid": "Turns on {name}",
+   "files": [
+    "src/components/import/track-step.tsx"
+   ]
+  },
+  {
+   "key": "Two of its files have the same name.",
+   "msgid": "Two of its files have the same name.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Types aren't matched by name; kept in the notes.",
+   "msgid": "Types aren't matched by name; kept in the notes.",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "Up to 5 GB. Nothing is imported until you've seen what's in it and checked it.",
+   "msgid": "Up to 5 GB. Nothing is imported until you've seen what's in it and checked it.",
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "Uploading",
+   "msgid": "Uploading",
+   "files": [
+    "src/components/import/archive-step.tsx",
+    "src/components/things/upload.tsx"
+   ]
+  },
+  {
+   "key": "Uploading{0}{percent}%",
+   "msgid": "Uploading{0}{percent}%",
+   "notes": [
+    "placeholder {0}: f.sep"
+   ],
+   "files": [
+    "src/components/import/archive-step.tsx"
+   ]
+  },
+  {
+   "key": "Used once to read Homebox, never stored.",
+   "msgid": "Used once to read Homebox, never stored.",
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ]
+  },
+  {
+   "key": "Values in {column}",
+   "msgid": "Values in {column}",
+   "files": [
+    "src/components/import/mapping-step.tsx"
+   ]
+  },
+  {
+   "key": "version <0>{version}</0>",
+   "msgid": "version <0>{version}</0>",
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ]
+  },
+  {
+   "key": "version unknown",
+   "msgid": "version unknown",
+   "files": [
+    "src/components/import/inspect-step.tsx"
+   ]
+  },
+  {
+   "key": "What happens to {0}",
+   "msgid": "What happens to {0}",
+   "notes": [
+    "placeholder {0}: field.name"
+   ],
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "What it already imported stays; nothing is made twice.",
+   "msgid": "What it already imported stays; nothing is made twice.",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "What it imported before stopping stays in <0>{name}</0>.",
+   "msgid": "What it imported before stopping stays in <0>{name}</0>.",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "What needed a look",
+   "msgid": "What needed a look",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "What the file can hold",
+   "msgid": "What the file can hold",
+   "files": [
+    "src/components/import/csv-help.tsx"
+   ]
+  },
+  {
+   "key": "What the import will do",
+   "msgid": "What the import will do",
+   "files": [
+    "src/components/import/archive-run.tsx",
+    "src/components/import/stepper.tsx"
+   ]
+  },
+  {
+   "key": "What's in it",
+   "msgid": "What's in it",
+   "files": [
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "What's unticked stays in the things' notes as text. Notes can't become records later: to keep it as records, tick it now.",
+   "msgid": "What's unticked stays in the things' notes as text. Notes can't become records later: to keep it as records, tick it now.",
+   "files": [
+    "src/components/import/track-step.tsx"
+   ]
+  },
+  {
+   "key": "Where it goes",
+   "msgid": "Where it goes",
+   "files": [
+    "src/components/import/archive-run.tsx",
+    "src/components/import/target-step.tsx",
+    "src/components/lending/return-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Words in each of the location's languages for every imported thing, so \"drill\" finds \"Bosch GSB 18V\".",
+   "msgid": "Words in each of the location's languages for every imported thing, so \"drill\" finds \"Bosch GSB 18V\".",
+   "files": [
+    "src/components/import/enrich-offer.tsx"
+   ]
+  },
+  {
+   "key": "Worked out from the dates in the file.",
+   "msgid": "Worked out from the dates in the file.",
+   "files": [
+    "src/components/import/choices-step.tsx"
+   ]
+  },
+  {
+   "key": "yes or no",
+   "msgid": "yes or no",
+   "files": [
+    "src/components/import/homebox-choices.tsx"
+   ]
+  },
+  {
+   "key": "You can leave this page; the import carries on, and Settings → Import shows how far it got.",
+   "msgid": "You can leave this page; the import carries on, and Settings → Import shows how far it got.",
+   "files": [
+    "src/components/import/archive-run.tsx",
+    "src/components/import/progress-step.tsx"
+   ]
+  },
+  {
+   "key": "Your own code (checked against your format rule)",
+   "msgid": "Your own code (checked against your format rule)",
+   "files": [
+    "src/components/import/labels.ts"
+   ]
+  },
+  {
+   "key": "“<0>{0}</0>” can mean more than one currency. Which was it?",
+   "msgid": "“<0>{0}</0>” can mean more than one currency. Which was it?",
+   "notes": [
+    "placeholder {0}: c.seen"
+   ],
+   "files": [
+    "src/components/inbox/currency-item.tsx"
+   ]
+  },
+  {
+   "key": "“$” alone can mean US or Canadian dollars. Which was it?",
+   "msgid": "“$” alone can mean US or Canadian dollars. Which was it?",
+   "files": [
+    "src/components/inbox/currency-item.tsx"
+   ]
+  },
+  {
+   "key": "(this one)",
+   "msgid": "(this one)",
+   "files": [
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# already in Kept} other {# already in Kept}}",
+   "msgid": "{0, plural, one {# already in Kept} other {# already in Kept}}",
+   "notes": [
+    "placeholder {0}: room.already.length"
+   ],
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# уже в Kept} few {# уже в Kept} many {# уже в Kept} other {# уже в Kept}}"
+  },
+  {
+   "key": "{0, plural, one {# line} other {# lines}}",
+   "msgid": "{0, plural, one {# line} other {# lines}}",
+   "notes": [
+    "placeholder {0}: r.lines.length"
+   ],
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# рядок} few {# рядки} many {# рядків} other {# рядки}}"
+  },
+  {
+   "key": "{0, plural, one {# new thing to review below} other {# new things to review below}}",
+   "msgid": "{0, plural, one {# new thing to review below} other {# new things to review below}}",
+   "notes": [
+    "placeholder {0}: room.drafts.made"
+   ],
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# нова річ для перегляду нижче} few {# нові речі для перегляду нижче} many {# нових речей для перегляду нижче} other {# нові речі для перегляду нижче}}"
+  },
+  {
+   "key": "{0, plural, one {# photo was captured before AI was connected, so it has no name yet.} other {# photos were captured before AI was connected, so they have no names yet.}}",
+   "msgid": "{0, plural, one {# photo was captured before AI was connected, so it has no name yet.} other {# photos were captured before AI was connected, so they have no names yet.}}",
+   "notes": [
+    "placeholder {0}: todo.length"
+   ],
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# фото додано до підключення ШІ, тож у нього ще немає назви.} few {# фото додано до підключення ШІ, тож у них ще немає назв.} many {# фото додано до підключення ШІ, тож у них ще немає назв.} other {# фото додано до підключення ШІ, тож у них ще немає назв.}}"
+  },
+  {
+   "key": "{0, plural, one {# piece of furniture to add as a place} other {# pieces of furniture to add as places}}",
+   "msgid": "{0, plural, one {# piece of furniture to add as a place} other {# pieces of furniture to add as places}}",
+   "notes": [
+    "placeholder {0}: room.places.length"
+   ],
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# меблів додати як місце} few {# меблів додати як місця} many {# меблів додати як місця} other {# меблів додати як місця}}"
+  },
+  {
+   "key": "{0, plural, one {Add # place} other {Add all # places}}",
+   "msgid": "{0, plural, one {Add # place} other {Add all # places}}",
+   "notes": [
+    "placeholder {0}: proposed.length"
+   ],
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Додати # місце} few {Додати # місця} many {Додати # місць} other {Додати # місця}}"
+  },
+  {
+   "key": "{0, plural, one {Added # place} other {Added # places}}",
+   "msgid": "{0, plural, one {Added # place} other {Added # places}}",
+   "notes": [
+    "placeholder {0}: r.placeIds.length"
+   ],
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Додано # місце} few {Додано # місця} many {Додано # місць} other {Додано # місця}}"
+  },
+  {
+   "key": "{0, plural, one {Mark # seen} other {Mark # seen}}",
+   "msgid": "{0, plural, one {Mark # seen} other {Mark # seen}}",
+   "notes": [
+    "placeholder {0}: ticked.size"
+   ],
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Позначити # як побачене} few {Позначити # як побачені} many {Позначити # як побачені} other {Позначити # як побачені}}"
+  },
+  {
+   "key": "{0, plural, one {Marked # thing seen} other {Marked # things seen}}",
+   "msgid": "{0, plural, one {Marked # thing seen} other {Marked # things seen}}",
+   "notes": [
+    "placeholder {0}: ticked.size"
+   ],
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Позначено # річ як побачену} few {Позначено # речі як побачені} many {Позначено # речей як побачені} other {Позначено # речі як побачені}}"
+  },
+  {
+   "key": "{0, plural, one {Name # unnamed photo} other {Name # unnamed photos}}",
+   "msgid": "{0, plural, one {Name # unnamed photo} other {Name # unnamed photos}}",
+   "notes": [
+    "placeholder {0}: todo.length"
+   ],
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Дайте назву # фото без назви} few {Дайте назву # фото без назви} many {Дайте назву # фото без назви} other {Дайте назву # фото без назви}}"
+  },
+  {
+   "key": "{0, plural, one {Show everyone's (#)} other {Show everyone's (#)}}",
+   "msgid": "{0, plural, one {Show everyone's (#)} other {Show everyone's (#)}}",
+   "notes": [
+    "placeholder {0}: counts.everyone"
+   ],
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Показати всі (#)} few {Показати всі (#)} many {Показати всі (#)} other {Показати всі (#)}}"
+  },
+  {
+   "key": "{0} {unit} doesn't fit the readings around it",
+   "msgid": "{0} {unit} doesn't fit the readings around it",
+   "notes": [
+    "placeholder {0}: num(r.value)"
+   ],
+   "files": [
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "{0} {unit} is higher than {1} on {2}",
+   "msgid": "{0} {unit} is higher than {1} on {2}",
+   "notes": [
+    "placeholder {0}: num(r.value)",
+    "placeholder {1}: num(after.value)",
+    "placeholder {2}: fmt.day(after.takenAt)"
+   ],
+   "files": [
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "{0} {unit} is lower than {1} on {2}",
+   "msgid": "{0} {unit} is lower than {1} on {2}",
+   "notes": [
+    "placeholder {0}: num(r.value)",
+    "placeholder {1}: num(before.value)",
+    "placeholder {2}: fmt.day(before.takenAt)"
+   ],
+   "files": [
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "{0} couldn't be changed",
+   "msgid": "{0} couldn't be changed",
+   "notes": [
+    "placeholder {0}: fmt.num(failed)"
+   ],
+   "files": [
+    "src/components/inbox/bulk-bar.tsx"
+   ]
+  },
+  {
+   "key": "{count} drafts",
+   "msgid": "{count} drafts",
+   "files": [
+    "src/components/inbox/bulk-bar.tsx"
+   ]
+  },
+  {
+   "key": "{links, plural, one {Accept the receipt and # link} other {Accept the receipt and # links}}",
+   "msgid": "{links, plural, one {Accept the receipt and # link} other {Accept the receipt and # links}}",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ],
+   "ukStructure": "{links, plural, one {Прийміть чек і # посилання} few {Прийміть чек і # посилання} many {Прийміть чек і # посилань} other {Прийміть чек і # посилання}}"
+  },
+  {
+   "key": "{n, plural, one {# selected} other {# selected}}",
+   "msgid": "{n, plural, one {# selected} other {# selected}}",
+   "files": [
+    "src/components/inbox/bulk-bar.tsx"
+   ],
+   "ukStructure": "{n, plural, one {# вибрано} few {# вибрано} many {# вибрано} other {# вибрано}}"
+  },
+  {
+   "key": "{n, plural, one {Naming # photo} other {Naming # photos}}",
+   "msgid": "{n, plural, one {Naming # photo} other {Naming # photos}}",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ],
+   "ukStructure": "{n, plural, one {Даємо назву # фото} few {Даємо назву # фото} many {Даємо назву # фото} other {Даємо назву # фото}}"
+  },
+  {
+   "key": "{n} lines to link",
+   "msgid": "{n} lines to link",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "{objects, plural, one {Photo {photo}: # thing} other {Photo {photo}: # things}}",
+   "msgid": "{objects, plural, one {Photo {photo}: # thing} other {Photo {photo}: # things}}",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ],
+   "ukStructure": "{objects, plural, one {Фото {photo}: # річ} few {Фото {photo}: # речі} many {Фото {photo}: # речей} other {Фото {photo}: # речі}}"
+  },
+  {
+   "key": "{provider} isn't answering, retrying at {0}",
+   "msgid": "{provider} isn't answering, retrying at {0}",
+   "notes": [
+    "placeholder {0}: clock(wait.until)"
+   ],
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "{provider} rejected the key. Replace it in AI settings",
+   "msgid": "{provider} rejected the key. Replace it in AI settings",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "{seen} receipt",
+   "msgid": "{seen} receipt",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "{thingName}, {meterName}",
+   "msgid": "{thingName}, {meterName}",
+   "files": [
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "{v} receipt",
+   "msgid": "{v} receipt",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "{vendor} receipt",
+   "msgid": "{vendor} receipt",
+   "files": [
+    "src/components/inbox/currency-item.tsx"
+   ]
+  },
+  {
+   "key": "{when}, {count} captured, <0>{where}</0>",
+   "msgid": "{when}, {count} captured, <0>{where}</0>",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "<0>{0}</0>, {when}",
+   "msgid": "<0>{0}</0>, {when}",
+   "notes": [
+    "placeholder {0}: item.createdBy.displayName"
+   ],
+   "files": [
+    "src/components/inbox/shell.tsx"
+   ]
+  },
+  {
+   "key": "<0>{entity}</0> was trashed by <1>{by}</1>.",
+   "msgid": "<0>{entity}</0> was trashed by <1>{by}</1>.",
+   "files": [
+    "src/components/inbox/sync-drop-item.tsx"
+   ]
+  },
+  {
+   "key": "<0>{seen}</0> receipt",
+   "msgid": "<0>{seen}</0> receipt",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "<0>{thingName}</0>, {meterName}",
+   "msgid": "<0>{thingName}</0>, {meterName}",
+   "files": [
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "<0>{vendor}</0> receipt",
+   "msgid": "<0>{vendor}</0> receipt",
+   "files": [
+    "src/components/inbox/currency-item.tsx"
+   ]
+  },
+  {
+   "key": "1 line to link",
+   "msgid": "1 line to link",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "A change couldn't apply",
+   "msgid": "A change couldn't apply",
+   "files": [
+    "src/components/inbox/inbox-list.tsx",
+    "src/components/inbox/sync-drop-item.tsx"
+   ]
+  },
+  {
+   "key": "A change made offline couldn't apply",
+   "msgid": "A change made offline couldn't apply",
+   "files": [
+    "src/components/inbox/sync-drop-item.tsx"
+   ]
+  },
+  {
+   "key": "A new shop instead",
+   "msgid": "A new shop instead",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "A number, like 52340.",
+   "msgid": "A number, like 52340.",
+   "files": [
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "A number, like 53100.",
+   "msgid": "A number, like 53100.",
+   "files": [
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "A number, like 5800.00.",
+   "msgid": "A number, like 5800.00.",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "A thing needs a name.",
+   "msgid": "A thing needs a name.",
+   "files": [
+    "src/components/inbox/item-card.tsx",
+    "src/components/sheet/labels.ts"
+   ]
+  },
+  {
+   "key": "Accept",
+   "msgid": "Accept",
+   "files": [
+    "src/components/inbox/item-card.tsx",
+    "src/components/inbox/keymap.ts"
+   ]
+  },
+  {
+   "key": "Accept {0} names",
+   "msgid": "Accept {0} names",
+   "notes": [
+    "placeholder {0}: fmt.num(nameable.length)"
+   ],
+   "files": [
+    "src/components/inbox/bulk-bar.tsx",
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Accept names",
+   "msgid": "Accept names",
+   "files": [
+    "src/components/inbox/bulk-bar.tsx"
+   ]
+  },
+  {
+   "key": "Accept the receipt",
+   "msgid": "Accept the receipt",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Accept the selected names",
+   "msgid": "Accept the selected names",
+   "files": [
+    "src/components/inbox/keymap.ts"
+   ]
+  },
+  {
+   "key": "Accepted {display}",
+   "msgid": "Accepted {display}",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "Accepted {n} names",
+   "msgid": "Accepted {n} names",
+   "files": [
+    "src/components/inbox/bulk-bar.tsx"
+   ]
+  },
+  {
+   "key": "Accepted the receipt",
+   "msgid": "Accepted the receipt",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Add as a place",
+   "msgid": "Add as a place",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Add tags…",
+   "msgid": "Add tags…",
+   "files": [
+    "src/components/inbox/bulk-bar.tsx",
+    "src/components/tags/bulk-tags.tsx"
+   ]
+  },
+  {
+   "key": "Add them as places in <0>{name}</0>, so things can go in them.",
+   "msgid": "Add them as places in <0>{name}</0>, so things can go in them.",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Added to your shops when you accept.",
+   "msgid": "Added to your shops when you accept.",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "AI capture is off",
+   "msgid": "AI capture is off",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "AI capture is off here, so nothing was listed. The photos wait on <0>{name}</0>.",
+   "msgid": "AI capture is off here, so nothing was listed. The photos wait on <0>{name}</0>.",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "AI isn't working here, ask {0}",
+   "msgid": "AI isn't working here, ask {0}",
+   "notes": [
+    "placeholder {0}: ai.manager.displayName"
+   ],
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "AI isn't working here, ask an admin",
+   "msgid": "AI isn't working here, ask an admin",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "All reviewed",
+   "msgid": "All reviewed",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Already in Kept",
+   "msgid": "Already in Kept",
+   "files": [
+    "src/components/inbox/duplicate-review.tsx",
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "brand",
+   "msgid": "brand",
+   "files": [
+    "src/components/inbox/labels.ts",
+    "src/components/registries/labels.ts",
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "brand and model match",
+   "msgid": "brand and model match",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Choose an item to review it here.",
+   "msgid": "Choose an item to review it here.",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Choose one of your shops",
+   "msgid": "Choose one of your shops",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Choose the currency.",
+   "msgid": "Choose the currency.",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Choose the date on the receipt.",
+   "msgid": "Choose the date on the receipt.",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Choose the shop.",
+   "msgid": "Choose the shop.",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Choose the thing each linked line is.",
+   "msgid": "Choose the thing each linked line is.",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Clear selection",
+   "msgid": "Clear selection",
+   "files": [
+    "src/components/inbox/bulk-bar.tsx"
+   ]
+  },
+  {
+   "key": "Close this room?",
+   "msgid": "Close this room?",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "colour",
+   "msgid": "colour",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Confirm",
+   "msgid": "Confirm",
+   "files": [
+    "src/components/inbox/suggested-field.tsx",
+    "src/components/ui/confirm.tsx",
+    "src/routes/auth/email-change.tsx"
+   ]
+  },
+  {
+   "key": "Confirm or reject each suggested value first (Y or N).",
+   "msgid": "Confirm or reject each suggested value first (Y or N).",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "Confirm or reject each suggested value first.",
+   "msgid": "Confirm or reject each suggested value first.",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "Confirm the suggested value",
+   "msgid": "Confirm the suggested value",
+   "files": [
+    "src/components/inbox/keymap.ts"
+   ]
+  },
+  {
+   "key": "Couldn't read",
+   "msgid": "Couldn't read",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't read photo {0}",
+   "msgid": "Couldn't read photo {0}",
+   "notes": [
+    "placeholder {0}: fmt.num(i + 1)"
+   ],
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't read the photo",
+   "msgid": "Couldn't read the photo",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't read this photo (nothing in the answer could be used)",
+   "msgid": "Couldn't read this photo (nothing in the answer could be used)",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Couldn't read this photo (provider error)",
+   "msgid": "Couldn't read this photo (provider error)",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Couldn't read this photo (the answer made no sense)",
+   "msgid": "Couldn't read this photo (the answer made no sense)",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Couldn't read this photo (the answer was cut off)",
+   "msgid": "Couldn't read this photo (the answer was cut off)",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Couldn't read this photo (the provider refused it)",
+   "msgid": "Couldn't read this photo (the provider refused it)",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Couldn't read this photo (the provider took too long)",
+   "msgid": "Couldn't read this photo (the provider took too long)",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Couldn't sync",
+   "msgid": "Couldn't sync",
+   "files": [
+    "src/components/inbox/labels.ts",
+    "src/components/inbox/sync-drop-item.tsx",
+    "src/components/pull-to-refresh.tsx"
+   ]
+  },
+  {
+   "key": "Create a new thing from this line",
+   "msgid": "Create a new thing from this line",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "currency",
+   "msgid": "currency",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Date on the receipt",
+   "msgid": "Date on the receipt",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Discard {count} drafts?",
+   "msgid": "Discard {count} drafts?",
+   "files": [
+    "src/components/inbox/bulk-bar.tsx"
+   ]
+  },
+  {
+   "key": "Discard {display}?",
+   "msgid": "Discard {display}?",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "Discard or dismiss",
+   "msgid": "Discard or dismiss",
+   "files": [
+    "src/components/inbox/keymap.ts"
+   ]
+  },
+  {
+   "key": "Discard these photos?",
+   "msgid": "Discard these photos?",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Discarded {display}",
+   "msgid": "Discarded {display}",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "Discarded {x} drafts",
+   "msgid": "Discarded {x} drafts",
+   "files": [
+    "src/components/inbox/bulk-bar.tsx"
+   ]
+  },
+  {
+   "key": "Discarded the reading",
+   "msgid": "Discarded the reading",
+   "files": [
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "Dismissed",
+   "msgid": "Dismissed",
+   "files": [
+    "src/components/inbox/claim-item.tsx",
+    "src/components/inbox/sync-drop-item.tsx"
+   ]
+  },
+  {
+   "key": "Drafts",
+   "msgid": "Drafts",
+   "files": [
+    "src/components/inbox/labels.ts",
+    "src/components/vehicles/services-tab.tsx"
+   ]
+  },
+  {
+   "key": "Drafts without a name, or with values to confirm, are left for you to review.",
+   "msgid": "Drafts without a name, or with values to confirm, are left for you to review.",
+   "files": [
+    "src/components/inbox/bulk-bar.tsx"
+   ]
+  },
+  {
+   "key": "Duplicates",
+   "msgid": "Duplicates",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Everyone's",
+   "msgid": "Everyone's",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Everyone's, {0}",
+   "msgid": "Everyone's, {0}",
+   "notes": [
+    "placeholder {0}: fmt.num(counts.everyone)"
+   ],
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "expires {day}",
+   "msgid": "expires {day}",
+   "files": [
+    "src/components/inbox/suggested-field.tsx"
+   ]
+  },
+  {
+   "key": "expiry date",
+   "msgid": "expiry date",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Fill in by hand",
+   "msgid": "Fill in by hand",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "Filled in by AI and accepted: {acceptedList}.",
+   "msgid": "Filled in by AI and accepted: {acceptedList}.",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "Fix the reading",
+   "msgid": "Fix the reading",
+   "files": [
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "Fixed the reading",
+   "msgid": "Fixed the reading",
+   "files": [
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "Furniture that holds things",
+   "msgid": "Furniture that holds things",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "It depended on another change that couldn't apply.",
+   "msgid": "It depended on another change that couldn't apply.",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "It goes to the trash with its photos. You can restore it for 30 days.",
+   "msgid": "It goes to the trash with its photos. You can restore it for 30 days.",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "Its label is in the photos",
+   "msgid": "Its label is in the photos",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Keep as cover",
+   "msgid": "Keep as cover",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Keep it",
+   "msgid": "Keep it",
+   "files": [
+    "src/components/inbox/reading-review.tsx",
+    "src/components/label-webhook/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Keep photo {0} as the cover",
+   "msgid": "Keep photo {0} as the cover",
+   "notes": [
+    "placeholder {0}: fmt.num(i + 1)"
+   ],
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Kept both",
+   "msgid": "Kept both",
+   "files": [
+    "src/components/inbox/duplicate-review.tsx"
+   ]
+  },
+  {
+   "key": "Kept couldn't read these photos. Retry, or take them again.",
+   "msgid": "Kept couldn't read these photos. Retry, or take them again.",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Kept the reading",
+   "msgid": "Kept the reading",
+   "files": [
+    "src/components/inbox/reading-review.tsx",
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "Keyboard shortcuts",
+   "msgid": "Keyboard shortcuts",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Keys do nothing while you type in a field.",
+   "msgid": "Keys do nothing while you type in a field.",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Label {0}",
+   "msgid": "Label {0}",
+   "notes": [
+    "placeholder {0}: c.code",
+    "placeholder {0}: item.claim.code"
+   ],
+   "files": [
+    "src/components/inbox/claim-item.tsx",
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Label <0/>",
+   "msgid": "Label <0/>",
+   "files": [
+    "src/components/inbox/claim-item.tsx"
+   ]
+  },
+  {
+   "key": "Label already claimed",
+   "msgid": "Label already claimed",
+   "files": [
+    "src/components/inbox/claim-item.tsx",
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Label claims",
+   "msgid": "Label claims",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Later readings count on from it, so this one fits.",
+   "msgid": "Later readings count on from it, so this one fits.",
+   "files": [
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "Likely duplicate",
+   "msgid": "Likely duplicate",
+   "files": [
+    "src/components/inbox/duplicate-review.tsx",
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Lines don't add up",
+   "msgid": "Lines don't add up",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Link a receipt line",
+   "msgid": "Link a receipt line",
+   "files": [
+    "src/components/inbox/keymap.ts"
+   ]
+  },
+  {
+   "key": "Link to an existing thing",
+   "msgid": "Link to an existing thing",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Listing what is in the photos…",
+   "msgid": "Listing what is in the photos…",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "manufacture date",
+   "msgid": "manufacture date",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Merge",
+   "msgid": "Merge",
+   "files": [
+    "src/components/inbox/duplicate-review.tsx",
+    "src/components/places/compartments.tsx",
+    "src/components/places/merge-dialog.tsx",
+    "src/components/registries/merge-sheet.tsx",
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Merge a duplicate",
+   "msgid": "Merge a duplicate",
+   "files": [
+    "src/components/inbox/keymap.ts"
+   ]
+  },
+  {
+   "key": "Merge into {survivorName}",
+   "msgid": "Merge into {survivorName}",
+   "files": [
+    "src/components/inbox/duplicate-review.tsx"
+   ]
+  },
+  {
+   "key": "Merged into {survivorName}",
+   "msgid": "Merged into {survivorName}",
+   "files": [
+    "src/components/inbox/duplicate-review.tsx"
+   ]
+  },
+  {
+   "key": "Meter",
+   "msgid": "Meter",
+   "files": [
+    "src/components/inbox/reading-review.tsx",
+    "src/components/schedules/schedule-sheet.tsx",
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Mine",
+   "msgid": "Mine",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Mine, {0}",
+   "msgid": "Mine, {0}",
+   "notes": [
+    "placeholder {0}: fmt.num(counts.mine)"
+   ],
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "model",
+   "msgid": "model",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "More actions",
+   "msgid": "More actions",
+   "files": [
+    "src/components/inbox/overflow-actions.tsx",
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Move {names}",
+   "msgid": "Move {names}",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "Moved {names}",
+   "msgid": "Moved {names}",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "name",
+   "msgid": "name",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Name accepted by AI, ready",
+   "msgid": "Name accepted by AI, ready",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "name matches",
+   "msgid": "name matches",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Needs a currency",
+   "msgid": "Needs a currency",
+   "files": [
+    "src/components/inbox/currency-item.tsx",
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Needs a name",
+   "msgid": "Needs a name",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Needs a name: press E, or Edit, to type one.",
+   "msgid": "Needs a name: press E, or Edit, to type one.",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "Needs a name: tap Edit to type one.",
+   "msgid": "Needs a name: tap Edit to type one.",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "Not a duplicate, keep both",
+   "msgid": "Not a duplicate, keep both",
+   "files": [
+    "src/components/inbox/duplicate-review.tsx"
+   ]
+  },
+  {
+   "key": "Nothing found in these photos.",
+   "msgid": "Nothing found in these photos.",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Nothing of yours waits. What you capture lands here when it needs you: a value to confirm, a receipt to link, a duplicate.",
+   "msgid": "Nothing of yours waits. What you capture lands here when it needs you: a value to confirm, a receipt to link, a duplicate.",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Nothing waits for anyone. What AI can't settle lands here.",
+   "msgid": "Nothing waits for anyone. What AI can't settle lands here.",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "number plate",
+   "msgid": "number plate",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Offline",
+   "msgid": "Offline",
+   "files": [
+    "src/components/inbox/inbox-list.tsx",
+    "src/components/moving/move-screen.tsx",
+    "src/components/pull-to-refresh.tsx",
+    "src/components/sync-status.tsx"
+   ]
+  },
+  {
+   "key": "On this phone, waiting to sync",
+   "msgid": "On this phone, waiting to sync",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Open {title}",
+   "msgid": "Open {title}",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Page {0}",
+   "msgid": "Page {0}",
+   "notes": [
+    "placeholder {0}: i + 1"
+   ],
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Pages",
+   "msgid": "Pages",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Photo {0} was removed",
+   "msgid": "Photo {0} was removed",
+   "notes": [
+    "placeholder {0}: fmt.num(i + 1)"
+   ],
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Photo {0}: not read",
+   "msgid": "Photo {0}: not read",
+   "notes": [
+    "placeholder {0}: fmt.num(i + 1)"
+   ],
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Photo {0}: reading…",
+   "msgid": "Photo {0}: reading…",
+   "notes": [
+    "placeholder {0}: fmt.num(i + 1)"
+   ],
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Photo {n} stays on {where} as its cover; the other full photos are deleted. The drafts and their own pictures stay in the inbox.",
+   "msgid": "Photo {n} stays on {where} as its cover; the other full photos are deleted. The drafts and their own pictures stay in the inbox.",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Photos discarded",
+   "msgid": "Photos discarded",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Photos of {name}",
+   "msgid": "Photos of {name}",
+   "files": [
+    "src/components/inbox/inbox-list.tsx",
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Photos of <0>{name}</0>",
+   "msgid": "Photos of <0>{name}</0>",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "price",
+   "msgid": "price",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Prices hidden",
+   "msgid": "Prices hidden",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "purchase date",
+   "msgid": "purchase date",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "quantity",
+   "msgid": "quantity",
+   "files": [
+    "src/components/inbox/labels.ts",
+    "src/components/lending/loan-row.tsx",
+    "src/components/places/rows.tsx",
+    "src/components/search/results.tsx"
+   ]
+  },
+  {
+   "key": "reading",
+   "msgid": "reading",
+   "files": [
+    "src/components/inbox/labels.ts",
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "Reading ({unit})",
+   "msgid": "Reading ({unit})",
+   "files": [
+    "src/components/inbox/reading-review.tsx",
+    "src/components/readings/reading-field.tsx"
+   ]
+  },
+  {
+   "key": "Reading doesn't fit",
+   "msgid": "Reading doesn't fit",
+   "files": [
+    "src/components/inbox/labels.ts",
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "Reading photo {0} of {1}…",
+   "msgid": "Reading photo {0} of {1}…",
+   "notes": [
+    "placeholder {0}: fmt.num(room.progress.done + 1)",
+    "placeholder {1}: fmt.num(room.progress.total)"
+   ],
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Reading the photo again",
+   "msgid": "Reading the photo again",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "Reading the photos again",
+   "msgid": "Reading the photos again",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Readings",
+   "msgid": "Readings",
+   "files": [
+    "src/components/inbox/labels.ts",
+    "src/components/vehicles/readings-tab.tsx",
+    "src/components/vehicles/vehicle-tabs.tsx"
+   ]
+  },
+  {
+   "key": "Readings around it",
+   "msgid": "Readings around it",
+   "files": [
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "Receipts",
+   "msgid": "Receipts",
+   "files": [
+    "src/components/inbox/labels.ts",
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Record the new meter",
+   "msgid": "Record the new meter",
+   "files": [
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "Recorded the new meter",
+   "msgid": "Recorded the new meter",
+   "files": [
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "Reject",
+   "msgid": "Reject",
+   "files": [
+    "src/components/inbox/suggested-field.tsx"
+   ]
+  },
+  {
+   "key": "Reject the suggested value",
+   "msgid": "Reject the suggested value",
+   "files": [
+    "src/components/inbox/keymap.ts"
+   ]
+  },
+  {
+   "key": "Restore",
+   "msgid": "Restore",
+   "files": [
+    "src/components/inbox/sync-drop-item.tsx",
+    "src/components/registries/field-list.tsx",
+    "src/components/sync-status.tsx",
+    "src/routes/_app/settings.locations.tsx",
+    "src/routes/_app/trash.tsx"
+   ]
+  },
+  {
+   "key": "Restore {entity}",
+   "msgid": "Restore {entity}",
+   "files": [
+    "src/components/inbox/sync-drop-item.tsx"
+   ]
+  },
+  {
+   "key": "Restored, and the change applied",
+   "msgid": "Restored, and the change applied",
+   "files": [
+    "src/components/inbox/sync-drop-item.tsx"
+   ]
+  },
+  {
+   "key": "Restored, but the change still couldn't apply",
+   "msgid": "Restored, but the change still couldn't apply",
+   "files": [
+    "src/components/inbox/sync-drop-item.tsx"
+   ]
+  },
+  {
+   "key": "Restored; the change waits in the inbox",
+   "msgid": "Restored; the change waits in the inbox",
+   "files": [
+    "src/components/inbox/sync-drop-item.tsx"
+   ]
+  },
+  {
+   "key": "Retry",
+   "msgid": "Retry",
+   "files": [
+    "src/components/inbox/item-card.tsx",
+    "src/components/inbox/room-review.tsx",
+    "src/routes/_app/admin.jobs.tsx"
+   ]
+  },
+  {
+   "key": "Reviewing needs a connection. What's here is as it was when you went offline.",
+   "msgid": "Reviewing needs a connection. What's here is as it was when you went offline.",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Room closed",
+   "msgid": "Room closed",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Same brand and model",
+   "msgid": "Same brand and model",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Same brand and model in the same place. Merging keeps both histories.",
+   "msgid": "Same brand and model in the same place. Merging keeps both histories.",
+   "files": [
+    "src/components/inbox/duplicate-review.tsx"
+   ]
+  },
+  {
+   "key": "same location",
+   "msgid": "same location",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Same name",
+   "msgid": "Same name",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Same serial number. Merging keeps both histories.",
+   "msgid": "Same serial number. Merging keeps both histories.",
+   "files": [
+    "src/components/inbox/duplicate-review.tsx"
+   ]
+  },
+  {
+   "key": "Saved {trimmed}",
+   "msgid": "Saved {trimmed}",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "Search names, shops, places",
+   "msgid": "Search names, shops, places",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Search the inbox",
+   "msgid": "Search the inbox",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "search word ({language})",
+   "msgid": "search word ({language})",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Seen",
+   "msgid": "Seen",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "Select",
+   "msgid": "Select",
+   "files": [
+    "src/components/inbox/keymap.ts",
+    "src/components/places/contents-list.tsx",
+    "src/components/tags/tag-page.tsx"
+   ]
+  },
+  {
+   "key": "Select {name}",
+   "msgid": "Select {name}",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Select drafts from one location to set a type, place or tags.",
+   "msgid": "Select drafts from one location to set a type, place or tags.",
+   "files": [
+    "src/components/inbox/bulk-bar.tsx"
+   ]
+  },
+  {
+   "key": "Selected drafts",
+   "msgid": "Selected drafts",
+   "files": [
+    "src/components/inbox/bulk-bar.tsx"
+   ]
+  },
+  {
+   "key": "serial number",
+   "msgid": "serial number",
+   "files": [
+    "src/components/inbox/labels.ts",
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Set the currency to {currency}",
+   "msgid": "Set the currency to {currency}",
+   "files": [
+    "src/components/inbox/currency-item.tsx"
+   ]
+  },
+  {
+   "key": "Set the type of {names}",
+   "msgid": "Set the type of {names}",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  },
+  {
+   "key": "Set this on the thing's page. Here it can only be left out.",
+   "msgid": "Set this on the thing's page. Here it can only be left out.",
+   "files": [
+    "src/components/inbox/suggested-field.tsx"
+   ]
+  },
+  {
+   "key": "Set type",
+   "msgid": "Set type",
+   "files": [
+    "src/components/inbox/bulk-bar.tsx",
+    "src/components/inbox/item-card.tsx",
+    "src/components/inbox/keymap.ts"
+   ]
+  },
+  {
+   "key": "shop",
+   "msgid": "shop",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Shop (new)",
+   "msgid": "Shop (new)",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Skip this line",
+   "msgid": "Skip this line",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Split",
+   "msgid": "Split",
+   "files": [
+    "src/components/inbox/keymap.ts",
+    "src/components/places/compartments.tsx",
+    "src/components/things/action-menu.tsx",
+    "src/components/things/overview.tsx",
+    "src/components/things/split-sheet.tsx"
+   ]
+  },
+  {
+   "key": "still a draft",
+   "msgid": "still a draft",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Suggested {fieldName}",
+   "msgid": "Suggested {fieldName}",
+   "files": [
+    "src/components/inbox/suggested-field.tsx"
+   ]
+  },
+  {
+   "key": "Suggested, {fieldName}",
+   "msgid": "Suggested, {fieldName}",
+   "files": [
+    "src/components/inbox/suggested-field.tsx"
+   ]
+  },
+  {
+   "key": "Suggested, read from the receipt. Check it before you accept.",
+   "msgid": "Suggested, read from the receipt. Check it before you accept.",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "tags",
+   "msgid": "tags",
+   "files": [
+    "src/components/inbox/labels.ts",
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "The current item",
+   "msgid": "The current item",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "The full photos are deleted. The drafts and their own pictures stay in the inbox.",
+   "msgid": "The full photos are deleted. The drafts and their own pictures stay in the inbox.",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "The inbox is for members",
+   "msgid": "The inbox is for members",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "The lines don't add up to the total (more than 1% apart). Check them.",
+   "msgid": "The lines don't add up to the total (more than 1% apart). Check them.",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "The old meter's last reading ({unit})",
+   "msgid": "The old meter's last reading ({unit})",
+   "files": [
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "The one already in Kept, <0>{0}</0>",
+   "msgid": "The one already in Kept, <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: th.name"
+   ],
+   "files": [
+    "src/components/inbox/duplicate-review.tsx"
+   ]
+  },
+  {
+   "key": "The photo shows {seenUnit}, and this odometer counts {unit}. {0} {seenUnit} is {1} {unit}.",
+   "msgid": "The photo shows {seenUnit}, and this odometer counts {unit}. {0} {seenUnit} is {1} {unit}.",
+   "notes": [
+    "placeholder {0}: num(r.value)",
+    "placeholder {1}: num(converted)"
+   ],
+   "files": [
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "The photos are deleted. Drafts already made stay in the inbox.",
+   "msgid": "The photos are deleted. Drafts already made stay in the inbox.",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "The photos stay on {0}. The drafts and their pictures stay in the inbox.",
+   "msgid": "The photos stay on {0}. The drafts and their pictures stay in the inbox.",
+   "notes": [
+    "placeholder {0}: room.target.name"
+   ],
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "The photos stay on {where}, photo {n} as its cover. The drafts and their pictures stay in the inbox.",
+   "msgid": "The photos stay on {where}, photo {n} as its cover. The drafts and their pictures stay in the inbox.",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "The server couldn't apply it.",
+   "msgid": "The server couldn't apply it.",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "The total is a number, like 5800.00.",
+   "msgid": "The total is a number, like 5800.00.",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "They go to the trash with their photos. You can restore them for 30 days.",
+   "msgid": "They go to the trash with their photos. You can restore them for 30 days.",
+   "files": [
+    "src/components/inbox/bulk-bar.tsx"
+   ]
+  },
+  {
+   "key": "Things in the same location, by brand and model or by name.",
+   "msgid": "Things in the same location, by brand and model or by name.",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "This draft",
+   "msgid": "This draft",
+   "files": [
+    "src/components/inbox/duplicate-review.tsx"
+   ]
+  },
+  {
+   "key": "This draft, <0>{name}</0>",
+   "msgid": "This draft, <0>{name}</0>",
+   "files": [
+    "src/components/inbox/duplicate-review.tsx"
+   ]
+  },
+  {
+   "key": "This label was claimed on another phone for <0>{name}</0>. What you claimed it for keeps its pending ID; print it another label.",
+   "msgid": "This label was claimed on another phone for <0>{name}</0>. What you claimed it for keeps its pending ID; print it another label.",
+   "files": [
+    "src/components/inbox/claim-item.tsx"
+   ]
+  },
+  {
+   "key": "This photo had more; take a closer one.",
+   "msgid": "This photo had more; take a closer one.",
+   "files": [
+    "src/components/inbox/room-review.tsx"
+   ]
+  },
+  {
+   "key": "To confirm: {list}",
+   "msgid": "To confirm: {list}",
+   "files": [
+    "src/components/inbox/inbox-list.tsx"
+   ]
+  },
+  {
+   "key": "Total <0>{0} {1}</0>",
+   "msgid": "Total <0>{0} {1}</0>",
+   "notes": [
+    "placeholder {0}: c.seen",
+    "placeholder {1}: r.total"
+   ],
+   "files": [
+    "src/components/inbox/currency-item.tsx"
+   ]
+  },
+  {
+   "key": "type",
+   "msgid": "type",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Type the shop's name.",
+   "msgid": "Type the shop's name.",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "Unnamed thing",
+   "msgid": "Unnamed thing",
+   "files": [
+    "src/components/inbox/duplicate-review.tsx",
+    "src/components/inbox/inbox-list.tsx",
+    "src/components/inbox/item-card.tsx",
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Use {0} {unit}",
+   "msgid": "Use {0} {unit}",
+   "notes": [
+    "placeholder {0}: num(converted)"
+   ],
+   "files": [
+    "src/components/inbox/reading-review.tsx"
+   ]
+  },
+  {
+   "key": "Use it",
+   "msgid": "Use it",
+   "files": [
+    "src/components/inbox/receipt-review.tsx"
+   ]
+  },
+  {
+   "key": "vehicle document",
+   "msgid": "vehicle document",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "VIN",
+   "msgid": "VIN",
+   "files": [
+    "src/components/inbox/labels.ts"
+   ]
+  },
+  {
+   "key": "Waiting for {provider}, next in line",
+   "msgid": "Waiting for {provider}, next in line",
+   "files": [
+    "src/components/inbox/item-card.tsx"
+   ]
+  }
+ ]
+}

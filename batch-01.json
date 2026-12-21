@@ -1,0 +1,2882 @@
+{
+ "batch": "01",
+ "areas": [
+  "src/assistant",
+  "src/components"
+ ],
+ "messages": [
+  {
+   "key": "“{0}”",
+   "msgid": "“{0}”",
+   "notes": [
+    "placeholder {0}: page.label"
+   ],
+   "files": [
+    "src/assistant/context-chip.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {Saved # change} other {Saved # changes}}",
+   "msgid": "{0, plural, one {Saved # change} other {Saved # changes}}",
+   "notes": [
+    "placeholder {0}: done.length"
+   ],
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Збережено # зміну} few {Збережено # зміни} many {Збережено # змін} other {Збережено # зміни}}"
+  },
+  {
+   "key": "{0}× {1}",
+   "msgid": "{0}× {1}",
+   "notes": [
+    "placeholder {0}: f.num(n)",
+    "placeholder {1}: isolate(name)"
+   ],
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "{count, plural, one {Confirm #} other {Confirm #}}",
+   "msgid": "{count, plural, one {Confirm #} other {Confirm #}}",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ],
+   "ukStructure": "{count, plural, one {Підтвердити #} few {Підтвердити #} many {Підтвердити #} other {Підтвердити #}}"
+  },
+  {
+   "key": "{count} ×",
+   "msgid": "{count} ×",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "{count} of {total} ×",
+   "msgid": "{count} of {total} ×",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "{done, plural, one {Turned # place into a box} other {Turned # places into boxes}}",
+   "msgid": "{done, plural, one {Turned # place into a box} other {Turned # places into boxes}}",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/places/sub-places.tsx"
+   ],
+   "ukStructure": "{done, plural, one {Перетворено # місце на коробку} few {Перетворено # місця на коробки} many {Перетворено # місць на коробки} other {Перетворено # місця на коробки}}"
+  },
+  {
+   "key": "{n, plural, one {Confirm # change} other {Confirm # changes}}",
+   "msgid": "{n, plural, one {Confirm # change} other {Confirm # changes}}",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ],
+   "ukStructure": "{n, plural, one {Підтвердити # зміну} few {Підтвердити # зміни} many {Підтвердити # змін} other {Підтвердити # зміни}}"
+  },
+  {
+   "key": "{w} × {d}",
+   "msgid": "{w} × {d}",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/map/card.tsx",
+    "src/map/floor-plan/panel.tsx",
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "{w} × {d} m",
+   "msgid": "{w} × {d} m",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/map/card.tsx",
+    "src/map/floor-plan/panel.tsx",
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "{width}-inch",
+   "msgid": "{width}-inch",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "<0>{0}</0> changed it since",
+   "msgid": "<0>{0}</0> changed it since",
+   "notes": [
+    "placeholder {0}: conflict.by"
+   ],
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "A to Z",
+   "msgid": "A to Z",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/filters/display.tsx",
+    "src/components/places/sub-places.tsx",
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "About",
+   "msgid": "About",
+   "files": [
+    "src/assistant/panel.tsx"
+   ]
+  },
+  {
+   "key": "Add",
+   "msgid": "Add",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/capture/name-field.tsx",
+    "src/components/codes/own-codes.tsx",
+    "src/components/documents/document-sheets.tsx",
+    "src/components/home/checklist.tsx",
+    "src/components/incidents/incident-sheet.tsx",
+    "src/components/lending/borrow-sheet.tsx",
+    "src/components/notifications/settings/channels.tsx",
+    "src/components/places/furniture.tsx",
+    "src/components/registries/registry-list.tsx",
+    "src/components/scan/barcode-sheet.tsx",
+    "src/components/things/create-sheet.tsx",
+    "src/components/vehicles/starter-schedules.tsx",
+    "src/components/warranties/warranties-section.tsx",
+    "src/routes/_app/admin.settings.tsx"
+   ]
+  },
+  {
+   "key": "Add a photo or document",
+   "msgid": "Add a photo or document",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Add warranty",
+   "msgid": "Add warranty",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Added {0}",
+   "msgid": "Added {0}",
+   "notes": [
+    "placeholder {0}: created.name ?? ''",
+    "placeholder {0}: name || kinds[doc.kind]",
+    "placeholder {0}: name.trim()"
+   ],
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/documents/document-sheets.tsx",
+    "src/components/schedules/schedule-sheet.tsx",
+    "src/components/things/create-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Adjust stock",
+   "msgid": "Adjust stock",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "AI isn't set up here",
+   "msgid": "AI isn't set up here",
+   "files": [
+    "src/assistant/conversation.tsx"
+   ]
+  },
+  {
+   "key": "AI paused",
+   "msgid": "AI paused",
+   "files": [
+    "src/assistant/conversation.tsx",
+    "src/assistant/thread.tsx",
+    "src/components/ai/caps.tsx",
+    "src/components/ai/paused-banner.tsx"
+   ]
+  },
+  {
+   "key": "All threads",
+   "msgid": "All threads",
+   "files": [
+    "src/assistant/threads-list.tsx"
+   ]
+  },
+  {
+   "key": "Allow it in the browser's settings, or type instead.",
+   "msgid": "Allow it in the browser's settings, or type instead.",
+   "files": [
+    "src/assistant/composer.tsx",
+    "src/components/capture/name-field.tsx"
+   ]
+  },
+  {
+   "key": "Also called",
+   "msgid": "Also called",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/history/labels.ts",
+    "src/components/import/labels.ts",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Amount",
+   "msgid": "Amount",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/fuel/fuel-tab.tsx",
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Ask about your things",
+   "msgid": "Ask about your things",
+   "files": [
+    "src/assistant/composer.tsx",
+    "src/routes/_app/assistant.index.tsx"
+   ]
+  },
+  {
+   "key": "Ask again",
+   "msgid": "Ask again",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Ask again to try once more",
+   "msgid": "Ask again to try once more",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Ask where something is or what's due, or ask for a change. Nothing changes until you confirm the card Kept shows you.",
+   "msgid": "Ask where something is or what's due, or ask for a change. Nothing changes until you confirm the card Kept shows you.",
+   "files": [
+    "src/assistant/conversation.tsx"
+   ]
+  },
+  {
+   "key": "Assistant",
+   "msgid": "Assistant",
+   "files": [
+    "src/assistant/button.tsx",
+    "src/assistant/panel.tsx",
+    "src/assistant/sheet.tsx",
+    "src/assistant/thread.tsx",
+    "src/components/ai/caps.tsx",
+    "src/components/ai/key-scope.tsx",
+    "src/components/ai/model-picker.tsx",
+    "src/components/ai/usage-charts.tsx",
+    "src/routes/_app/assistant.$threadId.tsx",
+    "src/routes/_app/assistant.index.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Assistant, needs a connection",
+   "msgid": "Assistant, needs a connection",
+   "files": [
+    "src/assistant/button.tsx"
+   ]
+  },
+  {
+   "key": "Back to the conversation",
+   "msgid": "Back to the conversation",
+   "files": [
+    "src/assistant/panel.tsx",
+    "src/assistant/sheet.tsx"
+   ]
+  },
+  {
+   "key": "Barcode",
+   "msgid": "Barcode",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/history/labels.ts",
+    "src/components/import/labels.ts",
+    "src/components/scan/barcode-sheet.tsx",
+    "src/components/sheet/labels.ts",
+    "src/components/things/edit-form.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Belongs to",
+   "msgid": "Belongs to",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/filters/registry.tsx",
+    "src/components/history/labels.ts",
+    "src/components/sheet/labels.ts",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Borrow",
+   "msgid": "Borrow",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Borrowed from",
+   "msgid": "Borrowed from",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/lending/borrow-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Bought",
+   "msgid": "Bought",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/device/kept-extras.tsx",
+    "src/components/sheet/labels.ts",
+    "src/components/things/purchase-section.tsx"
+   ]
+  },
+  {
+   "key": "Brand",
+   "msgid": "Brand",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/filters/registry.tsx",
+    "src/components/history/labels.ts",
+    "src/components/import/labels.ts",
+    "src/components/registries/registry-page.tsx",
+    "src/components/sheet/labels.ts",
+    "src/components/templates/template-sheet.tsx",
+    "src/components/things/create-sheet.tsx",
+    "src/components/things/edit-form.tsx",
+    "src/components/things/overview.tsx",
+    "src/map/card.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Came back damaged",
+   "msgid": "Came back damaged",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Came from",
+   "msgid": "Came from",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Cancel",
+   "msgid": "Cancel",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/assistant/thread.tsx",
+    "src/components/ai/caps.tsx",
+    "src/components/ai/paste-key.tsx",
+    "src/components/ai/prices.tsx",
+    "src/components/boxcheck/box-check-screen.tsx",
+    "src/components/change-email.tsx",
+    "src/components/claims/claim-sheet.tsx",
+    "src/components/codes/own-codes.tsx",
+    "src/components/condition/pdf-sheet.tsx",
+    "src/components/condition/reports-screen.tsx",
+    "src/components/connections/token-create.tsx",
+    "src/components/consumables/stock.household.tsx",
+    "src/components/device/lock-screen.tsx",
+    "src/components/device/pin-sheet.tsx",
+    "src/components/documents/document-sheets.tsx",
+    "src/components/export/delete-location-sheet.tsx",
+    "src/components/export/export-list.tsx",
+    "src/components/export/export-sheet.tsx",
+    "src/components/filters/views.tsx",
+    "src/components/fuel/log-fuel-sheet.tsx",
+    "src/components/inbox/duplicate-review.tsx",
+    "src/components/inbox/item-card.tsx",
+    "src/components/inbox/reading-review.tsx",
+    "src/components/incidents/incident-sheet.tsx",
+    "src/components/kits/kit-section.tsx",
+    "src/components/labels/printer-editor.tsx",
+    "src/components/labels/sheet-editor.tsx",
+    "src/components/lending/borrow-sheet.tsx",
+    "src/components/lending/handover-return.tsx",
+    "src/components/lending/lend-sheet.tsx",
+    "src/components/lending/return-sheet.tsx",
+    "src/components/lending/thing-loans.tsx",
+    "src/components/money/exchange-rates.tsx",
+    "src/components/money/value-section.tsx",
+    "src/components/moving/box-screen.tsx",
+    "src/components/moving/contents-sheets.tsx",
+    "src/components/moving/moves-screen.tsx",
+    "src/components/moving/sheets.tsx",
+    "src/components/notifications/settings/channels.tsx",
+    "src/components/ops/backup-target-form.tsx",
+    "src/components/ops/reauth-sheet.tsx",
+    "src/components/paperless/picker.tsx",
+    "src/components/paperwork/rename-sheet.tsx",
+    "src/components/places/add-here-sheet.tsx",
+    "src/components/places/compartments.tsx",
+    "src/components/places/convert-dialog.tsx",
+    "src/components/places/cover.tsx",
+    "src/components/places/furniture.tsx",
+    "src/components/places/merge-dialog.tsx",
+    "src/components/places/move-picker.tsx",
+    "src/components/places/place-fields.tsx",
+    "src/components/places/rack.tsx",
+    "src/components/places/sub-places.tsx",
+    "src/components/places/trash-contents-dialog.tsx",
+    "src/components/readings/log-reading-sheet.tsx",
+    "src/components/registries/contact-card.tsx",
+    "src/components/registries/convert-field-sheet.household.tsx",
+    "src/components/registries/field-sheet.tsx",
+    "src/components/registries/impact-preview.tsx",
+    "src/components/registries/merge-sheet.tsx",
+    "src/components/registries/new-type-sheet.tsx",
+    "src/components/registries/place-kinds.tsx",
+    "src/components/registries/registry-edit-sheet.tsx",
+    "src/components/registries/secret-policy-sheet.tsx",
+    "src/components/registries/type-editor.tsx",
+    "src/components/reports/print-sheet.tsx",
+    "src/components/scan/manual-code.tsx",
+    "src/components/schedules/complete-sheet.tsx",
+    "src/components/schedules/schedule-sheet.tsx",
+    "src/components/schedules/snooze-sheet.tsx",
+    "src/components/services/log-service-sheet.tsx",
+    "src/components/sharelinks/share-sheet.tsx",
+    "src/components/sheet/bulk.tsx",
+    "src/components/sheet/editors.tsx",
+    "src/components/sign-in-security.household.tsx",
+    "src/components/templates/place-template-list.tsx",
+    "src/components/templates/template-sheet.tsx",
+    "src/components/things/bulk-trash.tsx",
+    "src/components/things/create-sheet.tsx",
+    "src/components/things/edit-form.tsx",
+    "src/components/things/lifecycle-sheet.tsx",
+    "src/components/things/links.tsx",
+    "src/components/things/meters-section.tsx",
+    "src/components/things/move-sheet.tsx",
+    "src/components/things/purchase-sheet.tsx",
+    "src/components/things/retype-sheet.tsx",
+    "src/components/things/secrets.tsx",
+    "src/components/things/size.tsx",
+    "src/components/things/split-sheet.tsx",
+    "src/components/things/trash.tsx",
+    "src/components/tray/tray.tsx",
+    "src/components/ui/confirm.tsx",
+    "src/components/vehicles/change-unit.tsx",
+    "src/components/vehicles/history-report-sheet.tsx",
+    "src/components/vehicles/lubelogger-import.tsx",
+    "src/components/vehicles/starter-schedules.tsx",
+    "src/components/warranties/warranty-sheet.tsx",
+    "src/components/webhooks/edit.tsx",
+    "src/map/map-view.tsx",
+    "src/map/put-on.tsx",
+    "src/routes/_app/p.$id.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Cancelled",
+   "msgid": "Cancelled",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/export/labels.ts",
+    "src/components/import/upload-step.tsx"
+   ]
+  },
+  {
+   "key": "Change",
+   "msgid": "Change",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/ai/caps.tsx",
+    "src/components/moving/box-screen.tsx",
+    "src/components/places/place-size.tsx",
+    "src/components/places/rack.tsx",
+    "src/components/things/overview.tsx",
+    "src/components/webhooks/list.tsx",
+    "src/map/shapes.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Change in stock",
+   "msgid": "Change in stock",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Changed since you asked",
+   "msgid": "Changed since you asked",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Changes for you to confirm, drawn by Kept",
+   "msgid": "Changes for you to confirm, drawn by Kept",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Checked what's due",
+   "msgid": "Checked what's due",
+   "files": [
+    "src/assistant/answer.tsx"
+   ]
+  },
+  {
+   "key": "Checked what's due in {where}",
+   "msgid": "Checked what's due in {where}",
+   "files": [
+    "src/assistant/answer.tsx"
+   ]
+  },
+  {
+   "key": "Checked your locations",
+   "msgid": "Checked your locations",
+   "files": [
+    "src/assistant/answer.tsx"
+   ]
+  },
+  {
+   "key": "Close",
+   "msgid": "Close",
+   "files": [
+    "src/assistant/sheet.tsx",
+    "src/components/ai/call-list.tsx",
+    "src/components/condition/pdf-sheet.tsx",
+    "src/components/consumables/stock.household.tsx",
+    "src/components/delete-account.tsx",
+    "src/components/filters/list-export.household.tsx",
+    "src/components/hints/hint-copy.ts",
+    "src/components/inbox/room-review.tsx",
+    "src/components/lending/lend-sheet.tsx",
+    "src/components/moving/contents-sheets.tsx",
+    "src/components/reports/insurance-report.tsx",
+    "src/components/reports/print-sheet.tsx",
+    "src/components/scan/session/session-screen.tsx",
+    "src/components/things/photo-viewer.tsx",
+    "src/components/ui/dialog.tsx",
+    "src/components/ui/toast.tsx",
+    "src/components/vehicles/history-report-sheet.tsx",
+    "src/graph/card.tsx",
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Close panel",
+   "msgid": "Close panel",
+   "files": [
+    "src/assistant/panel.tsx"
+   ]
+  },
+  {
+   "key": "Colour",
+   "msgid": "Colour",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/history/labels.ts",
+    "src/components/import/labels.ts",
+    "src/components/sheet/labels.ts",
+    "src/components/tags/colour-choice.tsx",
+    "src/components/templates/template-sheet.tsx",
+    "src/components/things/edit-form.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Condition",
+   "msgid": "Condition",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/condition/report-screen.tsx",
+    "src/components/history/labels.ts",
+    "src/components/import/labels.ts",
+    "src/components/sharelinks/shared-view.tsx",
+    "src/components/sheet/labels.ts",
+    "src/components/things/edit-form.tsx",
+    "src/components/things/overview.tsx",
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Connect AI in Settings",
+   "msgid": "Connect AI in Settings",
+   "files": [
+    "src/assistant/conversation.tsx"
+   ]
+  },
+  {
+   "key": "Cost",
+   "msgid": "Cost",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/ai/call-detail.tsx",
+    "src/components/ai/call-filters.tsx",
+    "src/components/ai/usage-charts.tsx",
+    "src/components/ai/usage-totals.tsx",
+    "src/components/claims/claims-section.tsx",
+    "src/components/fuel/fuel-tab.tsx",
+    "src/components/fuel/log-fuel-sheet.tsx",
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Currency",
+   "msgid": "Currency",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/ai/caps.tsx",
+    "src/components/ai/prices.tsx",
+    "src/components/filters/panel.tsx",
+    "src/components/history/labels.ts",
+    "src/components/import/labels.ts",
+    "src/components/inbox/currency-item.tsx",
+    "src/components/inbox/labels.ts",
+    "src/components/inbox/receipt-review.tsx",
+    "src/components/insights/insights-screen.tsx",
+    "src/components/money/value-section.tsx",
+    "src/components/services/fields.tsx",
+    "src/components/things/create-sheet.tsx",
+    "src/components/things/edit-form.tsx",
+    "src/components/things/lifecycle-sheet.tsx",
+    "src/components/things/purchase-sheet.tsx",
+    "src/components/vehicles/costs-tab.tsx",
+    "src/routes/_app/settings.location.$id.general.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Custom order",
+   "msgid": "Custom order",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/places/sub-places.tsx",
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Date",
+   "msgid": "Date",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/ai/call-filters.tsx",
+    "src/components/filters/registry.tsx",
+    "src/components/fuel/fuel-tab.tsx",
+    "src/components/fuel/log-fuel-sheet.tsx",
+    "src/components/registries/labels.ts",
+    "src/components/services/log-service-sheet.tsx",
+    "src/components/services/service-sheet.tsx",
+    "src/components/vehicles/readings-tab.tsx",
+    "src/components/vehicles/services-tab.tsx",
+    "src/routes/_app/expiring.tsx"
+   ]
+  },
+  {
+   "key": "Delete",
+   "msgid": "Delete",
+   "files": [
+    "src/assistant/threads-list.tsx",
+    "src/components/condition/report-screen.tsx",
+    "src/components/device/pin-pad.tsx",
+    "src/components/export/delete-location-sheet.tsx",
+    "src/components/filters/views.tsx",
+    "src/components/incidents/incident-screen.tsx",
+    "src/components/labels/label-setup.tsx",
+    "src/components/money/exchange-rates.tsx",
+    "src/components/moving/move-screen.tsx",
+    "src/components/registries/registry-list.tsx",
+    "src/components/registries/type-editor.tsx",
+    "src/components/schedules/schedule-row.tsx",
+    "src/components/search/saved-views.tsx",
+    "src/components/services/service-sheet.tsx",
+    "src/components/tags/tag-page.tsx",
+    "src/components/templates/place-template-list.tsx",
+    "src/components/templates/template-list.tsx",
+    "src/components/webhooks/list.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Delete “{0}”",
+   "msgid": "Delete “{0}”",
+   "notes": [
+    "placeholder {0}: isolate(title)"
+   ],
+   "files": [
+    "src/assistant/threads-list.tsx"
+   ]
+  },
+  {
+   "key": "Delete “{0}”?",
+   "msgid": "Delete “{0}”?",
+   "notes": [
+    "placeholder {0}: isolate(title)"
+   ],
+   "files": [
+    "src/assistant/threads-list.tsx"
+   ]
+  },
+  {
+   "key": "Dictate",
+   "msgid": "Dictate",
+   "files": [
+    "src/assistant/composer.tsx",
+    "src/components/capture/name-field.tsx"
+   ]
+  },
+  {
+   "key": "Done",
+   "msgid": "Done",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/boxcheck/box-check-screen.tsx",
+    "src/components/capture/capture-screen.tsx",
+    "src/components/capture/summary.tsx",
+    "src/components/change-email.tsx",
+    "src/components/connections/token-create.tsx",
+    "src/components/filters/display.tsx",
+    "src/components/filters/strip.tsx",
+    "src/components/hints/hint-copy.ts",
+    "src/components/home/checklist.tsx",
+    "src/components/import/archive-run.tsx",
+    "src/components/import/stepper.tsx",
+    "src/components/inbox/room-review.tsx",
+    "src/components/moving/labels.ts",
+    "src/components/moving/moves-screen.tsx",
+    "src/components/notifications/notification-row.tsx",
+    "src/components/notifications/settings/calendar.tsx",
+    "src/components/notifications/settings/channels.tsx",
+    "src/components/places/compartments.tsx",
+    "src/components/places/contents-list.tsx",
+    "src/components/places/sub-places.tsx",
+    "src/components/places/unplaced-sort.tsx",
+    "src/components/reports/print-sheet.tsx",
+    "src/components/scan/outcome-sheet.tsx",
+    "src/components/scan/session/summary.tsx",
+    "src/components/sharelinks/list.tsx",
+    "src/components/sharelinks/share-sheet.tsx",
+    "src/components/sheet/bulk.tsx",
+    "src/components/sheet/editors.tsx",
+    "src/components/tags/picker.tsx",
+    "src/components/tags/tag-page.tsx",
+    "src/components/things/label-sheet.tsx",
+    "src/components/things/photo-edit.tsx",
+    "src/components/webhooks/edit.tsx",
+    "src/map/map-view.tsx",
+    "src/routes/_app/help.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Done by",
+   "msgid": "Done by",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Due back",
+   "msgid": "Due back",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/lending/borrow-sheet.tsx",
+    "src/components/lending/lend-sheet.tsx",
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Edit",
+   "msgid": "Edit",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/inbox/item-card.tsx",
+    "src/components/inbox/keymap.ts",
+    "src/components/incidents/incident-screen.tsx",
+    "src/components/labels/label-setup.tsx",
+    "src/components/money/value-section.tsx",
+    "src/components/places/place-fields.tsx",
+    "src/components/readings/log-reading-sheet.tsx",
+    "src/components/registries/contact-card.tsx",
+    "src/components/registries/field-list.tsx",
+    "src/components/registries/registry-list.tsx",
+    "src/components/registries/registry-page.tsx",
+    "src/components/schedules/schedule-row.tsx",
+    "src/components/services/invoice-suggestions.tsx",
+    "src/components/services/service-sheet.tsx",
+    "src/components/tags/tag-page.tsx",
+    "src/components/templates/place-template-list.tsx",
+    "src/components/templates/template-list.tsx",
+    "src/components/things/conflict-sheet.tsx",
+    "src/components/things/meters-section.tsx",
+    "src/components/things/overview.tsx",
+    "src/components/things/purchase-section.tsx",
+    "src/components/things/thing-screen.tsx",
+    "src/components/warranties/warranties-section.tsx",
+    "src/routes/_app/admin.backups.tsx"
+   ]
+  },
+  {
+   "key": "Ends",
+   "msgid": "Ends",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Enter to send, this thread is private to you",
+   "msgid": "Enter to send, this thread is private to you",
+   "files": [
+    "src/assistant/conversation.tsx"
+   ]
+  },
+  {
+   "key": "Expired, ask again",
+   "msgid": "Expired, ask again",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Expires",
+   "msgid": "Expires",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/connections/token-create.tsx",
+    "src/components/history/labels.ts",
+    "src/components/sheet/labels.ts",
+    "src/components/things/overview.tsx",
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Field",
+   "msgid": "Field",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/sheet/bulk.tsx"
+   ]
+  },
+  {
+   "key": "From",
+   "msgid": "From",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/ai/usage-page.tsx",
+    "src/components/filters/panel.tsx",
+    "src/components/money/exchange-rates.tsx",
+    "src/components/notifications/settings/notification-settings.tsx",
+    "src/components/things/purchase-section.tsx",
+    "src/components/vehicles/history-report-sheet.tsx"
+   ]
+  },
+  {
+   "key": "From stock",
+   "msgid": "From stock",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/services/log-service-sheet.tsx",
+    "src/components/services/service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Front, half depth",
+   "msgid": "Front, half depth",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Full depth",
+   "msgid": "Full depth",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/places/rack.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Full tank",
+   "msgid": "Full tank",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/fuel/log-fuel-sheet.tsx",
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "How many",
+   "msgid": "How many",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/lending/lend-sheet.tsx",
+    "src/components/lending/thing-loans.tsx",
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "In the rack",
+   "msgid": "In the rack",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Inbox",
+   "msgid": "Inbox",
+   "files": [
+    "src/assistant/context.ts",
+    "src/components/app-shell.tsx",
+    "src/components/home/recent-activity.tsx",
+    "src/components/inbox/inbox-list.tsx",
+    "src/routes/_app/inbox.tsx"
+   ]
+  },
+  {
+   "key": "Include: {0} {1}",
+   "msgid": "Include: {0} {1}",
+   "notes": [
+    "placeholder {0}: verbs[row.verb]",
+    "placeholder {1}: isolate(row.target?.name ?? '')"
+   ],
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Inside",
+   "msgid": "Inside",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/history/labels.ts",
+    "src/components/places/offline-pages.tsx",
+    "src/components/registries/new-type-sheet.tsx",
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "size\u0004Inside",
+   "context": "size",
+   "msgid": "Inside",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/places/place-size.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "It's deleted now, for good. Nothing else changes.",
+   "msgid": "It's deleted now, for good. Nothing else changes.",
+   "files": [
+    "src/assistant/threads-list.tsx"
+   ]
+  },
+  {
+   "key": "Keep at least",
+   "msgid": "Keep at least",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/consumables/stock.household.tsx",
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Keep the codes",
+   "msgid": "Keep the codes",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Kept can't use the microphone",
+   "msgid": "Kept can't use the microphone",
+   "files": [
+    "src/assistant/composer.tsx",
+    "src/components/capture/name-field.tsx"
+   ]
+  },
+  {
+   "key": "Kind",
+   "msgid": "Kind",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/condition/reports-screen.tsx",
+    "src/components/connections/tokens.tsx",
+    "src/components/counts/counts-list.tsx",
+    "src/components/documents/document-sheets.tsx",
+    "src/components/filters/registry.tsx",
+    "src/components/history/labels.ts",
+    "src/components/import/target-step.tsx",
+    "src/components/inbox/inbox-list.tsx",
+    "src/components/incidents/incidents-screen.tsx",
+    "src/components/notifications/centre.tsx",
+    "src/components/ops/backup-runs.tsx",
+    "src/components/places/add-here-sheet.tsx",
+    "src/components/registries/field-sheet.tsx",
+    "src/components/registries/registry-edit-sheet.tsx",
+    "src/components/registries/registry-page.tsx",
+    "src/components/services/log-service-sheet.tsx",
+    "src/components/things/paperwork.tsx",
+    "src/components/warranties/warranty-sheet.tsx",
+    "src/map/card.tsx",
+    "src/map/floor-plan/panel.tsx",
+    "src/routes/_app/locations.new.tsx",
+    "src/routes/_app/p.$id.tsx",
+    "src/routes/_app/paperwork.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Lend",
+   "msgid": "Lend",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/hints/hint-copy.ts",
+    "src/components/lending/lend-sheet.tsx",
+    "src/components/lending/thing-loans.tsx",
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Lent to",
+   "msgid": "Lent to",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/lending/thing-loans.tsx"
+   ]
+  },
+  {
+   "key": "Listening… tap the mic again to stop.",
+   "msgid": "Listening… tap the mic again to stop.",
+   "files": [
+    "src/assistant/composer.tsx"
+   ]
+  },
+  {
+   "key": "Load more",
+   "msgid": "Load more",
+   "files": [
+    "src/assistant/threads-list.tsx",
+    "src/components/connections/recent-changes.tsx",
+    "src/components/lending/person-loans.tsx",
+    "src/components/list-surface.tsx",
+    "src/components/sharelinks/shared-view.tsx",
+    "src/components/sheet/sheet-view.tsx",
+    "src/components/vehicles/documents-tab.tsx",
+    "src/components/webhooks/deliveries.tsx",
+    "src/routes/_app/labels.tsx"
+   ]
+  },
+  {
+   "key": "Loading your threads",
+   "msgid": "Loading your threads",
+   "files": [
+    "src/assistant/threads-list.tsx"
+   ]
+  },
+  {
+   "key": "Location",
+   "msgid": "Location",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/ai/call-filters.tsx",
+    "src/components/ai/usage-page.tsx",
+    "src/components/condition/reports-screen.tsx",
+    "src/components/connections/tokens.tsx",
+    "src/components/export/export-list.tsx",
+    "src/components/export/export-sheet.tsx",
+    "src/components/filters/registry.tsx",
+    "src/components/import/homebox-choices.tsx",
+    "src/components/import/target-step.tsx",
+    "src/components/incidents/incident-screen.tsx",
+    "src/components/incidents/incident-sheet.tsx",
+    "src/components/incidents/incidents-screen.tsx",
+    "src/components/moving/moves-screen.tsx",
+    "src/components/notifications/centre.tsx",
+    "src/components/registries/secret-policy-sheet.tsx",
+    "src/components/reports/insurance-report.tsx",
+    "src/components/schedules/schedule-sheet.tsx",
+    "src/components/things/pickers.tsx",
+    "src/components/vehicles/list.tsx",
+    "src/graph/card.tsx",
+    "src/graph/words.ts",
+    "src/routes/_app/assistant.index.tsx",
+    "src/routes/_app/expiring.tsx",
+    "src/routes/_app/lending.tsx",
+    "src/routes/_app/loc.$id.tsx",
+    "src/routes/_app/paperwork.tsx",
+    "src/routes/_app/schedules.tsx"
+   ]
+  },
+  {
+   "key": "Log fill-up",
+   "msgid": "Log fill-up",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Log reading",
+   "msgid": "Log reading",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Log service",
+   "msgid": "Log service",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Looked in {where}",
+   "msgid": "Looked in {where}",
+   "files": [
+    "src/assistant/answer.tsx"
+   ]
+  },
+  {
+   "key": "Looked it up",
+   "msgid": "Looked it up",
+   "files": [
+    "src/assistant/answer.tsx"
+   ]
+  },
+  {
+   "key": "Looked through the paperwork",
+   "msgid": "Looked through the paperwork",
+   "files": [
+    "src/assistant/answer.tsx"
+   ]
+  },
+  {
+   "key": "Looked through the paperwork in {where}",
+   "msgid": "Looked through the paperwork in {where}",
+   "files": [
+    "src/assistant/answer.tsx"
+   ]
+  },
+  {
+   "key": "Looking…",
+   "msgid": "Looking…",
+   "files": [
+    "src/assistant/answer.tsx"
+   ]
+  },
+  {
+   "key": "Manual",
+   "msgid": "Manual",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/history/labels.ts",
+    "src/components/things/edit-form.tsx",
+    "src/components/things/labels.ts",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Mark done",
+   "msgid": "Mark done",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Model",
+   "msgid": "Model",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/history/labels.ts",
+    "src/components/import/labels.ts",
+    "src/components/sheet/labels.ts",
+    "src/components/templates/template-sheet.tsx",
+    "src/components/things/create-sheet.tsx",
+    "src/components/things/edit-form.tsx",
+    "src/components/things/overview.tsx",
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Months",
+   "msgid": "Months",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Mounted",
+   "msgid": "Mounted",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Move",
+   "msgid": "Move",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/inbox/bulk-bar.tsx",
+    "src/components/inbox/item-card.tsx",
+    "src/components/inbox/keymap.ts",
+    "src/components/places/contents-list.tsx",
+    "src/components/places/rack.tsx",
+    "src/components/sheet/bulk.tsx",
+    "src/components/things/action-menu.tsx",
+    "src/components/things/thing-screen.tsx",
+    "src/map/map-view.tsx",
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Moved {0}",
+   "msgid": "Moved {0}",
+   "notes": [
+    "placeholder {0}: nameOf(one)"
+   ],
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Moved {0} to {where}",
+   "msgid": "Moved {0} to {where}",
+   "notes": [
+    "placeholder {0}: isolate(g.name)",
+    "placeholder {0}: nameOf(one)"
+   ],
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/places/rack.tsx"
+   ]
+  },
+  {
+   "key": "Name",
+   "msgid": "Name",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/capture/name-field.tsx",
+    "src/components/connections/token-create.tsx",
+    "src/components/documents/document-sheets.tsx",
+    "src/components/filters/views.tsx",
+    "src/components/history/labels.ts",
+    "src/components/import/labels.ts",
+    "src/components/import/target-step.tsx",
+    "src/components/inbox/item-card.tsx",
+    "src/components/label-webhook/connection-settings.tsx",
+    "src/components/labels/label-setup.tsx",
+    "src/components/labels/printer-editor.tsx",
+    "src/components/labels/sheet-editor.tsx",
+    "src/components/lending/borrow-sheet.tsx",
+    "src/components/moving/moves-screen.tsx",
+    "src/components/paperwork/rename-sheet.tsx",
+    "src/components/places/add-here-sheet.tsx",
+    "src/components/places/contents-list.tsx",
+    "src/components/places/furniture.tsx",
+    "src/components/registries/new-type-sheet.tsx",
+    "src/components/registries/place-kinds.tsx",
+    "src/components/registries/registry-edit-sheet.tsx",
+    "src/components/registries/type-editor.tsx",
+    "src/components/scan/barcode-sheet.tsx",
+    "src/components/scan/claim-sheet.tsx",
+    "src/components/schedules/schedule-sheet.tsx",
+    "src/components/sheet/labels.ts",
+    "src/components/sign-in-security.household.tsx",
+    "src/components/templates/place-template-list.tsx",
+    "src/components/things/create-sheet.tsx",
+    "src/components/things/edit-form.tsx",
+    "src/components/vehicles/list.tsx",
+    "src/map/floor-plan/panel.tsx",
+    "src/routes/_app/lending.tsx",
+    "src/routes/_app/locations.new.tsx",
+    "src/routes/_app/p.$id.tsx",
+    "src/routes/_app/schedules.tsx",
+    "src/routes/_app/settings.location.$id.general.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Needs a connection",
+   "msgid": "Needs a connection",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/assistant/conversation.tsx",
+    "src/components/admin/embeddings-source.tsx",
+    "src/components/ai/advanced.tsx",
+    "src/components/ai/paste-key.tsx",
+    "src/components/condition/pdf-sheet.tsx",
+    "src/components/condition/report-screen.tsx",
+    "src/components/condition/reports-screen.tsx",
+    "src/components/connections/token-create.tsx",
+    "src/components/consumables/stock-list.tsx",
+    "src/components/consumables/stock.household.tsx",
+    "src/components/counts/route-error.tsx",
+    "src/components/display-prefs.tsx",
+    "src/components/documents/document-sheets.tsx",
+    "src/components/documents/subject-paperwork.tsx",
+    "src/components/export/export-sheet.tsx",
+    "src/components/filters/list-export.household.tsx",
+    "src/components/filters/list-export.tsx",
+    "src/components/import/archive-run.tsx",
+    "src/components/import/archive-step.tsx",
+    "src/components/import/repair.tsx",
+    "src/components/inbox/inbox-list.tsx",
+    "src/components/incidents/incident-screen.tsx",
+    "src/components/incidents/incident-sheet.tsx",
+    "src/components/incidents/lazy.tsx",
+    "src/components/incidents/route-error.tsx",
+    "src/components/lending/borrow-sheet.tsx",
+    "src/components/money/exchange-rates.tsx",
+    "src/components/moving/contents-sheets.tsx",
+    "src/components/moving/move-screen.tsx",
+    "src/components/moving/moves-screen.tsx",
+    "src/components/moving/sheets.tsx",
+    "src/components/notifications/route-error.tsx",
+    "src/components/on-demand-route-error.tsx",
+    "src/components/places/cover.tsx",
+    "src/components/places/furniture-lazy.tsx",
+    "src/components/places/sub-places-lazy.tsx",
+    "src/components/portability/route-error.tsx",
+    "src/components/registries/brand-logo.household.tsx",
+    "src/components/registries/convert-field-sheet.household.tsx",
+    "src/components/reports/claim-pack.tsx",
+    "src/components/reports/insurance-report.tsx",
+    "src/components/reports/print-sheet.tsx",
+    "src/components/schedules/complete-sheet.tsx",
+    "src/components/schedules/schedule-sheet.tsx",
+    "src/components/schedules/snooze-sheet.tsx",
+    "src/components/sharelinks/share-search.tsx",
+    "src/components/sharelinks/share-sheet.tsx",
+    "src/components/sheet/lazy.tsx",
+    "src/components/sign-in-security.tsx",
+    "src/components/tags/lazy.tsx",
+    "src/components/things/household-lazy.tsx",
+    "src/components/things/household.ts",
+    "src/components/things/label-sheet.tsx",
+    "src/components/things/photo-edit-lazy.tsx",
+    "src/components/vehicles/documents-tab.tsx",
+    "src/components/vehicles/history-report-sheet.tsx",
+    "src/components/vehicles/list.tsx",
+    "src/components/vehicles/route-error.tsx",
+    "src/components/vehicles/services-tab.tsx",
+    "src/components/vehicles/vehicle-lazy.tsx",
+    "src/components/webhooks/edit.tsx",
+    "src/components/webhooks/list.tsx",
+    "src/graph/graph-view.tsx",
+    "src/graph/lazy.tsx",
+    "src/map/lazy.tsx",
+    "src/routes/_app/settings.connections.tsx",
+    "src/routes/_app/settings.export.tsx",
+    "src/routes/oauth/consent.tsx"
+   ]
+  },
+  {
+   "key": "New place",
+   "msgid": "New place",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "New thread",
+   "msgid": "New thread",
+   "files": [
+    "src/assistant/panel.tsx",
+    "src/assistant/sheet.tsx",
+    "src/assistant/threads-list.tsx"
+   ]
+  },
+  {
+   "key": "No",
+   "msgid": "No",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/places/place-fields.tsx",
+    "src/components/things/edit-form.tsx",
+    "src/components/things/values.tsx"
+   ]
+  },
+  {
+   "key": "No threads yet",
+   "msgid": "No threads yet",
+   "files": [
+    "src/assistant/threads-list.tsx"
+   ]
+  },
+  {
+   "key": "None",
+   "msgid": "None",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/ai/advanced.tsx",
+    "src/components/ai/call-detail.tsx",
+    "src/components/ai/call-list.tsx",
+    "src/components/condition/report-screen.tsx",
+    "src/components/condition/reports-screen.tsx",
+    "src/components/connections/tokens.tsx",
+    "src/components/consumables/stock-list.tsx",
+    "src/components/counts/counts-list.tsx",
+    "src/components/fuel/fuel-tab.tsx",
+    "src/components/incidents/incidents-screen.tsx",
+    "src/components/moving/move-screen.tsx",
+    "src/components/moving/moves-screen.tsx",
+    "src/components/notifications/centre.tsx",
+    "src/components/ops/backup-runs.tsx",
+    "src/components/places/contents-list.tsx",
+    "src/components/sharelinks/list.tsx",
+    "src/components/sharelinks/shared-view.tsx",
+    "src/components/sheet/editors.tsx",
+    "src/components/sheet/sheet-view.tsx",
+    "src/components/tags/tag-page.tsx",
+    "src/components/vehicles/list.tsx",
+    "src/components/webhooks/list.tsx",
+    "src/routes/_app/assistant.index.tsx",
+    "src/routes/_app/expiring.tsx",
+    "src/routes/_app/lending.tsx",
+    "src/routes/_app/schedules.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Not placed yet",
+   "msgid": "Not placed yet",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/places/rack.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Not saved",
+   "msgid": "Not saved",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "not set",
+   "msgid": "not set",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Notes",
+   "msgid": "Notes",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/condition/report-screen.tsx",
+    "src/components/history/labels.ts",
+    "src/components/import/labels.ts",
+    "src/components/incidents/incident-screen.tsx",
+    "src/components/money/value-section.tsx",
+    "src/components/registries/contact-card.tsx",
+    "src/components/schedules/complete-sheet.tsx",
+    "src/components/services/log-service-sheet.tsx",
+    "src/components/services/service-sheet.tsx",
+    "src/components/sheet/labels.ts",
+    "src/components/templates/template-sheet.tsx",
+    "src/components/things/edit-form.tsx",
+    "src/components/things/lifecycle-sheet.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Nothing",
+   "msgid": "Nothing",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/home/attention.tsx"
+   ]
+  },
+  {
+   "key": "Nothing matches. Try fewer words.",
+   "msgid": "Nothing matches. Try fewer words.",
+   "files": [
+    "src/assistant/threads-list.tsx"
+   ]
+  },
+  {
+   "key": "Nothing was changed",
+   "msgid": "Nothing was changed",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Now",
+   "msgid": "Now",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Numbered from",
+   "msgid": "Numbered from",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/places/furniture.tsx",
+    "src/components/places/rack.tsx",
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Off in this location",
+   "msgid": "Off in this location",
+   "files": [
+    "src/assistant/conversation.tsx",
+    "src/components/things/action-menu.tsx",
+    "src/components/things/context.tsx",
+    "src/routes/_app/labels.tsx",
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "On the floor",
+   "msgid": "On the floor",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "On the receipt",
+   "msgid": "On the receipt",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/things/purchase-section.tsx",
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "On the wall",
+   "msgid": "On the wall",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/templates/place-template-list.tsx",
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "One down",
+   "msgid": "One down",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "One up",
+   "msgid": "One up",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Only ticked rows are saved",
+   "msgid": "Only ticked rows are saved",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Open claim",
+   "msgid": "Open claim",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Order",
+   "msgid": "Order",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/filters/display.tsx",
+    "src/components/history/labels.ts",
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "Outside",
+   "msgid": "Outside",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/places/place-size.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Page context:",
+   "msgid": "Page context:",
+   "files": [
+    "src/assistant/context-chip.tsx"
+   ]
+  },
+  {
+   "key": "Place",
+   "msgid": "Place",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/counts/counts-list.tsx",
+    "src/components/filters/registry.tsx",
+    "src/components/history/labels.ts",
+    "src/components/places/offline-pages.tsx",
+    "src/components/scan/claim-sheet.tsx",
+    "src/components/sharelinks/words.tsx",
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Places",
+   "msgid": "Places",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/capture/place-chip.tsx",
+    "src/components/filters/registry.tsx",
+    "src/components/import/choices-step.tsx",
+    "src/components/labels/batch-builder.tsx",
+    "src/components/places/contents-list.tsx",
+    "src/components/places/offline-pages.tsx",
+    "src/components/reports/print-sheet.tsx",
+    "src/components/search/results.tsx",
+    "src/routes/_app/paperwork.tsx",
+    "src/routes/_app/schedules.tsx"
+   ]
+  },
+  {
+   "key": "Price",
+   "msgid": "Price",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/filters/registry.tsx",
+    "src/components/fuel/fuel-trends.tsx",
+    "src/components/import/labels.ts",
+    "src/components/sheet/labels.ts",
+    "src/components/things/create-sheet.tsx",
+    "src/components/things/purchase-section.tsx"
+   ]
+  },
+  {
+   "key": "Private to you. Deleted after {days} days without a new question.",
+   "msgid": "Private to you. Deleted after {days} days without a new question.",
+   "files": [
+    "src/assistant/threads-list.tsx"
+   ]
+  },
+  {
+   "key": "Provider",
+   "msgid": "Provider",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/ai/advanced.tsx",
+    "src/components/ai/call-filters.tsx",
+    "src/components/ai/prices.tsx",
+    "src/components/history/labels.ts",
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Purchase notes",
+   "msgid": "Purchase notes",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Put all in…",
+   "msgid": "Put all in…",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Rack units",
+   "msgid": "Rack units",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Rack width",
+   "msgid": "Rack width",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Reading",
+   "msgid": "Reading",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/capture/mode-strip.tsx",
+    "src/components/history/labels.ts",
+    "src/components/inbox/room-review.tsx",
+    "src/components/services/service-sheet.tsx",
+    "src/components/vehicles/list.tsx",
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Rear, half depth",
+   "msgid": "Rear, half depth",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Reference",
+   "msgid": "Reference",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/claims/claim-sheet.tsx",
+    "src/components/claims/claims-section.tsx",
+    "src/components/history/labels.ts"
+   ]
+  },
+  {
+   "key": "Remove page context",
+   "msgid": "Remove page context",
+   "files": [
+    "src/assistant/context-chip.tsx"
+   ]
+  },
+  {
+   "key": "Removed: you no longer have access to this",
+   "msgid": "Removed: you no longer have access to this",
+   "files": [
+    "src/assistant/answer.tsx"
+   ]
+  },
+  {
+   "key": "Renumber",
+   "msgid": "Renumber",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/places/compartments.tsx"
+   ]
+  },
+  {
+   "key": "Return",
+   "msgid": "Return",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Sample answers in this demo: no AI is asked.",
+   "msgid": "Sample answers in this demo: no AI is asked.",
+   "files": [
+    "src/assistant/conversation.tsx"
+   ]
+  },
+  {
+   "key": "Saved",
+   "msgid": "Saved",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/codes/code-settings.tsx",
+    "src/components/counts/count-regularly.tsx",
+    "src/components/location-position.tsx",
+    "src/components/notifications/settings/notification-settings.tsx",
+    "src/components/places/place-fields.tsx",
+    "src/components/scan/session/session-screen.tsx",
+    "src/components/things/edit-form.tsx",
+    "src/routes/_app/admin.settings.tsx",
+    "src/routes/_app/p.$id.tsx",
+    "src/routes/_app/settings.location.$id.general.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx",
+    "src/routes/_app/settings.location.$id.track.tsx"
+   ]
+  },
+  {
+   "key": "Say or type a list, like “in the garage I have a drill, a ladder and two paint cans”, and add them all with one Confirm.",
+   "msgid": "Say or type a list, like “in the garage I have a drill, a ladder and two paint cans”, and add them all with one Confirm.",
+   "files": [
+    "src/assistant/conversation.tsx"
+   ]
+  },
+  {
+   "key": "Search your threads",
+   "msgid": "Search your threads",
+   "files": [
+    "src/assistant/threads-list.tsx",
+    "src/routes/_app/assistant.index.tsx"
+   ]
+  },
+  {
+   "key": "Seen it",
+   "msgid": "Seen it",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Send",
+   "msgid": "Send",
+   "files": [
+    "src/assistant/composer.tsx",
+    "src/components/capture/room-tray.tsx"
+   ]
+  },
+  {
+   "key": "Serial number",
+   "msgid": "Serial number",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/history/labels.ts",
+    "src/components/import/labels.ts",
+    "src/components/scan/barcode-sheet.tsx",
+    "src/components/sheet/labels.ts",
+    "src/components/things/create-sheet.tsx",
+    "src/components/things/edit-form.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Shop",
+   "msgid": "Shop",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/import/labels.ts",
+    "src/components/inbox/receipt-review.tsx",
+    "src/components/registries/labels.ts",
+    "src/components/things/create-sheet.tsx",
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Size",
+   "msgid": "Size",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/filters/display.tsx",
+    "src/components/history/labels.ts",
+    "src/components/places/place-size.tsx",
+    "src/components/things/overview.tsx",
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Size on the map",
+   "msgid": "Size on the map",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/places/add-here-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Snooze",
+   "msgid": "Snooze",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/notifications/notification-row.tsx",
+    "src/components/schedules/schedule-row.tsx",
+    "src/components/schedules/snooze-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Some changes couldn't be saved. Ask again.",
+   "msgid": "Some changes couldn't be saved. Ask again.",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Something Kept can't name",
+   "msgid": "Something Kept can't name",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Status",
+   "msgid": "Status",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/claims/claim-sheet.tsx",
+    "src/components/history/labels.ts",
+    "src/components/import/entity-report.tsx",
+    "src/components/import/report-step.tsx",
+    "src/components/moving/moves-screen.tsx",
+    "src/components/ops/backup-runs.tsx",
+    "src/routes/_app/admin.tsx"
+   ]
+  },
+  {
+   "key": "Stop dictation",
+   "msgid": "Stop dictation",
+   "files": [
+    "src/assistant/composer.tsx",
+    "src/components/capture/name-field.tsx"
+   ]
+  },
+  {
+   "key": "Stopped",
+   "msgid": "Stopped",
+   "files": [
+    "src/assistant/thread.tsx",
+    "src/components/import/upload-step.tsx",
+    "src/components/sharelinks/words.tsx"
+   ]
+  },
+  {
+   "key": "Tags",
+   "msgid": "Tags",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/filters/registry.tsx",
+    "src/components/history/labels.ts",
+    "src/components/import/labels.ts",
+    "src/components/places/offline-pages.tsx",
+    "src/components/registries/labels.ts",
+    "src/components/reports/print-sheet.tsx",
+    "src/components/sheet/bulk.tsx",
+    "src/components/sheet/labels.ts",
+    "src/components/tags/capture-tags.tsx",
+    "src/components/tags/editors.tsx",
+    "src/components/tags/picker.tsx",
+    "src/components/tags/tags-field.tsx",
+    "src/components/tags/thing-tags.tsx",
+    "src/graph/graph-view.tsx",
+    "src/map/card.tsx",
+    "src/routes/_app/settings.account.tsx"
+   ]
+  },
+  {
+   "key": "Taken back by",
+   "msgid": "Taken back by",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/lending/taken-back-by.tsx"
+   ]
+  },
+  {
+   "key": "The assistant couldn't finish this answer. Ask again.",
+   "msgid": "The assistant couldn't finish this answer. Ask again.",
+   "files": [
+    "src/assistant/thread.tsx"
+   ]
+  },
+  {
+   "key": "The assistant is still answering here. Wait for it, or cancel it.",
+   "msgid": "The assistant is still answering here. Wait for it, or cancel it.",
+   "files": [
+    "src/assistant/conversation.tsx"
+   ]
+  },
+  {
+   "key": "The bottom",
+   "msgid": "The bottom",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/places/furniture.tsx",
+    "src/components/places/rack.tsx",
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "The top",
+   "msgid": "The top",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/places/furniture.tsx",
+    "src/components/places/rack.tsx",
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Things in this answer",
+   "msgid": "Things in this answer",
+   "files": [
+    "src/assistant/answer.tsx"
+   ]
+  },
+  {
+   "key": "Thinking…",
+   "msgid": "Thinking…",
+   "files": [
+    "src/assistant/thread.tsx"
+   ]
+  },
+  {
+   "key": "This question is more than your AI plan allows in one minute. Choose a model with a higher limit in Settings → AI, or a paid plan.",
+   "msgid": "This question is more than your AI plan allows in one minute. Choose a model with a higher limit in Settings → AI, or a paid plan.",
+   "files": [
+    "src/assistant/thread.tsx"
+   ]
+  },
+  {
+   "key": "This thread is private to you",
+   "msgid": "This thread is private to you",
+   "files": [
+    "src/assistant/conversation.tsx"
+   ]
+  },
+  {
+   "key": "Thread deleted",
+   "msgid": "Thread deleted",
+   "files": [
+    "src/assistant/threads-list.tsx"
+   ]
+  },
+  {
+   "key": "Threads",
+   "msgid": "Threads",
+   "files": [
+    "src/assistant/panel.tsx",
+    "src/assistant/sheet.tsx"
+   ]
+  },
+  {
+   "key": "Time left to confirm",
+   "msgid": "Time left to confirm",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "to",
+   "msgid": "to",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/history/timeline.tsx",
+    "src/components/things/header.tsx"
+   ]
+  },
+  {
+   "key": "To",
+   "msgid": "To",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/ai/usage-page.tsx",
+    "src/components/money/exchange-rates.tsx",
+    "src/components/notifications/settings/notification-settings.tsx",
+    "src/components/vehicles/history-report-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Top to the left",
+   "msgid": "Top to the left",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Top to the right",
+   "msgid": "Top to the right",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Total",
+   "msgid": "Total",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/history/labels.ts",
+    "src/components/inbox/receipt-review.tsx",
+    "src/components/insights/insights-screen.tsx",
+    "src/components/schedules/complete-sheet.tsx",
+    "src/components/services/invoice-suggestions.tsx",
+    "src/components/services/log-service-sheet.tsx",
+    "src/components/services/service-sheet.tsx",
+    "src/components/vehicles/costs-tab.tsx",
+    "src/components/vehicles/services-tab.tsx"
+   ]
+  },
+  {
+   "key": "Turn",
+   "msgid": "Turn",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/places/compartments.tsx",
+    "src/map/card.tsx",
+    "src/map/floor-plan/start-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Turn into a box",
+   "msgid": "Turn into a box",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/places/convert-dialog.tsx",
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Turn places into boxes",
+   "msgid": "Turn places into boxes",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/places/sub-places.tsx"
+   ]
+  },
+  {
+   "key": "Type",
+   "msgid": "Type",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/filters/registry.tsx",
+    "src/components/history/labels.ts",
+    "src/components/import/labels.ts",
+    "src/components/inbox/item-card.tsx",
+    "src/components/places/contents-list.tsx",
+    "src/components/sharelinks/shared-view.tsx",
+    "src/components/sheet/labels.ts",
+    "src/components/sheet/sheet-view.tsx",
+    "src/components/tags/tag-page.tsx",
+    "src/components/templates/template-sheet.tsx",
+    "src/components/things/create-sheet.tsx",
+    "src/components/things/edit-form.tsx",
+    "src/components/things/overview.tsx",
+    "src/components/things/retype-sheet.tsx",
+    "src/components/vehicles/list.tsx",
+    "src/map/card.tsx",
+    "src/routes/_app/types.$id.tsx"
+   ]
+  },
+  {
+   "key": "Undo it from Activity for 7 days",
+   "msgid": "Undo it from Activity for 7 days",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Unplaced",
+   "msgid": "Unplaced",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/capture/place-chip.tsx",
+    "src/components/counts/count-page.tsx",
+    "src/components/filters/registry.tsx",
+    "src/components/import/choices-step.tsx",
+    "src/components/insights/insights-screen.tsx",
+    "src/components/places/labels.ts",
+    "src/components/places/unplaced-sort.tsx",
+    "src/components/scan/session/summary.tsx",
+    "src/components/scan/where-picker.tsx",
+    "src/components/schedules/schedule-sheet.tsx",
+    "src/components/sharelinks/list.tsx",
+    "src/components/sharelinks/shared-view.tsx",
+    "src/components/sheet/sheet-view.tsx",
+    "src/components/things/pickers.tsx",
+    "src/routes/_app/locations.new.tsx",
+    "src/routes/_app/p.$id.tsx",
+    "src/routes/s.$token.tsx"
+   ]
+  },
+  {
+   "key": "Until",
+   "msgid": "Until",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/schedules/snooze-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Untitled draft",
+   "msgid": "Untitled draft",
+   "files": [
+    "src/assistant/answer.tsx",
+    "src/assistant/context.ts",
+    "src/components/consumables/stock-list.tsx",
+    "src/components/consumables/stock.household.tsx",
+    "src/components/lending/loan-row.tsx",
+    "src/components/places/offline-pages.tsx",
+    "src/components/places/rows.tsx",
+    "src/components/places/unplaced-sort.tsx",
+    "src/components/search/palette.tsx",
+    "src/components/search/results.tsx",
+    "src/routes/_app/trash.tsx"
+   ]
+  },
+  {
+   "key": "Update claim",
+   "msgid": "Update claim",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Viewers can ask; changes need an admin",
+   "msgid": "Viewers can ask; changes need an admin",
+   "files": [
+    "src/assistant/conversation.tsx"
+   ]
+  },
+  {
+   "key": "Waiting for <0>{provider}</0>",
+   "msgid": "Waiting for <0>{provider}</0>",
+   "files": [
+    "src/assistant/thread.tsx"
+   ]
+  },
+  {
+   "key": "Waiting for <0>{provider}</0>, about {secs} s",
+   "msgid": "Waiting for <0>{provider}</0>, about {secs} s",
+   "files": [
+    "src/assistant/thread.tsx"
+   ]
+  },
+  {
+   "key": "When you asked",
+   "msgid": "When you asked",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Where",
+   "msgid": "Where",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/hints/hint-copy.ts",
+    "src/components/notifications/settings/kinds.tsx",
+    "src/components/sharelinks/shared-view.tsx",
+    "src/components/sheet/labels.ts",
+    "src/routes/oauth/consent.tsx"
+   ]
+  },
+  {
+   "key": "Work",
+   "msgid": "Work",
+   "files": [
+    "src/assistant/confirm-card.tsx"
+   ]
+  },
+  {
+   "key": "Yes",
+   "msgid": "Yes",
+   "files": [
+    "src/assistant/confirm-card.tsx",
+    "src/components/places/place-fields.tsx",
+    "src/components/things/edit-form.tsx",
+    "src/components/things/values.tsx"
+   ]
+  },
+  {
+   "key": "You have no AI of your own to answer here. Ask from a location's page, where its AI answers.",
+   "msgid": "You have no AI of your own to answer here. Ask from a location's page, where its AI answers.",
+   "files": [
+    "src/assistant/conversation.tsx"
+   ]
+  },
+  {
+   "key": "Your questions and their answers are kept here, private to you.",
+   "msgid": "Your questions and their answers are kept here, private to you.",
+   "files": [
+    "src/assistant/threads-list.tsx"
+   ]
+  },
+  {
+   "key": "Your threads",
+   "msgid": "Your threads",
+   "files": [
+    "src/assistant/threads-list.tsx",
+    "src/routes/_app/assistant.index.tsx"
+   ]
+  },
+  {
+   "key": "{0} of {1} backup codes left",
+   "msgid": "{0} of {1} backup codes left",
+   "notes": [
+    "placeholder {0}: f.num(left)",
+    "placeholder {1}: f.num(BACKUP_CODES)"
+   ],
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "{0}, asks for two-factor",
+   "msgid": "{0}, asks for two-factor",
+   "notes": [
+    "placeholder {0}: h.name",
+    "placeholder {0}: location.name"
+   ],
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/two-factor-hidden.tsx",
+    "src/routes/_app/settings.locations.tsx"
+   ]
+  },
+  {
+   "key": "{0}: asks for two-factor",
+   "msgid": "{0}: asks for two-factor",
+   "notes": [
+    "placeholder {0}: h.name"
+   ],
+   "files": [
+    "src/components/app-shell.tsx"
+   ]
+  },
+  {
+   "key": "{label} is on in {0}",
+   "msgid": "{label} is on in {0}",
+   "notes": [
+    "placeholder {0}: isolate(name)"
+   ],
+   "files": [
+    "src/components/module-turn-on.tsx"
+   ]
+  },
+  {
+   "key": "{n, plural, one {# person} other {# people}}",
+   "msgid": "{n, plural, one {# person} other {# people}}",
+   "files": [
+    "src/components/counts.tsx"
+   ],
+   "ukStructure": "{n, plural, one {# особа} few {# особи} many {# осіб} other {# особи}}"
+  },
+  {
+   "key": "{n, plural, one {# thing} other {# things}}",
+   "msgid": "{n, plural, one {# thing} other {# things}}",
+   "files": [
+    "src/components/counts.tsx",
+    "src/components/places/tree.tsx",
+    "src/components/registries/registry-list.tsx"
+   ],
+   "ukStructure": "{n, plural, one {# річ} few {# речі} many {# речей} other {# речі}}"
+  },
+  {
+   "key": "{name}, Location settings",
+   "msgid": "{name}, Location settings",
+   "files": [
+    "src/components/location-settings.tsx"
+   ]
+  },
+  {
+   "key": "{unexplained, plural, one {# change needs a look} other {# changes need a look}}",
+   "msgid": "{unexplained, plural, one {# change needs a look} other {# changes need a look}}",
+   "files": [
+    "src/components/sync-status.tsx"
+   ],
+   "ukStructure": "{unexplained, plural, one {# зміна потребує уваги} few {# зміни потребують уваги} many {# змін потребують уваги} other {# зміни потребують уваги}}"
+  },
+  {
+   "key": "{unread, plural, one {# unread notification} other {# unread notifications}}",
+   "msgid": "{unread, plural, one {# unread notification} other {# unread notifications}}",
+   "files": [
+    "src/components/notification-bell.tsx"
+   ],
+   "ukStructure": "{unread, plural, one {# непрочитане сповіщення} few {# непрочитані сповіщення} many {# непрочитаних сповіщень} other {# непрочитані сповіщення}}"
+  },
+  {
+   "key": "{unsynced, plural, one {# capture hasn't synced. Signing out deletes it.} other {# captures haven't synced. Signing out deletes them.}}",
+   "msgid": "{unsynced, plural, one {# capture hasn't synced. Signing out deletes it.} other {# captures haven't synced. Signing out deletes them.}}",
+   "files": [
+    "src/components/sign-out.tsx"
+   ],
+   "ukStructure": "{unsynced, plural, one {# запис не синхронізовано. Вихід видалить його.} few {# записи не синхронізовано. Вихід видалить їх.} many {# записів не синхронізовано. Вихід видалить їх.} other {# записи не синхронізовано. Вихід видалить їх.}}"
+  },
+  {
+   "key": "{where} already has the code {code}, on {holder}. Change or remove it on one of them, then move again.",
+   "msgid": "{where} already has the code {code}, on {holder}. Change or remove it on one of them, then move again.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "{where} already has the code {code}. Change or remove it on one of them, then move again.",
+   "msgid": "{where} already has the code {code}. Change or remove it on one of them, then move again.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "<0>{name}</0> asks for two-factor",
+   "msgid": "<0>{name}</0> asks for two-factor",
+   "files": [
+    "src/components/two-factor-hidden.tsx"
+   ]
+  },
+  {
+   "key": "<0>{personal}</0> is showing because it's your only location. It hides again when you have another.",
+   "msgid": "<0>{personal}</0> is showing because it's your only location. It hides again when you have another.",
+   "files": [
+    "src/components/hide-personal.tsx"
+   ]
+  },
+  {
+   "key": "<0>{personal}</0> is your only location, so it stays. Add or join another first.",
+   "msgid": "<0>{personal}</0> is your only location, so it stays. Add or join another first.",
+   "files": [
+    "src/components/hide-personal.tsx"
+   ]
+  },
+  {
+   "key": "<0>{personal}</0>, your profile and preferences, as one file.",
+   "msgid": "<0>{personal}</0>, your profile and preferences, as one file.",
+   "files": [
+    "src/components/delete-account.tsx"
+   ]
+  },
+  {
+   "key": "<0>{who}</0> hasn't confirmed your email address, so Kept can't use it. Confirm it there, then try again.",
+   "msgid": "<0>{who}</0> hasn't confirmed your email address, so Kept can't use it. Confirm it there, then try again.",
+   "files": [
+    "src/components/oidc-sign-in.tsx"
+   ]
+  },
+  {
+   "key": "6-digit code",
+   "msgid": "6-digit code",
+   "files": [
+    "src/components/totp-setup.tsx",
+    "src/routes/signin/two-factor.tsx"
+   ]
+  },
+  {
+   "key": "A change couldn't apply: <0>{name}</0> was moved by <1>{by}</1>.",
+   "msgid": "A change couldn't apply: <0>{name}</0> was moved by <1>{by}</1>.",
+   "files": [
+    "src/components/sync-status.tsx"
+   ]
+  },
+  {
+   "key": "A change couldn't apply: <0>{name}</0> was removed by <1>{by}</1>.",
+   "msgid": "A change couldn't apply: <0>{name}</0> was removed by <1>{by}</1>.",
+   "files": [
+    "src/components/sync-status.tsx"
+   ]
+  },
+  {
+   "key": "A change couldn't apply: <0>{name}</0> was trashed by <1>{by}</1>.",
+   "msgid": "A change couldn't apply: <0>{name}</0> was trashed by <1>{by}</1>.",
+   "files": [
+    "src/components/sync-status.tsx"
+   ]
+  },
+  {
+   "key": "A location always needs an owner. Transfer it first.",
+   "msgid": "A location always needs an owner. Transfer it first.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "A location you belong to asks for two-factor. Add a passkey first, then turn the authenticator app off.",
+   "msgid": "A location you belong to asks for two-factor. Add a passkey first, then turn the authenticator app off.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "A location you belong to asks for two-factor. Turn on the authenticator app before removing your last passkey.",
+   "msgid": "A location you belong to asks for two-factor. Turn on the authenticator app before removing your last passkey.",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Activity",
+   "msgid": "Activity",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/on-demand-route-error.tsx",
+    "src/components/search/palette.tsx",
+    "src/routes/_app/activity.tsx"
+   ]
+  },
+  {
+   "key": "Add a passkey",
+   "msgid": "Add a passkey",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Adding a passkey needs a sign-in in the last ten minutes.",
+   "msgid": "Adding a passkey needs a sign-in in the last ten minutes.",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "settings section\u0004Admin",
+   "context": "settings section",
+   "msgid": "Admin",
+   "files": [
+    "src/components/settings-tabs.tsx"
+   ]
+  },
+  {
+   "key": "All highlights",
+   "msgid": "All highlights",
+   "files": [
+    "src/components/whats-new-card.tsx"
+   ]
+  },
+  {
+   "key": "Allow private addresses in Admin → Settings",
+   "msgid": "Allow private addresses in Admin → Settings",
+   "files": [
+    "src/components/private-address-link.tsx"
+   ]
+  },
+  {
+   "key": "Also since <0>{from}</0>:",
+   "msgid": "Also since <0>{from}</0>:",
+   "files": [
+    "src/components/whats-new-card.tsx"
+   ]
+  },
+  {
+   "key": "Always beside",
+   "msgid": "Always beside",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "Ask {who} to turn it on.",
+   "msgid": "Ask {who} to turn it on.",
+   "files": [
+    "src/components/module-turn-on.tsx"
+   ]
+  },
+  {
+   "key": "Ask an admin of {name} if something here should change.",
+   "msgid": "Ask an admin of {name} if something here should change.",
+   "files": [
+    "src/components/location-settings.tsx"
+   ]
+  },
+  {
+   "key": "Ask an admin of this location to turn it on.",
+   "msgid": "Ask an admin of this location to turn it on.",
+   "files": [
+    "src/components/module-turn-on.tsx",
+    "src/components/things/context.tsx"
+   ]
+  },
+  {
+   "key": "Asks for two-factor: set it up to open it",
+   "msgid": "Asks for two-factor: set it up to open it",
+   "files": [
+    "src/components/two-factor-hidden.tsx"
+   ]
+  },
+  {
+   "key": "Authenticator app",
+   "msgid": "Authenticator app",
+   "files": [
+    "src/components/sign-in-security.household.tsx"
+   ]
+  },
+  {
+   "key": "Automatic ({name})",
+   "msgid": "Automatic ({name})",
+   "files": [
+    "src/components/regions.tsx"
+   ]
+  },
+  {
+   "key": "Back to Home",
+   "msgid": "Back to Home",
+   "files": [
+    "src/components/coming-later.tsx"
+   ]
+  },
+  {
+   "key": "Backup codes",
+   "msgid": "Backup codes",
+   "files": [
+    "src/components/totp-setup.tsx"
+   ]
+  },
+  {
+   "key": "Beside the page from 1280 px, inside it on a narrower window. Phones always show it inside the page.",
+   "msgid": "Beside the page from 1280 px, inside it on a narrower window. Phones always show it inside the page.",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "Box checks",
+   "msgid": "Box checks",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/counts/counts-list.tsx",
+    "src/routes/_app/loc.$id.tsx"
+   ]
+  },
+  {
+   "key": "Can't scan it?",
+   "msgid": "Can't scan it?",
+   "files": [
+    "src/components/totp-setup.tsx"
+   ]
+  },
+  {
+   "key": "Capture",
+   "msgid": "Capture",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/capture/capture-screen.tsx",
+    "src/components/home/shortcuts.tsx",
+    "src/components/inbox/inbox-list.tsx",
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "Centered",
+   "msgid": "Centered",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "Change email",
+   "msgid": "Change email",
+   "files": [
+    "src/components/change-email.tsx"
+   ]
+  },
+  {
+   "key": "Change your email",
+   "msgid": "Change your email",
+   "files": [
+    "src/components/change-email.tsx"
+   ]
+  },
+  {
+   "key": "Checking your account…",
+   "msgid": "Checking your account…",
+   "files": [
+    "src/components/delete-account.tsx"
+   ]
+  },
+  {
+   "key": "CLI guide",
+   "msgid": "CLI guide",
+   "files": [
+    "src/components/setup-code-help.tsx"
+   ]
+  },
+  {
+   "key": "Collapse places",
+   "msgid": "Collapse places",
+   "files": [
+    "src/components/page-aside.tsx"
+   ]
+  },
+  {
+   "key": "Collapse sidebar",
+   "msgid": "Collapse sidebar",
+   "files": [
+    "src/components/app-shell.tsx"
+   ]
+  },
+  {
+   "key": "Coming soon",
+   "msgid": "Coming soon",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/coming-later.tsx"
+   ]
+  },
+  {
+   "key": "Confirm it's you. Signed in with a passkey only? Sign out and back in, then change your email within 10 minutes.",
+   "msgid": "Confirm it's you. Signed in with a passkey only? Sign out and back in, then change your email within 10 minutes.",
+   "files": [
+    "src/components/change-email.tsx"
+   ]
+  },
+  {
+   "key": "Confirm your email address first",
+   "msgid": "Confirm your email address first",
+   "files": [
+    "src/components/confirm-address-first.tsx"
+   ]
+  },
+  {
+   "key": "Confirm your second factor to continue.",
+   "msgid": "Confirm your second factor to continue.",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "Connections",
+   "msgid": "Connections",
+   "files": [
+    "src/components/settings-tabs.tsx",
+    "src/routes/_app/settings.connections.tsx"
+   ]
+  },
+  {
+   "key": "Consumables",
+   "msgid": "Consumables",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/consumables/stock-list.tsx",
+    "src/components/portability/route-error.tsx",
+    "src/routes/_app/consumables.tsx"
+   ]
+  },
+  {
+   "key": "Content width",
+   "msgid": "Content width",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "Copy all codes",
+   "msgid": "Copy all codes",
+   "files": [
+    "src/components/totp-setup.tsx"
+   ]
+  },
+  {
+   "key": "Copy key",
+   "msgid": "Copy key",
+   "files": [
+    "src/components/totp-setup.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't change the region",
+   "msgid": "Couldn't change the region",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't change the units",
+   "msgid": "Couldn't change the units",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't load this",
+   "msgid": "Couldn't load this",
+   "files": [
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't read where you are. Try again, or type it.",
+   "msgid": "Couldn't read where you are. Try again, or type it.",
+   "files": [
+    "src/components/location-position.tsx"
+   ]
+  },
+  {
+   "key": "Counts",
+   "msgid": "Counts",
+   "files": [
+    "src/components/app-shell.tsx",
+    "src/components/counts/counts-list.tsx",
+    "src/components/counts/route-error.tsx",
+    "src/lib/labels.ts",
+    "src/routes/_app/counts.tsx",
+    "src/routes/_app/loc.$id.tsx"
+   ]
+  },
+  {
+   "key": "Dark",
+   "msgid": "Dark",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "Date format",
+   "msgid": "Date format",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "date format\u0004Default",
+   "context": "date format",
+   "msgid": "Default",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "Default leaves the year off this year’s dates. Purchase and warranty dates always show it.",
+   "msgid": "Default leaves the year off this year’s dates. Purchase and warranty dates always show it.",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "Delete my account",
+   "msgid": "Delete my account",
+   "files": [
+    "src/components/delete-account.tsx",
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Delete your account",
+   "msgid": "Delete your account",
+   "files": [
+    "src/components/delete-account.tsx"
+   ]
+  },
+  {
+   "key": "Delete…",
+   "msgid": "Delete…",
+   "files": [
+    "src/components/delete-account.tsx"
+   ]
+  },
+  {
+   "key": "Digits in Arabic",
+   "msgid": "Digits in Arabic",
+   "files": [
+    "src/components/display-prefs.tsx"
+   ]
+  },
+  {
+   "key": "Docker",
+   "msgid": "Docker",
+   "files": [
+    "src/components/setup-code-help.tsx"
+   ]
+  },
+  {
+   "key": "Docker Compose",
+   "msgid": "Docker Compose",
+   "files": [
+    "src/components/setup-code-help.tsx"
+   ]
+  }
+ ]
+}

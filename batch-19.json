@@ -1,0 +1,2116 @@
+{
+ "batch": "19",
+ "areas": [
+  "src/components/registries",
+  "src/components/reports",
+  "src/components/scan",
+  "src/components/scan/session"
+ ],
+ "messages": [
+  {
+   "key": "Used by {0}.",
+   "msgid": "Used by {0}.",
+   "notes": [
+    "placeholder {0}: groupSharedBy(type.id).join(', ')"
+   ],
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Used by imports and the API. Made from the label; English letters, digits and _.",
+   "msgid": "Used by imports and the API. Made from the label; English letters, digits and _.",
+   "files": [
+    "src/components/registries/field-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Used up and restocked, like batteries.",
+   "msgid": "Used up and restocked, like batteries.",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Usual warranty",
+   "msgid": "Usual warranty",
+   "files": [
+    "src/components/registries/registry-page.tsx"
+   ]
+  },
+  {
+   "key": "Usual warranty, in months",
+   "msgid": "Usual warranty, in months",
+   "files": [
+    "src/components/registries/registry-edit-sheet.tsx"
+   ]
+  },
+  {
+   "key": "vendor",
+   "msgid": "vendor",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "Vendor",
+   "msgid": "Vendor",
+   "files": [
+    "src/components/registries/registry-page.tsx",
+    "src/components/services/service-sheet.tsx",
+    "src/components/services/vendor-field.tsx",
+    "src/components/vehicles/services-tab.tsx"
+   ]
+  },
+  {
+   "key": "Warranty claim page",
+   "msgid": "Warranty claim page",
+   "files": [
+    "src/components/registries/registry-edit-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Warranty claims",
+   "msgid": "Warranty claims",
+   "files": [
+    "src/components/registries/registry-page.tsx"
+   ]
+  },
+  {
+   "key": "Web link",
+   "msgid": "Web link",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "What changes, by location",
+   "msgid": "What changes, by location",
+   "files": [
+    "src/components/registries/convert-field-sheet.household.tsx"
+   ]
+  },
+  {
+   "key": "Who can reveal {name}",
+   "msgid": "Who can reveal {name}",
+   "files": [
+    "src/components/registries/secret-policy-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Working out what this changes",
+   "msgid": "Working out what this changes",
+   "files": [
+    "src/components/registries/impact-preview.tsx"
+   ]
+  },
+  {
+   "key": "Yes or no",
+   "msgid": "Yes or no",
+   "files": [
+    "src/components/registries/labels.ts"
+   ]
+  },
+  {
+   "key": "You can look, not change",
+   "msgid": "You can look, not change",
+   "files": [
+    "src/components/registries/account-switcher.tsx"
+   ]
+  },
+  {
+   "key": "You, the owner, can always reveal it. Each reveal is recorded in the history.",
+   "msgid": "You, the owner, can always reveal it. Each reveal is recorded in the history.",
+   "files": [
+    "src/components/registries/secret-policy-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Your account's own kind",
+   "msgid": "Your account's own kind",
+   "files": [
+    "src/components/registries/place-kinds.tsx"
+   ]
+  },
+  {
+   "key": "Your account's own type",
+   "msgid": "Your account's own type",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "Your own",
+   "msgid": "Your own",
+   "files": [
+    "src/components/registries/place-kinds.tsx"
+   ]
+  },
+  {
+   "key": "Your things of this type use the copy, and you can change it.",
+   "msgid": "Your things of this type use the copy, and you can change it.",
+   "files": [
+    "src/components/registries/type-editor.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# thing in {where}} other {# things in {where}}}",
+   "msgid": "{0, plural, one {# thing in {where}} other {# things in {where}}}",
+   "notes": [
+    "placeholder {0}: things.length"
+   ],
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# річ у {where}} few {# речі в {where}} many {# речей у {where}} other {# речі в {where}}}"
+  },
+  {
+   "key": "{0, plural, one {Downloaded # time} other {Downloaded # times}}",
+   "msgid": "{0, plural, one {Downloaded # time} other {Downloaded # times}}",
+   "notes": [
+    "placeholder {0}: link.downloads"
+   ],
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Завантажено # раз} few {Завантажено # рази} many {Завантажено # разів} other {Завантажено # рази}}"
+  },
+  {
+   "key": "{d, plural, one {# day} other {# days}}",
+   "msgid": "{d, plural, one {# day} other {# days}}",
+   "files": [
+    "src/components/reports/claim-pack.tsx",
+    "src/routes/_app/admin.status.tsx"
+   ],
+   "ukStructure": "{d, plural, one {# день} few {# дні} many {# днів} other {# дні}}"
+  },
+  {
+   "key": "{size}, kept until {keptUntil}.",
+   "msgid": "{size}, kept until {keptUntil}.",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "A claim pack carries prices and documents, so only owners and admins make it.",
+   "msgid": "A claim pack carries prices and documents, so only owners and admins make it.",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "A new link stops the old one working.",
+   "msgid": "A new link stops the old one working.",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "A PDF for your insurer: each thing with its photo, brand, model, serial, purchase date and price, current value and receipts, with totals per room and per currency.",
+   "msgid": "A PDF for your insurer: each thing with its photo, brand, model, serial, purchase date and price, current value and receipts, with totals per room and per currency.",
+   "files": [
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "A PDF of the things here, grouped by place, with their photos and short IDs. Prices are in it only where you can see them.",
+   "msgid": "A PDF of the things here, grouped by place, with their photos and short IDs. Prices are in it only where you can see them.",
+   "files": [
+    "src/components/reports/print-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A rate is missing, so there's no converted total",
+   "msgid": "A rate is missing, so there's no converted total",
+   "files": [
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "A report holds at most {max} things. Choose some places, types or tags to make it smaller.",
+   "msgid": "A report holds at most {max} things. Choose some places, types or tags to make it smaller.",
+   "files": [
+    "src/components/reports/progress.tsx"
+   ]
+  },
+  {
+   "key": "A ZIP for your insurer: the insurance report, every receipt and invoice as you uploaded it, the photos, and a list of serial numbers. You share it with a link that expires.",
+   "msgid": "A ZIP for your insurer: the insurance report, every receipt and invoice as you uploaded it, the photos, and a list of serial numbers. You share it with a link that expires.",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Add an email address to your account.",
+   "msgid": "Add an email address to your account.",
+   "files": [
+    "src/components/reports/print-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Add exchange rates",
+   "msgid": "Add exchange rates",
+   "files": [
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "Also total in (optional)",
+   "msgid": "Also total in (optional)",
+   "files": [
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "Anyone with the link can download what you paid, your receipts and the serial numbers, without signing in, until it expires or you revoke it. Passwords and codes are never in it.",
+   "msgid": "Anyone with the link can download what you paid, your receipts and the serial numbers, without signing in, until it expires or you revoke it. Passwords and codes are never in it.",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "As of",
+   "msgid": "As of",
+   "files": [
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "Ask the owner to set up email.",
+   "msgid": "Ask the owner to set up email.",
+   "files": [
+    "src/components/reports/print-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Choose what goes in it",
+   "msgid": "Choose what goes in it",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Copy it now: Kept shows it only this once.",
+   "msgid": "Copy it now: Kept shows it only this once.",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Copy link",
+   "msgid": "Copy link",
+   "files": [
+    "src/components/reports/claim-pack.tsx",
+    "src/components/sharelinks/share-sheet.tsx",
+    "src/components/things/action-menu.tsx",
+    "src/components/things/thing-screen.tsx",
+    "src/routes/_app/settings.location.$id.invite.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't check on the claim pack",
+   "msgid": "Couldn't check on the claim pack",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't check on the PDF",
+   "msgid": "Couldn't check on the PDF",
+   "files": [
+    "src/components/reports/progress.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't make the claim pack",
+   "msgid": "Couldn't make the claim pack",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't make the PDF",
+   "msgid": "Couldn't make the PDF",
+   "files": [
+    "src/components/reports/progress.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't share the file. Try again.",
+   "msgid": "Couldn't share the file. Try again.",
+   "files": [
+    "src/components/reports/claim-pack.tsx",
+    "src/components/things/original-file.ts"
+   ]
+  },
+  {
+   "key": "Couldn't share the PDF. Try again.",
+   "msgid": "Couldn't share the PDF. Try again.",
+   "files": [
+    "src/components/reports/progress.tsx"
+   ]
+  },
+  {
+   "key": "Create link",
+   "msgid": "Create link",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Email isn't set up on this server.",
+   "msgid": "Email isn't set up on this server.",
+   "files": [
+    "src/components/reports/print-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Email it to me",
+   "msgid": "Email it to me",
+   "files": [
+    "src/components/reports/print-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Emailed to you: the whole location, with photos, as it is that day. Stop it in Settings → Me → Notifications.",
+   "msgid": "Emailed to you: the whole location, with photos, as it is that day. Stop it in Settings → Me → Notifications.",
+   "files": [
+    "src/components/reports/print-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Every month",
+   "msgid": "Every month",
+   "files": [
+    "src/components/reports/print-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Every week",
+   "msgid": "Every week",
+   "files": [
+    "src/components/reports/print-sheet.tsx"
+   ]
+  },
+  {
+   "key": "For <0>{0}</0>",
+   "msgid": "For <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: locationName(location)"
+   ],
+   "files": [
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "For <0>{incidentName}</0>",
+   "msgid": "For <0>{incidentName}</0>",
+   "files": [
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "For <0>{what}</0>",
+   "msgid": "For <0>{what}</0>",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Gathering the files…",
+   "msgid": "Gathering the files…",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Get the ZIP",
+   "msgid": "Get the ZIP",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "I understand the link shares prices and documents",
+   "msgid": "I understand the link shares prices and documents",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Include ended things",
+   "msgid": "Include ended things",
+   "files": [
+    "src/components/reports/print-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Include photos",
+   "msgid": "Include photos",
+   "files": [
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "Include things in the Trash",
+   "msgid": "Include things in the Trash",
+   "files": [
+    "src/components/reports/print-sheet.tsx"
+   ]
+  },
+  {
+   "key": "It stops working at once, for everyone who has it. You can make a new one.",
+   "msgid": "It stops working at once, for everyone who has it. You can make a new one.",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "It was kept for {hours} hours and has been removed. Make it again.",
+   "msgid": "It was kept for {hours} hours and has been removed. Make it again.",
+   "files": [
+    "src/components/reports/progress.tsx"
+   ]
+  },
+  {
+   "key": "It was too big to finish. Choose some places, types or tags to make it smaller.",
+   "msgid": "It was too big to finish. Choose some places, types or tags to make it smaller.",
+   "files": [
+    "src/components/reports/progress.tsx"
+   ]
+  },
+  {
+   "key": "It's also on its way to your email.",
+   "msgid": "It's also on its way to your email.",
+   "files": [
+    "src/components/reports/print-sheet.tsx"
+   ]
+  },
+  {
+   "key": "It's kept for {hours} hours.",
+   "msgid": "It's kept for {hours} hours.",
+   "files": [
+    "src/components/reports/progress.tsx"
+   ]
+  },
+  {
+   "key": "It's kept for 7 days. Make a new one from the incident or the selection.",
+   "msgid": "It's kept for 7 days. Make a new one from the incident or the selection.",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Kept converts only with a rate you entered, never an estimate. Add one dated on or before the report's day, or make the report without a converted total.",
+   "msgid": "Kept converts only with a rate you entered, never an estimate. Add one dated on or before the report's day, or make the report without a converted total.",
+   "files": [
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "Kept emails this location's inventory every Monday morning.",
+   "msgid": "Kept emails this location's inventory every Monday morning.",
+   "files": [
+    "src/components/reports/print-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Kept emails this location's inventory on the 1st of every month.",
+   "msgid": "Kept emails this location's inventory on the 1st of every month.",
+   "files": [
+    "src/components/reports/print-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Kept until {keptUntil}.",
+   "msgid": "Kept until {keptUntil}.",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "last {lastDownload}",
+   "msgid": "last {lastDownload}",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Link expires {linkExpires}",
+   "msgid": "Link expires {linkExpires}",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Link lasts",
+   "msgid": "Link lasts",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Link revoked",
+   "msgid": "Link revoked",
+   "files": [
+    "src/components/reports/claim-pack.tsx",
+    "src/components/sharelinks/list.tsx"
+   ]
+  },
+  {
+   "key": "Make a claim pack from an incident's page, or select things in a location's list and choose Claim pack.",
+   "msgid": "Make a claim pack from an incident's page, or select things in a location's list and choose Claim pack.",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Make another",
+   "msgid": "Make another",
+   "files": [
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "Make the claim pack",
+   "msgid": "Make the claim pack",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Making the claim pack",
+   "msgid": "Making the claim pack",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Making the PDF",
+   "msgid": "Making the PDF",
+   "files": [
+    "src/components/reports/progress.tsx"
+   ]
+  },
+  {
+   "key": "Making the PDF…",
+   "msgid": "Making the PDF…",
+   "files": [
+    "src/components/reports/progress.tsx"
+   ]
+  },
+  {
+   "key": "Missing rates",
+   "msgid": "Missing rates",
+   "files": [
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "Never",
+   "msgid": "Never",
+   "files": [
+    "src/components/reports/print-sheet.tsx"
+   ]
+  },
+  {
+   "key": "New link",
+   "msgid": "New link",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "No link yet. Nobody can download it until you make one.",
+   "msgid": "No link yet. Nobody can download it until you make one.",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "No location to report on",
+   "msgid": "No location to report on",
+   "files": [
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "No report for this incident",
+   "msgid": "No report for this incident",
+   "files": [
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "Not downloaded yet",
+   "msgid": "Not downloaded yet",
+   "files": [
+    "src/components/reports/claim-pack.tsx",
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "Only an owner or admin makes one",
+   "msgid": "Only an owner or admin makes one",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Open PDF",
+   "msgid": "Open PDF",
+   "files": [
+    "src/components/reports/progress.tsx"
+   ]
+  },
+  {
+   "key": "Print inventory",
+   "msgid": "Print inventory",
+   "files": [
+    "src/components/reports/print-sheet.tsx"
+   ]
+  },
+  {
+   "key": "QR codes",
+   "msgid": "QR codes",
+   "files": [
+    "src/components/reports/print-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Revoke the link?",
+   "msgid": "Revoke the link?",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Send it again",
+   "msgid": "Send it again",
+   "files": [
+    "src/components/reports/print-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Share the ZIP",
+   "msgid": "Share the ZIP",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Something went wrong on the server. Try again.",
+   "msgid": "Something went wrong on the server. Try again.",
+   "files": [
+    "src/components/reports/claim-pack.tsx",
+    "src/components/reports/progress.tsx"
+   ]
+  },
+  {
+   "key": "The insurance report needs Money on in a location, and a role that sees prices there.",
+   "msgid": "The insurance report needs Money on in a location, and a role that sees prices there.",
+   "files": [
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "The insurance report needs Money on in its location, and a role that sees prices.",
+   "msgid": "The insurance report needs Money on in its location, and a role that sees prices.",
+   "files": [
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "This browser can't save files here. Open Kept in Safari to download it.",
+   "msgid": "This browser can't save files here. Open Kept in Safari to download it.",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "This claim pack has expired",
+   "msgid": "This claim pack has expired",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "This includes prices and documents",
+   "msgid": "This includes prices and documents",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "This PDF has expired",
+   "msgid": "This PDF has expired",
+   "files": [
+    "src/components/reports/progress.tsx"
+   ]
+  },
+  {
+   "key": "Totals stay per currency; this adds one converted with your exchange rates.",
+   "msgid": "Totals stay per currency; this adds one converted with your exchange rates.",
+   "files": [
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "Values are the latest on or before this day.",
+   "msgid": "Values are the latest on or before this day.",
+   "files": [
+    "src/components/reports/insurance-report.tsx"
+   ]
+  },
+  {
+   "key": "Waiting to start…",
+   "msgid": "Waiting to start…",
+   "files": [
+    "src/components/reports/claim-pack.tsx",
+    "src/components/reports/progress.tsx"
+   ]
+  },
+  {
+   "key": "What to include",
+   "msgid": "What to include",
+   "files": [
+    "src/components/reports/print-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Your link",
+   "msgid": "Your link",
+   "files": [
+    "src/components/reports/claim-pack.tsx"
+   ]
+  },
+  {
+   "key": "Your own Kept makes the PDF here. This demo has no files.",
+   "msgid": "Your own Kept makes the PDF here. This demo has no files.",
+   "files": [
+    "src/components/reports/progress.tsx"
+   ]
+  },
+  {
+   "key": "Your PDF is ready",
+   "msgid": "Your PDF is ready",
+   "files": [
+    "src/components/reports/progress.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# scan from while you were offline} other {# scans from while you were offline}}",
+   "msgid": "{0, plural, one {# scan from while you were offline} other {# scans from while you were offline}}",
+   "notes": [
+    "placeholder {0}: pending.length"
+   ],
+   "files": [
+    "src/components/scan/scan-screen.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# сканування, зроблене, поки ви були офлайн} few {# сканування, зроблені, поки ви були офлайн} many {# сканувань, зроблених, поки ви були офлайн} other {# сканування, зроблені, поки ви були офлайн}}"
+  },
+  {
+   "key": "{0, plural, one {Carrying #} other {Carrying #}}",
+   "msgid": "{0, plural, one {Carrying #} other {Carrying #}}",
+   "notes": [
+    "placeholder {0}: carried.length"
+   ],
+   "files": [
+    "src/components/scan/scan-screen.tsx",
+    "src/components/things/action-menu.tsx",
+    "src/components/things/selection-bar.tsx"
+   ],
+   "ukStructure": "{0, plural, one {У руках: #} few {У руках: #} many {У руках: #} other {У руках: #}}"
+  },
+  {
+   "key": "{n, plural, one {Move # here} other {Move # here}}",
+   "msgid": "{n, plural, one {Move # here} other {Move # here}}",
+   "files": [
+    "src/components/scan/scan-screen.tsx"
+   ],
+   "ukStructure": "{n, plural, one {Перемістити # сюди} few {Перемістити # сюди} many {Перемістити # сюди} other {Перемістити # сюди}}"
+  },
+  {
+   "key": "{n, plural, one {Put the thing you're carrying here?} other {Put the # things you're carrying here?}}",
+   "msgid": "{n, plural, one {Put the thing you're carrying here?} other {Put the # things you're carrying here?}}",
+   "files": [
+    "src/components/scan/scan-screen.tsx"
+   ],
+   "ukStructure": "{n, plural, =1 {Покласти річ, яку ви несете, сюди?} one {Покласти # річ, яку ви несете, сюди?} few {Покласти # речі, які ви несете, сюди?} many {Покласти # речей, яких ви несете, сюди?} other {Покласти # речі, які ви несете, сюди?}}"
+  },
+  {
+   "key": "<0>Asset {legacy}</0> is on more than one thing you brought from Homebox. Pick the one in your hands.",
+   "msgid": "<0>Asset {legacy}</0> is on more than one thing you brought from Homebox. Pick the one in your hands.",
+   "files": [
+    "src/components/scan/legacy-picker.tsx"
+   ]
+  },
+  {
+   "key": "A Kept code is 6 letters and digits, like 7KQ‑4MZ.",
+   "msgid": "A Kept code is 6 letters and digits, like 7KQ‑4MZ.",
+   "files": [
+    "src/components/scan/manual-code.tsx"
+   ]
+  },
+  {
+   "key": "A product",
+   "msgid": "A product",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A product barcode",
+   "msgid": "A product barcode",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A room, shelf or spot",
+   "msgid": "A room, shelf or spot",
+   "files": [
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A serial number",
+   "msgid": "A serial number",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A serial number or a barcode",
+   "msgid": "A serial number or a barcode",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Add as a new thing",
+   "msgid": "Add as a new thing",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Added {typed}",
+   "msgid": "Added {typed}",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Added a new thing",
+   "msgid": "Added a new thing",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Already claimed",
+   "msgid": "Already claimed",
+   "files": [
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Asset {0}",
+   "msgid": "Asset {0}",
+   "notes": [
+    "placeholder {0}: res.legacy ?? ''"
+   ],
+   "files": [
+    "src/components/scan/outcome-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Attach to <0>{0}</0>",
+   "msgid": "Attach to <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: asked.name"
+   ],
+   "files": [
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Attach to an existing place",
+   "msgid": "Attach to an existing place",
+   "files": [
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Attach to an existing thing",
+   "msgid": "Attach to an existing thing",
+   "files": [
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Camera switched",
+   "msgid": "Camera switched",
+   "files": [
+    "src/components/scan/scanner-view.tsx"
+   ]
+  },
+  {
+   "key": "Camping box",
+   "msgid": "Camping box",
+   "files": [
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Check the code",
+   "msgid": "Check the code",
+   "files": [
+    "src/components/scan/outcome-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Claim",
+   "msgid": "Claim",
+   "files": [
+    "src/components/scan/claim-sheet.tsx",
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Claim this label",
+   "msgid": "Claim this label",
+   "files": [
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Close scanner",
+   "msgid": "Close scanner",
+   "files": [
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "Code on the label",
+   "msgid": "Code on the label",
+   "files": [
+    "src/components/scan/manual-code.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't look that up. Try again.",
+   "msgid": "Couldn't look that up. Try again.",
+   "files": [
+    "src/components/scan/label-link.tsx",
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't move them. Try again.",
+   "msgid": "Couldn't move them. Try again.",
+   "files": [
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "Find",
+   "msgid": "Find",
+   "files": [
+    "src/components/scan/manual-code.tsx"
+   ]
+  },
+  {
+   "key": "Give the box a name.",
+   "msgid": "Give the box a name.",
+   "files": [
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Is this the code?",
+   "msgid": "Is this the code?",
+   "files": [
+    "src/components/scan/outcome-sheet.tsx"
+   ]
+  },
+  {
+   "key": "It will check when you're online.",
+   "msgid": "It will check when you're online.",
+   "files": [
+    "src/components/scan/outcome-sheet.tsx"
+   ]
+  },
+  {
+   "key": "It's pending until it syncs. If another phone claimed it first, you'll be told.",
+   "msgid": "It's pending until it syncs. If another phone claimed it first, you'll be told.",
+   "files": [
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Its ID arrives when it syncs.",
+   "msgid": "Its ID arrives when it syncs.",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Keep the code as",
+   "msgid": "Keep the code as",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Kept can't scan here",
+   "msgid": "Kept can't scan here",
+   "files": [
+    "src/components/scan/scanner-view.tsx"
+   ]
+  },
+  {
+   "key": "Kept can't tell what this is from here.",
+   "msgid": "Kept can't tell what this is from here.",
+   "files": [
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "Kept stores it as the serial number or the barcode: you pick.",
+   "msgid": "Kept stores it as the serial number or the barcode: you pick.",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Kept stores it as the serial number.",
+   "msgid": "Kept stores it as the serial number.",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Kept stores the barcode and serial number with it.",
+   "msgid": "Kept stores the barcode and serial number with it.",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Kept stores the barcode with it.",
+   "msgid": "Kept stores the barcode with it.",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Label claimed for {label}",
+   "msgid": "Label claimed for {label}",
+   "files": [
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Label claimed for {label} on this phone",
+   "msgid": "Label claimed for {label} on this phone",
+   "files": [
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Looking it up needs a connection.",
+   "msgid": "Looking it up needs a connection.",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Looking it up…",
+   "msgid": "Looking it up…",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx",
+    "src/components/scan/label-link.tsx",
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "New box here",
+   "msgid": "New box here",
+   "files": [
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "None of your labels has this code.",
+   "msgid": "None of your labels has this code.",
+   "files": [
+    "src/components/scan/outcome-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Not a Kept label",
+   "msgid": "Not a Kept label",
+   "files": [
+    "src/components/scan/outcome-sheet.tsx",
+    "src/components/things/move-scan.tsx"
+   ]
+  },
+  {
+   "key": "Not found in the product databases.",
+   "msgid": "Not found in the product databases.",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Not in your Kept",
+   "msgid": "Not in your Kept",
+   "files": [
+    "src/components/scan/outcome-sheet.tsx",
+    "src/components/scan/session/session-screen.tsx",
+    "src/components/things/move-scan.tsx"
+   ]
+  },
+  {
+   "key": "Nothing in the locations you belong to has this label.",
+   "msgid": "Nothing in the locations you belong to has this label.",
+   "files": [
+    "src/components/scan/outcome-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Open that box",
+   "msgid": "Open that box",
+   "files": [
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Open that place",
+   "msgid": "Open that place",
+   "files": [
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Opening this phone's copy of your Kept…",
+   "msgid": "Opening this phone's copy of your Kept…",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Optional: without one it waits in the Inbox to be named.",
+   "msgid": "Optional: without one it waits in the Inbox to be named.",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Pick it up",
+   "msgid": "Pick it up",
+   "files": [
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "Pick it up instead",
+   "msgid": "Pick it up instead",
+   "files": [
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "Pick things up first, then scan where they go.",
+   "msgid": "Pick things up first, then scan where they go.",
+   "files": [
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "Point at a box's label, or the code on its contents sheet.",
+   "msgid": "Point at a box's label, or the code on its contents sheet.",
+   "files": [
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "Point at a Kept label, or a product's barcode.",
+   "msgid": "Point at a Kept label, or a product's barcode.",
+   "files": [
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "Point at the label of the place or box they go in.",
+   "msgid": "Point at the label of the place or box they go in.",
+   "files": [
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "Product barcode",
+   "msgid": "Product barcode",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Read {shown} from the printed code",
+   "msgid": "Read {shown} from the printed code",
+   "files": [
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "Read from the printed text, not a QR code. Check it against the label.",
+   "msgid": "Read from the printed text, not a QR code. Check it against the label.",
+   "files": [
+    "src/components/scan/outcome-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Ready to look up",
+   "msgid": "Ready to look up",
+   "files": [
+    "src/components/scan/manual-code.tsx"
+   ]
+  },
+  {
+   "key": "Resume session",
+   "msgid": "Resume session",
+   "files": [
+    "src/components/scan/scan-screen.tsx",
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Scan again",
+   "msgid": "Scan again",
+   "files": [
+    "src/components/scan/claim-sheet.tsx",
+    "src/components/scan/outcome-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Scan destination",
+   "msgid": "Scan destination",
+   "files": [
+    "src/components/scan/scan-screen.tsx",
+    "src/components/things/action-menu.tsx",
+    "src/components/things/selection-bar.tsx",
+    "src/components/tray/tray.tsx"
+   ]
+  },
+  {
+   "key": "Scan something else",
+   "msgid": "Scan something else",
+   "files": [
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "Scan to pick up",
+   "msgid": "Scan to pick up",
+   "files": [
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "Search for it by name",
+   "msgid": "Search for it by name",
+   "files": [
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Seen just now",
+   "msgid": "Seen just now",
+   "files": [
+    "src/components/scan/outcome-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Start a session",
+   "msgid": "Start a session",
+   "files": [
+    "src/components/scan/scan-screen.tsx",
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Switch camera",
+   "msgid": "Switch camera",
+   "files": [
+    "src/components/scan/scanner-view.tsx"
+   ]
+  },
+  {
+   "key": "Take it out of the tray",
+   "msgid": "Take it out of the tray",
+   "files": [
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "That's the code",
+   "msgid": "That's the code",
+   "files": [
+    "src/components/scan/outcome-sheet.tsx"
+   ]
+  },
+  {
+   "key": "The 6 characters printed under the QR code.",
+   "msgid": "The 6 characters printed under the QR code.",
+   "files": [
+    "src/components/scan/manual-code.tsx"
+   ]
+  },
+  {
+   "key": "The camera is off in this demo.",
+   "msgid": "The camera is off in this demo.",
+   "files": [
+    "src/components/scan/scanner-view.tsx",
+    "src/components/scan/session/camera.tsx"
+   ]
+  },
+  {
+   "key": "The lookup didn't answer. You can still add it.",
+   "msgid": "The lookup didn't answer. You can still add it.",
+   "files": [
+    "src/components/scan/barcode-sheet.tsx"
+   ]
+  },
+  {
+   "key": "The old label keeps working.",
+   "msgid": "The old label keeps working.",
+   "files": [
+    "src/components/scan/outcome-sheet.tsx"
+   ]
+  },
+  {
+   "key": "The scanner didn't start.",
+   "msgid": "The scanner didn't start.",
+   "files": [
+    "src/components/scan/scanner-view.tsx"
+   ]
+  },
+  {
+   "key": "Things with this label",
+   "msgid": "Things with this label",
+   "files": [
+    "src/components/scan/legacy-picker.tsx"
+   ]
+  },
+  {
+   "key": "This code isn't one of Kept's labels. It says:",
+   "msgid": "This code isn't one of Kept's labels. It says:",
+   "files": [
+    "src/components/scan/outcome-sheet.tsx"
+   ]
+  },
+  {
+   "key": "This label isn't on anything yet. Use it for:",
+   "msgid": "This label isn't on anything yet. Use it for:",
+   "files": [
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "This label was claimed on another phone for “<0>{0}</0>”.",
+   "msgid": "This label was claimed on another phone for “<0>{0}</0>”.",
+   "notes": [
+    "placeholder {0}: other.name"
+   ],
+   "files": [
+    "src/components/scan/claim-sheet.tsx",
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "This phone doesn't have this code.",
+   "msgid": "This phone doesn't have this code.",
+   "files": [
+    "src/components/scan/outcome-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Type the code",
+   "msgid": "Type the code",
+   "files": [
+    "src/components/scan/manual-code.tsx",
+    "src/components/scan/outcome-sheet.tsx",
+    "src/components/scan/scan-screen.tsx",
+    "src/components/things/move-scan.tsx"
+   ]
+  },
+  {
+   "key": "Type the code printed under the QR code instead.",
+   "msgid": "Type the code printed under the QR code instead.",
+   "files": [
+    "src/components/scan/scanner-view.tsx"
+   ]
+  },
+  {
+   "key": "Use another label",
+   "msgid": "Use another label",
+   "files": [
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Which one is it?",
+   "msgid": "Which one is it?",
+   "files": [
+    "src/components/scan/legacy-picker.tsx"
+   ]
+  },
+  {
+   "key": "Works offline. The claim stays pending until it syncs; if another phone claimed this label first, you'll be told.",
+   "msgid": "Works offline. The claim stays pending until it syncs; if another phone claimed this label first, you'll be told.",
+   "files": [
+    "src/components/scan/claim-sheet.tsx"
+   ]
+  },
+  {
+   "key": "You're carrying this one.",
+   "msgid": "You're carrying this one.",
+   "files": [
+    "src/components/scan/scan-screen.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# label read so far.} other {# labels read so far.}}",
+   "msgid": "{0, plural, one {# label read so far.} other {# labels read so far.}}",
+   "notes": [
+    "placeholder {0}: c.reads"
+   ],
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Прочитано # етикетку досі.} few {Прочитано # етикетки досі.} many {Прочитано # етикеток досі.} other {Прочитано # етикетки досі.}}"
+  },
+  {
+   "key": "{found} of {all}",
+   "msgid": "{found} of {all}",
+   "files": [
+    "src/components/scan/session/session-screen.tsx",
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "{pct}% of things here have labels.",
+   "msgid": "{pct}% of things here have labels.",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "A box you scan counts what's inside it",
+   "msgid": "A box you scan counts what's inside it",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "A count of <0>{0}</0> is open on this phone.",
+   "msgid": "A count of <0>{0}</0> is open on this phone.",
+   "notes": [
+    "placeholder {0}: targetName(session.target)"
+   ],
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "A room can't be moved; scan things or boxes",
+   "msgid": "A room can't be moved; scan things or boxes",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "A session is open on this phone.",
+   "msgid": "A session is open on this phone.",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "All of {0}",
+   "msgid": "All of {0}",
+   "notes": [
+    "placeholder {0}: locName(l)"
+   ],
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Back to scanning",
+   "msgid": "Back to scanning",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Blank label {code}",
+   "msgid": "Blank label {code}",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Check a place or a box: see what's there and what's missing. Viewers' counts aren't saved.",
+   "msgid": "Check a place or a box: see what's there and what's missing. Viewers' counts aren't saved.",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Check later ({0})",
+   "msgid": "Check later ({0})",
+   "notes": [
+    "placeholder {0}: n(sum.checkLater.length)"
+   ],
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Check later: {text}",
+   "msgid": "Check later: {text}",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Claimed for <0>{label}</0> on this phone, until it syncs.",
+   "msgid": "Claimed for <0>{label}</0> on this phone, until it syncs.",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Claimed for <0>{label}</0>.",
+   "msgid": "Claimed for <0>{label}</0>.",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't save on this phone. Try again.",
+   "msgid": "Couldn't save on this phone. Try again.",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't save this session: you can no longer edit there.",
+   "msgid": "Couldn't save this session: you can no longer edit there.",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't save this session. What it read is still on this phone.",
+   "msgid": "Couldn't save this session. What it read is still on this phone.",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't save your count of <0>{name}</0>: you can no longer edit there.",
+   "msgid": "Couldn't save your count of <0>{name}</0>: you can no longer edit there.",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't undo: something it changed has changed since.",
+   "msgid": "Couldn't undo: something it changed has changed since.",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Count {0}",
+   "msgid": "Count {0}",
+   "notes": [
+    "placeholder {0}: targetName(session.target)"
+   ],
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Count in progress by <0>{0}</0>",
+   "msgid": "Count in progress by <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: inProgress.by.displayName"
+   ],
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Counting <0>{0}</0>",
+   "msgid": "Counting <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: targetName(fixed)"
+   ],
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Counts are off there",
+   "msgid": "Counts are off there",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Discard it and start another",
+   "msgid": "Discard it and start another",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Discard this session?",
+   "msgid": "Discard this session?",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Everything you scan goes into a box. Tap Target, then scan the next box.",
+   "msgid": "Everything you scan goes into a box. Tap Target, then scan the next box.",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Everything you scan moves to a place or a box.",
+   "msgid": "Everything you scan moves to a place or a box.",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Find in this summary",
+   "msgid": "Find in this summary",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Found ({0})",
+   "msgid": "Found ({0})",
+   "notes": [
+    "placeholder {0}: n(sum.found.length)"
+   ],
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "found by <0>{0}</0>",
+   "msgid": "found by <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: x.readBy"
+   ],
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Found by others ({0})",
+   "msgid": "Found by others ({0})",
+   "notes": [
+    "placeholder {0}: n(sum.byOthers.length)"
+   ],
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Found elsewhere ({0})",
+   "msgid": "Found elsewhere ({0})",
+   "notes": [
+    "placeholder {0}: n(sum.elsewhere.length)"
+   ],
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Found short ({0})",
+   "msgid": "Found short ({0})",
+   "notes": [
+    "placeholder {0}: n(sum.short.length)"
+   ],
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Going into {0}",
+   "msgid": "Going into {0}",
+   "notes": [
+    "placeholder {0}: targetName(session.current)"
+   ],
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "I checked it",
+   "msgid": "I checked it",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "in <0>{where}</0>",
+   "msgid": "in <0>{where}</0>",
+   "files": [
+    "src/components/scan/session/session-screen.tsx",
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "In another location ({0})",
+   "msgid": "In another location ({0})",
+   "notes": [
+    "placeholder {0}: n(sum.otherLocation.length)"
+   ],
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "In repair ({0})",
+   "msgid": "In repair ({0})",
+   "notes": [
+    "placeholder {0}: n(sum.inRepair.length)"
+   ],
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Include the places inside it",
+   "msgid": "Include the places inside it",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Join",
+   "msgid": "Join",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Last reads",
+   "msgid": "Last reads",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Leave",
+   "msgid": "Leave",
+   "files": [
+    "src/components/scan/session/summary.tsx",
+    "src/components/sheet/staging.tsx"
+   ]
+  },
+  {
+   "key": "Left out: {skipped} (trashed or no longer yours to change since).",
+   "msgid": "Left out: {skipped} (trashed or no longer yours to change since).",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Lent out ({0})",
+   "msgid": "Lent out ({0})",
+   "notes": [
+    "placeholder {0}: n(g.things.length)"
+   ],
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Mark all not here",
+   "msgid": "Mark all not here",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Mark not here",
+   "msgid": "Mark not here",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Mark the rest not here",
+   "msgid": "Mark the rest not here",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Missing ({0})",
+   "msgid": "Missing ({0})",
+   "notes": [
+    "placeholder {0}: n(sum.missing.length)"
+   ],
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Move all here",
+   "msgid": "Move all here",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Move to",
+   "msgid": "Move to",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Move to {0}",
+   "msgid": "Move to {0}",
+   "notes": [
+    "placeholder {0}: targetName(session.target)"
+   ],
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Moved: {moved}.",
+   "msgid": "Moved: {moved}.",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Moving to <0>{0}</0>",
+   "msgid": "Moving to <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: targetName(fixed)"
+   ],
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Nearly full: a session holds 5,000 labels.",
+   "msgid": "Nearly full: a session holds 5,000 labels.",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "No label ({0})",
+   "msgid": "No label ({0})",
+   "notes": [
+    "placeholder {0}: n(sum.noLabel.length)"
+   ],
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Not counted: {area} ({0})",
+   "msgid": "Not counted: {area} ({0})",
+   "notes": [
+    "placeholder {0}: n(g.things.length)"
+   ],
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Not in your Kept ({0})",
+   "msgid": "Not in your Kept ({0})",
+   "notes": [
+    "placeholder {0}: n(sum.notInYourKept.length)"
+   ],
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Not matched: {text}",
+   "msgid": "Not matched: {text}",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Nothing changes until you finish: the summary shows what was found, what's missing and what's elsewhere, and you choose what to save.",
+   "msgid": "Nothing changes until you finish: the summary shows what was found, what's missing and what's elsewhere, and you choose what to save.",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Now moving to {0}",
+   "msgid": "Now moving to {0}",
+   "notes": [
+    "placeholder {0}: targetName(session.current)"
+   ],
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Opening the session",
+   "msgid": "Opening the session",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Others are counting here too: finishing needs a connection.",
+   "msgid": "Others are counting here too: finishing needs a connection.",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Pack into",
+   "msgid": "Pack into",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Pack into boxes",
+   "msgid": "Pack into boxes",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Packing into <0>{0}</0>",
+   "msgid": "Packing into <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: targetName(fixed)"
+   ],
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Pause",
+   "msgid": "Pause",
+   "files": [
+    "src/components/scan/session/session-screen.tsx",
+    "src/components/whats-new-card.tsx"
+   ]
+  },
+  {
+   "key": "Play a sample walk",
+   "msgid": "Play a sample walk",
+   "files": [
+    "src/components/scan/session/camera.tsx"
+   ]
+  },
+  {
+   "key": "Print labels for the rest",
+   "msgid": "Print labels for the rest",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Saved.",
+   "msgid": "Saved.",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Saving…",
+   "msgid": "Saving…",
+   "files": [
+    "src/components/scan/session/summary.tsx",
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Scan a box's label",
+   "msgid": "Scan a box's label",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Scan a place or a box",
+   "msgid": "Scan a place or a box",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Scan the box's label",
+   "msgid": "Scan the box's label",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Scan the next box",
+   "msgid": "Scan the next box",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Scan where things go next",
+   "msgid": "Scan where things go next",
+   "files": [
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "See this count",
+   "msgid": "See this count",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Seen: {seen}. Not here: {notHere}. Moved here: {moved}.",
+   "msgid": "Seen: {seen}. Not here: {notHere}. Moved here: {moved}.",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "Show more",
+   "msgid": "Show more",
+   "files": [
+    "src/components/scan/session/summary.tsx"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2016 @@
+{
+ "batch": "24",
+ "areas": [
+  "src/map",
+  "src/map/floor-plan",
+  "src/offline",
+  "src/pwa",
+  "src/routes"
+ ],
+ "messages": [
+  {
+   "key": "Guitar",
+   "msgid": "Guitar",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Headphones",
+   "msgid": "Headphones",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Headset",
+   "msgid": "Headset",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Higher",
+   "msgid": "Higher",
+   "files": [
+    "src/map/height.tsx"
+   ]
+  },
+  {
+   "key": "Hooks",
+   "msgid": "Hooks",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Inside, {n}",
+   "msgid": "Inside, {n}",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Keyboard",
+   "msgid": "Keyboard",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Kitchen and laundry",
+   "msgid": "Kitchen and laundry",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Kitchen counter",
+   "msgid": "Kitchen counter",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Kitchen island",
+   "msgid": "Kitchen island",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Label of this place",
+   "msgid": "Label of this place",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Label of this thing",
+   "msgid": "Label of this thing",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Laptop",
+   "msgid": "Laptop",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Lent to {who}",
+   "msgid": "Lent to {who}",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Lent to {who}, back by {back}",
+   "msgid": "Lent to {who}, back by {back}",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Less",
+   "msgid": "Less",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Levels",
+   "msgid": "Levels",
+   "files": [
+    "src/map/size.tsx"
+   ]
+  },
+  {
+   "key": "Long planter",
+   "msgid": "Long planter",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Lower",
+   "msgid": "Lower",
+   "files": [
+    "src/map/height.tsx"
+   ]
+  },
+  {
+   "key": "Map arranged",
+   "msgid": "Map arranged",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Map of {name}",
+   "msgid": "Map of {name}",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Metal shelf",
+   "msgid": "Metal shelf",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Microwave",
+   "msgid": "Microwave",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Mini PC",
+   "msgid": "Mini PC",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Missing a shape? <0>Request it</0>, or browse the <1>shape library</1>.",
+   "msgid": "Missing a shape? <0>Request it</0>, or browse the <1>shape library</1>.",
+   "files": [
+    "src/map/shapes.tsx"
+   ]
+  },
+  {
+   "key": "Monitor",
+   "msgid": "Monitor",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Monitor arm",
+   "msgid": "Monitor arm",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Mouse",
+   "msgid": "Mouse",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Moved {room} down.",
+   "msgid": "Moved {room} down.",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Moved {room} left.",
+   "msgid": "Moved {room} left.",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Moved {room} right.",
+   "msgid": "Moved {room} right.",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Moved {room} up.",
+   "msgid": "Moved {room} up.",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Moving box",
+   "msgid": "Moving box",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "NAS",
+   "msgid": "NAS",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Needs attention",
+   "msgid": "Needs attention",
+   "files": [
+    "src/map/whats-in.tsx"
+   ]
+  },
+  {
+   "key": "Network switch",
+   "msgid": "Network switch",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "No monitor in {roomName} is free.",
+   "msgid": "No monitor in {roomName} is free.",
+   "files": [
+    "src/map/put-on.tsx"
+   ]
+  },
+  {
+   "key": "No photo yet",
+   "msgid": "No photo yet",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "No shape matches “{query}”. Try Small thing or Small device, and give it a name that says what it is.",
+   "msgid": "No shape matches “{query}”. Try Small thing or Small device, and give it a name that says what it is.",
+   "files": [
+    "src/map/shapes.tsx"
+   ]
+  },
+  {
+   "key": "Not on a floor",
+   "msgid": "Not on a floor",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Not on the map yet",
+   "msgid": "Not on the map yet",
+   "files": [
+    "src/map/put-on.tsx"
+   ]
+  },
+  {
+   "key": "Nothing else in {roomName} can carry it.",
+   "msgid": "Nothing else in {roomName} can carry it.",
+   "files": [
+    "src/map/put-on.tsx"
+   ]
+  },
+  {
+   "key": "Nothing here yet.",
+   "msgid": "Nothing here yet.",
+   "files": [
+    "src/map/whats-in.tsx"
+   ]
+  },
+  {
+   "key": "Nothing here.",
+   "msgid": "Nothing here.",
+   "files": [
+    "src/map/whats-in.tsx"
+   ]
+  },
+  {
+   "key": "Nothing in {roomName} can carry it. Put a desk, a shelf or a monitor on the map first.",
+   "msgid": "Nothing in {roomName} can carry it. Put a desk, a shelf or a monitor on the map first.",
+   "files": [
+    "src/map/put-on.tsx"
+   ]
+  },
+  {
+   "key": "Nothing in it yet.",
+   "msgid": "Nothing in it yet.",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Nothing is added. The plan is deleted.",
+   "msgid": "Nothing is added. The plan is deleted.",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Nothing matches.",
+   "msgid": "Nothing matches.",
+   "files": [
+    "src/map/card.tsx",
+    "src/map/put-on.tsx",
+    "src/map/whats-in.tsx"
+   ]
+  },
+  {
+   "key": "On {0}",
+   "msgid": "On {0}",
+   "notes": [
+    "placeholder {0}: current.name"
+   ],
+   "files": [
+    "src/map/put-on.tsx"
+   ]
+  },
+  {
+   "key": "on {host}",
+   "msgid": "on {host}",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "On it",
+   "msgid": "On it",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "On it now: {onNow}",
+   "msgid": "On it now: {onNow}",
+   "files": [
+    "src/map/put-on.tsx"
+   ]
+  },
+  {
+   "key": "on it: {x}",
+   "msgid": "on it: {x}",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "On the map",
+   "msgid": "On the map",
+   "files": [
+    "src/map/put-on.tsx"
+   ]
+  },
+  {
+   "key": "On the wall, {hangs} m up",
+   "msgid": "On the wall, {hangs} m up",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "On the wall, {hangs} up",
+   "msgid": "On the wall, {hangs} up",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "map: go into the room\u0004Open",
+   "context": "map: go into the room",
+   "msgid": "Open",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Open the map of <0>{name}</0>",
+   "msgid": "Open the map of <0>{name}</0>",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Open the place",
+   "msgid": "Open the place",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Oven",
+   "msgid": "Oven",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Patch panel",
+   "msgid": "Patch panel",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "map shape\u0004Phone",
+   "context": "map shape",
+   "msgid": "Phone",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Photograph this room",
+   "msgid": "Photograph this room",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Pick a shape",
+   "msgid": "Pick a shape",
+   "files": [
+    "src/map/shapes.tsx"
+   ]
+  },
+  {
+   "key": "Pick what goes on it",
+   "msgid": "Pick what goes on it",
+   "files": [
+    "src/map/put-on.tsx"
+   ]
+  },
+  {
+   "key": "Picture or mirror",
+   "msgid": "Picture or mirror",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Placed by Kept from room photos: move them where they stand.",
+   "msgid": "Placed by Kept from room photos: move them where they stand.",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Places on this level",
+   "msgid": "Places on this level",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Plan",
+   "msgid": "Plan",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Plant",
+   "msgid": "Plant",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Planter",
+   "msgid": "Planter",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Plants and outdoor",
+   "msgid": "Plants and outdoor",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Plastic chair",
+   "msgid": "Plastic chair",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Portable speaker",
+   "msgid": "Portable speaker",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Power strip",
+   "msgid": "Power strip",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Printer",
+   "msgid": "Printer",
+   "files": [
+    "src/map/labels.ts",
+    "src/routes/_print/label-test.tsx",
+    "src/routes/_print/labels.$batchId.tsx"
+   ]
+  },
+  {
+   "key": "Put {0} on…",
+   "msgid": "Put {0} on…",
+   "notes": [
+    "placeholder {0}: item.name"
+   ],
+   "files": [
+    "src/map/put-on.tsx"
+   ]
+  },
+  {
+   "key": "Put on the map",
+   "msgid": "Put on the map",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Put on…",
+   "msgid": "Put on…",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "QR label for {printed}",
+   "msgid": "QR label for {printed}",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Raspberry Pi or SBC",
+   "msgid": "Raspberry Pi or SBC",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Room {n}",
+   "msgid": "Room {n}",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Room 1",
+   "msgid": "Room 1",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Rooms can’t overlap.",
+   "msgid": "Rooms can’t overlap.",
+   "files": [
+    "src/map/card.tsx",
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Rooms can’t overlap. Draw on empty ground.",
+   "msgid": "Rooms can’t overlap. Draw on empty ground.",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Router",
+   "msgid": "Router",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Satellite dish",
+   "msgid": "Satellite dish",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Serial",
+   "msgid": "Serial",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Server rack 24U",
+   "msgid": "Server rack 24U",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Server rack 42U",
+   "msgid": "Server rack 42U",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Shape for {name}",
+   "msgid": "Shape for {name}",
+   "files": [
+    "src/map/shapes.tsx"
+   ]
+  },
+  {
+   "key": "Shape: {shape}",
+   "msgid": "Shape: {shape}",
+   "files": [
+    "src/map/shapes.tsx"
+   ]
+  },
+  {
+   "key": "Shape: {shape}, a guess",
+   "msgid": "Shape: {shape}, a guess",
+   "files": [
+    "src/map/shapes.tsx"
+   ]
+  },
+  {
+   "key": "Shape: {shape}, from its name",
+   "msgid": "Shape: {shape}, from its name",
+   "files": [
+    "src/map/shapes.tsx"
+   ]
+  },
+  {
+   "key": "Shape: {shape}, from its type",
+   "msgid": "Shape: {shape}, from its type",
+   "files": [
+    "src/map/shapes.tsx"
+   ]
+  },
+  {
+   "key": "Shapes",
+   "msgid": "Shapes",
+   "files": [
+    "src/map/shapes.tsx"
+   ]
+  },
+  {
+   "key": "how many shelves\u0004Shelves",
+   "context": "how many shelves",
+   "msgid": "Shelves",
+   "files": [
+    "src/map/size.tsx"
+   ]
+  },
+  {
+   "key": "Show {0} more",
+   "msgid": "Show {0} more",
+   "notes": [
+    "placeholder {0}: c.rows.length - ROOM_ROWS",
+    "placeholder {0}: g.rows.length - ATTENTION_ROWS"
+   ],
+   "files": [
+    "src/map/whats-in.tsx"
+   ]
+  },
+  {
+   "key": "Show fewer",
+   "msgid": "Show fewer",
+   "files": [
+    "src/map/whats-in.tsx"
+   ]
+  },
+  {
+   "key": "Show the plan",
+   "msgid": "Show the plan",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Show the whole floor",
+   "msgid": "Show the whole floor",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Sink counter",
+   "msgid": "Sink counter",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Small device",
+   "msgid": "Small device",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Small thing",
+   "msgid": "Small thing",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Smart speaker",
+   "msgid": "Smart speaker",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Sofa",
+   "msgid": "Sofa",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "someone",
+   "msgid": "someone",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Someone arranged this map since you opened it",
+   "msgid": "Someone arranged this map since you opened it",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Someone arranged this map since you started. Load it again; your rooms stay to add.",
+   "msgid": "Someone arranged this map since you started. Load it again; your rooms stay to add.",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Someone else added or discarded this plan.",
+   "msgid": "Someone else added or discarded this plan.",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Soundbar",
+   "msgid": "Soundbar",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Stairs",
+   "msgid": "Stairs",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Stairs and areas",
+   "msgid": "Stairs and areas",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Stairwell",
+   "msgid": "Stairwell",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Stick vacuum",
+   "msgid": "Stick vacuum",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Storage",
+   "msgid": "Storage",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Storage box",
+   "msgid": "Storage box",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Succulent",
+   "msgid": "Succulent",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Table lamp",
+   "msgid": "Table lamp",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Tablet",
+   "msgid": "Tablet",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Take off",
+   "msgid": "Take off",
+   "files": [
+    "src/map/put-on.tsx"
+   ]
+  },
+  {
+   "key": "Take off the map",
+   "msgid": "Take off the map",
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Tall bookcase",
+   "msgid": "Tall bookcase",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Tall plant",
+   "msgid": "Tall plant",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Tall speaker",
+   "msgid": "Tall speaker",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "The map draws a location’s floors, the rooms on them and what stands in each room.",
+   "msgid": "The map draws a location’s floors, the rooms on them and what stands in each room.",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "The map goes back to how it was. Rooms and floors you added stay in Kept.",
+   "msgid": "The map goes back to how it was. Rooms and floors you added stay in Kept.",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "The map lists the first {0} things; search the location for the rest.",
+   "msgid": "The map lists the first {0} things; search the location for the rest.",
+   "notes": [
+    "placeholder {0}: f.num(view.things.length)"
+   ],
+   "files": [
+    "src/map/whats-in.tsx"
+   ]
+  },
+  {
+   "key": "Things to add on it",
+   "msgid": "Things to add on it",
+   "files": [
+    "src/map/put-on.tsx"
+   ]
+  },
+  {
+   "key": "This browser can’t draw the map. The list below has everything on it.",
+   "msgid": "This browser can’t draw the map. The list below has everything on it.",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Throw away",
+   "msgid": "Throw away",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Throw away these changes?",
+   "msgid": "Throw away these changes?",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Tiles",
+   "msgid": "Tiles",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Tool cart",
+   "msgid": "Tool cart",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Tools",
+   "msgid": "Tools",
+   "files": [
+    "src/map/labels.ts",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Turn on its side",
+   "msgid": "Turn on its side",
+   "files": [
+    "src/map/size.tsx"
+   ]
+  },
+  {
+   "key": "Turn the rooms",
+   "msgid": "Turn the rooms",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "TV",
+   "msgid": "TV",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "TV stand",
+   "msgid": "TV stand",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "map: go up a floor\u0004Up to {0}",
+   "context": "map: go up a floor",
+   "msgid": "Up to {0}",
+   "notes": [
+    "placeholder {0}: l.name"
+   ],
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "UPS",
+   "msgid": "UPS",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "View",
+   "msgid": "View",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Wall cabinet",
+   "msgid": "Wall cabinet",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Wall clock",
+   "msgid": "Wall clock",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Wall guitar",
+   "msgid": "Wall guitar",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Wall rack 12U",
+   "msgid": "Wall rack 12U",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Wall rack 6U",
+   "msgid": "Wall rack 6U",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Wall shelf",
+   "msgid": "Wall shelf",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Wall TV",
+   "msgid": "Wall TV",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Wardrobe",
+   "msgid": "Wardrobe",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Washing machine",
+   "msgid": "Washing machine",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Water purifier",
+   "msgid": "Water purifier",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Water tank",
+   "msgid": "Water tank",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Watering can",
+   "msgid": "Watering can",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Webcam",
+   "msgid": "Webcam",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "What can carry it",
+   "msgid": "What can carry it",
+   "files": [
+    "src/map/put-on.tsx"
+   ]
+  },
+  {
+   "key": "What’s here, {0}",
+   "msgid": "What’s here, {0}",
+   "notes": [
+    "placeholder {0}: inside.length"
+   ],
+   "files": [
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "What’s in {name}",
+   "msgid": "What’s in {name}",
+   "files": [
+    "src/map/whats-in.tsx"
+   ]
+  },
+  {
+   "key": "Where you are on the map",
+   "msgid": "Where you are on the map",
+   "files": [
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Wood",
+   "msgid": "Wood",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Workbench",
+   "msgid": "Workbench",
+   "files": [
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "<0>{room}</0> is…",
+   "msgid": "<0>{room}</0> is…",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "A floor plan is ready to check.",
+   "msgid": "A floor plan is ready to check.",
+   "files": [
+    "src/map/floor-plan/notices.tsx"
+   ]
+  },
+  {
+   "key": "A new floor",
+   "msgid": "A new floor",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "A photo, a screenshot or a PDF of a plan. Kept reads the rooms and their sizes; you check them before anything is added.",
+   "msgid": "A photo, a screenshot or a PDF of a plan. Kept reads the rooms and their sizes; you check them before anything is added.",
+   "files": [
+    "src/map/floor-plan/start-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Add {room}",
+   "msgid": "Add {room}",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Already on the map.",
+   "msgid": "Already on the map.",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Check it",
+   "msgid": "Check it",
+   "files": [
+    "src/map/floor-plan/notices.tsx"
+   ]
+  },
+  {
+   "key": "Choose a file",
+   "msgid": "Choose a file",
+   "files": [
+    "src/map/floor-plan/start-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Couldn’t read this plan.",
+   "msgid": "Couldn’t read this plan.",
+   "files": [
+    "src/map/floor-plan/notices.tsx",
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Depth (m)",
+   "msgid": "Depth (m)",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Draw rooms yourself",
+   "msgid": "Draw rooms yourself",
+   "files": [
+    "src/map/floor-plan/notices.tsx"
+   ]
+  },
+  {
+   "key": "For a PDF, try a screenshot of the plan.",
+   "msgid": "For a PDF, try a screenshot of the plan.",
+   "files": [
+    "src/map/floor-plan/notices.tsx"
+   ]
+  },
+  {
+   "key": "Garden",
+   "msgid": "Garden",
+   "files": [
+    "src/map/floor-plan/panel.tsx",
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Keep the plan with <0>{location}</0>",
+   "msgid": "Keep the plan with <0>{location}</0>",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Kept read the first 60 rooms. Add the rest by drawing.",
+   "msgid": "Kept read the first 60 rooms. Add the rest by drawing.",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Kept sends the plan, without its location data, to <0>{name}</0>. It is deleted when you finish, unless you keep it.",
+   "msgid": "Kept sends the plan, without its location data, to <0>{name}</0>. It is deleted when you finish, unless you keep it.",
+   "files": [
+    "src/map/floor-plan/start-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Make a new room",
+   "msgid": "Make a new room",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Name unclear on the plan.",
+   "msgid": "Name unclear on the plan.",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "No rooms found on this plan.",
+   "msgid": "No rooms found on this plan.",
+   "files": [
+    "src/map/floor-plan/notices.tsx"
+   ]
+  },
+  {
+   "key": "No rooms on the map yet",
+   "msgid": "No rooms on the map yet",
+   "files": [
+    "src/map/floor-plan/notices.tsx"
+   ]
+  },
+  {
+   "key": "No sizes on the plan: these are a guess",
+   "msgid": "No sizes on the plan: these are a guess",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Not a rectangle: drawn as its largest part.",
+   "msgid": "Not a rectangle: drawn as its largest part.",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Only the first page is read.",
+   "msgid": "Only the first page is read.",
+   "files": [
+    "src/map/floor-plan/start-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Read the plan",
+   "msgid": "Read the plan",
+   "files": [
+    "src/map/floor-plan/start-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Reading the plan…",
+   "msgid": "Reading the plan…",
+   "files": [
+    "src/map/floor-plan/notices.tsx"
+   ]
+  },
+  {
+   "key": "Rescale",
+   "msgid": "Rescale",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Rooms from the plan",
+   "msgid": "Rooms from the plan",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Scale from {room}’s size",
+   "msgid": "Scale from {room}’s size",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Scale from the doors, taken as {door} wide: check one room",
+   "msgid": "Scale from the doors, taken as {door} wide: check one room",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Scale from the doors, taken as 80 cm wide: check one room",
+   "msgid": "Scale from the doors, taken as 80 cm wide: check one room",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Scale from the plan’s scale bar",
+   "msgid": "Scale from the plan’s scale bar",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Set a room’s size",
+   "msgid": "Set a room’s size",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Sizes from the plan: {n} of {m} rooms agree",
+   "msgid": "Sizes from the plan: {n} of {m} rooms agree",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Start from a floor plan",
+   "msgid": "Start from a floor plan",
+   "files": [
+    "src/map/floor-plan/notices.tsx",
+    "src/map/floor-plan/start-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Start from a floor plan, or draw the rooms yourself.",
+   "msgid": "Start from a floor plan, or draw the rooms yourself.",
+   "files": [
+    "src/map/floor-plan/notices.tsx"
+   ]
+  },
+  {
+   "key": "Terrace",
+   "msgid": "Terrace",
+   "files": [
+    "src/map/floor-plan/panel.tsx",
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "The plan says <0>{size}</0>.",
+   "msgid": "The plan says <0>{size}</0>.",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "The plan you chose",
+   "msgid": "The plan you chose",
+   "files": [
+    "src/map/floor-plan/start-sheet.tsx"
+   ]
+  },
+  {
+   "key": "This doesn’t look like a floor plan.",
+   "msgid": "This doesn’t look like a floor plan.",
+   "files": [
+    "src/map/floor-plan/notices.tsx"
+   ]
+  },
+  {
+   "key": "Turn the plan a quarter turn",
+   "msgid": "Turn the plan a quarter turn",
+   "files": [
+    "src/map/floor-plan/start-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Under {smallest}: too small for the map.",
+   "msgid": "Under {smallest}: too small for the map.",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Under 50 cm: too small for the map.",
+   "msgid": "Under 50 cm: too small for the map.",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Up to ~{tokens} tokens",
+   "msgid": "Up to ~{tokens} tokens",
+   "files": [
+    "src/map/floor-plan/start-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Use a sample floor plan",
+   "msgid": "Use a sample floor plan",
+   "files": [
+    "src/map/floor-plan/start-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Uses your <0>{existing}</0>",
+   "msgid": "Uses your <0>{existing}</0>",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "Width (m)",
+   "msgid": "Width (m)",
+   "files": [
+    "src/map/floor-plan/panel.tsx"
+   ]
+  },
+  {
+   "key": "You can leave; the plan waits on the map.",
+   "msgid": "You can leave; the plan waits on the map.",
+   "files": [
+    "src/map/floor-plan/notices.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# capture} other {# captures}}",
+   "msgid": "{0, plural, one {# capture} other {# captures}}",
+   "notes": [
+    "placeholder {0}: o.captures"
+   ],
+   "files": [
+    "src/offline/provider.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# запис} few {# записи} many {# записів} other {# записи}}"
+  },
+  {
+   "key": "{0, plural, one {# other change goes too.} other {# other changes go too.}}",
+   "msgid": "{0, plural, one {# other change goes too.} other {# other changes go too.}}",
+   "notes": [
+    "placeholder {0}: o.others"
+   ],
+   "files": [
+    "src/offline/provider.tsx"
+   ],
+   "ukStructure": "{0, plural, one {Ще # зміна також зникне.} few {Ще # зміни також зникнуть.} many {Ще # змін також зникне.} other {Ще # зміни також зникнуть.}}"
+  },
+  {
+   "key": "{captures} and {photos} were taken on this phone by someone who has signed out. They can't go to your account, so they will be deleted.",
+   "msgid": "{captures} and {photos} were taken on this phone by someone who has signed out. They can't go to your account, so they will be deleted.",
+   "files": [
+    "src/offline/provider.tsx"
+   ]
+  },
+  {
+   "key": "Captures from another account are on this phone",
+   "msgid": "Captures from another account are on this phone",
+   "files": [
+    "src/offline/provider.tsx"
+   ]
+  },
+  {
+   "key": "Delete them",
+   "msgid": "Delete them",
+   "files": [
+    "src/offline/provider.tsx"
+   ]
+  },
+  {
+   "key": "Sign out instead",
+   "msgid": "Sign out instead",
+   "files": [
+    "src/offline/provider.tsx"
+   ]
+  },
+  {
+   "key": "A new version is ready",
+   "msgid": "A new version is ready",
+   "files": [
+    "src/pwa/update-prompt.tsx"
+   ]
+  },
+  {
+   "key": "Barcode scanner",
+   "msgid": "Barcode scanner",
+   "files": [
+    "src/pwa/diagnostics.tsx"
+   ]
+  },
+  {
+   "key": "Camera",
+   "msgid": "Camera",
+   "files": [
+    "src/pwa/diagnostics.tsx"
+   ]
+  },
+  {
+   "key": "Camera, offline capture and install need HTTPS.",
+   "msgid": "Camera, offline capture and install need HTTPS.",
+   "files": [
+    "src/pwa/insecure-banner.tsx"
+   ]
+  },
+  {
+   "key": "Checks what this phone or browser can do: the camera, offline support, storage and install. Nothing is sent; you copy the report yourself. The camera check asks for permission.",
+   "msgid": "Checks what this phone or browser can do: the camera, offline support, storage and install. Nothing is sent; you copy the report yourself. The camera check asks for permission.",
+   "files": [
+    "src/pwa/diagnostics.tsx"
+   ]
+  },
+  {
+   "key": "Copy report",
+   "msgid": "Copy report",
+   "files": [
+    "src/pwa/diagnostics.tsx"
+   ]
+  },
+  {
+   "key": "Diagnostics results",
+   "msgid": "Diagnostics results",
+   "files": [
+    "src/pwa/diagnostics.tsx"
+   ]
+  },
+  {
+   "key": "Dictation (the mic)",
+   "msgid": "Dictation (the mic)",
+   "files": [
+    "src/pwa/diagnostics.tsx"
+   ]
+  },
+  {
+   "key": "Doesn't work",
+   "msgid": "Doesn't work",
+   "files": [
+    "src/pwa/diagnostics.tsx"
+   ]
+  },
+  {
+   "key": "For information",
+   "msgid": "For information",
+   "files": [
+    "src/pwa/diagnostics.tsx"
+   ]
+  },
+  {
+   "key": "iPhone photos (HEIC)",
+   "msgid": "iPhone photos (HEIC)",
+   "files": [
+    "src/pwa/diagnostics.tsx"
+   ]
+  },
+  {
+   "key": "Location permission",
+   "msgid": "Location permission",
+   "files": [
+    "src/pwa/diagnostics.tsx"
+   ]
+  },
+  {
+   "key": "Offline support (service worker)",
+   "msgid": "Offline support (service worker)",
+   "files": [
+    "src/pwa/diagnostics.tsx"
+   ]
+  },
+  {
+   "key": "Opened as the installed app",
+   "msgid": "Opened as the installed app",
+   "files": [
+    "src/pwa/diagnostics.tsx"
+   ]
+  },
+  {
+   "key": "Print page sizes",
+   "msgid": "Print page sizes",
+   "files": [
+    "src/pwa/diagnostics.tsx"
+   ]
+  },
+  {
+   "key": "Run the checks",
+   "msgid": "Run the checks",
+   "files": [
+    "src/pwa/diagnostics.tsx"
+   ]
+  },
+  {
+   "key": "Run the checks again",
+   "msgid": "Run the checks again",
+   "files": [
+    "src/pwa/diagnostics.tsx"
+   ]
+  },
+  {
+   "key": "Saving on this device",
+   "msgid": "Saving on this device",
+   "files": [
+    "src/pwa/diagnostics.tsx"
+   ]
+  },
+  {
+   "key": "Secure connection (HTTPS)",
+   "msgid": "Secure connection (HTTPS)",
+   "files": [
+    "src/pwa/diagnostics.tsx"
+   ]
+  },
+  {
+   "key": "Storage kept by the phone",
+   "msgid": "Storage kept by the phone",
+   "files": [
+    "src/pwa/diagnostics.tsx"
+   ]
+  },
+  {
+   "key": "Works",
+   "msgid": "Works",
+   "files": [
+    "src/pwa/diagnostics.tsx"
+   ]
+  },
+  {
+   "key": "{inviter} invites you to",
+   "msgid": "{inviter} invites you to",
+   "files": [
+    "src/routes/invite.tsx"
+   ]
+  },
+  {
+   "key": "{name} asks for two-factor. You can join now; it stays hidden until you add a passkey or an authenticator app.",
+   "msgid": "{name} asks for two-factor. You can join now; it stays hidden until you add a passkey or an authenticator app.",
+   "files": [
+    "src/routes/invite.tsx"
+   ]
+  },
+  {
+   "key": "{role} until {until}",
+   "msgid": "{role} until {until}",
+   "files": [
+    "src/routes/invite.tsx"
+   ]
+  },
+  {
+   "key": "6 characters, printed as <0>KEPT SETUP CODE: K7Q-2M9</0>. The dash is optional; case doesn't matter.",
+   "msgid": "6 characters, printed as <0>KEPT SETUP CODE: K7Q-2M9</0>. The dash is optional; case doesn't matter.",
+   "files": [
+    "src/routes/setup.tsx"
+   ]
+  },
+  {
+   "key": "Add one in Sign-in and security",
+   "msgid": "Add one in Sign-in and security",
+   "files": [
+    "src/routes/invite.tsx"
+   ]
+  },
+  {
+   "key": "AI and barcode lookup can be connected later, from Settings. Kept works without them.",
+   "msgid": "AI and barcode lookup can be connected later, from Settings. Kept works without them.",
+   "files": [
+    "src/routes/setup.tsx"
+   ]
+  },
+  {
+   "key": "Archive or delete this home.",
+   "msgid": "Archive or delete this home.",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Ask the person who shared it for a new one.",
+   "msgid": "Ask the person who shared it for a new one.",
+   "files": [
+    "src/routes/s.$token.tsx"
+   ]
+  },
+  {
+   "key": "British pound",
+   "msgid": "British pound",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Buttons",
+   "msgid": "Buttons",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Cables",
+   "msgid": "Cables",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Canadian dollar",
+   "msgid": "Canadian dollar",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Cards and tabs",
+   "msgid": "Cards and tabs",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Colour tokens",
+   "msgid": "Colour tokens",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Cordless drill",
+   "msgid": "Cordless drill",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Cordless drill with two batteries and the long charger",
+   "msgid": "Cordless drill with two batteries and the long charger",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't open this invite",
+   "msgid": "Couldn't open this invite",
+   "files": [
+    "src/routes/invite.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't open this link",
+   "msgid": "Couldn't open this link",
+   "files": [
+    "src/routes/s.$token.tsx"
+   ]
+  },
+  {
+   "key": "Create account and join",
+   "msgid": "Create account and join",
+   "files": [
+    "src/routes/invite.tsx"
+   ]
+  },
+  {
+   "key": "Create an account and join",
+   "msgid": "Create an account and join",
+   "files": [
+    "src/routes/invite.tsx"
+   ]
+  },
+  {
+   "key": "Create the first account",
+   "msgid": "Create the first account",
+   "files": [
+    "src/routes/setup.tsx"
+   ]
+  },
+  {
+   "key": "Danger zone",
+   "msgid": "Danger zone",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Design system",
+   "msgid": "Design system",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Dialog, confirm and toast",
+   "msgid": "Dialog, confirm and toast",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "e.g. Cordless drill",
+   "msgid": "e.g. Cordless drill",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Egyptian pound",
+   "msgid": "Egyptian pound",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Email me when something is due",
+   "msgid": "Email me when something is due",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Enter an email address, like name@example.com.",
+   "msgid": "Enter an email address, like name@example.com.",
+   "files": [
+    "src/routes/gallery.tsx",
+    "src/routes/invite.tsx",
+    "src/routes/setup.tsx"
+   ]
+  },
+  {
+   "key": "Enter the setup code",
+   "msgid": "Enter the setup code",
+   "files": [
+    "src/routes/setup.tsx"
+   ]
+  },
+  {
+   "key": "Enter your name.",
+   "msgid": "Enter your name.",
+   "files": [
+    "src/routes/invite.tsx",
+    "src/routes/setup.tsx"
+   ]
+  },
+  {
+   "key": "Euro",
+   "msgid": "Euro",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Every control Kept's screens are built from, on React Aria. Switch the theme and the language above: everything here should mirror cleanly.",
+   "msgid": "Every control Kept's screens are built from, on React Aria. Switch the theme and the language above: everything here should mirror cleanly.",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Finish setup",
+   "msgid": "Finish setup",
+   "files": [
+    "src/routes/setup.tsx"
+   ]
+  },
+  {
+   "key": "First account",
+   "msgid": "First account",
+   "files": [
+    "src/routes/setup.tsx"
+   ]
+  },
+  {
+   "key": "Garage › Wall shelf › Blue bin",
+   "msgid": "Garage › Wall shelf › Blue bin",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Go to Kept",
+   "msgid": "Go to Kept",
+   "files": [
+    "src/routes/invite.tsx"
+   ]
+  },
+  {
+   "key": "How should this Kept work?",
+   "msgid": "How should this Kept work?",
+   "files": [
+    "src/routes/setup.tsx"
+   ]
+  },
+  {
+   "key": "I have an account: sign in",
+   "msgid": "I have an account: sign in",
+   "files": [
+    "src/routes/invite.tsx"
+   ]
+  },
+  {
+   "key": "ID chip and status",
+   "msgid": "ID chip and status",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "In a sentence: the drill <0/> is on the tool wall.",
+   "msgid": "In a sentence: the drill <0/> is on the tool wall.",
+   "files": [
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Instance options",
+   "msgid": "Instance options",
+   "files": [
+    "src/routes/setup.tsx"
+   ]
+  },
+  {
+   "key": "It was used, revoked, or it's more than 7 days old. Ask the person who sent it for a new one.",
+   "msgid": "It was used, revoked, or it's more than 7 days old. Ask the person who sent it for a new one.",
+   "files": [
+    "src/routes/invite.tsx"
+   ]
+  },
+  {
+   "key": "Join {name}",
+   "msgid": "Join {name}",
+   "files": [
+    "src/routes/invite.tsx"
+   ]
+  },
+  {
+   "key": "Join with <0>{oidcName}</0>",
+   "msgid": "Join with <0>{oidcName}</0>",
+   "files": [
+    "src/routes/invite.tsx"
+   ]
+  },
+  {
+   "key": "Join with Google",
+   "msgid": "Join with Google",
+   "files": [
+    "src/routes/invite.tsx"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2250 @@
+{
+ "batch": "06",
+ "areas": [
+  "src/components/connections",
+  "src/components/consumables",
+  "src/components/counts",
+  "src/components/device",
+  "src/components/documents"
+ ],
+ "messages": [
+  {
+   "key": "{label}: {plain}",
+   "msgid": "{label}: {plain}",
+   "files": [
+    "src/components/connections/revoke.tsx"
+   ]
+  },
+  {
+   "key": "{name} can't reach your Kept any more",
+   "msgid": "{name} can't reach your Kept any more",
+   "files": [
+    "src/components/connections/revoke.tsx"
+   ]
+  },
+  {
+   "key": "{scope}, <0>{where}</0>, allowed {granted}, not used yet",
+   "msgid": "{scope}, <0>{where}</0>, allowed {granted}, not used yet",
+   "files": [
+    "src/components/connections/oauth-apps.tsx"
+   ]
+  },
+  {
+   "key": "{scope}, <0>{where}</0>, allowed {granted}, used {used}",
+   "msgid": "{scope}, <0>{where}</0>, allowed {granted}, used {used}",
+   "files": [
+    "src/components/connections/oauth-apps.tsx"
+   ]
+  },
+  {
+   "key": "{scope}, <0>{where}</0>, expires {expires}",
+   "msgid": "{scope}, <0>{where}</0>, expires {expires}",
+   "files": [
+    "src/components/connections/token-create.tsx"
+   ]
+  },
+  {
+   "key": "{scope}, <0>{where}</0>, no expiry",
+   "msgid": "{scope}, <0>{where}</0>, no expiry",
+   "files": [
+    "src/components/connections/token-create.tsx"
+   ]
+  },
+  {
+   "key": "{scope}, <0>{where}</0>, not used yet",
+   "msgid": "{scope}, <0>{where}</0>, not used yet",
+   "files": [
+    "src/components/connections/tokens.tsx"
+   ]
+  },
+  {
+   "key": "{scope}, <0>{where}</0>, used {used}",
+   "msgid": "{scope}, <0>{where}</0>, used {used}",
+   "files": [
+    "src/components/connections/tokens.tsx"
+   ]
+  },
+  {
+   "key": "A token lets an app such as Claude Desktop, or a Shortcut on your phone, find and add your things. Make one for each app, limited to the locations it needs.",
+   "msgid": "A token lets an app such as Claude Desktop, or a Shortcut on your phone, find and add your things. Make one for each app, limited to the locations it needs.",
+   "files": [
+    "src/components/connections/tokens.tsx"
+   ]
+  },
+  {
+   "key": "A token starts with one location. Add another only if the app needs both.",
+   "msgid": "A token starts with one location. Add another only if the app needs both.",
+   "files": [
+    "src/components/connections/token-create.tsx"
+   ]
+  },
+  {
+   "key": "A token that can change things in <0>{picks}</0> lets an app move things between them, so people in one could see what came from the other. Make one token per location unless you mean that.",
+   "msgid": "A token that can change things in <0>{picks}</0> lets an app move things between them, so people in one could see what came from the other. Make one token per location unless you mean that.",
+   "files": [
+    "src/components/connections/token-create.tsx"
+   ]
+  },
+  {
+   "key": "Add <0>Get Contents of URL</0> with this address, and set its method to POST:",
+   "msgid": "Add <0>Get Contents of URL</0> with this address, and set its method to POST:",
+   "files": [
+    "src/components/connections/shortcut-recipe.tsx"
+   ]
+  },
+  {
+   "key": "Add your car to Kept with an odometer reading first; its address appears here then.",
+   "msgid": "Add your car to Kept with an odometer reading first; its address appears here then.",
+   "files": [
+    "src/components/connections/shortcut-recipe.tsx"
+   ]
+  },
+  {
+   "key": "Allow",
+   "msgid": "Allow",
+   "files": [
+    "src/components/connections/home-assistant.tsx",
+    "src/components/connections/token-create.tsx",
+    "src/routes/oauth/consent.tsx"
+   ]
+  },
+  {
+   "key": "Any MCP client",
+   "msgid": "Any MCP client",
+   "files": [
+    "src/components/connections/client-configs.tsx"
+   ]
+  },
+  {
+   "key": "Anyone who can open the Shortcut on your phone can log readings in that location. If the phone is lost, revoke the token in Settings → Connections.",
+   "msgid": "Anyone who can open the Shortcut on your phone can log readings in that location. If the phone is lost, revoke the token in Settings → Connections.",
+   "files": [
+    "src/components/connections/shortcut-recipe.tsx"
+   ]
+  },
+  {
+   "key": "Apps using it stop working at once. Changes it made stay, and can still be undone for 7 days.",
+   "msgid": "Apps using it stop working at once. Changes it made stay, and can still be undone for 7 days.",
+   "files": [
+    "src/components/connections/tokens.tsx"
+   ]
+  },
+  {
+   "key": "At most 80 characters.",
+   "msgid": "At most 80 characters.",
+   "files": [
+    "src/components/connections/token-create.tsx",
+    "src/components/templates/template-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Back",
+   "msgid": "Back",
+   "files": [
+    "src/components/connections/token-create.tsx",
+    "src/components/hints/tour.ts",
+    "src/components/import/archive-run.tsx",
+    "src/components/import/archive-step.tsx",
+    "src/components/import/stepper.tsx",
+    "src/components/labels/batch-builder.tsx",
+    "src/components/page.tsx",
+    "src/components/reports/print-sheet.tsx",
+    "src/components/scan/barcode-sheet.tsx",
+    "src/components/scan/claim-sheet.tsx",
+    "src/components/whats-new-card.tsx",
+    "src/lib/labels.ts",
+    "src/routes/_app/locations.new.tsx",
+    "src/routes/invite.tsx",
+    "src/routes/setup.tsx"
+   ]
+  },
+  {
+   "key": "by kind",
+   "msgid": "by kind",
+   "files": [
+    "src/components/connections/tokens.tsx",
+    "src/components/notifications/centre.tsx",
+    "src/components/ops/backup-runs.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "Car",
+   "msgid": "Car",
+   "files": [
+    "src/components/connections/shortcut-recipe.tsx",
+    "src/components/vehicles/list.tsx",
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Claude Desktop",
+   "msgid": "Claude Desktop",
+   "files": [
+    "src/components/connections/client-configs.tsx"
+   ]
+  },
+  {
+   "key": "Code <0>{code}</0>. Check that Home Assistant shows the same.",
+   "msgid": "Code <0>{code}</0>. Check that Home Assistant shows the same.",
+   "files": [
+    "src/components/connections/home-assistant.tsx"
+   ]
+  },
+  {
+   "key": "Connect an app",
+   "msgid": "Connect an app",
+   "files": [
+    "src/components/connections/client-configs.tsx",
+    "src/routes/oauth/consent.tsx"
+   ]
+  },
+  {
+   "key": "Connect Home Assistant",
+   "msgid": "Connect Home Assistant",
+   "files": [
+    "src/components/connections/token-create.tsx"
+   ]
+  },
+  {
+   "key": "Connected apps",
+   "msgid": "Connected apps",
+   "files": [
+    "src/components/connections/tokens.tsx"
+   ]
+  },
+  {
+   "key": "Connected apps (OAuth)",
+   "msgid": "Connected apps (OAuth)",
+   "files": [
+    "src/components/connections/tokens.tsx"
+   ]
+  },
+  {
+   "key": "Copy address",
+   "msgid": "Copy address",
+   "files": [
+    "src/components/connections/client-configs.tsx",
+    "src/components/connections/shortcut-recipe.tsx"
+   ]
+  },
+  {
+   "key": "Copy header",
+   "msgid": "Copy header",
+   "files": [
+    "src/components/connections/client-configs.tsx"
+   ]
+  },
+  {
+   "key": "Copy it now. You won't see this again: Kept keeps only a fingerprint of it.",
+   "msgid": "Copy it now. You won't see this again: Kept keeps only a fingerprint of it.",
+   "files": [
+    "src/components/connections/token-create.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't share",
+   "msgid": "Couldn't share",
+   "files": [
+    "src/components/connections/token-create.tsx"
+   ]
+  },
+  {
+   "key": "Decline",
+   "msgid": "Decline",
+   "files": [
+    "src/components/connections/home-assistant.tsx"
+   ]
+  },
+  {
+   "key": "Declined. Home Assistant gets nothing.",
+   "msgid": "Declined. Home Assistant gets nothing.",
+   "files": [
+    "src/components/connections/home-assistant.tsx"
+   ]
+  },
+  {
+   "key": "Different people use these locations",
+   "msgid": "Different people use these locations",
+   "files": [
+    "src/components/connections/token-create.tsx"
+   ]
+  },
+  {
+   "key": "Disconnect {appName}?",
+   "msgid": "Disconnect {appName}?",
+   "files": [
+    "src/components/connections/oauth-apps.tsx"
+   ]
+  },
+  {
+   "key": "Disconnected by the app",
+   "msgid": "Disconnected by the app",
+   "files": [
+    "src/components/connections/words.tsx"
+   ]
+  },
+  {
+   "key": "Ended: the account was reclaimed",
+   "msgid": "Ended: the account was reclaimed",
+   "files": [
+    "src/components/connections/words.tsx"
+   ]
+  },
+  {
+   "key": "Ended: you left the location",
+   "msgid": "Ended: you left the location",
+   "files": [
+    "src/components/connections/words.tsx"
+   ]
+  },
+  {
+   "key": "Ended: your role changed",
+   "msgid": "Ended: your role changed",
+   "files": [
+    "src/components/connections/words.tsx"
+   ]
+  },
+  {
+   "key": "Every token and app",
+   "msgid": "Every token and app",
+   "files": [
+    "src/components/connections/recent-changes.tsx"
+   ]
+  },
+  {
+   "key": "Expired",
+   "msgid": "Expired",
+   "files": [
+    "src/components/connections/words.tsx",
+    "src/components/export/labels.ts",
+    "src/components/sharelinks/words.tsx",
+    "src/components/vehicles/documents-tab.tsx",
+    "src/components/vehicles/overview.tsx"
+   ]
+  },
+  {
+   "key": "Expires {expires}",
+   "msgid": "Expires {expires}",
+   "files": [
+    "src/components/connections/tokens.tsx"
+   ]
+  },
+  {
+   "key": "Find things and add, move or change them. Never delete or see secret fields.",
+   "msgid": "Find things and add, move or change them. Never delete or see secret fields.",
+   "files": [
+    "src/components/connections/words.tsx"
+   ]
+  },
+  {
+   "key": "Find things and read what's recorded. No changes, no secret fields.",
+   "msgid": "Find things and read what's recorded. No changes, no secret fields.",
+   "files": [
+    "src/components/connections/words.tsx"
+   ]
+  },
+  {
+   "key": "Home Assistant",
+   "msgid": "Home Assistant",
+   "files": [
+    "src/components/connections/home-assistant.tsx",
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "Home Assistant asks to connect",
+   "msgid": "Home Assistant asks to connect",
+   "files": [
+    "src/components/connections/home-assistant.tsx"
+   ]
+  },
+  {
+   "key": "Home Assistant finishes setting up on its own. The token is listed here as Home Assistant.",
+   "msgid": "Home Assistant finishes setting up on its own. The token is listed here as Home Assistant.",
+   "files": [
+    "src/components/connections/token-create.tsx"
+   ]
+  },
+  {
+   "key": "Home Assistant is connected",
+   "msgid": "Home Assistant is connected",
+   "files": [
+    "src/components/connections/token-create.tsx"
+   ]
+  },
+  {
+   "key": "Home Assistant reads Kept as you, in the locations you pick, and gets its token by itself: there is nothing to copy. Revoke it here any time.",
+   "msgid": "Home Assistant reads Kept as you, in the locations you pick, and gets its token by itself: there is nothing to copy. Revoke it here any time.",
+   "files": [
+    "src/components/connections/token-create.tsx"
+   ]
+  },
+  {
+   "key": "In Settings → Connections, make a token that can read and change, for the car's location only. Copy it.",
+   "msgid": "In Settings → Connections, make a token that can read and change, for the car's location only. Copy it.",
+   "files": [
+    "src/components/connections/shortcut-recipe.tsx"
+   ]
+  },
+  {
+   "key": "In the app, add an MCP server (it may be called a connector or an integration) with this address, and send the token in this header.",
+   "msgid": "In the app, add an MCP server (it may be called a connector or an integration) with this address, and send the token in this header.",
+   "files": [
+    "src/components/connections/client-configs.tsx"
+   ]
+  },
+  {
+   "key": "In the Shortcuts app, make a new Shortcut. Add <0>Ask for Input</0>, set to Number, with the prompt \"Odometer\".",
+   "msgid": "In the Shortcuts app, make a new Shortcut. Add <0>Ask for Input</0>, set to Number, with the prompt \"Odometer\".",
+   "files": [
+    "src/components/connections/shortcut-recipe.tsx"
+   ]
+  },
+  {
+   "key": "It stops reaching your Kept at once. To use it again, connect it again from the app.",
+   "msgid": "It stops reaching your Kept at once. To use it again, connect it again from the app.",
+   "files": [
+    "src/components/connections/oauth-apps.tsx"
+   ]
+  },
+  {
+   "key": "Leave empty to keep it until you revoke it.",
+   "msgid": "Leave empty to keep it until you revoke it.",
+   "files": [
+    "src/components/connections/token-create.tsx"
+   ]
+  },
+  {
+   "key": "Loading changes",
+   "msgid": "Loading changes",
+   "files": [
+    "src/components/connections/recent-changes.tsx"
+   ]
+  },
+  {
+   "key": "Log your odometer from an iPhone Shortcut",
+   "msgid": "Log your odometer from an iPhone Shortcut",
+   "files": [
+    "src/components/connections/shortcut-recipe.tsx",
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "Made by",
+   "msgid": "Made by",
+   "files": [
+    "src/components/connections/recent-changes.tsx"
+   ]
+  },
+  {
+   "key": "Make it for all of them",
+   "msgid": "Make it for all of them",
+   "files": [
+    "src/components/connections/token-create.tsx"
+   ]
+  },
+  {
+   "key": "Make token",
+   "msgid": "Make token",
+   "files": [
+    "src/components/connections/token-create.tsx"
+   ]
+  },
+  {
+   "key": "Name it after where you'll use it.",
+   "msgid": "Name it after where you'll use it.",
+   "files": [
+    "src/components/connections/token-create.tsx"
+   ]
+  },
+  {
+   "key": "New token",
+   "msgid": "New token",
+   "files": [
+    "src/components/connections/token-create.tsx",
+    "src/routes/_app/settings.connections.tsx"
+   ]
+  },
+  {
+   "key": "No changes by connections",
+   "msgid": "No changes by connections",
+   "files": [
+    "src/components/connections/recent-changes.tsx"
+   ]
+  },
+  {
+   "key": "No tokens yet",
+   "msgid": "No tokens yet",
+   "files": [
+    "src/components/connections/tokens.tsx"
+   ]
+  },
+  {
+   "key": "On a home network without HTTPS, the person who runs this Kept can make one on the server: kept admin token create.",
+   "msgid": "On a home network without HTTPS, the person who runs this Kept can make one on the server: kept admin token create.",
+   "files": [
+    "src/components/connections/token-create.tsx"
+   ]
+  },
+  {
+   "key": "Open Connections",
+   "msgid": "Open Connections",
+   "files": [
+    "src/components/connections/shortcut-recipe.tsx"
+   ]
+  },
+  {
+   "key": "Open the thing",
+   "msgid": "Open the thing",
+   "files": [
+    "src/components/connections/recent-changes.tsx",
+    "src/components/history/undo.ts",
+    "src/map/card.tsx"
+   ]
+  },
+  {
+   "key": "Paste your token in place of the angle brackets and what's between them.",
+   "msgid": "Paste your token in place of the angle brackets and what's between them.",
+   "files": [
+    "src/components/connections/shortcut-recipe.tsx"
+   ]
+  },
+  {
+   "key": "Personal tokens",
+   "msgid": "Personal tokens",
+   "files": [
+    "src/components/connections/tokens.tsx"
+   ]
+  },
+  {
+   "key": "Pick at least one location.",
+   "msgid": "Pick at least one location.",
+   "files": [
+    "src/components/connections/token-create.tsx",
+    "src/routes/oauth/consent.tsx"
+   ]
+  },
+  {
+   "key": "Read and change",
+   "msgid": "Read and change",
+   "files": [
+    "src/components/connections/words.tsx"
+   ]
+  },
+  {
+   "key": "Read only",
+   "msgid": "Read only",
+   "files": [
+    "src/components/connections/words.tsx"
+   ]
+  },
+  {
+   "key": "Read only: you're a viewer in <0>{0}</0>, and a token can't do more than you can.",
+   "msgid": "Read only: you're a viewer in <0>{0}</0>, and a token can't do more than you can.",
+   "notes": [
+    "placeholder {0}: names(viewerIn.map((l) => nameOf(l)))"
+   ],
+   "files": [
+    "src/components/connections/token-create.tsx"
+   ]
+  },
+  {
+   "key": "Recent changes by connections",
+   "msgid": "Recent changes by connections",
+   "files": [
+    "src/components/connections/recent-changes.tsx"
+   ]
+  },
+  {
+   "key": "Revoke",
+   "msgid": "Revoke",
+   "files": [
+    "src/components/connections/oauth-apps.tsx",
+    "src/components/connections/tokens.tsx",
+    "src/components/notifications/settings/calendar.tsx",
+    "src/components/reports/claim-pack.tsx",
+    "src/components/sharelinks/list.tsx",
+    "src/routes/_app/settings.location.$id.members.tsx"
+   ]
+  },
+  {
+   "key": "Revoke {name}?",
+   "msgid": "Revoke {name}?",
+   "files": [
+    "src/components/connections/tokens.tsx"
+   ]
+  },
+  {
+   "key": "Revoked",
+   "msgid": "Revoked",
+   "files": [
+    "src/components/connections/words.tsx",
+    "src/components/notifications/settings/calendar.tsx",
+    "src/components/sharelinks/words.tsx"
+   ]
+  },
+  {
+   "key": "Revoked by an admin",
+   "msgid": "Revoked by an admin",
+   "files": [
+    "src/components/connections/words.tsx"
+   ]
+  },
+  {
+   "key": "Revoked or expired",
+   "msgid": "Revoked or expired",
+   "files": [
+    "src/components/connections/tokens.tsx"
+   ]
+  },
+  {
+   "key": "Search by name",
+   "msgid": "Search by name",
+   "files": [
+    "src/components/connections/tokens.tsx",
+    "src/components/consumables/stock-list.tsx",
+    "src/components/sharelinks/list.tsx",
+    "src/components/sharelinks/shared-view.tsx",
+    "src/components/vehicles/list.tsx",
+    "src/routes/_app/trash.tsx"
+   ]
+  },
+  {
+   "key": "Search tokens and apps",
+   "msgid": "Search tokens and apps",
+   "files": [
+    "src/components/connections/tokens.tsx"
+   ]
+  },
+  {
+   "key": "Server address",
+   "msgid": "Server address",
+   "files": [
+    "src/components/connections/client-configs.tsx"
+   ]
+  },
+  {
+   "key": "Set Request Body to JSON with two text fields: <0>value</0>, the number you typed, and <1>takenAt</1>, the Current Date formatted as ISO 8601 with the time.",
+   "msgid": "Set Request Body to JSON with two text fields: <0>value</0>, the number you typed, and <1>takenAt</1>, the Current Date formatted as ISO 8601 with the time.",
+   "files": [
+    "src/components/connections/shortcut-recipe.tsx"
+   ]
+  },
+  {
+   "key": "Tap the Shortcut at the pump or in the car park, type the odometer, and the reading is in Kept, with undo, as if you'd logged it here.",
+   "msgid": "Tap the Shortcut at the pump or in the car park, type the odometer, and the reading is in Kept, with undo, as if you'd logged it here.",
+   "files": [
+    "src/components/connections/shortcut-recipe.tsx"
+   ]
+  },
+  {
+   "key": "The token lives in the Shortcut",
+   "msgid": "The token lives in the Shortcut",
+   "files": [
+    "src/components/connections/shortcut-recipe.tsx"
+   ]
+  },
+  {
+   "key": "This request has ended. Start again from Home Assistant.",
+   "msgid": "This request has ended. Start again from Home Assistant.",
+   "files": [
+    "src/components/connections/home-assistant.tsx"
+   ]
+  },
+  {
+   "key": "Tokens and connected apps",
+   "msgid": "Tokens and connected apps",
+   "files": [
+    "src/components/connections/tokens.tsx",
+    "src/routes/_app/settings.connections.tsx"
+   ]
+  },
+  {
+   "key": "Under Headers, add these two:",
+   "msgid": "Under Headers, add these two:",
+   "files": [
+    "src/components/connections/shortcut-recipe.tsx"
+   ]
+  },
+  {
+   "key": "Undo for 7 days",
+   "msgid": "Undo for 7 days",
+   "files": [
+    "src/components/connections/recent-changes.tsx"
+   ]
+  },
+  {
+   "key": "What it can do",
+   "msgid": "What it can do",
+   "files": [
+    "src/components/connections/token-create.tsx",
+    "src/routes/oauth/consent.tsx"
+   ]
+  },
+  {
+   "key": "When an app changes something with one of your tokens, it's listed here.",
+   "msgid": "When an app changes something with one of your tokens, it's listed here.",
+   "files": [
+    "src/components/connections/recent-changes.tsx"
+   ]
+  },
+  {
+   "key": "Where you'll use it: \"Claude Desktop, my laptop\", \"Shortcuts on my iPhone\".",
+   "msgid": "Where you'll use it: \"Claude Desktop, my laptop\", \"Shortcuts on my iPhone\".",
+   "files": [
+    "src/components/connections/token-create.tsx"
+   ]
+  },
+  {
+   "key": "Working",
+   "msgid": "Working",
+   "files": [
+    "src/components/connections/tokens.tsx",
+    "src/components/webhooks/list.tsx"
+   ]
+  },
+  {
+   "key": "You're a viewer here",
+   "msgid": "You're a viewer here",
+   "files": [
+    "src/components/connections/token-create.tsx",
+    "src/components/things/thing-screen.tsx"
+   ]
+  },
+  {
+   "key": "Your new token",
+   "msgid": "Your new token",
+   "files": [
+    "src/components/connections/token-create.tsx"
+   ]
+  },
+  {
+   "key": "{quantity, plural, one {# left} other {# left}}",
+   "msgid": "{quantity, plural, one {# left} other {# left}}",
+   "files": [
+    "src/components/consumables/stock.household.tsx"
+   ],
+   "ukStructure": "{quantity, plural, one {# залишилось} few {# залишилось} many {# залишилось} other {# залишилось}}"
+  },
+  {
+   "key": "A number above 0, or empty for no minimum.",
+   "msgid": "A number above 0, or empty for no minimum.",
+   "files": [
+    "src/components/consumables/stock.household.tsx"
+   ]
+  },
+  {
+   "key": "A number, 0 or more.",
+   "msgid": "A number, 0 or more.",
+   "files": [
+    "src/components/consumables/stock.household.tsx"
+   ]
+  },
+  {
+   "key": "Adjust",
+   "msgid": "Adjust",
+   "files": [
+    "src/components/consumables/stock-list.tsx",
+    "src/components/consumables/stock.household.tsx",
+    "src/components/import/archive-run.tsx"
+   ]
+  },
+  {
+   "key": "Adjust {0}",
+   "msgid": "Adjust {0}",
+   "notes": [
+    "placeholder {0}: isolate(name)"
+   ],
+   "files": [
+    "src/components/consumables/stock.household.tsx"
+   ]
+  },
+  {
+   "key": "Adjust {name}",
+   "msgid": "Adjust {name}",
+   "files": [
+    "src/components/consumables/stock-list.tsx",
+    "src/components/consumables/stock.household.tsx"
+   ]
+  },
+  {
+   "key": "Adjusted {0}",
+   "msgid": "Adjusted {0}",
+   "notes": [
+    "placeholder {0}: isolate(name)"
+   ],
+   "files": [
+    "src/components/consumables/stock.household.tsx"
+   ]
+  },
+  {
+   "key": "An owner or admin turns it on in the location's settings, under What to track.",
+   "msgid": "An owner or admin turns it on in the location's settings, under What to track.",
+   "files": [
+    "src/components/consumables/stock-list.tsx",
+    "src/routes/_app/vehicles.tsx"
+   ]
+  },
+  {
+   "key": "Ask an owner or admin of this location to turn it on.",
+   "msgid": "Ask an owner or admin of this location to turn it on.",
+   "files": [
+    "src/components/consumables/stock-list.tsx"
+   ]
+  },
+  {
+   "key": "Below this it's listed as low. Empty for no minimum.",
+   "msgid": "Below this it's listed as low. Empty for no minimum.",
+   "files": [
+    "src/components/consumables/stock.household.tsx"
+   ]
+  },
+  {
+   "key": "by stock",
+   "msgid": "by stock",
+   "files": [
+    "src/components/consumables/stock-list.tsx"
+   ]
+  },
+  {
+   "key": "Enough",
+   "msgid": "Enough",
+   "files": [
+    "src/components/consumables/stock-list.tsx"
+   ]
+  },
+  {
+   "key": "How many are left",
+   "msgid": "How many are left",
+   "files": [
+    "src/components/consumables/stock.household.tsx"
+   ]
+  },
+  {
+   "key": "keep at least {minText}",
+   "msgid": "keep at least {minText}",
+   "files": [
+    "src/components/consumables/stock.household.tsx"
+   ]
+  },
+  {
+   "key": "Low",
+   "msgid": "Low",
+   "files": [
+    "src/components/consumables/stock-list.tsx",
+    "src/components/consumables/stock.household.tsx",
+    "src/map/map-view.tsx"
+   ]
+  },
+  {
+   "key": "Low or enough",
+   "msgid": "Low or enough",
+   "files": [
+    "src/components/consumables/stock-list.tsx"
+   ]
+  },
+  {
+   "key": "No minimum. Set one and Kept lists it as low when fewer are left.",
+   "msgid": "No minimum. Set one and Kept lists it as low when fewer are left.",
+   "files": [
+    "src/components/consumables/stock.household.tsx"
+   ]
+  },
+  {
+   "key": "Nothing to keep stocked yet",
+   "msgid": "Nothing to keep stocked yet",
+   "files": [
+    "src/components/consumables/stock-list.tsx"
+   ]
+  },
+  {
+   "key": "On a thing you run out of, such as batteries or filters, set \"Keep at least\", and it shows here, low first.",
+   "msgid": "On a thing you run out of, such as batteries or filters, set \"Keep at least\", and it shows here, low first.",
+   "files": [
+    "src/components/consumables/stock-list.tsx"
+   ]
+  },
+  {
+   "key": "Search consumables",
+   "msgid": "Search consumables",
+   "files": [
+    "src/components/consumables/stock-list.tsx"
+   ]
+  },
+  {
+   "key": "Set a minimum",
+   "msgid": "Set a minimum",
+   "files": [
+    "src/components/consumables/stock.household.tsx"
+   ]
+  },
+  {
+   "key": "Things you run out of is off in this location",
+   "msgid": "Things you run out of is off in this location",
+   "files": [
+    "src/components/consumables/stock-list.tsx"
+   ]
+  },
+  {
+   "key": "Things you run out of is off in your locations",
+   "msgid": "Things you run out of is off in your locations",
+   "files": [
+    "src/components/consumables/stock-list.tsx"
+   ]
+  },
+  {
+   "key": "Turn it on under What to track to keep a minimum of things you use up.",
+   "msgid": "Turn it on under What to track to keep a minimum of things you use up.",
+   "files": [
+    "src/components/consumables/stock-list.tsx"
+   ]
+  },
+  {
+   "key": "Turn on",
+   "msgid": "Turn on",
+   "files": [
+    "src/components/consumables/stock-list.tsx",
+    "src/components/sign-in-security.household.tsx",
+    "src/components/things/context.tsx",
+    "src/routes/_app/labels.tsx",
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# found again} other {# found again}}",
+   "msgid": "{0, plural, one {# found again} other {# found again}}",
+   "notes": [
+    "placeholder {0}: cmp.foundAgain.length"
+   ],
+   "files": [
+    "src/components/counts/count-page.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# знайдено знову} few {# знайдено знову} many {# знайдено знову} other {# знайдено знову}}"
+  },
+  {
+   "key": "{0, plural, one {# new thing} other {# new things}}",
+   "msgid": "{0, plural, one {# new thing} other {# new things}}",
+   "notes": [
+    "placeholder {0}: cmp.newThings.length"
+   ],
+   "files": [
+    "src/components/counts/count-page.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# нова річ} few {# нові речі} many {# нових речей} other {# нові речі}}"
+  },
+  {
+   "key": "{0, plural, one {# newly missing} other {# newly missing}}",
+   "msgid": "{0, plural, one {# newly missing} other {# newly missing}}",
+   "notes": [
+    "placeholder {0}: cmp.newlyMissing.length"
+   ],
+   "files": [
+    "src/components/counts/count-page.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# зникло заново} few {# зникло заново} many {# зникло заново} other {# зникло заново}}"
+  },
+  {
+   "key": "{a} of {b} found",
+   "msgid": "{a} of {b} found",
+   "files": [
+    "src/components/counts/box-check-page.tsx",
+    "src/components/counts/count-page.tsx"
+   ]
+  },
+  {
+   "key": "{found} of {of}",
+   "msgid": "{found} of {of}",
+   "files": [
+    "src/components/counts/box-check-page.tsx",
+    "src/components/counts/count-page.tsx",
+    "src/components/counts/counts-list.tsx",
+    "src/components/scan/session/summary.tsx"
+   ]
+  },
+  {
+   "key": "{minutes, plural, one {# minute} other {# minutes}}",
+   "msgid": "{minutes, plural, one {# minute} other {# minutes}}",
+   "files": [
+    "src/components/counts/count-page.tsx"
+   ],
+   "ukStructure": "{minutes, plural, one {# хвилина} few {# хвилини} many {# хвилин} other {# хвилини}}"
+  },
+  {
+   "key": "{missing, plural, one {# missing} other {# missing}}",
+   "msgid": "{missing, plural, one {# missing} other {# missing}}",
+   "files": [
+    "src/components/counts/counts-list.tsx"
+   ],
+   "ukStructure": "{missing, plural, one {# не вистачає} few {# не вистачає} many {# не вистачає} other {# не вистачає}}"
+  },
+  {
+   "key": "{months, plural, one {Counted every month} other {Counted every # months}}",
+   "msgid": "{months, plural, one {Counted every month} other {Counted every # months}}",
+   "files": [
+    "src/components/counts/count-regularly.tsx"
+   ],
+   "ukStructure": "{months, plural, =1 {Підрахунок щомісяця} one {Підрахунок кожні # місяць} few {Підрахунок кожні # місяці} many {Підрахунок кожні # місяців} other {Підрахунок кожні # місяці}}"
+  },
+  {
+   "key": "A reminder to count {name} every few months",
+   "msgid": "A reminder to count {name} every few months",
+   "files": [
+    "src/components/counts/count-regularly.tsx"
+   ]
+  },
+  {
+   "key": "A whole number of months, {min} to {max}.",
+   "msgid": "A whole number of months, {min} to {max}.",
+   "files": [
+    "src/components/counts/count-regularly.tsx"
+   ]
+  },
+  {
+   "key": "An owner or admin turns them on in a location's What to track.",
+   "msgid": "An owner or admin turns them on in a location's What to track.",
+   "files": [
+    "src/components/counts/count-page.tsx",
+    "src/components/counts/counts-list.tsx",
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Box check",
+   "msgid": "Box check",
+   "files": [
+    "src/components/counts/box-check-page.tsx",
+    "src/components/counts/counts-list.tsx",
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Box check of {name}",
+   "msgid": "Box check of {name}",
+   "files": [
+    "src/components/counts/box-check-page.tsx"
+   ]
+  },
+  {
+   "key": "by <0>{0}</0>",
+   "msgid": "by <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: b.by.displayName",
+    "placeholder {0}: s.by.displayName"
+   ],
+   "files": [
+    "src/components/counts/box-check-page.tsx",
+    "src/components/counts/count-page.tsx"
+   ]
+  },
+  {
+   "key": "by month",
+   "msgid": "by month",
+   "files": [
+    "src/components/counts/counts-list.tsx",
+    "src/components/fuel/fuel-tab.tsx"
+   ]
+  },
+  {
+   "key": "by person",
+   "msgid": "by person",
+   "files": [
+    "src/components/counts/counts-list.tsx",
+    "src/routes/_app/lending.tsx"
+   ]
+  },
+  {
+   "key": "by place",
+   "msgid": "by place",
+   "files": [
+    "src/components/counts/counts-list.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't save it",
+   "msgid": "Couldn't save it",
+   "files": [
+    "src/components/counts/count-regularly.tsx",
+    "src/components/hide-personal.tsx",
+    "src/components/kits/kit-section.tsx",
+    "src/components/registries/brand-logo.household.tsx",
+    "src/components/schedules/schedule-sheet.tsx",
+    "src/components/templates/template-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't stop it",
+   "msgid": "Couldn't stop it",
+   "files": [
+    "src/components/counts/count-regularly.tsx",
+    "src/components/notifications/settings/scheduled-reports.tsx"
+   ]
+  },
+  {
+   "key": "Count",
+   "msgid": "Count",
+   "files": [
+    "src/components/counts/count-page.tsx",
+    "src/components/counts/counts-list.tsx",
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Count {name}",
+   "msgid": "Count {name}",
+   "files": [
+    "src/components/counts/count-regularly.tsx"
+   ]
+  },
+  {
+   "key": "Count a place or a box from Scan: every count and box check is kept here, with what was found and what was missing.",
+   "msgid": "Count a place or a box from Scan: every count and box check is kept here, with what was found and what was missing.",
+   "files": [
+    "src/components/counts/counts-list.tsx"
+   ]
+  },
+  {
+   "key": "Count of {name}",
+   "msgid": "Count of {name}",
+   "files": [
+    "src/components/counts/count-page.tsx"
+   ]
+  },
+  {
+   "key": "Count regularly",
+   "msgid": "Count regularly",
+   "files": [
+    "src/components/counts/count-regularly.tsx"
+   ]
+  },
+  {
+   "key": "Counted",
+   "msgid": "Counted",
+   "files": [
+    "src/components/counts/counts-list.tsx"
+   ]
+  },
+  {
+   "key": "Counted by <0>{readers}</0>",
+   "msgid": "Counted by <0>{readers}</0>",
+   "files": [
+    "src/components/counts/count-page.tsx"
+   ]
+  },
+  {
+   "key": "Counting <0>{name}</0> (and the places inside it) marks it done; you get a reminder a week before it's due.",
+   "msgid": "Counting <0>{name}</0> (and the places inside it) marks it done; you get a reminder a week before it's due.",
+   "files": [
+    "src/components/counts/count-regularly.tsx"
+   ]
+  },
+  {
+   "key": "Counts are off",
+   "msgid": "Counts are off",
+   "files": [
+    "src/components/counts/count-page.tsx",
+    "src/components/counts/counts-list.tsx",
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Counts are off here: this lists the box checks.",
+   "msgid": "Counts are off here: this lists the box checks.",
+   "files": [
+    "src/components/counts/counts-list.tsx"
+   ]
+  },
+  {
+   "key": "Counts saved before Kept 1.14 didn't record what was missing or elsewhere.",
+   "msgid": "Counts saved before Kept 1.14 didn't record what was missing or elsewhere.",
+   "files": [
+    "src/components/counts/count-page.tsx"
+   ]
+  },
+  {
+   "key": "Done for the planned count <0>{0}</0>",
+   "msgid": "Done for the planned count <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: s.schedule.name"
+   ],
+   "files": [
+    "src/components/counts/count-page.tsx"
+   ]
+  },
+  {
+   "key": "Every how many months",
+   "msgid": "Every how many months",
+   "files": [
+    "src/components/counts/count-regularly.tsx"
+   ]
+  },
+  {
+   "key": "finished by <0>{0}</0>",
+   "msgid": "finished by <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: s.finishedBy.displayName"
+   ],
+   "files": [
+    "src/components/counts/count-page.tsx"
+   ]
+  },
+  {
+   "key": "Found elsewhere",
+   "msgid": "Found elsewhere",
+   "files": [
+    "src/components/counts/count-page.tsx"
+   ]
+  },
+  {
+   "key": "Found in it from elsewhere ({0})",
+   "msgid": "Found in it from elsewhere ({0})",
+   "notes": [
+    "placeholder {0}: fmt.num(extra.length)"
+   ],
+   "files": [
+    "src/components/counts/box-check-page.tsx"
+   ]
+  },
+  {
+   "key": "Had missing",
+   "msgid": "Had missing",
+   "files": [
+    "src/components/counts/counts-list.tsx"
+   ]
+  },
+  {
+   "key": "In the Trash",
+   "msgid": "In the Trash",
+   "files": [
+    "src/components/counts/count-page.tsx",
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Lent out",
+   "msgid": "Lent out",
+   "files": [
+    "src/components/counts/count-page.tsx",
+    "src/components/filters/registry.tsx",
+    "src/components/home/attention.tsx",
+    "src/components/lending/thing-loans.tsx",
+    "src/components/status-pill.tsx",
+    "src/graph/words.ts",
+    "src/map/map-view.tsx",
+    "src/map/whats-in.tsx"
+   ]
+  },
+  {
+   "key": "Marked not here",
+   "msgid": "Marked not here",
+   "files": [
+    "src/components/counts/count-page.tsx"
+   ]
+  },
+  {
+   "key": "Missing",
+   "msgid": "Missing",
+   "files": [
+    "src/components/counts/count-page.tsx",
+    "src/components/kits/kit-section.tsx"
+   ]
+  },
+  {
+   "key": "Month",
+   "msgid": "Month",
+   "files": [
+    "src/components/counts/counts-list.tsx",
+    "src/components/fuel/fuel-tab.tsx",
+    "src/components/insights/insights-screen.tsx",
+    "src/components/vehicles/costs-tab.tsx"
+   ]
+  },
+  {
+   "key": "Moved here",
+   "msgid": "Moved here",
+   "files": [
+    "src/components/counts/count-page.tsx"
+   ]
+  },
+  {
+   "key": "Next count due {next}",
+   "msgid": "Next count due {next}",
+   "files": [
+    "src/components/counts/count-regularly.tsx"
+   ]
+  },
+  {
+   "key": "No counts yet",
+   "msgid": "No counts yet",
+   "files": [
+    "src/components/counts/counts-list.tsx"
+   ]
+  },
+  {
+   "key": "Not counted: {0}",
+   "msgid": "Not counted: {0}",
+   "notes": [
+    "placeholder {0}: g.name"
+   ],
+   "files": [
+    "src/components/counts/count-page.tsx"
+   ]
+  },
+  {
+   "key": "Not here",
+   "msgid": "Not here",
+   "files": [
+    "src/components/counts/box-check-page.tsx",
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "now in <0>{now}</0>",
+   "msgid": "now in <0>{now}</0>",
+   "files": [
+    "src/components/counts/count-page.tsx"
+   ]
+  },
+  {
+   "key": "Open the box",
+   "msgid": "Open the box",
+   "files": [
+    "src/components/counts/box-check-page.tsx",
+    "src/components/moving/box-screen.tsx"
+   ]
+  },
+  {
+   "key": "Open the previous count ({0})",
+   "msgid": "Open the previous count ({0})",
+   "notes": [
+    "placeholder {0}: fmt.day(r.previous.finishedAt)"
+   ],
+   "files": [
+    "src/components/counts/count-page.tsx"
+   ]
+  },
+  {
+   "key": "Planned count",
+   "msgid": "Planned count",
+   "files": [
+    "src/components/counts/count-regularly.tsx"
+   ]
+  },
+  {
+   "key": "Planned: count {name} regularly",
+   "msgid": "Planned: count {name} regularly",
+   "files": [
+    "src/components/counts/count-regularly.tsx"
+   ]
+  },
+  {
+   "key": "read by <0>{0}</0>",
+   "msgid": "read by <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: l.readBy.displayName"
+   ],
+   "files": [
+    "src/components/counts/count-page.tsx"
+   ]
+  },
+  {
+   "key": "Search by what was counted",
+   "msgid": "Search by what was counted",
+   "files": [
+    "src/components/counts/counts-list.tsx"
+   ]
+  },
+  {
+   "key": "Search counts",
+   "msgid": "Search counts",
+   "files": [
+    "src/components/counts/counts-list.tsx"
+   ]
+  },
+  {
+   "key": "Since the previous count",
+   "msgid": "Since the previous count",
+   "files": [
+    "src/components/counts/count-page.tsx"
+   ]
+  },
+  {
+   "key": "Still open",
+   "msgid": "Still open",
+   "files": [
+    "src/components/counts/count-page.tsx"
+   ]
+  },
+  {
+   "key": "Stop counting regularly",
+   "msgid": "Stop counting regularly",
+   "files": [
+    "src/components/counts/count-regularly.tsx"
+   ]
+  },
+  {
+   "key": "Stopped the planned count",
+   "msgid": "Stopped the planned count",
+   "files": [
+    "src/components/counts/count-regularly.tsx"
+   ]
+  },
+  {
+   "key": "The next count is overdue",
+   "msgid": "The next count is overdue",
+   "files": [
+    "src/components/counts/count-regularly.tsx"
+   ]
+  },
+  {
+   "key": "Trashed",
+   "msgid": "Trashed",
+   "files": [
+    "src/components/counts/box-check-page.tsx",
+    "src/components/counts/count-page.tsx",
+    "src/routes/_app/trash.tsx"
+   ]
+  },
+  {
+   "key": "was in <0>{was}</0>",
+   "msgid": "was in <0>{was}</0>",
+   "files": [
+    "src/components/counts/count-page.tsx"
+   ]
+  },
+  {
+   "key": "What it should hold ({0})",
+   "msgid": "What it should hold ({0})",
+   "notes": [
+    "placeholder {0}: fmt.num(listed.length)"
+   ],
+   "files": [
+    "src/components/counts/box-check-page.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, one {# document is too large to keep offline:} other {# documents are too large to keep offline:}}",
+   "msgid": "{0, plural, one {# document is too large to keep offline:} other {# documents are too large to keep offline:}}",
+   "notes": [
+    "placeholder {0}: tooLarge.length"
+   ],
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# документ надто великий, щоб зберігати його офлайн:} few {# документи надто великі, щоб зберігати їх офлайн:} many {# документів надто великі, щоб зберігати їх офлайн:} other {# документи надто великі, щоб зберігати їх офлайн:}}"
+  },
+  {
+   "key": "{0, plural, one {# document is too large to keep offline.} other {# documents are too large to keep offline.}}",
+   "msgid": "{0, plural, one {# document is too large to keep offline.} other {# documents are too large to keep offline.}}",
+   "notes": [
+    "placeholder {0}: row.tooLarge"
+   ],
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# документ надто великий, щоб зберігати його офлайн.} few {# документи надто великі, щоб зберігати їх офлайн.} many {# документів надто великі, щоб зберігати їх офлайн.} other {# документи надто великі, щоб зберігати їх офлайн.}}"
+  },
+  {
+   "key": "{0, plural, one {# document} other {# documents}}",
+   "msgid": "{0, plural, one {# document} other {# documents}}",
+   "notes": [
+    "placeholder {0}: row.documents",
+    "placeholder {0}: w.documents.length"
+   ],
+   "files": [
+    "src/components/device/keep-offline.tsx",
+    "src/components/warranties/warranties-section.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# документ} few {# документи} many {# документів} other {# документи}}"
+  },
+  {
+   "key": "{0, plural, one {# thing} other {# things}}",
+   "msgid": "{0, plural, one {# thing} other {# things}}",
+   "notes": [
+    "placeholder {0}: box.contents",
+    "placeholder {0}: c.found",
+    "placeholder {0}: count.found"
+   ],
+   "files": [
+    "src/components/device/keep-offline.tsx",
+    "src/components/import/enrich-offer.tsx",
+    "src/components/incidents/incident-sheet.tsx",
+    "src/components/incidents/incidents-screen.tsx",
+    "src/components/insights/insights-screen.tsx",
+    "src/components/lending/person-loans.tsx",
+    "src/components/moving/move-screen.tsx",
+    "src/components/places/trash-contents-dialog.tsx",
+    "src/components/registries/impact-preview.tsx",
+    "src/components/registries/type-tree.tsx",
+    "src/components/scan/session/session-screen.tsx",
+    "src/components/scan/session/summary.tsx",
+    "src/components/sharelinks/shared-view.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# річ} few {# речі} many {# речей} other {# речі}}"
+  },
+  {
+   "key": "{0, plural, one {locks after # minute away} other {locks after # minutes away}}",
+   "msgid": "{0, plural, one {locks after # minute away} other {locks after # minutes away}}",
+   "notes": [
+    "placeholder {0}: APP_LOCK.idleMinutes"
+   ],
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ],
+   "ukStructure": "{0, plural, one {блокується після # хвилини відсутності} few {блокується після # хвилин відсутності} many {блокується після # хвилин відсутності} other {блокується після # хвилин відсутності}}"
+  },
+  {
+   "key": "{0} is kept offline on this device",
+   "msgid": "{0} is kept offline on this device",
+   "notes": [
+    "placeholder {0}: location.name"
+   ],
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "{0} of {1} on this device",
+   "msgid": "{0} of {1} on this device",
+   "notes": [
+    "placeholder {0}: size(total)",
+    "placeholder {1}: size(KEEP_OFFLINE.deviceBytes)"
+   ],
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "{0} of {dots} digits",
+   "msgid": "{0} of {dots} digits",
+   "notes": [
+    "placeholder {0}: value.length"
+   ],
+   "files": [
+    "src/components/device/pin-pad.tsx"
+   ]
+  },
+  {
+   "key": "{keptCount, plural, one {The # location kept offline is removed from this device too.} other {The # locations kept offline are removed from this device too.}}",
+   "msgid": "{keptCount, plural, one {The # location kept offline is removed from this device too.} other {The # locations kept offline are removed from this device too.}}",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ],
+   "ukStructure": "{keptCount, plural, one {Локація # офлайн видаляється також із цього пристрою.} few {Локації # офлайн видаляються також із цього пристрою.} many {Локацій # офлайн видаляються також із цього пристрою.} other {Локації # офлайн видаляються також із цього пристрою.}}"
+  },
+  {
+   "key": "{left, plural, one {Wrong PIN. # try left before this device’s copy is removed.} other {Wrong PIN. # tries left before this device’s copy is removed.}}",
+   "msgid": "{left, plural, one {Wrong PIN. # try left before this device’s copy is removed.} other {Wrong PIN. # tries left before this device’s copy is removed.}}",
+   "files": [
+    "src/components/device/app-lock-settings.tsx",
+    "src/components/device/lock-screen.tsx"
+   ],
+   "ukStructure": "{left, plural, one {Неправильний PIN. Залишилася # спроба, перш ніж копію цього пристрою буде видалено.} few {Неправильний PIN. Залишилося # спроб, перш ніж копію цього пристрою буде видалено.} many {Неправильний PIN. Залишилося # спроб, перш ніж копію цього пристрою буде видалено.} other {Неправильний PIN. Залишилося # спроб, перш ніж копію цього пристрою буде видалено.}}"
+  },
+  {
+   "key": "About {0} to download",
+   "msgid": "About {0} to download",
+   "notes": [
+    "placeholder {0}: size(e.totalBytes)"
+   ],
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "Ask for a PIN when Kept opens and after five minutes away. Keeping a location offline needs it.",
+   "msgid": "Ask for a PIN when Kept opens and after five minutes away. Keeping a location offline needs it.",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "Calculating the download size…",
+   "msgid": "Calculating the download size…",
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "Change PIN",
+   "msgid": "Change PIN",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "Choose a PIN of 6 to 12 digits.",
+   "msgid": "Choose a PIN of 6 to 12 digits.",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "Continue",
+   "msgid": "Continue",
+   "files": [
+    "src/components/device/pin-sheet.tsx",
+    "src/components/hints/hint-copy.ts",
+    "src/components/sign-in-security.household.tsx",
+    "src/routes/_app/settings.two-factor.tsx",
+    "src/routes/auth/confirm.tsx",
+    "src/routes/setup.tsx",
+    "src/routes/signin/two-factor.tsx"
+   ]
+  },
+  {
+   "key": "Current value",
+   "msgid": "Current value",
+   "files": [
+    "src/components/device/kept-extras.tsx"
+   ]
+  },
+  {
+   "key": "Didn’t finish. Update to try again.",
+   "msgid": "Didn’t finish. Update to try again.",
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "Downloading {0} of {1}",
+   "msgid": "Downloading {0} of {1}",
+   "notes": [
+    "placeholder {0}: size(progress.done)",
+    "placeholder {1}: size(progress.total)"
+   ],
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "Enter PIN",
+   "msgid": "Enter PIN",
+   "files": [
+    "src/components/device/kept-extras.tsx"
+   ]
+  },
+  {
+   "key": "Enter your current PIN.",
+   "msgid": "Enter your current PIN.",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "Enter your PIN",
+   "msgid": "Enter your PIN",
+   "files": [
+    "src/components/device/keep-offline.tsx",
+    "src/components/device/kept-extras.tsx",
+    "src/components/device/lock-screen.tsx"
+   ]
+  },
+  {
+   "key": "Enter your PIN to open the prices and documents kept on this device.",
+   "msgid": "Enter your PIN to open the prices and documents kept on this device.",
+   "files": [
+    "src/components/device/kept-extras.tsx"
+   ]
+  },
+  {
+   "key": "Face ID",
+   "msgid": "Face ID",
+   "files": [
+    "src/components/device/lock-screen.tsx"
+   ]
+  },
+  {
+   "key": "Face ID or fingerprint can unlock Kept now",
+   "msgid": "Face ID or fingerprint can unlock Kept now",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "Face ID or fingerprint didn’t work. Enter your PIN.",
+   "msgid": "Face ID or fingerprint didn’t work. Enter your PIN.",
+   "files": [
+    "src/components/device/lock-screen.tsx"
+   ]
+  },
+  {
+   "key": "Face ID or fingerprint wasn’t set up",
+   "msgid": "Face ID or fingerprint wasn’t set up",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "Forgot it? Sign out and sign in again.",
+   "msgid": "Forgot it? Sign out and sign in again.",
+   "files": [
+    "src/components/device/lock-screen.tsx"
+   ]
+  },
+  {
+   "key": "If this phone is lost",
+   "msgid": "If this phone is lost",
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "Keep {0} available offline",
+   "msgid": "Keep {0} available offline",
+   "notes": [
+    "placeholder {0}: location.name"
+   ],
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "Keep {0} available offline?",
+   "msgid": "Keep {0} available offline?",
+   "notes": [
+    "placeholder {0}: location.name"
+   ],
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "Keep offline",
+   "msgid": "Keep offline",
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "Keeping {0} offline didn’t finish",
+   "msgid": "Keeping {0} offline didn’t finish",
+   "notes": [
+    "placeholder {0}: location.name"
+   ],
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "Kept app lock",
+   "msgid": "Kept app lock",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "Kept locks on this device now",
+   "msgid": "Kept locks on this device now",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "Kept offline is locked behind your PIN.",
+   "msgid": "Kept offline is locked behind your PIN.",
+   "files": [
+    "src/components/device/keep-offline.tsx",
+    "src/components/device/kept-extras.tsx"
+   ]
+  },
+  {
+   "key": "Kept on this device",
+   "msgid": "Kept on this device",
+   "files": [
+    "src/components/device/kept-extras.tsx"
+   ]
+  },
+  {
+   "key": "Lock Kept on this device",
+   "msgid": "Lock Kept on this device",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "No documents to download",
+   "msgid": "No documents to download",
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "Not available in this browser",
+   "msgid": "Not available in this browser",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "Not recorded",
+   "msgid": "Not recorded",
+   "files": [
+    "src/components/device/kept-extras.tsx",
+    "src/components/things/purchase-section.tsx"
+   ]
+  },
+  {
+   "key": "Nothing to download",
+   "msgid": "Nothing to download",
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "Now turn on Face ID or fingerprint again",
+   "msgid": "Now turn on Face ID or fingerprint again",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "On this phone Face ID or fingerprint opens Kept, but prices and documents kept offline still ask for the PIN.",
+   "msgid": "On this phone Face ID or fingerprint opens Kept, but prices and documents kept offline still ask for the PIN.",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "PIN",
+   "msgid": "PIN",
+   "files": [
+    "src/components/device/lock-screen.tsx",
+    "src/components/device/pin-sheet.tsx"
+   ]
+  },
+  {
+   "key": "PIN changed",
+   "msgid": "PIN changed",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "PIN set",
+   "msgid": "PIN set",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "Sign out and sign in again?",
+   "msgid": "Sign out and sign in again?",
+   "files": [
+    "src/components/device/lock-screen.tsx"
+   ]
+  },
+  {
+   "key": "That didn’t work. Try again.",
+   "msgid": "That didn’t work. Try again.",
+   "files": [
+    "src/components/device/pin-sheet.tsx"
+   ]
+  },
+  {
+   "key": "That is more than this device can keep offline.",
+   "msgid": "That is more than this device can keep offline.",
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "The app lock is off in this demo.",
+   "msgid": "The app lock is off in this demo.",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "The app lock needs storage this browser doesn’t give Kept.",
+   "msgid": "The app lock needs storage this browser doesn’t give Kept.",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "The PIN keeps out someone holding this phone. Forgot it? Sign out and sign in again.",
+   "msgid": "The PIN keeps out someone holding this phone. Forgot it? Sign out and sign in again.",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "The PINs don’t match. Type the new PIN again.",
+   "msgid": "The PINs don’t match. Type the new PIN again.",
+   "files": [
+    "src/components/device/pin-sheet.tsx"
+   ]
+  },
+  {
+   "key": "This device’s copy and what you kept offline are removed. Captures you haven’t sent yet stay on this phone and go once you sign in again.",
+   "msgid": "This device’s copy and what you kept offline are removed. Captures you haven’t sent yet stay on this phone and go once you sign in again.",
+   "files": [
+    "src/components/device/lock-screen.tsx"
+   ]
+  },
+  {
+   "key": "This document isn’t on this device",
+   "msgid": "This document isn’t on this device",
+   "files": [
+    "src/components/device/kept-extras.tsx"
+   ]
+  },
+  {
+   "key": "Too large to keep offline ({0})",
+   "msgid": "Too large to keep offline ({0})",
+   "notes": [
+    "placeholder {0}: size(doc.bytes)"
+   ],
+   "files": [
+    "src/components/device/kept-extras.tsx"
+   ]
+  },
+  {
+   "key": "Turn off one of these first: {list}",
+   "msgid": "Turn off one of these first: {list}",
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "Turn on the app lock first: what you keep offline is locked behind it.",
+   "msgid": "Turn on the app lock first: what you keep offline is locked behind it.",
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "Turn the app lock off",
+   "msgid": "Turn the app lock off",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "Type it again.",
+   "msgid": "Type it again.",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "Unlock with Face ID or fingerprint",
+   "msgid": "Unlock with Face ID or fingerprint",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "Unlocks Kept on this device only. To sign in with a passkey, add one in <0>Sign-in and security</0>.",
+   "msgid": "Unlocks Kept on this device only. To sign in with a passkey, add one in <0>Sign-in and security</0>.",
+   "files": [
+    "src/components/device/app-lock-settings.tsx"
+   ]
+  },
+  {
+   "key": "updated {0}",
+   "msgid": "updated {0}",
+   "notes": [
+    "placeholder {0}: f.relative(new Date(row.updatedAt).toISOString())"
+   ],
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "Whoever unlocks Kept on this phone sees prices and documents for this location.",
+   "msgid": "Whoever unlocks Kept on this phone sees prices and documents for this location.",
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "Whoever unlocks Kept on this phone sees prices and documents for this location. About {0} to download.",
+   "msgid": "Whoever unlocks Kept on this phone sees prices and documents for this location. About {0} to download.",
+   "notes": [
+    "placeholder {0}: size(about.totalBytes)"
+   ],
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "Whoever unlocks Kept sees prices and documents for these locations. The PIN keeps out someone holding the phone, not someone who has copied the browser’s storage.",
+   "msgid": "Whoever unlocks Kept sees prices and documents for these locations. The PIN keeps out someone holding the phone, not someone who has copied the browser’s storage.",
+   "files": [
+    "src/components/device/keep-offline.tsx"
+   ]
+  },
+  {
+   "key": "Wrong PIN.",
+   "msgid": "Wrong PIN.",
+   "files": [
+    "src/components/device/keep-offline.tsx",
+    "src/components/device/kept-extras.tsx"
+   ]
+  },
+  {
+   "key": "{earlier, plural, one {# earlier term} other {# earlier terms}}",
+   "msgid": "{earlier, plural, one {# earlier term} other {# earlier terms}}",
+   "files": [
+    "src/components/documents/subject-paperwork.tsx"
+   ],
+   "ukStructure": "{earlier, plural, one {# раніший строк} few {# раніші строки} many {# раніших строків} other {# раніші строки}}"
+  },
+  {
+   "key": "{name}, file {0}",
+   "msgid": "{name}, file {0}",
+   "notes": [
+    "placeholder {0}: f.num(i + 1)"
+   ],
+   "files": [
+    "src/components/documents/subject-paperwork.tsx",
+    "src/components/vehicles/documents-tab.tsx"
+   ]
+  },
+  {
+   "key": "A price needs a currency.",
+   "msgid": "A price needs a currency.",
+   "files": [
+    "src/components/documents/document-sheets.tsx",
+    "src/components/fuel/log-fuel-sheet.tsx",
+    "src/components/schedules/complete-sheet.tsx",
+    "src/components/services/log-service-sheet.tsx",
+    "src/components/things/create-sheet.tsx",
+    "src/components/things/lifecycle-sheet.tsx",
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A whole number of days, from 0 to {max}.",
+   "msgid": "A whole number of days, from 0 to {max}.",
+   "files": [
+    "src/components/documents/document-sheets.tsx"
+   ]
+  },
+  {
+   "key": "Add document",
+   "msgid": "Add document",
+   "files": [
+    "src/components/documents/subject-paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Add expiring document",
+   "msgid": "Add expiring document",
+   "files": [
+    "src/components/documents/subject-paperwork.tsx"
+   ]
+  },
+  {
+   "key": "All of it in Paperwork",
+   "msgid": "All of it in Paperwork",
+   "files": [
+    "src/components/documents/subject-paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Contract",
+   "msgid": "Contract",
+   "files": [
+    "src/components/documents/labels.ts",
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "Cost (optional)",
+   "msgid": "Cost (optional)",
+   "files": [
+    "src/components/documents/document-sheets.tsx"
+   ]
+  },
+  {
+   "key": "Expiring document for {subjectName}",
+   "msgid": "Expiring document for {subjectName}",
+   "files": [
+    "src/components/documents/document-sheets.tsx"
+   ]
+  },
+  {
+   "key": "File {0}",
+   "msgid": "File {0}",
+   "notes": [
+    "placeholder {0}: f.num(i + 1)"
+   ],
+   "files": [
+    "src/components/documents/subject-paperwork.tsx",
+    "src/components/vehicles/documents-tab.tsx"
+   ]
+  },
+  {
+   "key": "First term",
+   "msgid": "First term",
+   "files": [
+    "src/components/documents/subject-paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Inspection",
+   "msgid": "Inspection",
+   "files": [
+    "src/components/documents/labels.ts",
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "Insurance",
+   "msgid": "Insurance",
+   "files": [
+    "src/components/documents/labels.ts",
+    "src/components/vehicles/words.tsx",
+    "src/components/warranties/labels.ts"
+   ]
+  },
+  {
+   "key": "Issued on (optional)",
+   "msgid": "Issued on (optional)",
+   "files": [
+    "src/components/documents/document-sheets.tsx"
+   ]
+  },
+  {
+   "key": "Issued on or before the day it runs out.",
+   "msgid": "Issued on or before the day it runs out.",
+   "files": [
+    "src/components/documents/document-sheets.tsx"
+   ]
+  },
+  {
+   "key": "Its reminders stop. You can undo this for 7 days.",
+   "msgid": "Its reminders stop. You can undo this for 7 days.",
+   "files": [
+    "src/components/documents/subject-paperwork.tsx",
+    "src/components/vehicles/documents-tab.tsx",
+    "src/components/warranties/warranty-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Keep the name under {0} characters.",
+   "msgid": "Keep the name under {0} characters.",
+   "notes": [
+    "placeholder {0}: HOUSEHOLD_LIMITS.documentTitleLength"
+   ],
+   "files": [
+    "src/components/documents/document-sheets.tsx"
+   ]
+  },
+  {
+   "key": "Lease",
+   "msgid": "Lease",
+   "files": [
+    "src/components/documents/labels.ts",
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "Licence",
+   "msgid": "Licence",
+   "files": [
+    "src/components/documents/labels.ts",
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "Like Home insurance, or the flat's lease",
+   "msgid": "Like Home insurance, or the flat's lease",
+   "files": [
+    "src/components/documents/document-sheets.tsx"
+   ]
+  },
+  {
+   "key": "Name {title}",
+   "msgid": "Name {title}",
+   "files": [
+    "src/components/documents/subject-paperwork.tsx",
+    "src/components/paperwork/rename-sheet.tsx",
+    "src/components/things/paperwork.tsx",
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Name it, like Building inspection.",
+   "msgid": "Name it, like Building inspection.",
+   "files": [
+    "src/components/documents/document-sheets.tsx"
+   ]
+  },
+  {
+   "key": "New term runs out on",
+   "msgid": "New term runs out on",
+   "files": [
+    "src/components/documents/document-sheets.tsx"
+   ]
+  },
+  {
+   "key": "No documents for <0>{0}</0> yet: the lease or the deed, the home insurance, utility contracts.",
+   "msgid": "No documents for <0>{0}</0> yet: the lease or the deed, the home insurance, utility contracts.",
+   "notes": [
+    "placeholder {0}: subject.name"
+   ],
+   "files": [
+    "src/components/documents/subject-paperwork.tsx"
+   ]
+  },
+  {
+   "key": "No documents in <0>{0}</0> yet: the manual of a built-in oven, the boiler's certificate.",
+   "msgid": "No documents in <0>{0}</0> yet: the manual of a built-in oven, the boiler's certificate.",
+   "notes": [
+    "placeholder {0}: subject.name"
+   ],
+   "files": [
+    "src/components/documents/subject-paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Not in the future.",
+   "msgid": "Not in the future.",
+   "files": [
+    "src/components/documents/document-sheets.tsx",
+    "src/components/fuel/log-fuel-sheet.tsx",
+    "src/components/schedules/complete-sheet.tsx",
+    "src/components/services/log-service-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Other",
+   "msgid": "Other",
+   "files": [
+    "src/components/documents/labels.ts",
+    "src/components/registries/labels.ts",
+    "src/components/services/labels.ts",
+    "src/lib/labels.ts",
+    "src/map/labels.ts"
+   ]
+  },
+  {
+   "key": "Paperwork of {0}",
+   "msgid": "Paperwork of {0}",
+   "notes": [
+    "placeholder {0}: subject.name"
+   ],
+   "files": [
+    "src/components/documents/subject-paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Pick the day it runs out.",
+   "msgid": "Pick the day it runs out.",
+   "files": [
+    "src/components/documents/document-sheets.tsx"
+   ]
+  },
+  {
+   "key": "Pick the day the new term runs out.",
+   "msgid": "Pick the day the new term runs out.",
+   "files": [
+    "src/components/documents/document-sheets.tsx"
+   ]
+  }
+ ]
+}

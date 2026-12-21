@@ -1,0 +1,2113 @@
+{
+ "batch": "21",
+ "areas": [
+  "src/components/tags",
+  "src/components/templates",
+  "src/components/things"
+ ],
+ "messages": [
+  {
+   "key": "<0>{0}</0> selected",
+   "msgid": "<0>{0}</0> selected",
+   "notes": [
+    "placeholder {0}: fmt.num(n)",
+    "placeholder {0}: fmt.num(selected.size)"
+   ],
+   "files": [
+    "src/components/tags/tag-page.tsx",
+    "src/components/things/selection-bar.tsx"
+   ]
+  },
+  {
+   "key": "Add tag",
+   "msgid": "Add tag",
+   "files": [
+    "src/components/tags/editors.tsx",
+    "src/components/tags/tags-field.tsx"
+   ]
+  },
+  {
+   "key": "Amber",
+   "msgid": "Amber",
+   "files": [
+    "src/components/tags/palette.ts"
+   ]
+  },
+  {
+   "key": "Blue",
+   "msgid": "Blue",
+   "files": [
+    "src/components/tags/palette.ts"
+   ]
+  },
+  {
+   "key": "Brown",
+   "msgid": "Brown",
+   "files": [
+    "src/components/tags/palette.ts"
+   ]
+  },
+  {
+   "key": "Choose things",
+   "msgid": "Choose things",
+   "files": [
+    "src/components/tags/tag-page.tsx",
+    "src/components/things/selection-bar.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't change the tags",
+   "msgid": "Couldn't change the tags",
+   "files": [
+    "src/components/tags/api.ts",
+    "src/components/tags/picker.tsx"
+   ]
+  },
+  {
+   "key": "Create “<0>{typed}</0>”",
+   "msgid": "Create “<0>{typed}</0>”",
+   "files": [
+    "src/components/tags/picker.tsx"
+   ]
+  },
+  {
+   "key": "Cyan",
+   "msgid": "Cyan",
+   "files": [
+    "src/components/tags/palette.ts"
+   ]
+  },
+  {
+   "key": "Green",
+   "msgid": "Green",
+   "files": [
+    "src/components/tags/palette.ts"
+   ]
+  },
+  {
+   "key": "Grey",
+   "msgid": "Grey",
+   "files": [
+    "src/components/tags/palette.ts"
+   ]
+  },
+  {
+   "key": "Indigo",
+   "msgid": "Indigo",
+   "files": [
+    "src/components/tags/palette.ts"
+   ]
+  },
+  {
+   "key": "No colour",
+   "msgid": "No colour",
+   "files": [
+    "src/components/tags/colour-choice.tsx"
+   ]
+  },
+  {
+   "key": "No tag",
+   "msgid": "No tag",
+   "files": [
+    "src/components/tags/chip.tsx"
+   ]
+  },
+  {
+   "key": "No tags yet.",
+   "msgid": "No tags yet.",
+   "files": [
+    "src/components/tags/picker.tsx"
+   ]
+  },
+  {
+   "key": "Orange",
+   "msgid": "Orange",
+   "files": [
+    "src/components/tags/palette.ts"
+   ]
+  },
+  {
+   "key": "Pink",
+   "msgid": "Pink",
+   "files": [
+    "src/components/tags/palette.ts"
+   ]
+  },
+  {
+   "key": "Red",
+   "msgid": "Red",
+   "files": [
+    "src/components/tags/palette.ts"
+   ]
+  },
+  {
+   "key": "Remove tags…",
+   "msgid": "Remove tags…",
+   "files": [
+    "src/components/tags/bulk-tags.tsx"
+   ]
+  },
+  {
+   "key": "Selection",
+   "msgid": "Selection",
+   "files": [
+    "src/components/tags/tag-page.tsx",
+    "src/components/things/selection-bar.tsx"
+   ]
+  },
+  {
+   "key": "Tagged {shown}",
+   "msgid": "Tagged {shown}",
+   "files": [
+    "src/components/tags/editors.tsx"
+   ]
+  },
+  {
+   "key": "Tags changed",
+   "msgid": "Tags changed",
+   "files": [
+    "src/components/tags/bulk-tags.tsx",
+    "src/components/tags/editors.tsx"
+   ]
+  },
+  {
+   "key": "Tags: <0>{names}</0>",
+   "msgid": "Tags: <0>{names}</0>",
+   "files": [
+    "src/components/tags/capture-tags.tsx"
+   ]
+  },
+  {
+   "key": "Take {0} off",
+   "msgid": "Take {0} off",
+   "notes": [
+    "placeholder {0}: isolate(g.name)",
+    "placeholder {0}: isolate(name)"
+   ],
+   "files": [
+    "src/components/tags/editors.tsx",
+    "src/components/tags/tag-page.tsx",
+    "src/components/tags/tags-field.tsx"
+   ]
+  },
+  {
+   "key": "Teal",
+   "msgid": "Teal",
+   "files": [
+    "src/components/tags/palette.ts"
+   ]
+  },
+  {
+   "key": "Things tagged {0}",
+   "msgid": "Things tagged {0}",
+   "notes": [
+    "placeholder {0}: tag.name"
+   ],
+   "files": [
+    "src/components/tags/tag-page.tsx"
+   ]
+  },
+  {
+   "key": "Took off {shown}",
+   "msgid": "Took off {shown}",
+   "files": [
+    "src/components/tags/editors.tsx",
+    "src/components/tags/tag-page.tsx"
+   ]
+  },
+  {
+   "key": "Violet",
+   "msgid": "Violet",
+   "files": [
+    "src/components/tags/palette.ts"
+   ]
+  },
+  {
+   "key": "{0, plural, one {Shared with 1 location} other {Shared with # locations}}",
+   "msgid": "{0, plural, one {Shared with 1 location} other {Shared with # locations}}",
+   "notes": [
+    "placeholder {0}: x.locations.length"
+   ],
+   "files": [
+    "src/components/templates/place-template-list.tsx",
+    "src/components/templates/template-list.tsx"
+   ],
+   "ukStructure": "{0, plural, =1 {Відкрито для спільного доступу з 1 локацією} one {Відкрито для спільного доступу з # локацією} few {Відкрито для спільного доступу з # локаціями} many {Відкрито для спільного доступу з # локацій} other {Відкрито для спільного доступу з # локаціями}}"
+  },
+  {
+   "key": "{across} × {up} cubes",
+   "msgid": "{across} × {up} cubes",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "{count, plural, one {# drawer} other {# drawers}}",
+   "msgid": "{count, plural, one {# drawer} other {# drawers}}",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ],
+   "ukStructure": "{count, plural, one {# шухляда} few {# шухляди} many {# шухляд} other {# шухляди}}"
+  },
+  {
+   "key": "{count, plural, one {# shelf} other {# shelves}}",
+   "msgid": "{count, plural, one {# shelf} other {# shelves}}",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ],
+   "ukStructure": "{count, plural, one {# полиця} few {# полиці} many {# полиць} other {# полиці}}"
+  },
+  {
+   "key": "{N} is the number, {ROW} and {COL} where it sits, {PARENT} the furniture’s code and {PARENT_NAME} its name.",
+   "msgid": "{N} is the number, {ROW} and {COL} where it sits, {PARENT} the furniture’s code and {PARENT_NAME} its name.",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "{name} (copy)",
+   "msgid": "{name} (copy)",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "A grid is 1 to {side} across and up, at most {most} cubes; shelves and drawers 1 to {count}.",
+   "msgid": "A grid is 1 to {side} across and up, at most {most} cubes; shelves and drawers 1 to {count}.",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "A product link is a web page, starting with https://",
+   "msgid": "A product link is a web page, starting with https://",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "A product photo or a drawing. Furniture made from it shows it until it has a photo of its own.",
+   "msgid": "A product photo or a drawing. Furniture made from it shows it until it has a photo of its own.",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Across",
+   "msgid": "Across",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Add a picture",
+   "msgid": "Add a picture",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Also the new thing's name, until you type one.",
+   "msgid": "Also the new thing's name, until you type one.",
+   "files": [
+    "src/components/templates/template-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Built in: {builtins}.",
+   "msgid": "Built in: {builtins}.",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Change the picture",
+   "msgid": "Change the picture",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Copy {0}",
+   "msgid": "Copy {0}",
+   "notes": [
+    "placeholder {0}: x.name"
+   ],
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't add the picture",
+   "msgid": "Couldn't add the picture",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Cubes",
+   "msgid": "Cubes",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Edit place template",
+   "msgid": "Edit place template",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Edit template",
+   "msgid": "Edit template",
+   "files": [
+    "src/components/templates/template-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Fills the form with a built-in template or one of yours.",
+   "msgid": "Fills the form with a built-in template or one of yours.",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "From a template",
+   "msgid": "From a template",
+   "files": [
+    "src/components/templates/quick-add.tsx"
+   ]
+  },
+  {
+   "key": "Furniture already made from it stays as it is.",
+   "msgid": "Furniture already made from it stays as it is.",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Give it a name, like Wide cube shelf.",
+   "msgid": "Give it a name, like Wide cube shelf.",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Kind of each compartment",
+   "msgid": "Kind of each compartment",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Kind of the furniture",
+   "msgid": "Kind of the furniture",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Make one for furniture you have more than one of, with its compartments, their names and their codes.",
+   "msgid": "Make one for furniture you have more than one of, with its compartments, their names and their codes.",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Members of these locations can make furniture from it.",
+   "msgid": "Members of these locations can make furniture from it.",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Members of these locations can start new things from it.",
+   "msgid": "Members of these locations can start new things from it.",
+   "files": [
+    "src/components/templates/template-sheet.tsx"
+   ]
+  },
+  {
+   "key": "New place template",
+   "msgid": "New place template",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "New template",
+   "msgid": "New template",
+   "files": [
+    "src/components/templates/template-list.tsx",
+    "src/components/templates/template-sheet.tsx"
+   ]
+  },
+  {
+   "key": "New things can start from this one's details. Prices and secret fields stay behind.",
+   "msgid": "New things can start from this one's details. Prices and secret fields stay behind.",
+   "files": [
+    "src/components/templates/template-sheet.tsx"
+   ]
+  },
+  {
+   "key": "No place templates of your own yet",
+   "msgid": "No place templates of your own yet",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "No templates are shared with this location yet. Owners and admins make them in Settings → Account → Templates.",
+   "msgid": "No templates are shared with this location yet. Owners and admins make them in Settings → Account → Templates.",
+   "files": [
+    "src/components/templates/quick-add.tsx"
+   ]
+  },
+  {
+   "key": "No templates yet",
+   "msgid": "No templates yet",
+   "files": [
+    "src/components/templates/template-list.tsx"
+   ]
+  },
+  {
+   "key": "Not saved with it: this picture is kept in a location it isn’t shared with. Add it again, or share it there too.",
+   "msgid": "Not saved with it: this picture is kept in a location it isn’t shared with. Add it again, or share it there too.",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Outer size in cm (optional)",
+   "msgid": "Outer size in cm (optional)",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Picture (optional)",
+   "msgid": "Picture (optional)",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Place templates",
+   "msgid": "Place templates",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Prices and secret fields are never part of a template.",
+   "msgid": "Prices and secret fields are never part of a template.",
+   "files": [
+    "src/components/templates/template-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Product link (optional)",
+   "msgid": "Product link (optional)",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Remove the picture",
+   "msgid": "Remove the picture",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Save as template",
+   "msgid": "Save as template",
+   "files": [
+    "src/components/templates/template-sheet.tsx",
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Save the details you type again and again, and share them with your locations. Start one here, or use Save as template on a thing.",
+   "msgid": "Save the details you type again and again, and share them with your locations. Start one here, or use Save as template on a thing.",
+   "files": [
+    "src/components/templates/template-list.tsx"
+   ]
+  },
+  {
+   "key": "Saved {n} as a template",
+   "msgid": "Saved {n} as a template",
+   "files": [
+    "src/components/templates/template-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Search place templates",
+   "msgid": "Search place templates",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Search templates",
+   "msgid": "Search templates",
+   "files": [
+    "src/components/templates/template-list.tsx"
+   ]
+  },
+  {
+   "key": "Share it with a location first: the picture is kept there.",
+   "msgid": "Share it with a location first: the picture is kept there.",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Share it with at least one location.",
+   "msgid": "Share it with at least one location.",
+   "files": [
+    "src/components/templates/place-template-list.tsx",
+    "src/components/templates/template-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Share with",
+   "msgid": "Share with",
+   "files": [
+    "src/components/templates/place-template-list.tsx",
+    "src/components/templates/template-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Start from (optional)",
+   "msgid": "Start from (optional)",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Start from a template",
+   "msgid": "Start from a template",
+   "files": [
+    "src/components/templates/quick-add.tsx"
+   ]
+  },
+  {
+   "key": "Template name",
+   "msgid": "Template name",
+   "files": [
+    "src/components/templates/template-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Templates",
+   "msgid": "Templates",
+   "files": [
+    "src/components/templates/quick-add.tsx",
+    "src/components/templates/template-list.tsx",
+    "src/routes/_app/settings.account.tsx"
+   ]
+  },
+  {
+   "key": "The template, as it looks",
+   "msgid": "The template, as it looks",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "The type's fields",
+   "msgid": "The type's fields",
+   "files": [
+    "src/components/templates/template-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Things already started from it keep their details.",
+   "msgid": "Things already started from it keep their details.",
+   "files": [
+    "src/components/templates/template-list.tsx"
+   ]
+  },
+  {
+   "key": "Up, standing upright",
+   "msgid": "Up, standing upright",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "Whole centimetres, 1 to {max}.",
+   "msgid": "Whole centimetres, 1 to {max}.",
+   "files": [
+    "src/components/templates/place-template-list.tsx"
+   ]
+  },
+  {
+   "key": "…this one",
+   "msgid": "…this one",
+   "files": [
+    "src/components/things/links.tsx"
+   ]
+  },
+  {
+   "key": "{0} × {price}",
+   "msgid": "{0} × {price}",
+   "notes": [
+    "placeholder {0}: fmt.num(p.quantity)"
+   ],
+   "files": [
+    "src/components/things/purchase-section.tsx"
+   ]
+  },
+  {
+   "key": "{0} and {1} others will lose sight of it.",
+   "msgid": "{0} and {1} others will lose sight of it.",
+   "notes": [
+    "placeholder {0}: first.displayName",
+    "placeholder {1}: fmt.num(rest.length)"
+   ],
+   "files": [
+    "src/components/things/move-sheet.tsx"
+   ]
+  },
+  {
+   "key": "{0} has things in it",
+   "msgid": "{0} has things in it",
+   "notes": [
+    "placeholder {0}: thing.name ?? t`Untitled`"
+   ],
+   "files": [
+    "src/components/things/trash.tsx"
+   ]
+  },
+  {
+   "key": "{0} is in Trash",
+   "msgid": "{0} is in Trash",
+   "notes": [
+    "placeholder {0}: thing.name ?? t`Untitled`"
+   ],
+   "files": [
+    "src/components/things/trash.tsx"
+   ]
+  },
+  {
+   "key": "{0} things are inside. What should happen to them?",
+   "msgid": "{0} things are inside. What should happen to them?",
+   "notes": [
+    "placeholder {0}: fmt.num(thing.contentsCount)"
+   ],
+   "files": [
+    "src/components/things/trash.tsx"
+   ]
+  },
+  {
+   "key": "{0} to review",
+   "msgid": "{0} to review",
+   "notes": [
+    "placeholder {0}: fmt.num(meter.needsReview)"
+   ],
+   "files": [
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "{0} will lose sight of it.",
+   "msgid": "{0} will lose sight of it.",
+   "notes": [
+    "placeholder {0}: first.displayName"
+   ],
+   "files": [
+    "src/components/things/move-sheet.tsx"
+   ]
+  },
+  {
+   "key": "{0}, change the type",
+   "msgid": "{0}, change the type",
+   "notes": [
+    "placeholder {0}: typeName(thing.type)"
+   ],
+   "files": [
+    "src/components/things/header.tsx"
+   ]
+  },
+  {
+   "key": "{addedFiles, plural, one {# file added to Paperwork} other {# files added to Paperwork}}",
+   "msgid": "{addedFiles, plural, one {# file added to Paperwork} other {# files added to Paperwork}}",
+   "files": [
+    "src/components/things/drop-files.tsx"
+   ],
+   "ukStructure": "{addedFiles, plural, one {# файл додано до документів} few {# файли додано до документів} many {# файлів додано до документів} other {# файлу додано до документів}}"
+  },
+  {
+   "key": "{addedPhotos, plural, one {# photo added} other {# photos added}}",
+   "msgid": "{addedPhotos, plural, one {# photo added} other {# photos added}}",
+   "files": [
+    "src/components/things/drop-files.tsx"
+   ],
+   "ukStructure": "{addedPhotos, plural, one {# фото додано} few {# фото додано} many {# фото додано} other {# фото додано}}"
+  },
+  {
+   "key": "{count, plural, one {Send # thing to the Trash?} other {Send # things to the Trash?}}",
+   "msgid": "{count, plural, one {Send # thing to the Trash?} other {Send # things to the Trash?}}",
+   "files": [
+    "src/components/things/bulk-trash.tsx"
+   ],
+   "ukStructure": "{count, plural, one {Відправити # річ в кошик?} few {Відправити # речі в кошик?} many {Відправити # речей в кошик?} other {Відправити # речі в кошик?}}"
+  },
+  {
+   "key": "{label} saved",
+   "msgid": "{label} saved",
+   "files": [
+    "src/components/things/secrets.tsx"
+   ]
+  },
+  {
+   "key": "{line}{separator}overdue",
+   "msgid": "{line}{separator}overdue",
+   "files": [
+    "src/components/things/header.tsx"
+   ]
+  },
+  {
+   "key": "{mergedFrom}'s other changes were kept too.",
+   "msgid": "{mergedFrom}'s other changes were kept too.",
+   "files": [
+    "src/components/things/edit-form.tsx"
+   ]
+  },
+  {
+   "key": "{n, plural, one {Picked up # thing} other {Picked up # things}}",
+   "msgid": "{n, plural, one {Picked up # thing} other {Picked up # things}}",
+   "files": [
+    "src/components/things/selection-bar.tsx"
+   ],
+   "ukStructure": "{n, plural, one {Взято # річ} few {Взято # речі} many {Взято # речей} other {Взято # речі}}"
+  },
+  {
+   "key": "{name} is empty",
+   "msgid": "{name} is empty",
+   "files": [
+    "src/components/things/contents.tsx"
+   ]
+  },
+  {
+   "key": "{others, plural, one {This receipt has # other thing on it: the date and shop change for it too.} other {This receipt has # other things on it: the date and shop change for them too.}}",
+   "msgid": "{others, plural, one {This receipt has # other thing on it: the date and shop change for it too.} other {This receipt has # other things on it: the date and shop change for them too.}}",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ],
+   "ukStructure": "{others, plural, one {На цьому чеку ще # річ: дата та магазин змінюються і для неї.} few {На цьому чеку ще # речі: дата та магазин змінюються і для них.} many {На цьому чеку ще # речей: дата та магазин змінюються і для них.} other {На цьому чеку ще # речі: дата та магазин змінюються і для них.}}"
+  },
+  {
+   "key": "{position} of {total}",
+   "msgid": "{position} of {total}",
+   "files": [
+    "src/components/things/stepper.tsx"
+   ]
+  },
+  {
+   "key": "{who} changed these since you opened them",
+   "msgid": "{who} changed these since you opened them",
+   "files": [
+    "src/components/things/conflict-sheet.tsx"
+   ]
+  },
+  {
+   "key": "{who} changed this since you opened it",
+   "msgid": "{who} changed this since you opened it",
+   "files": [
+    "src/components/things/conflict-sheet.tsx"
+   ]
+  },
+  {
+   "key": "{who}'s",
+   "msgid": "{who}'s",
+   "files": [
+    "src/components/things/conflict-sheet.tsx"
+   ]
+  },
+  {
+   "key": "A bigger jump than it could make",
+   "msgid": "A bigger jump than it could make",
+   "files": [
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "A copy without the serial or purchase.",
+   "msgid": "A copy without the serial or purchase.",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "A few uploads are already on their way. Try this one again in a moment.",
+   "msgid": "A few uploads are already on their way. Try this one again in a moment.",
+   "files": [
+    "src/components/things/upload.tsx"
+   ]
+  },
+  {
+   "key": "A place can't keep meter readings. Remove its meters first.",
+   "msgid": "A place can't keep meter readings. Remove its meters first.",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "A service or a check that comes round: Kept reminds you before it's due.",
+   "msgid": "A service or a check that comes round: Kept reminds you before it's due.",
+   "files": [
+    "src/components/things/schedules-section.tsx"
+   ]
+  },
+  {
+   "key": "A thing can't go inside itself.",
+   "msgid": "A thing can't go inside itself.",
+   "files": [
+    "src/components/things/move-scan.tsx"
+   ]
+  },
+  {
+   "key": "Accessory of",
+   "msgid": "Accessory of",
+   "files": [
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Add “{typed}”",
+   "msgid": "Add “{typed}”",
+   "files": [
+    "src/components/things/pickers.tsx"
+   ]
+  },
+  {
+   "key": "Add a receipt",
+   "msgid": "Add a receipt",
+   "files": [
+    "src/components/things/purchase-section.tsx",
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Add as",
+   "msgid": "Add as",
+   "files": [
+    "src/components/things/paperwork.tsx"
+   ]
+  },
+  {
+   "key": "Add the first photo",
+   "msgid": "Add the first photo",
+   "files": [
+    "src/components/things/photos.tsx"
+   ]
+  },
+  {
+   "key": "Add the first reading",
+   "msgid": "Add the first reading",
+   "files": [
+    "src/components/things/create-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Add the purchase",
+   "msgid": "Add the purchase",
+   "files": [
+    "src/components/things/purchase-section.tsx"
+   ]
+  },
+  {
+   "key": "Add the purchase of {0}",
+   "msgid": "Add the purchase of {0}",
+   "notes": [
+    "placeholder {0}: isolate(thing.name ?? '')"
+   ],
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Add to incident",
+   "msgid": "Add to incident",
+   "files": [
+    "src/components/things/selection-bar.tsx"
+   ]
+  },
+  {
+   "key": "Add what's inside, so you can find it without opening it.",
+   "msgid": "Add what's inside, so you can find it without opening it.",
+   "files": [
+    "src/components/things/contents.tsx"
+   ]
+  },
+  {
+   "key": "Also in Paperwork",
+   "msgid": "Also in Paperwork",
+   "files": [
+    "src/components/things/purchase-section.tsx"
+   ]
+  },
+  {
+   "key": "Archived fields",
+   "msgid": "Archived fields",
+   "files": [
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Archived fields, {0}",
+   "msgid": "Archived fields, {0}",
+   "notes": [
+    "placeholder {0}: fmt.num(entries.length)"
+   ],
+   "files": [
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "As a room or spot it can't keep its {lost}. They are removed; its history stays.",
+   "msgid": "As a room or spot it can't keep its {lost}. They are removed; its history stays.",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Ask your instance admin to download the recovery kit first.",
+   "msgid": "Ask your instance admin to download the recovery kit first.",
+   "files": [
+    "src/components/things/secrets.tsx"
+   ]
+  },
+  {
+   "key": "At <0>{0}</0>",
+   "msgid": "At <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: thing.repairAt.vendorName"
+   ],
+   "files": [
+    "src/components/things/header.tsx"
+   ]
+  },
+  {
+   "key": "At most 300 characters.",
+   "msgid": "At most 300 characters.",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Back in use",
+   "msgid": "Back in use",
+   "files": [
+    "src/components/things/archive.ts",
+    "src/components/things/lifecycle-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Back to {0}",
+   "msgid": "Back to {0}",
+   "notes": [
+    "placeholder {0}: isolate(backName)"
+   ],
+   "files": [
+    "src/components/things/thing-screen.tsx",
+    "src/routes/_app/p.$id.tsx"
+   ]
+  },
+  {
+   "key": "Back to editing",
+   "msgid": "Back to editing",
+   "files": [
+    "src/components/things/conflict-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Bundled with",
+   "msgid": "Bundled with",
+   "files": [
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "carousel",
+   "msgid": "carousel",
+   "files": [
+    "src/components/things/photos.tsx"
+   ]
+  },
+  {
+   "key": "Change lifecycle",
+   "msgid": "Change lifecycle",
+   "files": [
+    "src/components/things/lifecycle-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Change lifecycle…",
+   "msgid": "Change lifecycle…",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Change photo",
+   "msgid": "Change photo",
+   "files": [
+    "src/components/things/create-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Change the type",
+   "msgid": "Change the type",
+   "files": [
+    "src/components/things/retype-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Change type",
+   "msgid": "Change type",
+   "files": [
+    "src/components/things/retype-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Change unit",
+   "msgid": "Change unit",
+   "files": [
+    "src/components/things/meters-section.tsx",
+    "src/components/vehicles/change-unit.tsx",
+    "src/components/vehicles/overview.tsx"
+   ]
+  },
+  {
+   "key": "Choose a type",
+   "msgid": "Choose a type",
+   "files": [
+    "src/components/things/retype-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Choose the day it was bought.",
+   "msgid": "Choose the day it was bought.",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Claims, {0}",
+   "msgid": "Claims, {0}",
+   "notes": [
+    "placeholder {0}: fmt.num(openClaims)"
+   ],
+   "files": [
+    "src/components/things/thing-screen.tsx"
+   ]
+  },
+  {
+   "key": "Clear the location",
+   "msgid": "Clear the location",
+   "files": [
+    "src/components/things/pickers.tsx"
+   ]
+  },
+  {
+   "key": "Clear the place",
+   "msgid": "Clear the place",
+   "files": [
+    "src/components/things/pickers.tsx"
+   ]
+  },
+  {
+   "key": "Condition when lent",
+   "msgid": "Condition when lent",
+   "files": [
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Condition when returned",
+   "msgid": "Condition when returned",
+   "files": [
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Contents",
+   "msgid": "Contents",
+   "files": [
+    "src/components/things/contents.tsx",
+    "src/components/things/thing-screen.tsx"
+   ]
+  },
+  {
+   "key": "Convert",
+   "msgid": "Convert",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Convert and lose these?",
+   "msgid": "Convert and lose these?",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Convert anyway",
+   "msgid": "Convert anyway",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Convert to a room or spot",
+   "msgid": "Convert to a room or spot",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Copied, logged",
+   "msgid": "Copied, logged",
+   "files": [
+    "src/components/things/secrets.tsx"
+   ]
+  },
+  {
+   "key": "Copy the address from the address bar.",
+   "msgid": "Copy the address from the address bar.",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Copy the code",
+   "msgid": "Copy the code",
+   "files": [
+    "src/components/things/label-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't add it",
+   "msgid": "Couldn't add it",
+   "files": [
+    "src/components/things/create-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't change the reading",
+   "msgid": "Couldn't change the reading",
+   "files": [
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't change the receipt",
+   "msgid": "Couldn't change the receipt",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't change the type",
+   "msgid": "Couldn't change the type",
+   "files": [
+    "src/components/things/retype-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't copy",
+   "msgid": "Couldn't copy",
+   "files": [
+    "src/components/things/action-menu.tsx",
+    "src/components/things/secrets.tsx",
+    "src/components/ui/copy-button.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't get the file ready. Try again.",
+   "msgid": "Couldn't get the file ready. Try again.",
+   "files": [
+    "src/components/things/original-file.ts"
+   ]
+  },
+  {
+   "key": "Couldn't move it",
+   "msgid": "Couldn't move it",
+   "files": [
+    "src/components/things/move-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't pick them up on this phone.",
+   "msgid": "Couldn't pick them up on this phone.",
+   "files": [
+    "src/components/things/selection-bar.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't remove the link",
+   "msgid": "Couldn't remove the link",
+   "files": [
+    "src/components/things/links.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't reveal {label}",
+   "msgid": "Couldn't reveal {label}",
+   "files": [
+    "src/components/things/secrets.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't save",
+   "msgid": "Couldn't save",
+   "files": [
+    "src/components/things/edit-form.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't save {label}",
+   "msgid": "Couldn't save {label}",
+   "files": [
+    "src/components/things/secrets.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't save the label image. Try again.",
+   "msgid": "Couldn't save the label image. Try again.",
+   "files": [
+    "src/components/things/label-preview.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't trash it",
+   "msgid": "Couldn't trash it",
+   "files": [
+    "src/components/things/trash.tsx"
+   ]
+  },
+  {
+   "key": "Count this box",
+   "msgid": "Count this box",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Cover",
+   "msgid": "Cover",
+   "files": [
+    "src/components/things/photo-edit.tsx"
+   ]
+  },
+  {
+   "key": "Discard this reading?",
+   "msgid": "Discard this reading?",
+   "files": [
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "Document",
+   "msgid": "Document",
+   "files": [
+    "src/components/things/labels.ts",
+    "src/components/vehicles/words.tsx"
+   ]
+  },
+  {
+   "key": "Drop to add to <0>{name}</0>",
+   "msgid": "Drop to add to <0>{name}</0>",
+   "files": [
+    "src/components/things/drop-files.tsx"
+   ]
+  },
+  {
+   "key": "Duplicate",
+   "msgid": "Duplicate",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Duplicated",
+   "msgid": "Duplicated",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Edit the purchase",
+   "msgid": "Edit the purchase",
+   "files": [
+    "src/components/things/purchase-section.tsx"
+   ]
+  },
+  {
+   "key": "Edit the reading",
+   "msgid": "Edit the reading",
+   "files": [
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "end details",
+   "msgid": "end details",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Enter a number above 0, up to {max}.",
+   "msgid": "Enter a number above 0, up to {max}.",
+   "files": [
+    "src/components/things/size.tsx"
+   ]
+  },
+  {
+   "key": "Enter a number, 0 or more.",
+   "msgid": "Enter a number, 0 or more.",
+   "files": [
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "Enter a web address starting with https://.",
+   "msgid": "Enter a web address starting with https://.",
+   "files": [
+    "src/components/things/edit-form.tsx"
+   ]
+  },
+  {
+   "key": "Every value carries over.",
+   "msgid": "Every value carries over.",
+   "files": [
+    "src/components/things/retype-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Fits",
+   "msgid": "Fits",
+   "files": [
+    "src/components/things/size.tsx"
+   ]
+  },
+  {
+   "key": "Fits turned",
+   "msgid": "Fits turned",
+   "files": [
+    "src/components/things/size.tsx"
+   ]
+  },
+  {
+   "key": "Found it, or got it back: the end details are cleared.",
+   "msgid": "Found it, or got it back: the end details are cleared.",
+   "files": [
+    "src/components/things/lifecycle-sheet.tsx"
+   ]
+  },
+  {
+   "key": "From the template <0>{0}</0>",
+   "msgid": "From the template <0>{0}</0>",
+   "notes": [
+    "placeholder {0}: template.name"
+   ],
+   "files": [
+    "src/components/things/create-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Give all three, or none.",
+   "msgid": "Give all three, or none.",
+   "files": [
+    "src/components/things/size.tsx"
+   ]
+  },
+  {
+   "key": "Given to",
+   "msgid": "Given to",
+   "files": [
+    "src/components/things/lifecycle-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Has accessory",
+   "msgid": "Has accessory",
+   "files": [
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Has spare part",
+   "msgid": "Has spare part",
+   "files": [
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Hide now",
+   "msgid": "Hide now",
+   "files": [
+    "src/components/things/secrets.tsx"
+   ]
+  },
+  {
+   "key": "Hides in {0} s, and at once if you leave this page.",
+   "msgid": "Hides in {0} s, and at once if you leave this page.",
+   "notes": [
+    "placeholder {0}: fmt.num(seconds)"
+   ],
+   "files": [
+    "src/components/things/secrets.tsx"
+   ]
+  },
+  {
+   "key": "Higher than the reading after it",
+   "msgid": "Higher than the reading after it",
+   "files": [
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Hours",
+   "msgid": "Hours",
+   "files": [
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "How many to take off",
+   "msgid": "How many to take off",
+   "files": [
+    "src/components/things/split-sheet.tsx"
+   ]
+  },
+  {
+   "key": "How the receipt names it.",
+   "msgid": "How the receipt names it.",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "In centimetres.",
+   "msgid": "In centimetres.",
+   "files": [
+    "src/components/things/size.tsx"
+   ]
+  },
+  {
+   "key": "In inches.",
+   "msgid": "In inches.",
+   "files": [
+    "src/components/things/size.tsx"
+   ]
+  },
+  {
+   "key": "It comes off {0}. The file itself stays until it's purged.",
+   "msgid": "It comes off {0}. The file itself stays until it's purged.",
+   "notes": [
+    "placeholder {0}: isolate(name)",
+    "placeholder {0}: thing.name ?? ''"
+   ],
+   "files": [
+    "src/components/things/paperwork.tsx",
+    "src/components/things/photo-edit.tsx"
+   ]
+  },
+  {
+   "key": "It comes off the purchase. The file itself stays until it's purged.",
+   "msgid": "It comes off the purchase. The file itself stays until it's purged.",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "It has meters",
+   "msgid": "It has meters",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "It is removed from the meter's history.",
+   "msgid": "It is removed from the meter's history.",
+   "files": [
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "It leaves this location",
+   "msgid": "It leaves this location",
+   "files": [
+    "src/components/things/move-sheet.tsx"
+   ]
+  },
+  {
+   "key": "It shows as \"not sure where\" until someone sees it.",
+   "msgid": "It shows as \"not sure where\" until someone sees it.",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "It's already there.",
+   "msgid": "It's already there.",
+   "files": [
+    "src/components/things/move-scan.tsx"
+   ]
+  },
+  {
+   "key": "Its date, shop, price and receipts go. The thing stays.",
+   "msgid": "Its date, shop, price and receipts go. The thing stays.",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Its type, tags and shop are copied into the other home's lists.",
+   "msgid": "Its type, tags and shop are copied into the other home's lists.",
+   "files": [
+    "src/components/things/move-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Kept from an earlier type. They're not lost; re-type back to use them again.",
+   "msgid": "Kept from an earlier type. They're not lost; re-type back to use them again.",
+   "files": [
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Kept label",
+   "msgid": "Kept label",
+   "files": [
+    "src/components/things/label-preview.tsx"
+   ]
+  },
+  {
+   "key": "Kept tracks <0>{0}</0> from this reading on: its estimates and the services due by distance start here. You can add it later from its page.",
+   "msgid": "Kept tracks <0>{0}</0> from this reading on: its estimates and the services due by distance start here. You can add it later from its page.",
+   "notes": [
+    "placeholder {0}: first.name"
+   ],
+   "files": [
+    "src/components/things/create-sheet.tsx"
+   ]
+  },
+  {
+   "key": "printed label\u0004Label",
+   "context": "printed label",
+   "msgid": "Label",
+   "files": [
+    "src/components/things/label-sheet.tsx",
+    "src/components/things/overview.tsx"
+   ]
+  },
+  {
+   "key": "Labels & QR",
+   "msgid": "Labels & QR",
+   "files": [
+    "src/components/things/label-sheet.tsx"
+   ]
+  },
+  {
+   "key": "latest, {0}",
+   "msgid": "latest, {0}",
+   "notes": [
+    "placeholder {0}: fmt.day(meter.latest.takenAt)"
+   ],
+   "files": [
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "Left empty, it is the price times the quantity.",
+   "msgid": "Left empty, it is the price times the quantity.",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Link {0} to another thing",
+   "msgid": "Link {0} to another thing",
+   "notes": [
+    "placeholder {0}: thing.name ?? ''"
+   ],
+   "files": [
+    "src/components/things/links.tsx"
+   ]
+  },
+  {
+   "key": "Link a charger to its phone, a spare part to its machine, or a set that belongs together.",
+   "msgid": "Link a charger to its phone, a spare part to its machine, or a set that belongs together.",
+   "files": [
+    "src/components/things/links.tsx"
+   ]
+  },
+  {
+   "key": "Link a thing",
+   "msgid": "Link a thing",
+   "files": [
+    "src/components/things/links.tsx"
+   ]
+  },
+  {
+   "key": "Link copied",
+   "msgid": "Link copied",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Link removed",
+   "msgid": "Link removed",
+   "files": [
+    "src/components/things/links.tsx"
+   ]
+  },
+  {
+   "key": "links",
+   "msgid": "links",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Links",
+   "msgid": "Links",
+   "files": [
+    "src/components/things/links.tsx",
+    "src/components/things/thing-screen.tsx"
+   ]
+  },
+  {
+   "key": "Loading the label",
+   "msgid": "Loading the label",
+   "files": [
+    "src/components/things/label-preview.tsx"
+   ]
+  },
+  {
+   "key": "Loading the schedules",
+   "msgid": "Loading the schedules",
+   "files": [
+    "src/components/things/schedules-section.tsx"
+   ]
+  },
+  {
+   "key": "Loading the thing",
+   "msgid": "Loading the thing",
+   "files": [
+    "src/components/things/thing-screen.tsx",
+    "src/routes/_app/t.$id.tsx"
+   ]
+  },
+  {
+   "key": "Loans, {0} open",
+   "msgid": "Loans, {0} open",
+   "notes": [
+    "placeholder {0}: fmt.num(1)"
+   ],
+   "files": [
+    "src/components/things/thing-screen.tsx"
+   ]
+  },
+  {
+   "key": "Log a reading, {0}",
+   "msgid": "Log a reading, {0}",
+   "notes": [
+    "placeholder {0}: name(meter)"
+   ],
+   "files": [
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "Log the first one to start its history.",
+   "msgid": "Log the first one to start its history.",
+   "files": [
+    "src/components/things/meters-section.tsx"
+   ]
+  },
+  {
+   "key": "Lower than the reading before it",
+   "msgid": "Lower than the reading before it",
+   "files": [
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "Make cover",
+   "msgid": "Make cover",
+   "files": [
+    "src/components/things/photo-edit.tsx"
+   ]
+  },
+  {
+   "key": "Make cover, photo {n}",
+   "msgid": "Make cover, photo {n}",
+   "files": [
+    "src/components/things/photo-edit.tsx"
+   ]
+  },
+  {
+   "key": "Manual (web address)",
+   "msgid": "Manual (web address)",
+   "files": [
+    "src/components/things/edit-form.tsx"
+   ]
+  },
+  {
+   "key": "Mark seen",
+   "msgid": "Mark seen",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Marked as not here",
+   "msgid": "Marked as not here",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Marked as seen",
+   "msgid": "Marked as seen",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "meters",
+   "msgid": "meters",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Move {0} to Trash?",
+   "msgid": "Move {0} to Trash?",
+   "notes": [
+    "placeholder {0}: thing.name ?? t`Untitled`"
+   ],
+   "files": [
+    "src/components/things/trash.tsx"
+   ]
+  },
+  {
+   "key": "Move it anyway",
+   "msgid": "Move it anyway",
+   "files": [
+    "src/components/things/move-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Move photo {n} earlier",
+   "msgid": "Move photo {n} earlier",
+   "files": [
+    "src/components/things/photo-edit.tsx"
+   ]
+  },
+  {
+   "key": "Move photo {n} later",
+   "msgid": "Move photo {n} later",
+   "files": [
+    "src/components/things/photo-edit.tsx"
+   ]
+  },
+  {
+   "key": "Move them to {here}, then trash it",
+   "msgid": "Move them to {here}, then trash it",
+   "files": [
+    "src/components/things/trash.tsx"
+   ]
+  },
+  {
+   "key": "Move to Trash anyway",
+   "msgid": "Move to Trash anyway",
+   "files": [
+    "src/components/things/bulk-trash.tsx",
+    "src/components/things/trash.tsx"
+   ]
+  },
+  {
+   "key": "Move what's inside out, to where each one is",
+   "msgid": "Move what's inside out, to where each one is",
+   "files": [
+    "src/components/things/bulk-trash.tsx"
+   ]
+  },
+  {
+   "key": "New {label}",
+   "msgid": "New {label}",
+   "files": [
+    "src/components/things/secrets.tsx"
+   ]
+  },
+  {
+   "key": "Next photo",
+   "msgid": "Next photo",
+   "files": [
+    "src/components/things/photos.tsx"
+   ]
+  },
+  {
+   "key": "Next thing",
+   "msgid": "Next thing",
+   "files": [
+    "src/components/things/stepper.tsx"
+   ]
+  },
+  {
+   "key": "No links yet",
+   "msgid": "No links yet",
+   "files": [
+    "src/components/things/links.tsx"
+   ]
+  },
+  {
+   "key": "No paperwork yet",
+   "msgid": "No paperwork yet",
+   "files": [
+    "src/components/things/paperwork.tsx",
+    "src/routes/_app/paperwork.tsx"
+   ]
+  },
+  {
+   "key": "No purchase recorded: when and where it was bought, and what it cost.",
+   "msgid": "No purchase recorded: when and where it was bought, and what it cost.",
+   "files": [
+    "src/components/things/purchase-section.tsx"
+   ]
+  },
+  {
+   "key": "No receipt yet.",
+   "msgid": "No receipt yet.",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Not shown to viewers here",
+   "msgid": "Not shown to viewers here",
+   "files": [
+    "src/components/things/purchase-section.tsx"
+   ]
+  },
+  {
+   "key": "Nothing scheduled",
+   "msgid": "Nothing scheduled",
+   "files": [
+    "src/components/things/schedules-section.tsx",
+    "src/components/vehicles/starter-schedules.tsx",
+    "src/routes/_app/schedules.tsx"
+   ]
+  },
+  {
+   "key": "Odometer",
+   "msgid": "Odometer",
+   "files": [
+    "src/components/things/meters-section.tsx",
+    "src/components/vehicles/lubelogger-import.tsx"
+   ]
+  },
+  {
+   "key": "Open Kept in Safari to download it.",
+   "msgid": "Open Kept in Safari to download it.",
+   "files": [
+    "src/components/things/original-file.ts"
+   ]
+  },
+  {
+   "key": "Pack into this box",
+   "msgid": "Pack into this box",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Paperwork and warranties",
+   "msgid": "Paperwork and warranties",
+   "files": [
+    "src/components/things/paperwork.tsx",
+    "src/components/things/thing-screen.tsx"
+   ]
+  },
+  {
+   "key": "Passwords and codes",
+   "msgid": "Passwords and codes",
+   "files": [
+    "src/components/things/secrets.tsx",
+    "src/lib/labels.ts"
+   ]
+  },
+  {
+   "key": "Photo {0} of {1}",
+   "msgid": "Photo {0} of {1}",
+   "notes": [
+    "placeholder {0}: fmt.num(i + 1)",
+    "placeholder {0}: fmt.num(index + 1)",
+    "placeholder {1}: fmt.num(photos.length)"
+   ],
+   "files": [
+    "src/components/things/photo-viewer.tsx",
+    "src/components/things/photos.tsx"
+   ]
+  },
+  {
+   "key": "Photo {n}",
+   "msgid": "Photo {n}",
+   "files": [
+    "src/components/things/photo-edit.tsx"
+   ]
+  },
+  {
+   "key": "Photo moved to {0} of {1}",
+   "msgid": "Photo moved to {0} of {1}",
+   "notes": [
+    "placeholder {0}: fmt.num(at + 1)",
+    "placeholder {1}: fmt.num(next.length)"
+   ],
+   "files": [
+    "src/components/things/photo-edit.tsx"
+   ]
+  },
+  {
+   "key": "Photo removed",
+   "msgid": "Photo removed",
+   "files": [
+    "src/components/things/photo-edit.tsx"
+   ]
+  },
+  {
+   "key": "Photos go to its photos, other files to Paperwork.",
+   "msgid": "Photos go to its photos, other files to Paperwork.",
+   "files": [
+    "src/components/things/drop-files.tsx"
+   ]
+  },
+  {
+   "key": "Photos of {0}",
+   "msgid": "Photos of {0}",
+   "notes": [
+    "placeholder {0}: isolate(name)"
+   ],
+   "files": [
+    "src/components/things/photo-edit.tsx"
+   ]
+  },
+  {
+   "key": "Pick up",
+   "msgid": "Pick up",
+   "files": [
+    "src/components/things/action-menu.tsx",
+    "src/components/things/selection-bar.tsx"
+   ]
+  },
+  {
+   "key": "Picked up {0}",
+   "msgid": "Picked up {0}",
+   "notes": [
+    "placeholder {0}: thing.name ?? ''"
+   ],
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "preview unavailable",
+   "msgid": "preview unavailable",
+   "files": [
+    "src/components/things/create-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Previous photo",
+   "msgid": "Previous photo",
+   "files": [
+    "src/components/things/photos.tsx"
+   ]
+  },
+  {
+   "key": "Previous thing",
+   "msgid": "Previous thing",
+   "files": [
+    "src/components/things/stepper.tsx"
+   ]
+  },
+  {
+   "key": "Price of one",
+   "msgid": "Price of one",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Proof",
+   "msgid": "Proof",
+   "files": [
+    "src/components/things/labels.ts"
+   ]
+  },
+  {
+   "key": "purchase",
+   "msgid": "purchase",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  },
+  {
+   "key": "Purchase",
+   "msgid": "Purchase",
+   "files": [
+    "src/components/things/purchase-section.tsx"
+   ]
+  },
+  {
+   "key": "Purchase (optional)",
+   "msgid": "Purchase (optional)",
+   "files": [
+    "src/components/things/create-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Purchase of {0}",
+   "msgid": "Purchase of {0}",
+   "notes": [
+    "placeholder {0}: isolate(thing.name ?? '')"
+   ],
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Purchase removed",
+   "msgid": "Purchase removed",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Purchase saved",
+   "msgid": "Purchase saved",
+   "files": [
+    "src/components/things/purchase-sheet.tsx"
+   ]
+  },
+  {
+   "key": "Re-type",
+   "msgid": "Re-type",
+   "files": [
+    "src/components/things/action-menu.tsx"
+   ]
+  }
+ ]
+}

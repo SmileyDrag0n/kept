@@ -1,0 +1,2023 @@
+{
+ "batch": "16",
+ "areas": [
+  "src/components/notifications/settings",
+  "src/components/ops",
+  "src/components/paperless"
+ ],
+ "messages": [
+  {
+   "key": "Push on since {added}",
+   "msgid": "Push on since {added}",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Push on since {added}, last delivered {last}",
+   "msgid": "Push on since {added}, last delivered {last}",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Quiet hours",
+   "msgid": "Quiet hours",
+   "files": [
+    "src/components/notifications/settings/notification-settings.tsx"
+   ]
+  },
+  {
+   "key": "Quiet hours can't start and end at the same time.",
+   "msgid": "Quiet hours can't start and end at the same time.",
+   "files": [
+    "src/components/notifications/settings/notification-settings.tsx"
+   ]
+  },
+  {
+   "key": "Reminders in a Telegram chat, sent by a bot you make.",
+   "msgid": "Reminders in a Telegram chat, sent by a bot you make.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Reminders on your phone through ntfy.sh or your own ntfy server.",
+   "msgid": "Reminders on your phone through ntfy.sh or your own ntfy server.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Reminders pop up here even when Kept is closed. Your browser asks first.",
+   "msgid": "Reminders pop up here even when Kept is closed. Your browser asks first.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Reminders to Discord, Slack, Matrix, Signal and over 100 other services, through this server's Apprise.",
+   "msgid": "Reminders to Discord, Slack, Matrix, Signal and over 100 other services, through this server's Apprise.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Remove {name}",
+   "msgid": "Remove {name}",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Remove the webhook {name}?",
+   "msgid": "Remove the webhook {name}?",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Reset this location to all locations",
+   "msgid": "Reset this location to all locations",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Revoke the link made {made}",
+   "msgid": "Revoke the link made {made}",
+   "files": [
+    "src/components/notifications/settings/calendar.tsx"
+   ]
+  },
+  {
+   "key": "Revoke this calendar link?",
+   "msgid": "Revoke this calendar link?",
+   "files": [
+    "src/components/notifications/settings/calendar.tsx"
+   ]
+  },
+  {
+   "key": "Scheduled reports",
+   "msgid": "Scheduled reports",
+   "files": [
+    "src/components/notifications/settings/scheduled-reports.tsx"
+   ]
+  },
+  {
+   "key": "Schedules due",
+   "msgid": "Schedules due",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Send a test email",
+   "msgid": "Send a test email",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Send a test notification to {name}",
+   "msgid": "Send a test notification to {name}",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Send a test notification to this device",
+   "msgid": "Send a test notification to this device",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Send a test to {name}",
+   "msgid": "Send a test to {name}",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Server",
+   "msgid": "Server",
+   "files": [
+    "src/components/notifications/settings/channels.tsx",
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Set for this location only",
+   "msgid": "Set for this location only",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Skipped: that part of Kept is off in this location.",
+   "msgid": "Skipped: that part of Kept is off in this location.",
+   "files": [
+    "src/components/notifications/settings/scheduled-reports.tsx"
+   ]
+  },
+  {
+   "key": "Skipped: you can't make this report there any more.",
+   "msgid": "Skipped: you can't make this report there any more.",
+   "files": [
+    "src/components/notifications/settings/scheduled-reports.tsx"
+   ]
+  },
+  {
+   "key": "Skipped: you'd made five reports that hour.",
+   "msgid": "Skipped: you'd made five reports that hour.",
+   "files": [
+    "src/components/notifications/settings/scheduled-reports.tsx"
+   ]
+  },
+  {
+   "key": "Stock",
+   "msgid": "Stock",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Stop",
+   "msgid": "Stop",
+   "files": [
+    "src/components/notifications/settings/scheduled-reports.tsx"
+   ]
+  },
+  {
+   "key": "Stop notifications on {name}?",
+   "msgid": "Stop notifications on {name}?",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Stop this report?",
+   "msgid": "Stop this report?",
+   "files": [
+    "src/components/notifications/settings/scheduled-reports.tsx"
+   ]
+  },
+  {
+   "key": "Test sent",
+   "msgid": "Test sent",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "That device stops receiving push from Kept. Turn it on again from the device itself.",
+   "msgid": "That device stops receiving push from Kept. Turn it on again from the device itself.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "That server is on a private network, which this Kept doesn't allow. An instance admin can allow it.",
+   "msgid": "That server is on a private network, which this Kept doesn't allow. An instance admin can allow it.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "The mail server didn't take it. Try again later.",
+   "msgid": "The mail server didn't take it. Try again later.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "The test didn't arrive",
+   "msgid": "The test didn't arrive",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Things that expire",
+   "msgid": "Things that expire",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx",
+    "src/routes/_app/expiring.tsx"
+   ]
+  },
+  {
+   "key": "This browser can't receive notifications from Kept. Email still reaches you.",
+   "msgid": "This browser can't receive notifications from Kept. Email still reaches you.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "This device",
+   "msgid": "This device",
+   "files": [
+    "src/components/notifications/settings/channels.tsx",
+    "src/routes/_app/settings.device.tsx",
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "Times are in <0>{zone}</0>, your time zone.",
+   "msgid": "Times are in <0>{zone}</0>, your time zone.",
+   "files": [
+    "src/components/notifications/settings/notification-settings.tsx"
+   ]
+  },
+  {
+   "key": "Topic",
+   "msgid": "Topic",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Turn off notifications on this device?",
+   "msgid": "Turn off notifications on this device?",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Viewers hear only about members.",
+   "msgid": "Viewers hear only about members.",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Warranties running out",
+   "msgid": "Warranties running out",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Warranty registration deadlines",
+   "msgid": "Warranty registration deadlines",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Webhook",
+   "msgid": "Webhook",
+   "files": [
+    "src/components/notifications/settings/channels.tsx",
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "What",
+   "msgid": "What",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx",
+    "src/components/services/log-service-sheet.tsx",
+    "src/routes/_app/expiring.tsx"
+   ]
+  },
+  {
+   "key": "What reaches you",
+   "msgid": "What reaches you",
+   "files": [
+    "src/components/notifications/settings/notification-settings.tsx"
+   ]
+  },
+  {
+   "key": "What's coming up arrives together, once a day.",
+   "msgid": "What's coming up arrives together, once a day.",
+   "files": [
+    "src/components/notifications/settings/notification-settings.tsx"
+   ]
+  },
+  {
+   "key": "Where Kept posts. Only its host is shown after this.",
+   "msgid": "Where Kept posts. Only its host is shown after this.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "You're a member here: Kept starts with only the loans you record.",
+   "msgid": "You're a member here: Kept starts with only the loans you record.",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "You're a viewer here: only members joining and leaving.",
+   "msgid": "You're a viewer here: only members joining and leaving.",
+   "files": [
+    "src/components/notifications/settings/kinds.tsx"
+   ]
+  },
+  {
+   "key": "Your account has no email address, so Kept tells you here, in the app.",
+   "msgid": "Your account has no email address, so Kept tells you here, in the app.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Your account has no email address.",
+   "msgid": "Your account has no email address.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "Your chat with the bot, a group's number, or a channel's @name. Send the bot a message first.",
+   "msgid": "Your chat with the bot, a group's number, or a channel's @name. Send the bot a message first.",
+   "files": [
+    "src/components/notifications/settings/channels.tsx"
+   ]
+  },
+  {
+   "key": "{added} added",
+   "msgid": "{added} added",
+   "files": [
+    "src/components/ops/backup-runs.tsx"
+   ]
+  },
+  {
+   "key": "{free} free",
+   "msgid": "{free} free",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "{n} in the last day",
+   "msgid": "{n} in the last day",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "{pct}% full",
+   "msgid": "{pct}% full",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "{repo} in the repository",
+   "msgid": "{repo} in the repository",
+   "files": [
+    "src/components/ops/status-tiles.tsx",
+    "src/routes/_app/admin.backups.tsx"
+   ]
+  },
+  {
+   "key": "A backup is already running. Wait for it to finish.",
+   "msgid": "A backup is already running. Wait for it to finish.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "A backup is only as good as the keys that open it. Download the recovery kit and keep it off this server, then save again.",
+   "msgid": "A backup is only as good as the keys that open it. Download the recovery kit and keep it off this server, then save again.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "A folder inside the bucket, ending in a slash.",
+   "msgid": "A folder inside the bucket, ending in a slash.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Absolute, or relative to the user's home folder.",
+   "msgid": "Absolute, or relative to the user's home folder.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Access key ID",
+   "msgid": "Access key ID",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "An absolute path as the server sees it: another disk, or a NAS mount. Not the disk Kept's data is on.",
+   "msgid": "An absolute path as the server sees it: another disk, or a NAS mount. Not the disk Kept's data is on.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "An OpenSSH private key. It replaces the saved key when you save.",
+   "msgid": "An OpenSSH private key. It replaces the saved key when you save.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Another run holds the repository. Try again when it finishes.",
+   "msgid": "Another run holds the repository. Try again when it finishes.",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "At least 12 characters.",
+   "msgid": "At least 12 characters.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx",
+    "src/routes/gallery.tsx"
+   ]
+  },
+  {
+   "key": "At least 12 characters. Without it nobody can read the backups, Kept included.",
+   "msgid": "At least 12 characters. Without it nobody can read the backups, Kept included.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Backup password",
+   "msgid": "Backup password",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Backup runs",
+   "msgid": "Backup runs",
+   "files": [
+    "src/components/ops/backup-runs.tsx"
+   ]
+  },
+  {
+   "key": "Backup settings and the recovery kit can only be changed over HTTPS.",
+   "msgid": "Backup settings and the recovery kit can only be changed over HTTPS.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx",
+    "src/routes/_app/admin.backups.tsx"
+   ]
+  },
+  {
+   "key": "Backup settings saved",
+   "msgid": "Backup settings saved",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Backup started. It shows in the runs below.",
+   "msgid": "Backup started. It shows in the runs below.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Backups",
+   "msgid": "Backups",
+   "files": [
+    "src/components/ops/status-tiles.tsx",
+    "src/routes/_app/admin.tsx"
+   ]
+  },
+  {
+   "key": "disk\u0004Backups",
+   "context": "disk",
+   "msgid": "Backups",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Backups are on the same disk as your data",
+   "msgid": "Backups are on the same disk as your data",
+   "files": [
+    "src/components/ops/status-tiles.tsx",
+    "src/routes/_app/admin.backups.tsx"
+   ]
+  },
+  {
+   "key": "Backups can’t run yet: Kept’s worker has no database owner login.",
+   "msgid": "Backups can’t run yet: Kept’s worker has no database owner login.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Backups need a password: no password, no backup.",
+   "msgid": "Backups need a password: no password, no backup.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Backups should run every night. Check the runs in Backups, and that Kept's worker is running.",
+   "msgid": "Backups should run every night. Check the runs in Backups, and that Kept's worker is running.",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Before upgrade",
+   "msgid": "Before upgrade",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "Bucket",
+   "msgid": "Bucket",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Can't check this build",
+   "msgid": "Can't check this build",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Change the locked settings in the server's configuration (<0>{0}</0>) and restart Kept.",
+   "msgid": "Change the locked settings in the server's configuration (<0>{0}</0>) and restart Kept.",
+   "notes": [
+    "placeholder {0}: lockedVars.join(', ')"
+   ],
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Check this.",
+   "msgid": "Check this.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Checked {checkedAt}",
+   "msgid": "Checked {checkedAt}",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Checked for new versions",
+   "msgid": "Checked for new versions",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Choose where backups go and set their password first.",
+   "msgid": "Choose where backups go and set their password first.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't reach GitHub",
+   "msgid": "Couldn't reach GitHub",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't reach it",
+   "msgid": "Couldn't reach it",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "Couldn't reach the backup storage. The next run tries again tonight.",
+   "msgid": "Couldn't reach the backup storage. The next run tries again tonight.",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "Couldn't read the answer",
+   "msgid": "Couldn't read the answer",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Create one now, or the first backup creates it.",
+   "msgid": "Create one now, or the first backup creates it.",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "Create the repository",
+   "msgid": "Create the repository",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Daily",
+   "msgid": "Daily",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Data",
+   "msgid": "Data",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Database at migration <0>{migration}</0>",
+   "msgid": "Database at migration <0>{migration}</0>",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Directory",
+   "msgid": "Directory",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Disk",
+   "msgid": "Disk",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Download recovery kit",
+   "msgid": "Download recovery kit",
+   "files": [
+    "src/components/ops/kit-download.tsx"
+   ]
+  },
+  {
+   "key": "Download the recovery kit",
+   "msgid": "Download the recovery kit",
+   "files": [
+    "src/components/ops/kit-download.tsx"
+   ]
+  },
+  {
+   "key": "Download the recovery kit first.",
+   "msgid": "Download the recovery kit first.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Each night's backup, and every Run now, shows here.",
+   "msgid": "Each night's backup, and every Run now, shows here.",
+   "files": [
+    "src/components/ops/backup-runs.tsx"
+   ]
+  },
+  {
+   "key": "Empty for AWS. B2 and R2 through their S3 endpoints.",
+   "msgid": "Empty for AWS. B2 and R2 through their S3 endpoints.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Endpoint",
+   "msgid": "Endpoint",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Every night at (UTC)",
+   "msgid": "Every night at (UTC)",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Every week, Kept checks that every snapshot can be read.",
+   "msgid": "Every week, Kept checks that every snapshot can be read.",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Everything needed to bring Kept back on a new server: the secret keys, the backup's location, its password and storage keys, and the restore steps.",
+   "msgid": "Everything needed to bring Kept back on a new server: the secret keys, the backup's location, its password and storage keys, and the restore steps.",
+   "files": [
+    "src/components/ops/kit-download.tsx"
+   ]
+  },
+  {
+   "key": "Failed jobs",
+   "msgid": "Failed jobs",
+   "files": [
+    "src/components/ops/status-tiles.tsx",
+    "src/routes/_app/admin.tsx"
+   ]
+  },
+  {
+   "key": "File bucket versioning",
+   "msgid": "File bucket versioning",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Folder on the server",
+   "msgid": "Folder on the server",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Format",
+   "msgid": "Format",
+   "files": [
+    "src/components/ops/kit-download.tsx"
+   ]
+  },
+  {
+   "key": "From the repository, {cached}",
+   "msgid": "From the repository, {cached}",
+   "files": [
+    "src/components/ops/snapshots-list.tsx"
+   ]
+  },
+  {
+   "key": "GitHub shows no published release for this server's source repository. It may be private, or have none yet.",
+   "msgid": "GitHub shows no published release for this server's source repository. It may be private, or have none yet.",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "GitHub's answer wasn't what Kept expected. Kept asks again tomorrow.",
+   "msgid": "GitHub's answer wasn't what Kept expected. Kept asks again tomorrow.",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "GitHub's limit reached",
+   "msgid": "GitHub's limit reached",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Home Assistant backs up Kept",
+   "msgid": "Home Assistant backs up Kept",
+   "files": [
+    "src/components/ops/status-tiles.tsx",
+    "src/routes/_app/admin.backups.tsx"
+   ]
+  },
+  {
+   "key": "Home Assistant backs up Kept here: take or schedule backups in Home Assistant.",
+   "msgid": "Home Assistant backs up Kept here: take or schedule backups in Home Assistant.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Host key",
+   "msgid": "Host key",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "If that disk fails, the backups go with it. Point the backup at another disk.",
+   "msgid": "If that disk fails, the backups go with it. Point the backup at another disk.",
+   "files": [
+    "src/components/ops/status-tiles.tsx",
+    "src/routes/_app/admin.backups.tsx"
+   ]
+  },
+  {
+   "key": "Keep it off this server",
+   "msgid": "Keep it off this server",
+   "files": [
+    "src/components/ops/kit-download.tsx"
+   ]
+  },
+  {
+   "key": "Keep the saved one",
+   "msgid": "Keep the saved one",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Kept {v} is available",
+   "msgid": "Kept {v} is available",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Kept <0>{version}</0> is available",
+   "msgid": "Kept <0>{version}</0> is available",
+   "files": [
+    "src/components/ops/update-line.tsx"
+   ]
+  },
+  {
+   "key": "Kept allows one release back. Upgrade again when the problem that made you roll back is fixed.",
+   "msgid": "Kept allows one release back. Upgrade again when the problem that made you roll back is fixed.",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Kept checks it with each backup.",
+   "msgid": "Kept checks it with each backup.",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Kept got no answer from the backup storage. Check the address, the credentials and the network.",
+   "msgid": "Kept got no answer from the backup storage. Check the address, the credentials and the network.",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "Kept warns at {warnAt}%.",
+   "msgid": "Kept warns at {warnAt}%.",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Last checked {checked}",
+   "msgid": "Last checked {checked}",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Last drill {lastDrill}",
+   "msgid": "Last drill {lastDrill}",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Last good backup {lastGood}",
+   "msgid": "Last good backup {lastGood}",
+   "files": [
+    "src/components/ops/status-tiles.tsx",
+    "src/routes/_app/admin.backups.tsx"
+   ]
+  },
+  {
+   "key": "Loading snapshots",
+   "msgid": "Loading snapshots",
+   "files": [
+    "src/components/ops/snapshots-list.tsx"
+   ]
+  },
+  {
+   "key": "Locked",
+   "msgid": "Locked",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "Monthly",
+   "msgid": "Monthly",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Nightly",
+   "msgid": "Nightly",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "No backup configured",
+   "msgid": "No backup configured",
+   "files": [
+    "src/components/ops/status-tiles.tsx",
+    "src/routes/_app/admin.backups.tsx"
+   ]
+  },
+  {
+   "key": "No backups yet",
+   "msgid": "No backups yet",
+   "files": [
+    "src/components/ops/backup-runs.tsx"
+   ]
+  },
+  {
+   "key": "No drill yet",
+   "msgid": "No drill yet",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "No good backup yet",
+   "msgid": "No good backup yet",
+   "files": [
+    "src/components/ops/status-tiles.tsx",
+    "src/routes/_app/admin.backups.tsx"
+   ]
+  },
+  {
+   "key": "No password on your account? Leave this empty: a sign-in in the last ten minutes is enough.",
+   "msgid": "No password on your account? Leave this empty: a sign-in in the last ten minutes is enough.",
+   "files": [
+    "src/components/ops/reauth-sheet.tsx"
+   ]
+  },
+  {
+   "key": "No releases found",
+   "msgid": "No releases found",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "No repository there yet",
+   "msgid": "No repository there yet",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "No snapshot was taken before the upgrade. The next good backup clears this.",
+   "msgid": "No snapshot was taken before the upgrade. The next good backup clears this.",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "No snapshots yet. The first backup makes one.",
+   "msgid": "No snapshots yet. The first backup makes one.",
+   "files": [
+    "src/components/ops/snapshots-list.tsx"
+   ]
+  },
+  {
+   "key": "None in the last day",
+   "msgid": "None in the last day",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Not checked yet",
+   "msgid": "Not checked yet",
+   "files": [
+    "src/components/ops/status-tiles.tsx",
+    "src/routes/_app/admin.status.tsx"
+   ]
+  },
+  {
+   "key": "Not known yet",
+   "msgid": "Not known yet",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Not made by Kept",
+   "msgid": "Not made by Kept",
+   "files": [
+    "src/components/ops/snapshots-list.tsx"
+   ]
+  },
+  {
+   "key": "Not measured yet",
+   "msgid": "Not measured yet",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Nothing on this server is backed up. Choose where backups go (another disk, an S3 bucket or an SFTP server) and a password in Backups.",
+   "msgid": "Nothing on this server is backed up. Choose where backups go (another disk, an S3 bucket or an SFTP server) and a password in Backups.",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Once a month, restore into a scratch database and compare: <0>{command}</0>",
+   "msgid": "Once a month, restore into a scratch database and compare: <0>{command}</0>",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Open Backups",
+   "msgid": "Open Backups",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Opened the repository with the saved password just now.",
+   "msgid": "Opened the repository with the saved password just now.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Path-style addresses (most self-hosted stores need this)",
+   "msgid": "Path-style addresses (most self-hosted stores need this)",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Print it or store it in a password manager. Anyone with it can read your backups.",
+   "msgid": "Print it or store it in a password manager. Anyone with it can read your backups.",
+   "files": [
+    "src/components/ops/kit-download.tsx"
+   ]
+  },
+  {
+   "key": "Printable page",
+   "msgid": "Printable page",
+   "files": [
+    "src/components/ops/kit-download.tsx"
+   ]
+  },
+  {
+   "key": "Private key",
+   "msgid": "Private key",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Reached",
+   "msgid": "Reached",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Recovery kit downloaded. Keep it off this server.",
+   "msgid": "Recovery kit downloaded. Keep it off this server.",
+   "files": [
+    "src/components/ops/kit-download.tsx"
+   ]
+  },
+  {
+   "key": "Release",
+   "msgid": "Release",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Replace",
+   "msgid": "Replace",
+   "files": [
+    "src/components/ops/backup-target-form.tsx",
+    "src/components/things/purchase-sheet.tsx",
+    "src/components/things/secrets.tsx"
+   ]
+  },
+  {
+   "key": "Repository check",
+   "msgid": "Repository check",
+   "files": [
+    "src/components/ops/ops-words.ts",
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Restore drill",
+   "msgid": "Restore drill",
+   "files": [
+    "src/components/ops/ops-words.ts",
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Restoring is a command, not a button: <0>{command}</0> (the backup runbook has the steps).",
+   "msgid": "Restoring is a command, not a button: <0>{command}</0> (the backup runbook has the steps).",
+   "files": [
+    "src/components/ops/snapshots-list.tsx"
+   ]
+  },
+  {
+   "key": "Revision <0>{revision}</0>",
+   "msgid": "Revision <0>{revision}</0>",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Run now",
+   "msgid": "Run now",
+   "files": [
+    "src/components/ops/backup-target-form.tsx",
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "Running",
+   "msgid": "Running",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "Running an older release on a database from <0>{newer}</0>",
+   "msgid": "Running an older release on a database from <0>{newer}</0>",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "S3-compatible",
+   "msgid": "S3-compatible",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Saved, never shown again",
+   "msgid": "Saved, never shown again",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Search by error or target",
+   "msgid": "Search by error or target",
+   "files": [
+    "src/components/ops/backup-runs.tsx"
+   ]
+  },
+  {
+   "key": "Search runs",
+   "msgid": "Search runs",
+   "files": [
+    "src/components/ops/backup-runs.tsx"
+   ]
+  },
+  {
+   "key": "Secret access key",
+   "msgid": "Secret access key",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Set",
+   "msgid": "Set",
+   "files": [
+    "src/components/ops/backup-target-form.tsx",
+    "src/components/sheet/bulk.tsx"
+   ]
+  },
+  {
+   "key": "Set by the server's environment",
+   "msgid": "Set by the server's environment",
+   "files": [
+    "src/components/ops/backup-target-form.tsx",
+    "src/routes/_app/admin.backups.tsx"
+   ]
+  },
+  {
+   "key": "Set up backups",
+   "msgid": "Set up backups",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Set, and in the recovery kit",
+   "msgid": "Set, and in the recovery kit",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Settings → System → Backups",
+   "msgid": "Settings → System → Backups",
+   "files": [
+    "src/components/ops/home-assistant-backups.tsx"
+   ]
+  },
+  {
+   "key": "SFTP",
+   "msgid": "SFTP",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Sign in again",
+   "msgid": "Sign in again",
+   "files": [
+    "src/components/ops/reauth-sheet.tsx",
+    "src/components/sign-in-methods.tsx",
+    "src/components/sign-in-security.household.tsx",
+    "src/routes/_app/settings.two-factor.tsx"
+   ]
+  },
+  {
+   "key": "Snapshots",
+   "msgid": "Snapshots",
+   "files": [
+    "src/components/ops/snapshots-list.tsx"
+   ]
+  },
+  {
+   "key": "Snapshots taken before an upgrade: the last {preUpgrade} are kept.",
+   "msgid": "Snapshots taken before an upgrade: the last {preUpgrade} are kept.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Some files are missing from the file storage, so no backup holds them. The server's log names them.",
+   "msgid": "Some files are missing from the file storage, so no backup holds them. The server's log names them.",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "Some files couldn't be read. The rest are in the snapshot.",
+   "msgid": "Some files couldn't be read. The rest are in the snapshot.",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "Some files don't match their checksums. They were backed up as they are.",
+   "msgid": "Some files don't match their checksums. They were backed up as they are.",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "Some locations were left out of the readable copy. The database and files are in the snapshot.",
+   "msgid": "Some locations were left out of the readable copy. The database and files are in the snapshot.",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "Take or schedule them in Home Assistant → {place}.",
+   "msgid": "Take or schedule them in Home Assistant → {place}.",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Target",
+   "msgid": "Target",
+   "files": [
+    "src/components/ops/backup-target-form.tsx",
+    "src/components/scan/session/session-screen.tsx"
+   ]
+  },
+  {
+   "key": "Text file",
+   "msgid": "Text file",
+   "files": [
+    "src/components/ops/kit-download.tsx"
+   ]
+  },
+  {
+   "key": "The backup failed. The server's log has the details.",
+   "msgid": "The backup failed. The server's log has the details.",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "The backup stopped before it finished: the server restarted or ran out of memory. The next backup runs as usual.",
+   "msgid": "The backup stopped before it finished: the server restarted or ran out of memory. The next backup runs as usual.",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "The backup tool couldn't open the repository. Test says why.",
+   "msgid": "The backup tool couldn't open the repository. Test says why.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "The backup tool failed. The server's log has the details.",
+   "msgid": "The backup tool failed. The server's log has the details.",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "The bucket keeps earlier versions of every file.",
+   "msgid": "The bucket keeps earlier versions of every file.",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "The database dump failed. The server's log has the details.",
+   "msgid": "The database dump failed. The server's log has the details.",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "The database dump tool doesn't match the database's version. Use Kept's own image.",
+   "msgid": "The database dump tool doesn't match the database's version. Use Kept's own image.",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "The dump was much smaller than the last good one. Older snapshots were kept.",
+   "msgid": "The dump was much smaller than the last good one. Older snapshots were kept.",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "The last check got no answer. Kept asks again tomorrow.",
+   "msgid": "The last check got no answer. Kept asks again tomorrow.",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "The repository is locked by another run. If none is running, {unlock} removes the lock.",
+   "msgid": "The repository is locked by another run. If none is running, {unlock} removes the lock.",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "The repository there was made with another password. Enter that one, or choose an empty folder.",
+   "msgid": "The repository there was made with another password. Enter that one, or choose an empty folder.",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "The repository was made with another password. Set that one in Backups.",
+   "msgid": "The repository was made with another password. Set that one in Backups.",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "The server's environment sets that, so it can't be changed here.",
+   "msgid": "The server's environment sets that, so it can't be changed here.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "The server's own key, as ssh-keyscan prints it without the host name. Kept connects to no other.",
+   "msgid": "The server's own key, as ssh-keyscan prints it without the host name. Kept connects to no other.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "The snapshot was taken, but something needs a look. The server's log has the details.",
+   "msgid": "The snapshot was taken, but something needs a look. The server's log has the details.",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "There is no good backup yet",
+   "msgid": "There is no good backup yet",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "There is no repository at the target yet. Test creates one.",
+   "msgid": "There is no repository at the target yet. Test creates one.",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "They need a decision: retry or discard.",
+   "msgid": "They need a decision: retry or discard.",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "This needs a secure (HTTPS) connection to Kept.",
+   "msgid": "This needs a secure (HTTPS) connection to Kept.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx",
+    "src/components/page.tsx"
+   ]
+  },
+  {
+   "key": "This page is on plain HTTP",
+   "msgid": "This page is on plain HTTP",
+   "files": [
+    "src/components/ops/backup-target-form.tsx",
+    "src/routes/_app/admin.backups.tsx",
+    "src/routes/_app/admin.tsx"
+   ]
+  },
+  {
+   "key": "This server runs <0>{current}</0>. Upgrading is the release notes' steps; Kept never updates itself.",
+   "msgid": "This server runs <0>{current}</0>. Upgrading is the release notes' steps; Kept never updates itself.",
+   "files": [
+    "src/components/ops/update-line.tsx"
+   ]
+  },
+  {
+   "key": "This server's source code address isn't a GitHub repository, so Kept doesn't ask.",
+   "msgid": "This server's source code address isn't a GitHub repository, so Kept doesn't ask.",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Too many requests came from this server's address. Kept asks again tomorrow.",
+   "msgid": "Too many requests came from this server's address. Kept asks again tomorrow.",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Up to date",
+   "msgid": "Up to date",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Updates",
+   "msgid": "Updates",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Upgraded from <0>{from}</0> to <1>{to}</1> without a backup",
+   "msgid": "Upgraded from <0>{from}</0> to <1>{to}</1> without a backup",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Use a backup password of at least 12 characters. A few words are easiest.",
+   "msgid": "Use a backup password of at least 12 characters. A few words are easiest.",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "User",
+   "msgid": "User",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Weekly",
+   "msgid": "Weekly",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "What's new",
+   "msgid": "What's new",
+   "files": [
+    "src/components/ops/update-line.tsx",
+    "src/routes/_app/help.tsx"
+   ]
+  },
+  {
+   "key": "When, and what is kept",
+   "msgid": "When, and what is kept",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "Where backups go",
+   "msgid": "Where backups go",
+   "files": [
+    "src/components/ops/backup-target-form.tsx"
+   ]
+  },
+  {
+   "key": "With S3 file storage, a deleted or overwritten file can only come back if the bucket keeps versions. Turn versioning on in the bucket's settings.",
+   "msgid": "With S3 file storage, a deleted or overwritten file can only come back if the bucket keeps versions. Turn versioning on in the bucket's settings.",
+   "files": [
+    "src/components/ops/status-tiles.tsx"
+   ]
+  },
+  {
+   "key": "Wrong password",
+   "msgid": "Wrong password",
+   "files": [
+    "src/components/ops/ops-words.ts"
+   ]
+  },
+  {
+   "key": "Your account has no password, and you signed in over ten minutes ago. Sign in again, then come back here.",
+   "msgid": "Your account has no password, and you signed in over ten minutes ago. Sign in again, then come back here.",
+   "files": [
+    "src/components/ops/reauth-sheet.tsx",
+    "src/routes/_app/settings.two-factor.tsx"
+   ]
+  },
+  {
+   "key": "{0, plural, =0 {Link} one {Link # document} other {Link # documents}}",
+   "msgid": "{0, plural, =0 {Link} one {Link # document} other {Link # documents}}",
+   "notes": [
+    "placeholder {0}: picked.size"
+   ],
+   "files": [
+    "src/components/paperless/picker.tsx"
+   ],
+   "ukStructure": "{0, plural, =0 {Прив’язати} one {Прив’язати # документ} few {Прив’язати # документи} many {Прив’язати # документів} other {Прив’язати # документи}}"
+  },
+  {
+   "key": "{0, plural, one {# linked document} other {# linked documents}}",
+   "msgid": "{0, plural, one {# linked document} other {# linked documents}}",
+   "notes": [
+    "placeholder {0}: c.links"
+   ],
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ],
+   "ukStructure": "{0, plural, one {# пов’язаний документ} few {# пов’язані документи} many {# пов’язаних документів} other {# пов’язані документи}}"
+  },
+  {
+   "key": "API token",
+   "msgid": "API token",
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Change the connection",
+   "msgid": "Change the connection",
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Connect Paperless-ngx",
+   "msgid": "Connect Paperless-ngx",
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Connected by {0}, changed {1}",
+   "msgid": "Connected by {0}, changed {1}",
+   "notes": [
+    "placeholder {0}: c.createdBy.displayName",
+    "placeholder {1}: fmt.relative(c.updatedAt)"
+   ],
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Copied into Kept",
+   "msgid": "Copied into Kept",
+   "files": [
+    "src/components/paperless/documents.tsx"
+   ]
+  },
+  {
+   "key": "Copy into Kept",
+   "msgid": "Copy into Kept",
+   "files": [
+    "src/components/paperless/documents.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't change its kind",
+   "msgid": "Couldn't change its kind",
+   "files": [
+    "src/components/paperless/documents.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't copy it",
+   "msgid": "Couldn't copy it",
+   "files": [
+    "src/components/paperless/documents.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't link them",
+   "msgid": "Couldn't link them",
+   "files": [
+    "src/components/paperless/picker.tsx",
+    "src/components/things/links.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't unlink it",
+   "msgid": "Couldn't unlink it",
+   "files": [
+    "src/components/paperless/documents.tsx"
+   ]
+  },
+  {
+   "key": "Disconnect",
+   "msgid": "Disconnect",
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Disconnect Paperless?",
+   "msgid": "Disconnect Paperless?",
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "In Paperless, open My Profile and press the circular arrow by the API token. Kept sees what that user sees.",
+   "msgid": "In Paperless, open My Profile and press the circular arrow by the API token. Kept sees what that user sees.",
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "It comes off {name}. Paperless keeps it, and the copy in Kept stays.",
+   "msgid": "It comes off {name}. Paperless keeps it, and the copy in Kept stays.",
+   "files": [
+    "src/components/paperless/documents.tsx"
+   ]
+  },
+  {
+   "key": "It comes off {name}. Paperless keeps it.",
+   "msgid": "It comes off {name}. Paperless keeps it.",
+   "files": [
+    "src/components/paperless/documents.tsx"
+   ]
+  },
+  {
+   "key": "Kept accepts http only for an address on your own network, and only when an instance admin allows private addresses. The token travels unencrypted there.",
+   "msgid": "Kept accepts http only for an address on your own network, and only when an instance admin allows private addresses. The token travels unencrypted there.",
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Kept couldn't reach Paperless at that address.",
+   "msgid": "Kept couldn't reach Paperless at that address.",
+   "files": [
+    "src/components/paperless/words.ts"
+   ]
+  },
+  {
+   "key": "Kept needs Paperless-ngx 2.16 or later.",
+   "msgid": "Kept needs Paperless-ngx 2.16 or later.",
+   "files": [
+    "src/components/paperless/words.ts"
+   ]
+  },
+  {
+   "key": "Kind of {title}",
+   "msgid": "Kind of {title}",
+   "files": [
+    "src/components/paperless/documents.tsx"
+   ]
+  },
+  {
+   "key": "Link from Paperless",
+   "msgid": "Link from Paperless",
+   "files": [
+    "src/components/paperless/documents.tsx"
+   ]
+  },
+  {
+   "key": "Link from Paperless to {name}",
+   "msgid": "Link from Paperless to {name}",
+   "files": [
+    "src/components/paperless/picker.tsx"
+   ]
+  },
+  {
+   "key": "Linked",
+   "msgid": "Linked",
+   "files": [
+    "src/components/paperless/picker.tsx",
+    "src/components/sign-in-methods.tsx",
+    "src/components/things/links.tsx"
+   ]
+  },
+  {
+   "key": "Linked {n} from Paperless",
+   "msgid": "Linked {n} from Paperless",
+   "files": [
+    "src/components/paperless/picker.tsx"
+   ]
+  },
+  {
+   "key": "Members can no longer link its documents.",
+   "msgid": "Members can no longer link its documents.",
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Members can then link a thing or a place to its receipts, manuals and warranty cards in Paperless, without uploading them twice. Kept stores the document's number and title, not the file, unless someone copies it into Kept.",
+   "msgid": "Members can then link a thing or a place to its receipts, manuals and warranty cards in Paperless, without uploading them twice. Kept stores the document's number and title, not the file, unless someone copies it into Kept.",
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "No documents found",
+   "msgid": "No documents found",
+   "files": [
+    "src/components/paperless/picker.tsx"
+   ]
+  },
+  {
+   "key": "Not encrypted",
+   "msgid": "Not encrypted",
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Open in Paperless",
+   "msgid": "Open in Paperless",
+   "files": [
+    "src/components/paperless/documents.tsx"
+   ]
+  },
+  {
+   "key": "Page {page} of {pages}",
+   "msgid": "Page {page} of {pages}",
+   "files": [
+    "src/components/paperless/picker.tsx"
+   ]
+  },
+  {
+   "key": "Paperless address",
+   "msgid": "Paperless address",
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Paperless answers: version {0}",
+   "msgid": "Paperless answers: version {0}",
+   "notes": [
+    "placeholder {0}: version ?? '?'"
+   ],
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Paperless can't be reached",
+   "msgid": "Paperless can't be reached",
+   "files": [
+    "src/components/paperless/documents.tsx",
+    "src/components/paperless/picker.tsx"
+   ]
+  },
+  {
+   "key": "Paperless connected: version {0}",
+   "msgid": "Paperless connected: version {0}",
+   "notes": [
+    "placeholder {0}: saved.version ?? '?'"
+   ],
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Paperless couldn't answer.",
+   "msgid": "Paperless couldn't answer.",
+   "files": [
+    "src/components/paperless/connection-settings.tsx",
+    "src/components/paperless/words.ts"
+   ]
+  },
+  {
+   "key": "Paperless didn't answer within 10 seconds.",
+   "msgid": "Paperless didn't answer within 10 seconds.",
+   "files": [
+    "src/components/paperless/words.ts"
+   ]
+  },
+  {
+   "key": "Paperless documents",
+   "msgid": "Paperless documents",
+   "files": [
+    "src/components/paperless/picker.tsx"
+   ]
+  },
+  {
+   "key": "Paperless no longer has this document, or the token's user can't see it.",
+   "msgid": "Paperless no longer has this document, or the token's user can't see it.",
+   "files": [
+    "src/components/paperless/words.ts"
+   ]
+  },
+  {
+   "key": "Paperless refused the token.",
+   "msgid": "Paperless refused the token.",
+   "files": [
+    "src/components/paperless/words.ts"
+   ]
+  },
+  {
+   "key": "Paperless saved",
+   "msgid": "Paperless saved",
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Paperless-ngx",
+   "msgid": "Paperless-ngx",
+   "files": [
+    "src/components/paperless/connection-settings.tsx",
+    "src/routes/_app/settings.location.$id.paperless.tsx"
+   ]
+  },
+  {
+   "key": "Plain http",
+   "msgid": "Plain http",
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "Search Paperless",
+   "msgid": "Search Paperless",
+   "files": [
+    "src/components/paperless/picker.tsx"
+   ]
+  },
+  {
+   "key": "Searching Paperless",
+   "msgid": "Searching Paperless",
+   "files": [
+    "src/components/paperless/picker.tsx"
+   ]
+  },
+  {
+   "key": "That address answered with a redirect. Use the address it leads to.",
+   "msgid": "That address answered with a redirect. Use the address it leads to.",
+   "files": [
+    "src/components/paperless/words.ts"
+   ]
+  },
+  {
+   "key": "That address doesn't answer like Paperless-ngx.",
+   "msgid": "That address doesn't answer like Paperless-ngx.",
+   "files": [
+    "src/components/paperless/words.ts"
+   ]
+  },
+  {
+   "key": "That document is larger than Kept takes.",
+   "msgid": "That document is larger than Kept takes.",
+   "files": [
+    "src/components/paperless/words.ts"
+   ]
+  },
+  {
+   "key": "The {links} links to its documents go too. Documents copied into Kept stay.",
+   "msgid": "The {links} links to its documents go too. Documents copied into Kept stay.",
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "The address you open Paperless at, for example https://paperless.example.com.",
+   "msgid": "The address you open Paperless at, for example https://paperless.example.com.",
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "The titles below are as Kept last saw them.",
+   "msgid": "The titles below are as Kept last saw them.",
+   "files": [
+    "src/components/paperless/documents.tsx"
+   ]
+  },
+  {
+   "key": "This address is plain http, so the token travels unencrypted on your network. Use https if Paperless has it.",
+   "msgid": "This address is plain http, so the token travels unencrypted on your network. Use https if Paperless has it.",
+   "files": [
+    "src/components/paperless/connection-settings.tsx"
+   ]
+  },
+  {
+   "key": "This Paperless has no documents yet.",
+   "msgid": "This Paperless has no documents yet.",
+   "files": [
+    "src/components/paperless/picker.tsx"
+   ]
+  },
+  {
+   "key": "Try other words.",
+   "msgid": "Try other words.",
+   "files": [
+    "src/components/paperless/picker.tsx"
+   ]
+  },
+  {
+   "key": "Unlink",
+   "msgid": "Unlink",
+   "files": [
+    "src/components/paperless/documents.tsx",
+    "src/components/sign-in-methods.tsx"
+   ]
+  },
+  {
+   "key": "Unlink {0}",
+   "msgid": "Unlink {0}",
+   "notes": [
+    "placeholder {0}: l.title"
+   ],
+   "files": [
+    "src/components/paperless/documents.tsx"
+   ]
+  }
+ ]
+}

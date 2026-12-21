@@ -1,0 +1,745 @@
+{
+ "batch": "27",
+ "areas": [
+  "src/routes/_app",
+  "src/routes/_print",
+  "src/routes/auth",
+  "src/routes/oauth",
+  "src/routes/signin",
+  "src/try"
+ ],
+ "messages": [
+  {
+   "key": "Who can see this location, and what each person can do",
+   "msgid": "Who can see this location, and what each person can do",
+   "files": [
+    "src/routes/_app/loc.$id.tsx"
+   ]
+  },
+  {
+   "key": "Whole locations",
+   "msgid": "Whole locations",
+   "files": [
+    "src/routes/_app/paperwork.tsx"
+   ]
+  },
+  {
+   "key": "You lose this admin area straight away. Your own locations and things stay. Another admin can make you one again.",
+   "msgid": "You lose this admin area straight away. Your own locations and things stay. Another admin can make you one again.",
+   "files": [
+    "src/routes/_app/admin.admins.tsx"
+   ]
+  },
+  {
+   "key": "Your access ends {until}",
+   "msgid": "Your access ends {until}",
+   "files": [
+    "src/routes/_app/loc.$id.tsx"
+   ]
+  },
+  {
+   "key": "Your data",
+   "msgid": "Your data",
+   "files": [
+    "src/routes/_app/settings.index.tsx"
+   ]
+  },
+  {
+   "key": "{count, plural, one {# blank label} other {# blank labels}}",
+   "msgid": "{count, plural, one {# blank label} other {# blank labels}}",
+   "files": [
+    "src/routes/_print/labels.$batchId.tsx"
+   ],
+   "ukStructure": "{count, plural, one {# порожня етикетка} few {# порожні етикетки} many {# порожніх етикеток} other {# порожні етикетки}}"
+  },
+  {
+   "key": "{count, plural, one {# label} other {# labels}}",
+   "msgid": "{count, plural, one {# label} other {# labels}}",
+   "files": [
+    "src/routes/_print/labels.$batchId.tsx"
+   ],
+   "ukStructure": "{count, plural, one {# етикетка} few {# етикетки} many {# етикеток} other {# етикетки}}"
+  },
+  {
+   "key": "Back to labels",
+   "msgid": "Back to labels",
+   "files": [
+    "src/routes/_print/labels.$batchId.tsx"
+   ]
+  },
+  {
+   "key": "Back to sheets and printers",
+   "msgid": "Back to sheets and printers",
+   "files": [
+    "src/routes/_print/label-test.tsx"
+   ]
+  },
+  {
+   "key": "Couldn't share the label images. Try again.",
+   "msgid": "Couldn't share the label images. Try again.",
+   "files": [
+    "src/routes/_print/labels.$batchId.tsx"
+   ]
+  },
+  {
+   "key": "In the print dialog choose your label printer and this label size.",
+   "msgid": "In the print dialog choose your label printer and this label size.",
+   "files": [
+    "src/routes/_print/labels.$batchId.tsx"
+   ]
+  },
+  {
+   "key": "Kept labels",
+   "msgid": "Kept labels",
+   "files": [
+    "src/routes/_print/labels.$batchId.tsx"
+   ]
+  },
+  {
+   "key": "Print it on plain paper at scale 100%, hold it against the label sheet in front of a light, and see how far the crosshairs sit from the middle of the labels. Enter that in the printer's correction, then print the test page again.",
+   "msgid": "Print it on plain paper at scale 100%, hold it against the label sheet in front of a light, and see how far the crosshairs sit from the middle of the labels. Enter that in the printer's correction, then print the test page again.",
+   "files": [
+    "src/routes/_print/label-test.tsx"
+   ]
+  },
+  {
+   "key": "Printed on {printedOn}. Reprinting prints the same codes.",
+   "msgid": "Printed on {printedOn}. Reprinting prints the same codes.",
+   "files": [
+    "src/routes/_print/labels.$batchId.tsx"
+   ]
+  },
+  {
+   "key": "Saved the label images",
+   "msgid": "Saved the label images",
+   "files": [
+    "src/routes/_print/labels.$batchId.tsx"
+   ]
+  },
+  {
+   "key": "Share as images",
+   "msgid": "Share as images",
+   "files": [
+    "src/routes/_print/labels.$batchId.tsx"
+   ]
+  },
+  {
+   "key": "The page is already {stockTitle} with no margins: keep the print dialog's defaults and scale 100%, so each label lands in its cell.",
+   "msgid": "The page is already {stockTitle} with no margins: keep the print dialog's defaults and scale 100%, so each label lands in its cell.",
+   "files": [
+    "src/routes/_print/labels.$batchId.tsx"
+   ]
+  },
+  {
+   "key": "The sheet this batch was made for was deleted. It prints on {stockTitle} instead.",
+   "msgid": "The sheet this batch was made for was deleted. It prints on {stockTitle} instead.",
+   "files": [
+    "src/routes/_print/labels.$batchId.tsx"
+   ]
+  },
+  {
+   "key": "At least 8 characters.",
+   "msgid": "At least 8 characters.",
+   "files": [
+    "src/routes/auth/reset.tsx",
+    "src/routes/invite.tsx",
+    "src/routes/setup.tsx",
+    "src/routes/signin/code.tsx"
+   ]
+  },
+  {
+   "key": "At least 8 characters. A few unrelated words is easy to remember.",
+   "msgid": "At least 8 characters. A few unrelated words is easy to remember.",
+   "files": [
+    "src/routes/auth/reset.tsx",
+    "src/routes/setup.tsx",
+    "src/routes/signin/code.tsx"
+   ]
+  },
+  {
+   "key": "Choose a new password",
+   "msgid": "Choose a new password",
+   "files": [
+    "src/routes/auth/reset.tsx"
+   ]
+  },
+  {
+   "key": "Confirm the email change",
+   "msgid": "Confirm the email change",
+   "files": [
+    "src/routes/auth/email-change.tsx"
+   ]
+  },
+  {
+   "key": "Email-change links work once, for an hour. <0>Start again from Settings</0>.",
+   "msgid": "Email-change links work once, for an hour. <0>Start again from Settings</0>.",
+   "files": [
+    "src/routes/auth/email-change.tsx"
+   ]
+  },
+  {
+   "key": "Go to Settings",
+   "msgid": "Go to Settings",
+   "files": [
+    "src/routes/auth/email-change.tsx"
+   ]
+  },
+  {
+   "key": "Go to sign in",
+   "msgid": "Go to sign in",
+   "files": [
+    "src/routes/auth/confirm.tsx",
+    "src/routes/auth/reset.tsx"
+   ]
+  },
+  {
+   "key": "New password",
+   "msgid": "New password",
+   "files": [
+    "src/routes/auth/reset.tsx",
+    "src/routes/signin/code.tsx"
+   ]
+  },
+  {
+   "key": "Now check your new inbox",
+   "msgid": "Now check your new inbox",
+   "files": [
+    "src/routes/auth/email-change.tsx"
+   ]
+  },
+  {
+   "key": "Open Kept",
+   "msgid": "Open Kept",
+   "files": [
+    "src/routes/auth/email-change.tsx"
+   ]
+  },
+  {
+   "key": "Password changed",
+   "msgid": "Password changed",
+   "files": [
+    "src/routes/auth/reset.tsx"
+   ]
+  },
+  {
+   "key": "Reset links work once, for an hour. Ask for a new one on the sign-in page.",
+   "msgid": "Reset links work once, for an hour. Ask for a new one on the sign-in page.",
+   "files": [
+    "src/routes/auth/reset.tsx"
+   ]
+  },
+  {
+   "key": "Set password",
+   "msgid": "Set password",
+   "files": [
+    "src/routes/auth/reset.tsx"
+   ]
+  },
+  {
+   "key": "Setting it signs you out on every device.",
+   "msgid": "Setting it signs you out on every device.",
+   "files": [
+    "src/routes/auth/reset.tsx"
+   ]
+  },
+  {
+   "key": "Sign in to Kept",
+   "msgid": "Sign in to Kept",
+   "files": [
+    "src/routes/auth/confirm.tsx",
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "Sign in with the new address from now on. Every other device was signed out, and your old address was told about the change.",
+   "msgid": "Sign in with the new address from now on. Every other device was signed out, and your old address was told about the change.",
+   "files": [
+    "src/routes/auth/email-change.tsx"
+   ]
+  },
+  {
+   "key": "Sign-in links work once, for 15 minutes. <0>Ask for a new one</0>.",
+   "msgid": "Sign-in links work once, for 15 minutes. <0>Ask for a new one</0>.",
+   "files": [
+    "src/routes/auth/confirm.tsx"
+   ]
+  },
+  {
+   "key": "The email-change link is missing its code. Open it straight from the email, or start again from Settings.",
+   "msgid": "The email-change link is missing its code. Open it straight from the email, or start again from Settings.",
+   "files": [
+    "src/routes/auth/email-change.tsx"
+   ]
+  },
+  {
+   "key": "The reset link is missing its code. Open it straight from the email, or ask for a new one on the sign-in page.",
+   "msgid": "The reset link is missing its code. Open it straight from the email, or ask for a new one on the sign-in page.",
+   "files": [
+    "src/routes/auth/reset.tsx"
+   ]
+  },
+  {
+   "key": "The sign-in link is missing its code. Open it straight from the email, or ask for a new one.",
+   "msgid": "The sign-in link is missing its code. Open it straight from the email, or ask for a new one.",
+   "files": [
+    "src/routes/auth/confirm.tsx"
+   ]
+  },
+  {
+   "key": "This link is incomplete",
+   "msgid": "This link is incomplete",
+   "files": [
+    "src/routes/auth/confirm.tsx",
+    "src/routes/auth/email-change.tsx",
+    "src/routes/auth/reset.tsx"
+   ]
+  },
+  {
+   "key": "This link no longer works",
+   "msgid": "This link no longer works",
+   "files": [
+    "src/routes/auth/confirm.tsx",
+    "src/routes/auth/email-change.tsx",
+    "src/routes/auth/reset.tsx"
+   ]
+  },
+  {
+   "key": "You opened a link to change the email address you sign in with. Confirm it here.",
+   "msgid": "You opened a link to change the email address you sign in with. Confirm it here.",
+   "files": [
+    "src/routes/auth/email-change.tsx"
+   ]
+  },
+  {
+   "key": "You opened a sign-in link. Continue to sign in on this device.",
+   "msgid": "You opened a sign-in link. Continue to sign in on this device.",
+   "files": [
+    "src/routes/auth/confirm.tsx"
+   ]
+  },
+  {
+   "key": "Your current address confirmed the change. We sent a link to the new address: open it to finish. It works once, for an hour. Until then, you sign in with your current address.",
+   "msgid": "Your current address confirmed the change. We sent a link to the new address: open it to finish. It works once, for an hour. Until then, you sign in with your current address.",
+   "files": [
+    "src/routes/auth/email-change.tsx"
+   ]
+  },
+  {
+   "key": "Your email address changed",
+   "msgid": "Your email address changed",
+   "files": [
+    "src/routes/auth/email-change.tsx"
+   ]
+  },
+  {
+   "key": "Your new password works now. Every device that was signed in has been signed out.",
+   "msgid": "Your new password works now. Every device that was signed in has been signed out.",
+   "files": [
+    "src/routes/auth/reset.tsx"
+   ]
+  },
+  {
+   "key": "<0>{name}</0> wants to use your Kept",
+   "msgid": "<0>{name}</0> wants to use your Kept",
+   "files": [
+    "src/routes/oauth/consent.tsx"
+   ]
+  },
+  {
+   "key": "Deny",
+   "msgid": "Deny",
+   "files": [
+    "src/routes/oauth/consent.tsx"
+   ]
+  },
+  {
+   "key": "It stays signed in after you sign out of this browser; anything that signs out all your other devices makes it sign in again.",
+   "msgid": "It stays signed in after you sign out of this browser; anything that signs out all your other devices makes it sign in again.",
+   "files": [
+    "src/routes/oauth/consent.tsx"
+   ]
+  },
+  {
+   "key": "More than one location",
+   "msgid": "More than one location",
+   "files": [
+    "src/routes/oauth/consent.tsx"
+   ]
+  },
+  {
+   "key": "Pick only what it needs. You can disconnect it in Settings → Connections.",
+   "msgid": "Pick only what it needs. You can disconnect it in Settings → Connections.",
+   "files": [
+    "src/routes/oauth/consent.tsx"
+   ]
+  },
+  {
+   "key": "Read only for you",
+   "msgid": "Read only for you",
+   "files": [
+    "src/routes/oauth/consent.tsx"
+   ]
+  },
+  {
+   "key": "Read only: you can't change things in <0>{0}</0>, so neither can the app.",
+   "msgid": "Read only: you can't change things in <0>{0}</0>, so neither can the app.",
+   "notes": [
+    "placeholder {0}: names(readOnlyIn.map(label))"
+   ],
+   "files": [
+    "src/routes/oauth/consent.tsx"
+   ]
+  },
+  {
+   "key": "Start connecting again from the app.",
+   "msgid": "Start connecting again from the app.",
+   "files": [
+    "src/routes/oauth/consent.tsx"
+   ]
+  },
+  {
+   "key": "That's the name the app gives itself. Kept can't confirm who made it.",
+   "msgid": "That's the name the app gives itself. Kept can't confirm who made it.",
+   "files": [
+    "src/routes/oauth/consent.tsx"
+   ]
+  },
+  {
+   "key": "The app could move what it finds in one into another, so people in one could see what came from the other. Connect it to one location unless you mean that.",
+   "msgid": "The app could move what it finds in one into another, so people in one could see what came from the other. Connect it to one location unless you mean that.",
+   "files": [
+    "src/routes/oauth/consent.tsx"
+   ]
+  },
+  {
+   "key": "The app reads all of them together, and could repeat what it reads in one to someone who uses another. Connect it to one location unless you mean that.",
+   "msgid": "The app reads all of them together, and could repeat what it reads in one to someone who uses another. Connect it to one location unless you mean that.",
+   "files": [
+    "src/routes/oauth/consent.tsx"
+   ]
+  },
+  {
+   "key": "This request isn't valid any more",
+   "msgid": "This request isn't valid any more",
+   "files": [
+    "src/routes/oauth/consent.tsx"
+   ]
+  },
+  {
+   "key": "Back to sign in",
+   "msgid": "Back to sign in",
+   "files": [
+    "src/routes/signin/code.tsx"
+   ]
+  },
+  {
+   "key": "Backup code",
+   "msgid": "Backup code",
+   "files": [
+    "src/routes/signin/two-factor.tsx"
+   ]
+  },
+  {
+   "key": "Check your email",
+   "msgid": "Check your email",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "Confirm it's you",
+   "msgid": "Confirm it's you",
+   "files": [
+    "src/routes/signin/two-factor.tsx"
+   ]
+  },
+  {
+   "key": "Email or username",
+   "msgid": "Email or username",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "Enter a backup code.",
+   "msgid": "Enter a backup code.",
+   "files": [
+    "src/routes/signin/two-factor.tsx"
+   ]
+  },
+  {
+   "key": "Enter one of the backup codes you saved when you turned on two-factor.",
+   "msgid": "Enter one of the backup codes you saved when you turned on two-factor.",
+   "files": [
+    "src/routes/signin/two-factor.tsx"
+   ]
+  },
+  {
+   "key": "Enter the 6-digit code from your authenticator app.",
+   "msgid": "Enter the 6-digit code from your authenticator app.",
+   "files": [
+    "src/routes/signin/two-factor.tsx"
+   ]
+  },
+  {
+   "key": "Enter your email address to get a sign-in link.",
+   "msgid": "Enter your email address to get a sign-in link.",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "Enter your email address to reset your password.",
+   "msgid": "Enter your email address to reset your password.",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "Enter your email or username.",
+   "msgid": "Enter your email or username.",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "Enter your username.",
+   "msgid": "Enter your username.",
+   "files": [
+    "src/routes/signin/code.tsx"
+   ]
+  },
+  {
+   "key": "For an account someone made for you. Enter your username and the code they gave you, then choose your password. The code works once.",
+   "msgid": "For an account someone made for you. Enter your username and the code they gave you, then choose your password. The code works once.",
+   "files": [
+    "src/routes/signin/code.tsx"
+   ]
+  },
+  {
+   "key": "Forgot your password?",
+   "msgid": "Forgot your password?",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "I have a one-time code",
+   "msgid": "I have a one-time code",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "If <0>{to}</0> has an account here, a link to set a new password is on its way. It works once, for an hour.",
+   "msgid": "If <0>{to}</0> has an account here, a link to set a new password is on its way. It works once, for an hour.",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "If <0>{to}</0> has an account here, a sign-in link is on its way. It works once, for 15 minutes.",
+   "msgid": "If <0>{to}</0> has an account here, a sign-in link is on its way. It works once, for 15 minutes.",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "No account yet? Ask someone who uses this Kept to invite you. The invite link creates your account.",
+   "msgid": "No account yet? Ask someone who uses this Kept to invite you. The invite link creates your account.",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "Open the link on this device. Nothing arrived? Check spam, or ask your admin whether email is set up.",
+   "msgid": "Open the link on this device. Nothing arrived? Check spam, or ask your admin whether email is set up.",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "or",
+   "msgid": "or",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "Passkey sign-in was cancelled.",
+   "msgid": "Passkey sign-in was cancelled.",
+   "files": [
+    "src/routes/signin/index.tsx",
+    "src/routes/signin/two-factor.tsx"
+   ]
+  },
+  {
+   "key": "Passkeys work only at <0/>, because browsers tie a passkey to one address. Here, use your password or an email link.",
+   "msgid": "Passkeys work only at <0/>, because browsers tie a passkey to one address. Here, use your password or an email link.",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "Set password and sign in",
+   "msgid": "Set password and sign in",
+   "files": [
+    "src/routes/signin/code.tsx"
+   ]
+  },
+  {
+   "key": "Sign in",
+   "msgid": "Sign in",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "Sign in as someone else",
+   "msgid": "Sign in as someone else",
+   "files": [
+    "src/routes/signin/two-factor.tsx"
+   ]
+  },
+  {
+   "key": "Sign in with a one-time code",
+   "msgid": "Sign in with a one-time code",
+   "files": [
+    "src/routes/signin/code.tsx"
+   ]
+  },
+  {
+   "key": "Sign in with a passkey",
+   "msgid": "Sign in with a passkey",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "That backup code didn't work. Each one works only once.",
+   "msgid": "That backup code didn't work. Each one works only once.",
+   "files": [
+    "src/routes/signin/two-factor.tsx"
+   ]
+  },
+  {
+   "key": "That code didn't match. Try the newest one your app shows.",
+   "msgid": "That code didn't match. Try the newest one your app shows.",
+   "files": [
+    "src/routes/signin/two-factor.tsx"
+   ]
+  },
+  {
+   "key": "That email or username and password don't match.",
+   "msgid": "That email or username and password don't match.",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "That passkey couldn't confirm it's you. Use a code instead.",
+   "msgid": "That passkey couldn't confirm it's you. Use a code instead.",
+   "files": [
+    "src/routes/signin/two-factor.tsx"
+   ]
+  },
+  {
+   "key": "That passkey isn't one this account signs in with. A device's app lock can't sign you in. Sign in another way, then add a passkey in Settings → Sign-in and security.",
+   "msgid": "That passkey isn't one this account signs in with. A device's app lock can't sign you in. Sign in another way, then add a passkey in Settings → Sign-in and security.",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "That username and code don't match, or the code has expired. Ask for a new one.",
+   "msgid": "That username and code don't match, or the code has expired. Ask for a new one.",
+   "files": [
+    "src/routes/signin/code.tsx"
+   ]
+  },
+  {
+   "key": "The code is 8 characters.",
+   "msgid": "The code is 8 characters.",
+   "files": [
+    "src/routes/signin/code.tsx"
+   ]
+  },
+  {
+   "key": "The link opens at <0/> and signs you in there, not on this address. Can't reach it from here? Use your password.",
+   "msgid": "The link opens at <0/> and signs you in there, not on this address. Can't reach it from here? Use your password.",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "The link opens at <0/>. Set the new password there, then sign in here with it.",
+   "msgid": "The link opens at <0/>. Set the new password there, then sign in here with it.",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "This sign-in timed out. Start again from the sign-in page.",
+   "msgid": "This sign-in timed out. Start again from the sign-in page.",
+   "files": [
+    "src/routes/signin/two-factor.tsx"
+   ]
+  },
+  {
+   "key": "Too many attempts. Try again in {wait} seconds.",
+   "msgid": "Too many attempts. Try again in {wait} seconds.",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "Use a backup code instead",
+   "msgid": "Use a backup code instead",
+   "files": [
+    "src/routes/signin/two-factor.tsx"
+   ]
+  },
+  {
+   "key": "Use a different way",
+   "msgid": "Use a different way",
+   "files": [
+    "src/routes/signin/index.tsx"
+   ]
+  },
+  {
+   "key": "Use a passkey",
+   "msgid": "Use a passkey",
+   "files": [
+    "src/routes/signin/two-factor.tsx"
+   ]
+  },
+  {
+   "key": "Use my authenticator app instead",
+   "msgid": "Use my authenticator app instead",
+   "files": [
+    "src/routes/signin/two-factor.tsx"
+   ]
+  },
+  {
+   "key": "A sample household in your browser. Nothing is saved.",
+   "msgid": "A sample household in your browser. Nothing is saved.",
+   "files": [
+    "src/try/banner.tsx"
+   ]
+  },
+  {
+   "key": "Downloads are off in this demo.",
+   "msgid": "Downloads are off in this demo.",
+   "files": [
+    "src/try/files.ts"
+   ]
+  },
+  {
+   "key": "Off in this demo: this would open another site.",
+   "msgid": "Off in this demo: this would open another site.",
+   "files": [
+    "src/try/off.ts"
+   ]
+  }
+ ]
+}
