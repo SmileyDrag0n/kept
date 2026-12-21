@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 const nn = process.argv[2];
 const { messages } = JSON.parse(readFileSync(`.tmp/ru/batch-${nn}.json`, 'utf8'));
-const lines = readFileSync(`.tmp/ru/tr-${nn}.txt`, 'utf8').split('\n').filter((l) => l.trim());
+const lines = readFileSync(`.tmp/ru/tr-${nn}.txt`, 'utf8').split(/\r?\n/).filter((l) => l.trim());
 const out = {};
 const seen = new Set();
 for (const line of lines) {
