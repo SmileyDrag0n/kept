@@ -275,3 +275,23 @@ No review changes. Terms below now in GLOSSARY.
 - Quoted, check when their msgids come: status "Sending" → «Отправляется», Money → «Деньги»,
   Contents tab → «Содержимое».
 
+
+### Batch 11: import. APPROVED 2026-12-22
+
+No review changes. Terms below now in GLOSSARY.
+
+280/280. Shape check clean. Uncertain, for the reviewer:
+- **notes → «заметки»**, as the glossary and the thing's own field say. Five import lines of
+  batch 10 said «примечания» for the same field; changed to match (266, 267, 268, 270, 272).
+  «Примечание» stays for a remark on something ("Imported, with a note").
+- **mapping / Mapped / maps → «сопоставление» / «Сопоставлено»**.
+- **Leave out → «Пропустить»**, the same word as Skip; on the starter places switch «Не импортировать».
+- "Prices are in" (a label over a currency list) → «Валюта цен»; "Dates are written as" →
+  «Формат дат»; "Sign in with" → «Способ входа».
+- Manual link → «Ссылка на инструкцию»: settles the row owed in `catalogue-words.test.ts`.
+- Notifiers (Homebox) → «Каналы уведомлений»; preset (Homebox) → «шаблон»; collection → «коллекция».
+- Homebox's own menu names stay in English, as in Ukrainian and Polish.
+- Unplaced area → «раздел «Без места»».
+- Quoted, check when their msgids come: «Валюты» (Admin → Currencies).
+- Length, to look at on a phone in step 4: "Keep 0 or archive" → «Оставить 0 или в архив», one of three
+  segments.

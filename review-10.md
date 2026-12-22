@@ -270,13 +270,13 @@ Edit `tr-10.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 10 && node .tmp/
 | 263 | A name or a reason | Название или причина | components/import/entity-report.tsx |
 | 264 | A new location | Новая локация | components/import/target-step.tsx |
 | 265 | A new type | Новый тип | components/import/homebox-choices.tsx |
-| 266 | A place name is longer than {max} characters; kept in the notes. | Название места длиннее {max} символов; сохранено в примечаниях. | components/import/labels.ts |
-| 267 | A purchase needs a date; kept in the notes. | Для покупки нужна дата; сохранено в примечаниях. | components/import/labels.ts |
-| 268 | A purchase needs a price; kept in the notes. | Для покупки нужна цена; сохранено в примечаниях. | components/import/labels.ts |
+| 266 | A place name is longer than {max} characters; kept in the notes. | Название места длиннее {max} символов; сохранено в заметках. | components/import/labels.ts |
+| 267 | A purchase needs a date; kept in the notes. | Для покупки нужна дата; сохранено в заметках. | components/import/labels.ts |
+| 268 | A purchase needs a price; kept in the notes. | Для покупки нужна цена; сохранено в заметках. | components/import/labels.ts |
 | 269 | A quote in row {quoteRow} is never closed, so the rows after it may be read wrongly. Check the file if the values look odd. | Кавычка в строке {quoteRow} не закрыта, поэтому строки после неё могли прочитаться неверно. Проверьте файл, если значения выглядят странно. | components/import/mapping-step.tsx |
-| 270 | A sold date with no buyer or price isn't a sale: it stays in use, with the date in its notes. | Дата продажи без покупателя и цены — ещё не продажа: вещь остаётся в использовании, а дата попадает в примечания. | components/import/labels.ts |
+| 270 | A sold date with no buyer or price isn't a sale: it stays in use, with the date in its notes. | Дата продажи без покупателя и цены — ещё не продажа: вещь остаётся в использовании, а дата попадает в заметки. | components/import/labels.ts |
 | 271 | A spreadsheet (CSV) | Таблица (CSV) | components/import/source-step.tsx |
-| 272 | A type you run out of keeps 0; anything else comes in archived. The notes say "Quantity in Homebox: 0". | У типа, который заканчивается, останется 0; всё остальное попадёт в архив. В примечаниях будет «Quantity in Homebox: 0». | components/import/homebox-choices.tsx |
+| 272 | A type you run out of keeps 0; anything else comes in archived. The notes say "Quantity in Homebox: 0". | У типа, который заканчивается, останется 0; всё остальное попадёт в архив. В заметках будет «Quantity in Homebox: 0». | components/import/homebox-choices.tsx |
 | 273 | A type's field: {key} | Поле типа: {key} | components/import/labels.ts |
 | 274 | A type's field… | Поле типа… | components/import/mapping-step.tsx |
 | 275 | about {tokens} tokens | около {tokens} токенов | components/import/enrich-offer.tsx |

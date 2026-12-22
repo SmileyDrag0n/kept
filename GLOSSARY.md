@@ -59,7 +59,7 @@ the strings come from. Translated from English, not from Ukrainian.
 | secret (field) | секретное поле / секрет | "is secret now" → «теперь секретное». |
 | template | шаблон | |
 | tag | тег (теги) | |
-| note(s) | заметка, заметки | |
+| note(s) | **заметки** (the Notes field on a thing); **примечание** (a remark on something) | «Сохранено в заметках», but «Импортировано с примечанием». Batch 11. |
 | photo | фото (не склоняется) | |
 | file | файл | |
 | document | документ | |
@@ -326,4 +326,12 @@ the strings come from. Translated from English, not from Ukrainian.
 | "Quantity in Homebox: 0" | stays English | The server writes it into the notes. Batch 10. |
 | msgid "Value" | стоимость | Also a header value's placeholder in the label webhook form; upstream note for the PR. Batch 10. |
 | Money / Contents (tab) / Sending (status) | «Деньги» / «Содержимое» / «Отправляется» | Quoted; keep their msgids identical. Batch 10. |
-
+| map, mapping / Mapped (import columns) | **сопоставить, сопоставление** / «Сопоставлено» | Not «план», which is the home's map. Batch 11. |
+| Leave out / Skip | **Пропустить** (both) | On a switch: «Не импортировать». Batch 11. |
+| Needs a look | «Стоит проверить» | Batch 11. |
+| labels over a list | Prices are in → «Валюта цен»; Dates are written as → «Формат дат»; Sign in with → «Способ входа» | Batch 11. |
+| Manual link | **«Ссылка на инструкцию»** | For the ru row in `catalogue-words.test.ts`. Batch 11. |
+| Homebox words | collection → коллекция; notifiers → каналы уведомлений; preset → шаблон; its menus stay in English | Batch 11. |
+| Unplaced (area) | раздел «Без места» | Batch 11. |
+| ended sold | списано как проданное | «Вещь … будет списана как проданная». Batch 11. |
+| Admin → Currencies | «Администрирование → Валюты» | Quoted; keep the tab identical. Batch 11. |
