@@ -318,3 +318,22 @@ One review change (Mark # seen). Terms below now in GLOSSARY.
   {names}». Third source collision, with "Kept" and "Value".
 - Example amounts use a decimal comma («5800,00»), as the reader types them.
 - Quoted, check when their msgids come: «Настройки → Импорт».
+
+### Batch 13: inbox (end) + incidents + insights + kits + label webhook + labels (start). APPROVED 2026-12-22
+
+No review changes. Terms below now in GLOSSARY.
+
+280/280. Shape check clean. Uncertain, for the reviewer:
+- **Print → «Распечатать»**, as the earlier batches already say (the glossary had «напечатать»);
+  the adjective stays «напечатанная этикетка».
+- **incident names**: "{kind} on {day}" → «Пожар, 6 ноября 2026 г.»; insurance report → «Отчёт для страховой».
+- **kits**: part → «часть»; Complete → «Всё на месте»; Put back → «Вернуть на место»; Elsewhere →
+  «В другом месте»; With someone → «У кого-то».
+- **Source collision, msgid "with <0>{0}</0>"**: who has a kit's part, and what a thing was lent
+  together with. Written «({name})», which reads in both. Fourth upstream note.
+- **insights**: Under warranty → «На гарантии»; running cost → «затраты на содержание»; "2026 so far" →
+  «2026 на сегодня»; valued → «оценено».
+- **label webhook**: receiver → «получатель»; sample → «образец»; signature → «подпись».
+- **labels**: roll → «рулон»; sheet template → «шаблон листа»; correction → «поправка»; batch →
+  «партия»; blank label → «пустая этикетка»; Copies → «Копии».
+- Quoted, check when their msgids come: «Добавить в происшествие», «Выбрать», «Деньги», «Да».

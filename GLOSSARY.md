@@ -133,7 +133,7 @@ the strings come from. Translated from English, not from Ukrainian.
 | label (printed) | **этикетка** | |
 | label maker / printer | принтер этикеток | |
 | tape | **лента** | «Лента 12 мм». |
-| print (button) | **напечатать**; печать (noun, menu heading) | |
+| print (button) | **распечатать**; печать (noun, menu heading) | The adjective stays «напечатанная этикетка». Batch 13 review. |
 | scan | сканировать (button); сканирование (noun) | |
 | capture | **добавление** | The quick-add flow. Kept apart from scan, as the uk catalogue test does: never «скан» in a Capture string. |
 | map | **план** | The home's floor plan with racks and shapes. Not «карта». "Graph & 3D map" → «Граф и 3D-план». |
@@ -347,3 +347,10 @@ the strings come from. Translated from English, not from Ukrainian.
 | example amounts | decimal comma: «5800,00» | As the reader types them. Batch 12. |
 | msgid "Set the type of {names}" | «Выбор типа: {names}» | A title and a done message in one msgid; upstream note for the PR. Batch 12. |
 | Settings → Import | «Настройки → Импорт» | Quoted. Batch 12. |
+| incidents | insurance report → **отчёт для страховой**; Mark these stolen → «Отметить украденными»; What it affected → «Что пострадало»; Take out → «Убрать» | An incident's name: «Пожар, 6 ноября 2026 г.». Batch 13. |
+| kits | part → **часть**; Complete → **«Всё на месте»**; Put back → «Вернуть на место»; Elsewhere → «В другом месте»; With someone → «У кого-то» | Batch 13. |
+| msgid "with <0>{0}</0>" | «({name})» | Two meanings in one msgid; upstream note for the PR. Batch 13. |
+| insights | Under warranty → **на гарантии**; running cost → **затраты на содержание**; {year} so far → «{year} на сегодня»; valued → оценено | Batch 13. |
+| label webhook | **вебхук этикеток**; receiver → **получатель**; sample → образец; header → заголовок; signature → подпись | Batch 13. |
+| labels and printing | roll → рулон; sheet template → **шаблон листа**; correction → **поправка**; calibration → калибровка; batch → **партия**; blank label → **пустая этикетка**; copies → копии; margin → поле; gap → промежуток | Batch 13. |
+| quoted in text | «Добавить в происшествие», «Выбрать», «Деньги» | Keep the buttons identical. Batch 13. |
