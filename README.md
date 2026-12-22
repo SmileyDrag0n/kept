@@ -12,7 +12,7 @@ Working files for the Russian web catalogue. The code and the catalogue itself a
 | `out-NN.json` | The same, keyed by message (made by `tr2out.mjs`) |
 | `review-NN.md` | English and Russian side by side, for review |
 
-Batches 01 to 11 are translated and reviewed. 12 to 28 are open.
+Batches 01 to 12 are translated and reviewed. 13 to 28 are open.
 
 ## Set up
 

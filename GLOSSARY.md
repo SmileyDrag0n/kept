@@ -335,3 +335,15 @@ the strings come from. Translated from English, not from Ukrainian.
 | Unplaced (area) | раздел «Без места» | Batch 11. |
 | ended sold | списано как проданное | «Вещь … будет списана как проданная». Batch 11. |
 | Admin → Currencies | «Администрирование → Валюты» | Quoted; keep the tab identical. Batch 11. |
+| {shop} receipt | «Чек: {shop}» | Batch 12. |
+| link a receipt line / a link | **привязать строку** / **привязка** | «Строк к привязке: 2». Batch 12. |
+| label claims | **привязки этикеток**; already claimed → «уже привязана»; pending ID → временный ID | Batch 12. |
+| Merge / Split | **Объединить** / **Разделить** | «Объединить с «{name}»». Batch 12. |
+| doesn't fit (a reading) / couldn't apply (a change) | «не сходится» / «не применилось» | Batch 12. |
+| Reject / Discard / Dismiss | **Отклонить / Отбросить / Скрыть** | Batch 12. |
+| Mark # seen / Seen | «Отметить # вещь увиденной», «# вещей увиденными» / «Видели» | Batch 12 review. |
+| Mine / Everyone's | «Мои» / «Все» | Batch 12. |
+| number plate / expiry date / cover (photo) | **госномер** / дата окончания / обложка | Batch 12. |
+| example amounts | decimal comma: «5800,00» | As the reader types them. Batch 12. |
+| msgid "Set the type of {names}" | «Выбор типа: {names}» | A title and a done message in one msgid; upstream note for the PR. Batch 12. |
+| Settings → Import | «Настройки → Импорт» | Quoted. Batch 12. |

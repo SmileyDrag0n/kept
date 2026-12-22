@@ -295,3 +295,26 @@ No review changes. Terms below now in GLOSSARY.
 - Quoted, check when their msgids come: «Валюты» (Admin → Currencies).
 - Length, to look at on a phone in step 4: "Keep 0 or archive" → «Оставить 0 или в архив», one of three
   segments.
+
+### Batch 12: import (end) + inbox (start). APPROVED 2026-12-22
+
+One review change (Mark # seen). Terms below now in GLOSSARY.
+
+279/279. Shape check clean. Uncertain, for the reviewer:
+- **{shop} receipt → «Чек: {shop}»**; "Accepted / Discarded / Moved {name}" → «Принято: …»,
+  «Отброшено: …», «Перемещено: …».
+- **link a receipt line → «привязать строку»**, a link → «привязка»: "2 lines to link" → «Строк к
+  привязке: 2».
+- **Label claims → «Привязки этикеток»**; already claimed → «уже привязана»; pending ID → «временный ID».
+- **Merge → «Объединить»**, Split → «Разделить»; "Merge into {name}" → «Объединить с «{name}»».
+- **doesn't fit → «не сходится»** (readings); "couldn't apply" → «не применилось».
+- **Reject → «Отклонить»**, Discard → «Отбросить», Dismiss → «Скрыть».
+- Everyone's / Mine → «Все» / «Мои».
+- **Mark # seen → «Отметить # вещь увиденной»**, «# вещей увиденными» (review change; the noun
+  makes it agree, 21 included). The state "Seen" stays «Видели», as "Seen it" in batch 01.
+- number plate → «госномер»; expiry date → «дата окончания»; cover → «обложка».
+- "{count} drafts" is only used inside "Move {names}" and "Set the type of {names}" → «черновики (3)».
+- "Set the type of {names}" is both a sheet's title and the message when it's done → «Выбор типа:
+  {names}». Third source collision, with "Kept" and "Value".
+- Example amounts use a decimal comma («5800,00»), as the reader types them.
+- Quoted, check when their msgids come: «Настройки → Импорт».
