@@ -114,7 +114,7 @@ Edit `tr-10.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 10 && node .tmp/
 | 107 | All activity | Весь журнал | components/home/recent-activity.tsx |
 | 108 | Amounts leave out {names}: money is hidden from you there. | Суммы не включают {names}: деньги там от вас скрыты. | components/home/insights-teaser.tsx |
 | 109 | Android | Android | components/home/install-sheet.tsx |
-| 110 | Any provider that offers SMTP works, such as your email provider's app password or a sending service. Admin → Status shows Sending once it's on. | Подойдёт любой провайдер с SMTP, например пароль приложения вашей почты или сервис рассылки. Когда почта включена, в Администрирование → Статус видно «Отправляется». | components/home/checklist.tsx |
+| 110 | Any provider that offers SMTP works, such as your email provider's app password or a sending service. Admin → Status shows Sending once it's on. | Подойдёт любой провайдер с SMTP, например пароль приложения вашей почты или сервис рассылки. Когда почта включена, в «Администрирование → Статус» видно «Отправляется». | components/home/checklist.tsx |
 | 111 | Borrowed in | Взятое | components/home/attention.tsx |
 | 112 | Browsers only allow the camera, installing the app, push notifications and location on a secure address. Two ways to get one: | Браузеры разрешают камеру, установку приложения, push-уведомления и геолокацию только на защищённом адресе. Получить его можно двумя способами: | components/home/checklist.tsx |
 | 113 | Checked | Проверено | components/home/recent-activity.tsx |

@@ -180,7 +180,7 @@ Edit `tr-01.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 01 && node .tmp/
 | 173 | The top | Сверху | assistant/confirm-card.tsx |
 | 174 | Things in this answer | Вещи в этом ответе | assistant/answer.tsx |
 | 175 | Thinking… | Думаю… | assistant/thread.tsx |
-| 176 | This question is more than your AI plan allows in one minute. Choose a model with a higher limit in Settings → AI, or a paid plan. | Этот вопрос больше, чем ваш тариф ИИ позволяет за минуту. Выберите модель с более высоким лимитом в Настройки → ИИ или платный тариф. | assistant/thread.tsx |
+| 176 | This question is more than your AI plan allows in one minute. Choose a model with a higher limit in Settings → AI, or a paid plan. | Этот вопрос больше, чем ваш тариф ИИ позволяет за минуту. Выберите модель с более высоким лимитом в «Настройки → ИИ» или платный тариф. | assistant/thread.tsx |
 | 177 | This thread is private to you | Эту беседу видите только вы | assistant/conversation.tsx |
 | 178 | Thread deleted | Беседа удалена | assistant/threads-list.tsx |
 | 179 | Threads | Беседы | assistant/panel.tsx |
@@ -238,7 +238,7 @@ Edit `tr-01.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 01 && node .tmp/
 | 231 | Adding a passkey needs a sign-in in the last ten minutes. | Для ключа доступа нужен вход за последние десять минут. | components/sign-in-security.household.tsx |
 | 232 | [settings section] Admin | Администрирование | components/settings-tabs.tsx |
 | 233 | All highlights | Все новинки | components/whats-new-card.tsx |
-| 234 | Allow private addresses in Admin → Settings | Разрешить частные адреса: Администрирование → Настройки | components/private-address-link.tsx |
+| 234 | Allow private addresses in Admin → Settings | Разрешить частные адреса: «Администрирование → Настройки» | components/private-address-link.tsx |
 | 235 | Also since <0>{from}</0>: | Также с <0>{from}</0>: | components/whats-new-card.tsx |
 | 236 | Always beside | Всегда сбоку | components/display-prefs.tsx |
 | 237 | Ask {who} to turn it on. | Включить может {who}. | components/module-turn-on.tsx |

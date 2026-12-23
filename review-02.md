@@ -137,7 +137,7 @@ Edit `tr-02.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 02 && node .tmp/
 | 130 | Sign out | Выйти | components/delete-account.tsx |
 | 131 | Sign out anyway | Всё равно выйти | components/sign-out.tsx |
 | 132 | Sign-in and security | Вход и безопасность | components/sign-in-security.tsx |
-| 133 | Sign-in link sent. It works once, for 15 minutes. | Ссылка для входа отправлена. Она работает один раз, 15 минут. | components/confirm-address-first.tsx |
+| 133 | Sign-in link sent. It works once, for 15 minutes. | Ссылка для входа отправлена. Она одноразовая и действует 15 минут. | components/confirm-address-first.tsx |
 | 134 | Sign-in methods | Способы входа | components/sign-in-methods.tsx |
 | 135 | Signing in stops asking for a code, your backup codes stop working, and every other device is signed out. Locations that ask for two-factor stay hidden until you sign in with a passkey or turn it on again. | Вход перестанет запрашивать код, резервные коды перестанут работать, а все остальные устройства выйдут из аккаунта. Локации, требующие двухфакторную аутентификацию, останутся скрытыми, пока вы не войдёте с ключом доступа или не включите её снова. | components/sign-in-security.household.tsx |
 | 136 | Signing in with <0>{who}</0> didn't work | Не удалось войти через <0>{who}</0> | components/oidc-sign-in.tsx |
@@ -209,7 +209,7 @@ Edit `tr-02.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 02 && node .tmp/
 | 202 | Used when Kept is in Arabic, for amounts, dates and counts. Short IDs, codes and serials always stay 0–9. | Для сумм, дат и количеств, когда Kept на арабском. Короткие ID, коды и серийные номера всегда остаются 0–9. | components/display-prefs.tsx |
 | 203 | Vehicles | Транспорт | components/app-shell.tsx |
 | 204 | Version <0>{version}</0> | Версия <0>{version}</0> | components/whats-new-card.tsx |
-| 205 | We sent a link to <0>{current}</0>. Open it to confirm the change; then a second link goes to <1>{next}</1>. Each link works once, for an hour. Until the second one is opened, you sign in with your current address. | Мы отправили ссылку на <0>{current}</0>. Откройте её, чтобы подтвердить изменение; затем вторая ссылка придёт на <1>{next}</1>. Каждая ссылка работает один раз в течение часа. Пока вторая не открыта, вы входите с текущим адресом. | components/change-email.tsx |
+| 205 | We sent a link to <0>{current}</0>. Open it to confirm the change; then a second link goes to <1>{next}</1>. Each link works once, for an hour. Until the second one is opened, you sign in with your current address. | Мы отправили ссылку на <0>{current}</0>. Откройте её, чтобы подтвердить изменение; затем вторая ссылка придёт на <1>{next}</1>. Каждая ссылка одноразовая и действует 1 час. Пока вторая не открыта, вы входите с текущим адресом. | components/change-email.tsx |
 | 206 | Webhooks | Вебхуки | components/location-settings.tsx |
 | 207 | Webhooks, share links and exports you made for {name} stop working. | Вебхуки, ссылки для доступа и экспорты, которые вы сделали для локации {name}, перестанут работать. | components/leave-location.tsx |
 | 208 | What you added to other people's locations stays there. Your other devices are signed out now. | Добавленное вами в чужие локации остаётся там. Ваши другие устройства уже вышли из аккаунта. | components/delete-account.tsx |
@@ -280,7 +280,7 @@ Edit `tr-02.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 02 && node .tmp/
 | 273 | The provider says it's a different issuer from KEPT_OIDC_ISSUER. | Провайдер сообщает другой issuer, чем KEPT_OIDC_ISSUER. | components/admin/oidc-status.tsx |
 | 274 | The provider's address is on a private network, which this server doesn't allow. | Адрес провайдера в частной сети, а этот сервер такое не разрешает. | components/admin/oidc-status.tsx |
 | 275 | The provider's discovery document didn't load. | Документ discovery провайдера не загрузился. | components/admin/oidc-status.tsx |
-| 276 | Their AI has no embeddings model, so "laptop" won't find a MacBook Pro. Each owner chooses a Search model in Settings → AI → Advanced; a Search model on this server's key covers every location without one. | У их ИИ нет модели эмбеддингов, поэтому по слову «ноутбук» не найдётся MacBook Pro. Каждый владелец выбирает модель поиска в Настройки → ИИ → Дополнительно; модель поиска на ключе этого сервера покрывает все локации без своей. | components/admin/embeddings-source.tsx |
+| 276 | Their AI has no embeddings model, so "laptop" won't find a MacBook Pro. Each owner chooses a Search model in Settings → AI → Advanced; a Search model on this server's key covers every location without one. | У их ИИ нет модели эмбеддингов, поэтому по слову «ноутбук» не найдётся MacBook Pro. Каждый владелец выбирает модель поиска в «Настройки → ИИ → Дополнительно»; модель поиска на ключе этого сервера покрывает все локации без своей. | components/admin/embeddings-source.tsx |
 | 277 | Things indexed for search | Вещи, проиндексированные для поиска | components/admin/embeddings-source.tsx |
 | 278 | This server | Этот сервер | components/admin/embeddings-source.tsx |
 | 279 | This server: a {size} download, once. Runs here; no key; no per-call cost. | Этот сервер: загрузка {size} один раз. Работает здесь; без ключа; без оплаты за запрос. | components/admin/embeddings-source.tsx |

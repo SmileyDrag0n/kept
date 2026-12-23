@@ -519,3 +519,84 @@ Terms now in GLOSSARY.
 - **Shapes**: cube shelf «Стеллаж с ячейками», cube storage «Ячейки для хранения», Area «Зона», Basket «Корзинка»
   (not «Корзина», which is the trash), Deck (a surface) «Настил», Boombox «Магнитола», Bistro set «Столик со стульями».
 - Widths to check at 375 px: the warranty segments «Срок / До даты / Пожизненная», «Действует дольше всех».
+
+### Batch 24: the map (G to Z) + reading a floor plan + diagnostics + invites and setup + the design page. APPROVED 2026-12-23
+
+Terms now in GLOSSARY.
+
+280/280. Shape check clean. Uncertain, for the reviewer:
+- **Things standing on things**: Put on… → «Поставить на…», title «Куда поставить «{0}»», On it → «Сверху»,
+  on {host} → «на «{host}»», Take off → «Снять», Take off the map → «Убрать с плана».
+- **{shape}, a guess / from its name / from its type** → «предположение» / «по названию» / «по типу».
+- **<0>{room}</0> is…** (the size dialog's title) → «Размер: <0>{room}</0>».
+- **Shapes**: planter «Кашпо», power strip «Удлинитель», kitchen counter «Кухонная столешница», sink counter
+  «Столешница с раковиной», tall speaker «Напольная колонка», stick vacuum «Вертикальный пылесос», UPS «ИБП».
+- **Throw away** (changes to the map) → «Отбросить», like Discard.
+- **Join {name}** → «Присоединиться: {name}»; {inviter} invites you to → «{inviter} приглашает вас в локацию».
+- **Storage kept by the phone** (a check's name, next to Works / Doesn't work) → «Постоянное хранилище».
+- **Instance options** → «Настройки сервера»; tool wall in a sentence: «на стене с инструментами».
+- Quoted, still to translate the same way: "Setup code" → «Код настройки» (batch 25).
+
+### Batch 25: setup and design page (end) + the app's pages, first part: admin, help, home, labels, members, place page. APPROVED 2026-12-23
+
+"Joining someone's Kept?" is «Вас пригласили в Kept?» (user: friendlier). Terms now in GLOSSARY.
+
+279/279. Shape check clean. Uncertain, for the reviewer:
+- **Alerts** (admin) → «Оповещения»; {alerts} open → «Открыто: {alerts}»; a job → «задание», as in batch 16.
+- **{who} is signed out everywhere** and the like → «{who}: сеансы завершатся на всех устройствах», no gendered verb.
+- **{name} now requires two-factor** → «{name}: 2FA теперь обязательна».
+- **joined {date}** → «в Kept с {joined}»; Active {when} → «Активность: {when}»; admin in {n} → «администратор: {n}».
+- **{code} is on** (a currency) → «Валюта {code} включена».
+- **Kept safe / I've kept it** (the recovery kit) → «Сохранён» / «Набор сохранён».
+- **In: borrowed** → «Взятое у других».
+- **Goes for good on / Delete permanently** → «Удалится навсегда» / «Удалить навсегда».
+- **Label everything here / unprinted** → «Этикетки для всего здесь» / «Этикетки для всего, где их нет».
+- **partition** (of a database table) → «секция».
+- The Get started steps follow «Затем: » (batch 26, 229) as imperatives: «добавьте 3 вещи», «подключите ИИ».
+- "This link has expired" is «Срок действия этой ссылки истёк», as batch 20 quotes it.
+
+### Batch 26: the app's pages, second part: server settings and alerts, users, invites and members, sessions, two-factor, trash, labels, help. APPROVED 2026-12-23
+
+"Welcome, {name}" is «Добро пожаловать, {name}» (user), not «Здравствуйте» as below. Terms now in GLOSSARY.
+
+280/280. Shape check clean. Uncertain, for the reviewer:
+- **Alerts resolve** → «закроет это оповещение»; Resolved → «Закрыто» (a claim's Resolved stays «Решено»).
+- **Sign {who} out everywhere** → «Завершить все сеансы: {who}?»; your own: «Выйти на всех других устройствах».
+- **Make admin / Remove as admin** → «Назначить администратором» / «Снять с роли администратора».
+- **Require two-factor** → «Требовать 2FA»; "two-factor required" → «нужна 2FA».
+- **Out now** (a loan's state) → «Ещё не возвращено»; Out: lent → «Одолженное другим» beside «Взятое у других».
+- **Did this sheet print?** buttons: «Распечатался» / «Не распечатался»; the batch's states «Распечатано» /
+  «Не подтверждено» / «Отложено».
+- **Trashed {when}** → «Убрано в корзину {when}»; Was in → «Раньше здесь:».
+- **Set by the environment** → «Задано в окружении» (environment variables).
+- **Show the recipe** (the iPhone Shortcut) → «Показать, как сделать».
+- **Needs {needs}, off in this location** → «Нужно: {needs}, здесь выключено».
+- **Welcome, {name}** → «Здравствуйте, {name}».
+
+### Batch 27: a location's page (end), printing labels, sign-in, password reset, email change, connecting an app, the demo. APPROVED 2026-12-23
+
+"It works once, for an hour" is «Ссылка одноразовая и действует 1 час» (user found the literal wording unclear); batch 02's sign-in link line changed too. Terms now in GLOSSARY.
+
+102/102. Shape check clean. Uncertain, for the reviewer:
+- **{name} wants to use your Kept** → «{name} запрашивает доступ к вашему Kept»; Deny → «Отклонить».
+- **Sign in** as a page title → «Вход в Kept», as a button → «Войти».
+- **That email or username and password don't match** → «Неверная почта, имя пользователя или пароль».
+- **Use a … instead** buttons: «Ввести резервный код», «Ввести код из приложения», «Использовать ключ доступа».
+- **A sample household** (the demo's banner) → «Пример дома в вашем браузере».
+- **At least 8 characters** → «Не меньше 8 символов».
+- Settings paths inside sentences are now always in quotes, as in «Настройки → Подключения»: nine lines in batches 01, 02, 04, 06 and 10 changed.
+
+### Batch 28: new upstream messages: compartments and layouts, floors in order, Markdown fields, Discord and Slack, admin alerts, receipts. APPROVED 2026-12-23
+
+Terms now in GLOSSARY.
+
+115/115. Shape check clean. The catalogue is complete: 7,436 of 7,436. Uncertain, for the reviewer:
+- **compartments** → «отсеки», cubes → «ячейки», layout → «раскладка», as in batches 16 and 21.
+- **New ones go / Taken out** (with At the top, At the right…) → «Новые отсеки» / «Убираются» + «Сверху», «Справа».
+- **{across} across, {up} up** → «{across} в ширину, {up} в высоту».
+- **Write / Preview** (Markdown) → «Правка» / «Предпросмотр».
+- **Wait for an answer** (AI timeout) → «Ожидание ответа».
+- **It asked Kept to slow down** → «Сервис просит Kept отправлять реже».
+- **Print the place** (tick box) → «Печатать место».
+- **A to Z** → «От А до Я», as before.
+- The one-time link wording now also in batch 02 (email change) and batch 25 (invite link).

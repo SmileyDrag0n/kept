@@ -427,3 +427,33 @@ the strings come from. Translated from English, not from Ukrainian.
 | Go in / Add on it | **«Внутрь»** / «Поставить сюда» | Batch 23. |
 | webhook delivery | **доставка**; Failing → «Сбой»; Gave up → «Попытки прекращены»; signing secret → секрет подписи | Batch 23. |
 | map shapes A to G | cube shelf → стеллаж с ячейками; cube storage → ячейки для хранения; area → зона; basket → корзинка; deck → настил | Batch 23. |
+| things standing on things (map) | «Поставить на…», «Куда поставить «{0}»», «Сверху», «на «{host}»»; Take off → «Снять»; Take off the map → «Убрать с плана» | Batch 24. |
+| map shapes G to Z | counter → столешница; planter → кашпо; power strip → удлинитель; UPS → ИБП; workbench → верстак; small thing / device → «Мелкая вещь» / «Мелкое устройство» | Batch 24. |
+| throw away (changes) | **отбросить**, like Discard | Batch 24. |
+| Join {name} | «Присоединиться: {name}»; {inviter} invites you to → «{inviter} приглашает вас в локацию» | Batch 24. |
+| setup code / instance options | **код настройки** / настройки сервера | Batch 24. |
+| diagnostics | диагностика; Works / Doesn't work → «Работает» / «Не работает»; the checks → проверка | Batch 24. |
+| alert (admin) | **оповещение**; {n} open → «Открыто: {n}» | Batch 25. |
+| signed out everywhere | «{who}: сеансы завершатся на всех устройствах» | No gendered verb. Batch 25. |
+| joined {date} / Active {when} | «в Kept с {date}» / «Активность: {when}» | Batch 25. |
+| Delete permanently / Goes for good on | «Удалить навсегда» / «Удалится навсегда» | Batch 25. |
+| recovery kit, I've kept it | «Набор сохранён» | Batch 25. |
+| Label everything here / unprinted | «Этикетки для всего здесь» / «Этикетки для всего, где их нет» | Batch 25. |
+| partition (database) / former addresses | секция / прежние адреса | Batch 25. |
+| alert resolved | «закроет это оповещение»; Resolved → **«Закрыто»** | A claim's Resolved stays «Решено». Batch 26. |
+| sign someone out everywhere | **«Завершить все сеансы»**; your own → «Выйти на всех других устройствах» | Batch 26. |
+| Make admin / Remove as admin | «Назначить администратором» / «Снять с роли администратора» | Batch 26. |
+| require two-factor | «Требовать 2FA»; required → «нужна 2FA» | Batch 26. |
+| Out now (loan) / Out: lent | «Ещё не возвращено» / «Одолженное другим» | Batch 26. |
+| Printed OK / Not printed | «Распечатался» / «Не распечатался» | Answers to «Этот лист распечатался?». Batch 26. |
+| Trashed {when} / Was in | «Убрано в корзину {when}» / «Раньше здесь:» | Batch 26. |
+| Welcome, {name} | **«Добро пожаловать, {name}»** | User, batch 26. |
+| "It works once, for an hour" (a link) | **«Ссылка одноразовая и действует 1 час»** | Not «один раз, в течение часа». User, batch 27. |
+| Sign in as a page title | «Вход в Kept»; the button → «Войти» | Batch 27. |
+| {app} wants to use your Kept / Deny | «{app} запрашивает доступ к вашему Kept» / «Отклонить» | Batch 27. |
+| Use a … instead (sign-in) | «Ввести резервный код», «Ввести код из приложения», «Использовать ключ доступа» | Batch 27. |
+| settings paths | always in quotes: «Настройки → Подключения» | Batch 27. |
+| compartments / layout / cubes | **отсеки** / **раскладка** / ячейки; {n} across, {n} up → «{n} в ширину, {n} в высоту» | Batch 28. |
+| new ones go / taken out | «Новые отсеки» / «Убираются» + «Снизу», «Сверху», «Слева», «Справа» | Batch 28. |
+| Write / Preview (Markdown) | «Правка» / «Предпросмотр» | Batch 28. |
+| Admin alerts | «Оповещения администратора» | Batch 28. |

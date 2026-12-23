@@ -87,7 +87,7 @@ Edit `tr-04.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 04 && node .tmp/
 | 80 | Set a limit | Задать лимит | components/ai/caps.tsx |
 | 81 | Set a limit for {0} | Задать лимит: {0} | components/ai/caps.tsx |
 | 82 | Set a monthly limit? | Задать месячный лимит? | components/ai/cap-suggest.tsx |
-| 83 | Set a price in Admin → AI | Задайте цену в разделе Администрирование → ИИ | components/ai/prices.tsx |
+| 83 | Set a price in Admin → AI | Задайте цену в разделе «Администрирование → ИИ» | components/ai/prices.tsx |
 | 84 | Share | Поделиться | components/ai/call-list.tsx |
 | 85 | Share it to save it to Files or send it on. | Поделитесь им, чтобы сохранить в «Файлы» или отправить дальше. | components/ai/call-list.tsx |
 | 86 | Show as a table | Показать таблицей | components/ai/usage-charts.tsx |
@@ -104,7 +104,7 @@ Edit `tr-04.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 04 && node .tmp/
 | 97 | Test needs a connection | Для проверки нужен интернет | components/ai/paste-key.tsx |
 | 98 | Test used {0} tokens with <0>{1}</0> | Проверка: токенов {0}, модель <0>{1}</0> | components/ai/paste-key.tsx |
 | 99 | Tests | Проверки | components/ai/usage-charts.tsx |
-| 100 | That address is on a private network. On a self-hosted server, an instance admin can allow private addresses in Admin → Settings. | Этот адрес в частной сети. На своём сервере администратор сервера может разрешить частные адреса в разделе Администрирование → Настройки. | components/ai/paste-key.tsx |
+| 100 | That address is on a private network. On a self-hosted server, an instance admin can allow private addresses in Admin → Settings. | Этот адрес в частной сети. На своём сервере администратор сервера может разрешить частные адреса в разделе «Администрирование → Настройки». | components/ai/paste-key.tsx |
 | 101 | That currency isn't turned on. An instance admin can add it. | Эта валюта не включена. Её может добавить администратор сервера. | components/ai/caps.tsx |
 | 102 | That was a test with made-up photos; Kept's evaluation with real photos checks it again. Groq has no embeddings model, so semantic search needs another provider or stays keyword only. On the key tier Kept measured, Groq reads {low}–{high} photos a minute; Kept paces to it, so a {photos}-photo session is named over {fromMin}–{toMin} minutes while you carry on. | Это был тест на придуманных фото; оценка Kept на реальных фото проверит его ещё раз. У Groq нет модели эмбеддингов, поэтому для семантического поиска нужен другой провайдер, иначе поиск будет только по словам. На тарифе ключа, который измерял Kept, Groq читает {low}–{high} фото в минуту; Kept подстраивается под этот темп, поэтому сеанс из {photos} фото получает названия за {fromMin}–{toMin} мин, пока вы продолжаете работу. | components/ai/recommended.tsx |
 | 103 | The account | Аккаунт | components/ai/cap-bars.tsx |
@@ -169,7 +169,7 @@ Edit `tr-04.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 04 && node .tmp/
 | 162 | Version {0} | Версия {0} | components/ai/prices.tsx |
 | 163 | Waiting for {provider}, about {secs} s | Ждём {provider}, около {secs} с | components/ai/status-line.tsx |
 | 164 | Waiting for an AI provider, ask an admin to connect one | Ждём провайдера ИИ — попросите администратора подключить его | components/ai/status-line.tsx |
-| 165 | Waiting for an AI provider. <0>Connect one in Settings → AI</0> | Ждём провайдера ИИ. <0>Подключите его в Настройки → ИИ</0> | components/ai/status-line.tsx |
+| 165 | Waiting for an AI provider. <0>Connect one in Settings → AI</0> | Ждём провайдера ИИ. <0>Подключите его в «Настройки → ИИ»</0> | components/ai/status-line.tsx |
 | 166 | Waiting for the AI provider | Ждём провайдера ИИ | components/ai/extraction-status.tsx |
 | 167 | Waiting: {0} | Ожидание: {0} | components/ai/extraction-status.tsx |
 | 168 | Waiting: AI is paused | Ожидание: ИИ на паузе | components/ai/extraction-status.tsx |
