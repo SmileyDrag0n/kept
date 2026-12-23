@@ -116,7 +116,7 @@ Edit `tr-07.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 07 && node .tmp/
 | 109 | Export view (CSV) | Экспортировать подборку (CSV) | components/filters/list-export.household.tsx |
 | 110 | Filter | Фильтр | components/filters/strip.tsx |
 | 111 | Filter by | Фильтровать по | components/filters/panel.tsx |
-| 112 | Filters | Фильтры | components/filters/strip.tsx |
+| 112 | Filters | Фильтр | components/filters/strip.tsx |
 | 113 | Filters in use | Активные фильтры | components/filters/strip.tsx |
 | 114 | Find a brand | Найти бренд | components/filters/registry.tsx |
 | 115 | Find a filter | Найти фильтр | components/filters/panel.tsx |

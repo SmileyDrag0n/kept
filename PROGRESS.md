@@ -612,4 +612,7 @@ Terms now in GLOSSARY.
 - 141 screens at 375 and 1280 px, light and dark, plus 301 dialogs and menus at 375 px light, in the demo build.
 - Wording changed after seeing it on screen: see fix-screens.py, and "Одометр быстрой командой на iPhone" (batch 06).
 - Left as is: the page header squeezes a long title beside its buttons (Incidents; people and tags, in English too). Tag pages scroll sideways in English too (16 px; Russian 48 px).
+- The extract check wants src/i18n/ru-plurals.test.ts listed beside its two messages in all eleven catalogues: added, no text changed.
 - Not seen: pages the demo has no data for, dialogs behind a second step, real emails.
+- Pre-PR checks: lint parts, catalogues, typecheck, mock eval, web build and bundle pass; web tests 4363/4363; other packages 2706 pass, 35 fail in scripts/ as on untouched main (Windows). Not run: database, Docker, e2e. PR text: kept/.tmp/PR-ru.md.
+- PR: keptinventory/kept#793, CLA signed. First CI run: only the audit spec failed (filter strip wrapped at 375 px, ru, sort=updated). "Filters" «Фильтры» → «Фильтр» (batch 07). CI widths equal the ones measured here (strip.mjs), so measure there first. Room for the three buttons: 331 px.
