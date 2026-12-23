@@ -189,7 +189,7 @@ Edit `tr-16.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 16 && node .tmp/
 | 182 | Some files don't match their checksums. They were backed up as they are. | У некоторых файлов не совпадают контрольные суммы. Они скопированы как есть. | components/ops/ops-words.ts |
 | 183 | Some locations were left out of the readable copy. The database and files are in the snapshot. | Некоторые локации не попали в читаемую копию. База данных и файлы есть в снапшоте. | components/ops/ops-words.ts |
 | 184 | Take or schedule them in Home Assistant → {place}. | Создавайте их или настройте расписание в Home Assistant → {place}. | components/ops/status-tiles.tsx |
-| 185 | Target | Место хранения | components/ops/backup-target-form.tsx |
+| 185 | Target | Куда | components/ops/backup-target-form.tsx |
 | 186 | Text file | Текстовый файл | components/ops/kit-download.tsx |
 | 187 | The backup failed. The server's log has the details. | Резервное копирование не удалось. Подробности — в журнале сервера. | components/ops/ops-words.ts |
 | 188 | The backup stopped before it finished: the server restarted or ran out of memory. The next backup runs as usual. | Копирование прервалось: сервер перезапустился или ему не хватило памяти. Следующее пройдёт как обычно. | components/ops/ops-words.ts |

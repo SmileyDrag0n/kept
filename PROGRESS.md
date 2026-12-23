@@ -340,7 +340,7 @@ No review changes. Terms below now in GLOSSARY.
 
 ### Batch 14: labels (rest) + lending + the mailbox (start). APPROVED 2026-12-22
 
-No review changes; the reminder keeps «вы». Terms below now in GLOSSARY. Not committed yet (user: commit when necessary, not every batch).
+No review changes; the reminder keeps «вы». Terms below now in GLOSSARY.
 
 271/271. Shape check clean; the label maker lines carry {separator}. Uncertain, for the reviewer:
 - **printing**: Label maker → «Ленточный принтер»; Printed OK? → «Всё распечаталось?», Yes, printed OK →
@@ -356,7 +356,7 @@ No review changes; the reminder keeps «вы». Terms below now in GLOSSARY. Not
 
 ### Batch 15: value and exchange rates + moving + notifications (start). APPROVED 2026-12-22
 
-The inventory report is «инвентарь» everywhere; batch 07's «с PDF-описью» became «с PDF-инвентарём». Terms below now in GLOSSARY. Not committed yet.
+The inventory report is «инвентарь» everywhere; batch 07's «с PDF-описью» became «с PDF-инвентарём». Terms below now in GLOSSARY.
 
 280/280. Shape check clean. Uncertain, for the reviewer:
 - **value**: valuation → «оценка»; rate → «курс»; Applies from → «Действует с»; "latest of # valuations" →
@@ -373,7 +373,7 @@ The inventory report is «инвентарь» everywhere; batch 07's «с PDF-�
 
 ### Batch 16: notifications (rest) + backups and server status + Paperless. APPROVED 2026-12-23
 
-Review: snapshot is «снапшот». Terms below now in GLOSSARY. Not committed yet.
+Review: snapshot is «снапшот». Terms below now in GLOSSARY.
 
 278/278. Shape check clean. Uncertain, for the reviewer:
 - **backups**: Backups → «Резервные копии» (section, quoted), the process «резервное копирование»;
@@ -391,7 +391,7 @@ Review: snapshot is «снапшот». Terms below now in GLOSSARY. Not committ
 
 ### Batch 17: Paperless (end) + document names + places, furniture and racks. APPROVED 2026-12-23
 
-No review changes; Spot stays «Место». Terms below now in GLOSSARY. Not committed yet.
+No review changes; Spot stays «Место». Terms below now in GLOSSARY.
 
 278/278. Shape check clean. Uncertain, for the reviewer:
 - **furniture**: Shelving unit → «Стеллаж»; Cube shelf → «Стеллаж с ячейками»; Cube → «Ячейка»; Chest of
@@ -422,3 +422,100 @@ No review changes; Spot stays «Место». Terms below now in GLOSSARY. Not c
 - **choices** → «варианты»; vendor field kind → «Магазин или сервис»; Untitled → «Без названия», as Unnamed.
 - **Things by {name}** (a brand) → «Вещи бренда: {name}».
 - Quoted: «Настроить», «Добавить сюда», «Входящие».
+
+### Batch 19: types (end) + insurance report, claim pack, inventory PDF + scanner, label claims, scan sessions. APPROVED 2026-12-23
+
+"Target" is «Куда» in both places (user), batch 16's file changed too. Terms below now in GLOSSARY.
+
+280/280. Shape check clean. Uncertain, for the reviewer:
+- **Target**: the scan session's button and the backup form's field share one msgid, approved in batch 16
+  as «Место хранения». Proposed: «Куда» for both. The hint in this batch already says «Нажмите «Куда»»,
+  so if «Место хранения» stays, the hint must change. Seventh upstream note.
+- **Leave**: "leave it as it is" in a count's summary, and the button under "Leave without saving?" in the
+  sheet view (batch 20). «Пропустить» fits both if batch 20's title is «Пропустить сохранение и выйти?»
+  with «Остаться». Not «Оставить»: under that title it would read as "keep my changes". Upstream note.
+- **the tray** (things you carry): no noun. Carrying # → «В руках: #»; Pick it up → «Взять»; Take it out
+  of the tray → «Отложить»; Scan destination / Scan to pick up → «Сканировать место» / «Сканировать вещи».
+- **Asset {0}** (an old Homebox label) → «Актив {0}», as "asset ID" is «ID актива».
+- **count summary**: Found short → «Нашлось не всё»; Mark not here → «Нет на месте» (a narrow two-way
+  choice); I checked it → «Проверено» (no gender); found by → «кто нашёл: {0}».
+- **Who can reveal** → «Кто может видеть»; Your own → «Собственный»; Usual warranty → «Обычная гарантия».
+- **Print inventory** → «Распечатать инвентарь»; As of → «На дату»; Not downloaded yet → «Ещё не скачивали»
+  (also the recovery kit).
+- Quoted: «Деньги», «Пакет для страховой», «Куда», «Входящие», «Настройки → Я → Уведомления».
+
+### Batch 20: scan sessions (end) + schedules + search + logging a service + share links + the table view. APPROVED 2026-12-23
+
+Unsnooze is «Не откладывать» (user), not «Снять откладывание» as below. Terms now in GLOSSARY.
+
+264/264. Shape check clean. Uncertain, for the reviewer:
+- **Complete / Done (schedules)**: the button stays «Готово», so its title is «Готово: {0}»; the state and
+  the message after are «Выполнено». Completes (on a service) → «Выполненные графики».
+- **Skip once / Skipping once** → «Пропустить раз» / «Один раз пропускается»; Unsnooze → «Снять
+  откладывание», as the history's «Откладывание снято».
+- **service lines**: Line items → «Строки» (as a receipt's lines); Labour / Part / Fluid → «Работа» /
+  «Запчасть» / «Жидкость»; Cost each → «Цена за единицу»; Not from stock → «Не из запасов».
+- **Every month** → «Ежемесячно», "Opened once" → «Открыто один раз», as ru-plurals.test.ts expects.
+- **"{who} changed this since you opened it"** → «Изменилось с тех пор, как вы это открыли ({who}).»: no gender.
+- **Share a read-only link** → «Поделиться ссылкой для просмотра»; Works for → «Срок действия».
+- **matched by meaning** → «найдено по смыслу»; Did you mean → «Возможно, вы искали»; Torch → «Фонарик».
+- **Leave without saving?** → «Пропустить сохранение и выйти?» with «Пропустить» / «Остаться» (batch 19).
+- Owed: batch 25 item 39 "This link has expired" must be «Срок действия этой ссылки истёк», quoted here.
+- Quoted: «Обслуживание», «Поделиться ссылкой для просмотра», «Переместить», «Настройки → ИИ».
+
+### Batch 21: tags + templates + the thing page (first part: purchase, links, photos, secrets, meters). APPROVED 2026-12-23
+
+"Has accessory" and "Has spare part" are «Аксессуар» and «Запчасть» (user: shorter). Terms now in GLOSSARY.
+
+279/279. Shape check clean. Uncertain, for the reviewer:
+- **Change lifecycle** (in use, sold, lost, given away…) → «Изменить статус»; end details → «данные о
+  списании»; Back in use → «Снова используется».
+- **Re-type / Change type** → both «Изменить тип».
+- **Convert to a room or spot** → «Преобразовать в комнату или место», though "Turn into a box" is
+  «Сделать коробкой» (batch 17): this one also has a bare Convert button.
+- **Links between things** → «Связи», «Связать с вещью»; «ссылка» stays for web links. Kinds: «Аксессуар
+  для» / «Имеет аксессуар», «Имеет запчасть», «В комплекте с»; "…this one" → «Другая вещь», as its case
+  would change with each kind.
+- **Share a template with a location** → «открыть доступ»; Shared with # → «Доступен в # локациях».
+- **Colours**: Cyan → «Голубой», Teal → «Бирюзовый», Amber → «Янтарный», Violet → «Фиолетовый».
+- **Mark seen** → «Отметить увиденной», as batch 12; Duplicate → «Создать копию», as the history line.
+- **{who}'s** (the other person's value in a conflict) → «Вариант: {who}»; "Yours" must be «Ваш вариант».
+- **Fits / Fits turned** (size) → «Помещается» / «Помещается, если повернуть».
+- Quoted: «Настройки → Аккаунт → Шаблоны», «Сохранить как шаблон», «Документы», «Неясно где».
+
+### Batch 22: the thing page (end) + the carrying tray + vehicles (list, readings, costs, documents, starter schedules, LubeLogger import). APPROVED 2026-12-23
+
+Terms now in GLOSSARY.
+
+278/278. Shape check clean. Uncertain, for the reviewer:
+- **Links between things, the rest**, on batch 21's pattern: «Запчасть для», «Расходник для» / «Расходник»
+  (Used up by / Uses up), «Замена для» / «Замена» (Replaces / Replaced by), «Связано с».
+- **Too wide by {by}** → «Не помещается: ширина больше на {by}», so a second side joins on: «… и высота
+  больше на 2 см».
+- **estimate** (from usage) → «прогноз»; estimated ~{day} → «ожидается ~{day}».
+- **by {name}** → no verb: «по фото, {name}», «из заправки, {name}», «вручную, {name}».
+- **Reading is # days old** → «Показанию # дней»; Over # days old → «Старше # дн.».
+- **registration card** → «свидетельство о регистрации»; **licence** stays «лицензия» (batch 06).
+- **Convert the readings / Relabel only** → «Преобразовать показания» / «Изменить только обозначение».
+- **Cost:** on a vehicle's document → «Стоимость:», the Costs tab → «Затраты».
+- **Put them back** (empties the tray) → «Вернуть на место»; Unarchive → «Вернуть из архива».
+- **Starter schedules**: «Замена масла», «Перестановка шин», «Тормозная жидкость», «Воздушный фильтр».
+- Quoted: «Локация», «Отменить», «Поля в архиве», «Подробности», «Графики», «Документы», режим «Этикетка».
+
+### Batch 23: warranties + webhooks + the graph + location kinds, roles, modules and presets + the map (A to G). APPROVED 2026-12-23
+
+Terms now in GLOSSARY.
+
+280/280. Shape check clean. Uncertain, for the reviewer:
+- **Vacation home** → «Дача»; **Storage unit** → «Склад»; Storage room → «Кладовая»; Hallway → «Коридор».
+- **Presets**: «Основное» / «Дом» / «Полный» (Complete). House and Household are both «Дом», on different screens.
+- **Things you run out of** (module) → «Расходники»; AI capture → «Добавление с ИИ»; AI assistant → «ИИ-ассистент».
+- **A map's plan and an uploaded floor plan** are both "план": the uploaded one is always «план этажа».
+- **{count} due soon / lent out / low on stock** → label first: «скоро срок: #», «одолжено: #», «мало осталось: #».
+- **Go in** (graph) → «Внутрь» («Войти» reads as signing in).
+- **Add on it / Put # on it** → «Поставить сюда» / «Поставить сюда: #»; title «Что поставить на «{0}»».
+- **Webhook delivery** → «доставка»; Failing → «Сбой»; Gave up → «Попытки прекращены»; Failed, trying again →
+  «Ошибка, будет повтор».
+- **Shapes**: cube shelf «Стеллаж с ячейками», cube storage «Ячейки для хранения», Area «Зона», Basket «Корзинка»
+  (not «Корзина», which is the trash), Deck (a surface) «Настил», Boombox «Магнитола», Bistro set «Столик со стульями».
+- Widths to check at 375 px: the warranty segments «Срок / До даты / Пожизненная», «Действует дольше всех».

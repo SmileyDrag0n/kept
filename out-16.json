@@ -184,7 +184,7 @@
  "Some files don't match their checksums. They were backed up as they are.": "У некоторых файлов не совпадают контрольные суммы. Они скопированы как есть.",
  "Some locations were left out of the readable copy. The database and files are in the snapshot.": "Некоторые локации не попали в читаемую копию. База данных и файлы есть в снапшоте.",
  "Take or schedule them in Home Assistant → {place}.": "Создавайте их или настройте расписание в Home Assistant → {place}.",
- "Target": "Место хранения",
+ "Target": "Куда",
  "Text file": "Текстовый файл",
  "The backup failed. The server's log has the details.": "Резервное копирование не удалось. Подробности — в журнале сервера.",
  "The backup stopped before it finished: the server restarted or ran out of memory. The next backup runs as usual.": "Копирование прервалось: сервер перезапустился или ему не хватило памяти. Следующее пройдёт как обычно.",

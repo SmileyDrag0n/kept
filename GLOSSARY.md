@@ -389,3 +389,41 @@ the strings come from. Translated from English, not from Ukrainian.
 | Make secret / Make plain / Policy | «Сделать секретным» / «Сделать обычным» / **«Правило»** | Batch 18. |
 | Fits (a reading) / It's right | «Сходится» / «Всё верно» | Batch 18. |
 | Untitled, Unnamed | «Без названия» | Batch 18. |
+| msgid "Target" | **«Куда»** | The scan session's button and the backup form's field; upstream note for the PR. User, batch 19. |
+| msgid "Leave" | **«Пропустить»** | "Leave it as it is" and the button under "Leave without saving?" → «Пропустить сохранение и выйти?»; upstream note. Batch 19. |
+| the tray (things you carry) | no noun: **«В руках: #»**; Pick up → **«Взять»**; Take out of the tray → **«Отложить»**; Scan destination → «Сканировать место»; Scan to pick up → «Сканировать вещи» | Batch 19. |
+| asset (Homebox) | **актив** | «Актив 000-123», «ID активов». Batch 19. |
+| count summary | Found short → «Нашлось не всё»; Missing → «Не хватает»; Found elsewhere → «Нашлось в другом месте»; Not counted → «Не пересчитано»; I checked it → «Проверено»; found by → «кто нашёл:» | Batch 19. |
+| Not in your Kept / lookup | «Нет в вашем Kept» / поиск; product databases → базы товаров | Batch 19. |
+| Print inventory / As of / converted total | «Распечатать инвентарь» / «На дату» / пересчитанный итог | Batch 19. |
+| Complete / Done (schedule) | button «Готово»; state and message **«Выполнено»**; Completes → «Выполненные графики» | Batch 20. |
+| Skip once / Skipping once / Unsnooze | «Пропустить раз» / «Один раз пропускается» / **«Не откладывать»** | The message after: «Откладывание снято». User, batch 20. |
+| service lines | line items → **строки**; Labour → работа; Part → **запчасть**; Fluid → жидкость; Cost each → цена за единицу; from stock → из запасов | A kit's part is «часть». Batch 20. |
+| read-only link | **ссылка для просмотра**; «Поделиться ссылкой для просмотра» | «Срок действия этой ссылки истёк». Batch 20. |
+| matched by meaning / keyword results | «найдено по смыслу» / «результаты по словам» | Batch 20. |
+| "{who} changed this since you opened it" | «Изменилось с тех пор, как вы это открыли ({who}).» | No gendered verb. Batch 20. |
+| lifecycle (in use, sold, lost…) | **статус** | «Изменить статус»; not «жизненный цикл», which is the whole path. end details → данные о списании; Back in use → «Снова используется». Batch 21 review. |
+| Re-type / Change type | **«Изменить тип»** | Batch 21. |
+| convert to a room or spot | **преобразовать в комнату или место** | Batch 21. |
+| links (between things) | **связи**, «Связать с вещью» | «Аксессуар для» / «Аксессуар», «Запчасть» (for "Has …"), «В комплекте с»; «ссылка» is a web link. User, batch 21. |
+| templates | Place templates → **шаблоны мест**; share with a location → **открыть доступ**; Shared with # → «Доступен в # локациях»; Across / Up → «В ширину» / «В высоту» | Batch 21. |
+| tag colours | Amber → янтарный; Cyan → голубой; Teal → бирюзовый; Violet → фиолетовый; Indigo → индиго | Batch 21. |
+| conflict: {who}'s / Yours | «Вариант: {who}» / **«Ваш вариант»** | Batch 21. |
+| Fits / Fits turned (size) | «Помещается» / «Помещается, если повернуть» | A reading's Fits is «Сходится». Batch 21. |
+| links between things, the rest | «Запчасть для», «Расходник для» / «Расходник», «Замена для» / «Замена», «Связано с» | Batch 22. |
+| too wide / deep / high by {by} | «Не помещается: ширина / глубина / высота больше на {by}» | Batch 22. |
+| estimate (from usage) | **прогноз**; estimated ~{day} → «ожидается ~{day}» | A valuation's Estimate is «примерная оценка». Batch 22. |
+| "from a photo by {name}" | «по фото, {name}»; typed by → «вручную, {name}» | No gendered verb. Batch 22. |
+| registration card / licence | **свидетельство о регистрации** / лицензия | Batch 22. |
+| convert the readings / relabel only | **преобразовать показания** / изменить только обозначение | Batch 22. |
+| Put them back / Unarchive | «Вернуть на место» / **«Вернуть из архива»** | Batch 22. |
+| usual vehicle jobs | замена масла, перестановка шин, тормозная жидкость, воздушный фильтр | Batch 22. |
+| costs | the Costs tab → затраты; a document's or a call's cost → стоимость | Batch 22. |
+| location kinds | дом, квартира, гараж, **склад** (storage unit), офис, **дача** (vacation home) | Storage room → кладовая; hallway → коридор. Batch 23. |
+| presets | «Основное» / «Дом» / **«Полный»** (Complete) | Batch 23. |
+| module names | «Расходники» (Things you run out of), «Добавление с ИИ», «ИИ-ассистент», «Переезд», «Деньги и траты» | Batch 23. |
+| floor plan (the uploaded picture) | **план этажа** | Plain «план» is the map. Batch 23. |
+| counts on the map and graph | label first: «скоро срок: #», «одолжено: #», «мало осталось: #» | Batch 23. |
+| Go in / Add on it | **«Внутрь»** / «Поставить сюда» | Batch 23. |
+| webhook delivery | **доставка**; Failing → «Сбой»; Gave up → «Попытки прекращены»; signing secret → секрет подписи | Batch 23. |
+| map shapes A to G | cube shelf → стеллаж с ячейками; cube storage → ячейки для хранения; area → зона; basket → корзинка; deck → настил | Batch 23. |
