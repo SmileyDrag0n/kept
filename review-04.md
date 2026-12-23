@@ -268,7 +268,7 @@ Edit `tr-04.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 04 && node .tmp/
 | 261 | Capture done | Добавление завершено | components/capture/summary.tsx |
 | 262 | Capture into | Добавлять в | components/capture/place-chip.tsx |
 | 263 | Capture into {name} | Добавлять в: {name} | components/capture/recognised.tsx |
-| 264 | Capture mode | Режим добавления | components/capture/mode-strip.tsx |
+| 264 | Capture mode | Режим съёмки | components/capture/mode-strip.tsx |
 | 265 | Captured. | Добавлено. | components/capture/counter.tsx |
 | 266 | Captures that haven't synced are deleted from this phone. Synced drafts from this batch go to the trash. | Несинхронизированные добавления удаляются с этого телефона. Синхронизированные черновики из этой серии отправляются в корзину. | components/capture/capture-screen.tsx |
 | 267 | Capturing into {path}. Change place | Добавляется в: {path}. Сменить место | components/capture/place-chip.tsx |

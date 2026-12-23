@@ -88,7 +88,7 @@
  "On. Each thing AI finds in a photo becomes its own draft, with its own picture cut from the photo.": "Включено. Каждая вещь, которую ИИ находит на фото, становится отдельным черновиком со своим снимком, вырезанным из фото.",
  "On. Once a day the server asks GitHub for Kept's newest release, sending nothing but the request. Admin → Status says when one is out.": "Включено. Раз в день сервер спрашивает у GitHub о последнем релизе Kept и не отправляет ничего, кроме самого запроса. О новом релизе сообщит «Администрирование → Статус».",
  "On. Only the owner changes this.": "Включено. Изменить это может только владелец.",
- "Once Kept is installed it's in the Share sheet. Share photos or PDFs to it from any app, and they open in Capture.": "После установки Kept появляется в меню «Поделиться». Отправляйте в него фото и PDF из любого приложения, и они откроются в «Добавлении».",
+ "Once Kept is installed it's in the Share sheet. Share photos or PDFs to it from any app, and they open in Capture.": "После установки Kept появляется в меню «Поделиться». Отправляйте в него фото и PDF из любого приложения, и они откроются в разделе «Съёмка».",
  "One after another, on the real screens. Stop any time.": "Одна за другой, на настоящих экранах. Остановиться можно в любой момент.",
  "One at a time with the move picker, or use Select below to move several at once.": "По одной, выбирая место, или сразу несколько: кнопка «Выбрать» ниже.",
  "One file per location: everything in it, the original photos and documents, and a copy you can read without Kept. Import it into this Kept or another one.": "Один файл на локацию: всё, что в ней есть, исходные фото и документы и копия, которую можно читать без Kept. Импортируйте его в этот Kept или в другой.",

@@ -605,3 +605,11 @@ Terms now in GLOSSARY.
 
 - Battery platform → «Аккумулятор» (reviewer's wording); Storage / RAM → «Встроенная память» / «Оперативная память».
 - select.test.ts was run without the server's database setup; CI runs it the normal way.
+
+### Upstream catch-up and the screen check (2026-12-23). APPROVED 2026-12-23
+
+- Merged upstream main (10 commits). Two new texts, translated straight in messages.po (no batch file): the address and the server changed, enter the token or password again.
+- 141 screens at 375 and 1280 px, light and dark, plus 301 dialogs and menus at 375 px light, in the demo build.
+- Wording changed after seeing it on screen: see fix-screens.py, and "Одометр быстрой командой на iPhone" (batch 06).
+- Left as is: the page header squeezes a long title beside its buttons (Incidents; people and tags, in English too). Tag pages scroll sideways in English too (16 px; Russian 48 px).
+- Not seen: pages the demo has no data for, dialogs behind a second step, real emails.

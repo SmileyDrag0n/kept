@@ -118,7 +118,7 @@ Edit `tr-25.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 25 && node .tmp/
 | 111 | add 3 things | добавьте 3 вещи | routes/_app/index.tsx |
 | 112 | Add a label code | Добавить код этикетки | routes/_app/p.$id.tsx |
 | 113 | Add a service or a check that comes round, like the boiler every year or the car every 10,000 km, and Kept reminds you before it's due. | Добавьте регулярное обслуживание или проверку, например котёл раз в год или машину каждые 10 000 км, и Kept напомнит до срока. | routes/_app/schedules.tsx |
-| 114 | Add photos from your files with Gallery in Capture. | Добавляйте фото из файлов: «Галерея» в разделе «Добавление». | routes/_app/help.tsx |
+| 114 | Add photos from your files with Gallery in Capture. | Добавляйте фото из файлов: «Галерея» в разделе «Съёмка». | routes/_app/help.tsx |
 | 115 | Add room or spot | Добавить комнату или место | routes/_app/locations.new.tsx |
 | 116 | Add someone without email | Добавить человека без почты | routes/_app/settings.location.$id.members.tsx |
 | 117 | Add the rooms and spots you'll put things in. Change them any time. | Добавьте комнаты и места, где будут лежать вещи. Изменить их можно в любой момент. | routes/_app/locations.new.tsx |
@@ -129,8 +129,8 @@ Edit `tr-25.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 25 && node .tmp/
 | 122 | After this, signing in asks for a 6-digit code from an authenticator app (1Password, Google Authenticator, Aegis…) as well as your password or sign-in link. | После этого при входе, кроме пароля или ссылки для входа, понадобится 6-значный код из приложения-аутентификатора (1Password, Google Authenticator, Aegis…). | routes/_app/settings.two-factor.tsx |
 | 123 | After this, signing in with a sign-in link or Google also asks for a 6-digit code from an authenticator app (1Password, Google Authenticator, Aegis…). | После этого при входе по ссылке или через Google тоже понадобится 6-значный код из приложения-аутентификатора (1Password, Google Authenticator, Aegis…). | routes/_app/settings.two-factor.tsx |
 | 124 | AI call records landed outside a monthly partition | Записи о вызовах ИИ попали мимо месячной секции | routes/_app/admin.alerts.tsx |
-| 125 | AI capture and the assistant | Добавление с ИИ и ассистент | routes/_app/settings.location.$id.track.tsx |
-| 126 | AI capture and the assistant come on in any preset once an AI provider is connected. | Добавление с ИИ и ассистент включатся в любом наборе, когда будет подключён провайдер ИИ. | routes/_app/locations.new.tsx |
+| 125 | AI capture and the assistant | Добавление с ИИ и помощник | routes/_app/settings.location.$id.track.tsx |
+| 126 | AI capture and the assistant come on in any preset once an AI provider is connected. | Добавление с ИИ и помощник включатся в любом наборе, когда будет подключён провайдер ИИ. | routes/_app/locations.new.tsx |
 | 127 | AI in this location | ИИ в этой локации | routes/_app/settings.location.$id.track.tsx |
 | 128 | Alerts | Оповещения | routes/_app/admin.status.tsx |
 | 129 | All types | Все типы | routes/_app/settings.account.types.tsx |
@@ -253,7 +253,7 @@ Edit `tr-25.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 25 && node .tmp/
 | 246 | Invite people to {name} | Пригласить людей в локацию {name} | routes/_app/index.tsx |
 | 247 | invite someone | пригласите кого-нибудь | routes/_app/index.tsx |
 | 248 | Invite to {name} | Приглашение в локацию {name} | routes/_app/settings.location.$id.invite.tsx |
-| 249 | iPhone doesn't let web apps appear in the Share sheet. Save the photo first, then add it in Capture with Gallery. | На iPhone веб-приложения не появляются в меню «Поделиться». Сначала сохраните фото, затем добавьте его: «Галерея» в разделе «Добавление». | routes/_app/help.tsx |
+| 249 | iPhone doesn't let web apps appear in the Share sheet. Save the photo first, then add it in Capture with Gallery. | На iPhone веб-приложения не появляются в меню «Поделиться». Сначала сохраните фото, затем добавьте его: «Галерея» в разделе «Съёмка». | routes/_app/help.tsx |
 | 250 | It can't be restored afterwards. Its history stays, without it. | Восстановить потом будет нельзя. История останется, но уже без самой записи. | routes/_app/trash.tsx |
 | 251 | It left no error message. | Сообщения об ошибке нет. | routes/_app/admin.jobs.tsx |
 | 252 | It shows under Members as a pending invite until it's used, where you can revoke it. | До использования приглашение видно в «Участниках» как ожидающее, там его можно отозвать. | routes/_app/settings.location.$id.invite.tsx |

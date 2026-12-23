@@ -458,3 +458,8 @@ the strings come from. Translated from English, not from Ukrainian.
 | Write / Preview (Markdown) | «Правка» / «Предпросмотр» | Batch 28. |
 | Admin alerts | «Оповещения администратора» | Batch 28. |
 | built-in types and fields | Console → игровая приставка; Car → машина; Storage / RAM → **встроенная** / **оперативная память**; Battery platform → **аккумулятор**; Combination → кодовая комбинация | In `builtin-names.ts`. |
+| Capture (the screen, tab and button) | **«Съёмка»**; "in Capture" → «в разделе «Съёмка»»; captures (the results) stay «добавления»; AI capture → «Добавление с ИИ» | Changed after the screen check: «Добавление» broke on phones. |
+| Overdue / Expiring / Scan a label (tiles) | **«Просрочка»** / **«Истекает»** / **«Скан этикетки»** | Changed after the screen check. |
+| Export CSV / Merge into… (header buttons) | «Экспорт CSV» / «Слить с…» | Short, so the page title fits. |
+| AI assistant | **«ИИ-помощник»** | Replaces «ИИ-ассистент» (batch 23). |
+| floor (covering) | **пол**; floor (storey) → этаж | «Изменён пол: …, Дерево → Плитка». |

@@ -59,7 +59,7 @@ Edit `tr-06.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 06 && node .tmp/
 | 52 | It stops reaching your Kept at once. To use it again, connect it again from the app. | Он сразу перестанет обращаться к вашему Kept. Чтобы снова им пользоваться, подключите его заново из приложения. | components/connections/oauth-apps.tsx |
 | 53 | Leave empty to keep it until you revoke it. | Оставьте пустым, чтобы токен действовал, пока вы его не отзовёте. | components/connections/token-create.tsx |
 | 54 | Loading changes | Загрузка изменений | components/connections/recent-changes.tsx |
-| 55 | Log your odometer from an iPhone Shortcut | Записывайте одометр быстрой командой на iPhone | components/connections/shortcut-recipe.tsx |
+| 55 | Log your odometer from an iPhone Shortcut | Одометр быстрой командой на iPhone | components/connections/shortcut-recipe.tsx |
 | 56 | Made by | Кем сделано | components/connections/recent-changes.tsx |
 | 57 | Make it for all of them | Сделать для всех | components/connections/token-create.tsx |
 | 58 | Make token | Сделать токен | components/connections/token-create.tsx |

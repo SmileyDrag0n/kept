@@ -55,7 +55,7 @@
  "{free} free": "свободно {free}",
  "{n} in the last day": "За последние сутки: {n}",
  "{pct}% full": "занято {pct} %",
- "{repo} in the repository": "В репозитории {repo}",
+ "{repo} in the repository": "{repo} в репозитории",
  "A backup is already running. Wait for it to finish.": "Резервное копирование уже идёт. Дождитесь его окончания.",
  "A backup is only as good as the keys that open it. Download the recovery kit and keep it off this server, then save again.": "Резервная копия полезна, только если есть ключи, которые её открывают. Скачайте набор для восстановления, храните его не на этом сервере и сохраните снова.",
  "A folder inside the bucket, ending in a slash.": "Папка внутри бакета, с косой чертой в конце.",

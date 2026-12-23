@@ -143,7 +143,7 @@ Edit `tr-23.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 23 && node .tmp/
 | 136 | Admin | Администратор | lib/labels.ts |
 | 137 | Admins | Администраторы | lib/labels.ts |
 | 138 | Admins manage members, viewers and settings. Only the owner changes admins. | Администраторы управляют участниками, наблюдателями и настройками. Менять администраторов может только владелец. | lib/labels.ts |
-| 139 | AI assistant | ИИ-ассистент | lib/labels.ts |
+| 139 | AI assistant | ИИ-помощник | lib/labels.ts |
 | 140 | AI capture | Добавление с ИИ | lib/labels.ts |
 | 141 | Apartment | Квартира | lib/labels.ts |
 | 142 | Balcony | Балкон | lib/labels.ts |

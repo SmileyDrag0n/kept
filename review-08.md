@@ -20,7 +20,7 @@ Edit `tr-08.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 08 && node .tmp/
 | 13 | AI wasn't sure of these. Confirm or reject each one: nothing is saved until you accept. | ИИ не был уверен в этом. Подтвердите или отклоните каждое: ничего не сохранится, пока вы не примете. | components/hints/hint-copy.ts |
 | 14 | Arrange | Расстановка | components/hints/hint-copy.ts |
 | 15 | Basics | Основы | components/hints/hint-copy.ts |
-| 16 | Capture & Inbox | Добавление и входящие | components/hints/hint-copy.ts |
+| 16 | Capture & Inbox | Съёмка и входящие | components/hints/hint-copy.ts |
 | 17 | Chapter {c} of {n} | Глава {c} из {n} | components/hints/hint-copy.ts |
 | 18 | Check what Kept read, fix anything wrong, then tap Accept. | Проверьте, что прочитал Kept, исправьте ошибки и нажмите «Принять». | components/hints/hint-copy.ts |
 | 19 | Choose how reminders reach you: in Kept, by email, push or a channel. | Выберите, как к вам приходят напоминания: в Kept, по почте, push-уведомлением или в канал. | components/hints/hint-copy.ts |
@@ -45,7 +45,7 @@ Edit `tr-08.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 08 && node .tmp/
 | 38 | Every service with what it cost. Tap one to open all of it, with its invoice. | Каждое обслуживание с затратами. Нажмите, чтобы открыть его целиком, со счётом. | components/hints/hint-copy.ts |
 | 39 | Everything in this location. Tap a thing to open it. | Всё в этой локации. Нажмите на вещь, чтобы открыть её. | components/hints/hint-copy.ts |
 | 40 | Everything lent out or borrowed: who has it and when it's due back. | Всё одолженное и взятое: у кого оно и когда должно вернуться. | components/hints/hint-copy.ts |
-| 41 | Expiring | Истекающее | components/hints/hint-copy.ts |
+| 41 | Expiring | Истекает | components/hints/hint-copy.ts |
 | 42 | Finish shows what was found and what's missing. Missing things stay as they are unless you choose. | «Завершить» показывает, что нашлось и чего не хватает. Недостающие вещи остаются как есть, если вы не решите иначе. | components/hints/hint-copy.ts |
 | 43 | Floors | Этажи | components/hints/hint-copy.ts |
 | 44 | Floors, rooms, boxes and things as a graph. Pick one for its card, pick it again to go in. | Этажи, комнаты, коробки и вещи в виде графа. Выберите элемент, чтобы увидеть карточку, выберите ещё раз, чтобы войти. | components/hints/hint-copy.ts |
@@ -99,7 +99,7 @@ Edit `tr-08.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 08 && node .tmp/
 | 92 | Sample: Move | Пример: переезд | components/hints/tour.ts |
 | 93 | Save a search with its filters, and open it again in one tap. | Сохраните поиск с фильтрами и открывайте его снова в одно касание. | components/hints/hint-copy.ts |
 | 94 | Scan | Сканировать | components/hints/hint-copy.ts |
-| 95 | Scan a label | Отсканировать этикетку | components/hints/hint-copy.ts |
+| 95 | Scan a label | Скан этикетки | components/hints/hint-copy.ts |
 | 96 | Scan many at once | Сканировать много сразу | components/hints/hint-copy.ts |
 | 97 | Scanning | Сканирование | components/hints/hint-copy.ts |
 | 98 | Schedules & reminders | Графики и напоминания | components/hints/hint-copy.ts |
@@ -231,7 +231,7 @@ Edit `tr-08.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 08 && node .tmp/
 | 224 | Changed several inbox items at once | Изменено сразу несколько элементов входящих | components/history/labels.ts |
 | 225 | Changed the account email | Изменена почта аккаунта | components/history/labels.ts |
 | 226 | Changed the codes of {name} | Изменены коды: {name} | components/history/labels.ts |
-| 227 | Changed the floor of {name}: {from} → {to} | Изменён этаж: {name}, {from} → {to} | components/history/labels.ts |
+| 227 | Changed the floor of {name}: {from} → {to} | Изменён пол: {name}, {from} → {to} | components/history/labels.ts |
 | 228 | Changed the hand-over | Изменена передача | components/history/labels.ts |
 | 229 | Changed the kind of {name}: {from} → {to} | Изменён вид: {name}, {from} → {to} | components/history/labels.ts |
 | 230 | Changed the mailbox | Изменён почтовый ящик | components/history/labels.ts |

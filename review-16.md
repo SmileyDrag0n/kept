@@ -60,7 +60,7 @@ Edit `tr-16.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 16 && node .tmp/
 | 53 | {free} free | свободно {free} | components/ops/status-tiles.tsx |
 | 54 | {n} in the last day | За последние сутки: {n} | components/ops/status-tiles.tsx |
 | 55 | {pct}% full | занято {pct} % | components/ops/status-tiles.tsx |
-| 56 | {repo} in the repository | В репозитории {repo} | components/ops/status-tiles.tsx |
+| 56 | {repo} in the repository | {repo} в репозитории | components/ops/status-tiles.tsx |
 | 57 | A backup is already running. Wait for it to finish. | Резервное копирование уже идёт. Дождитесь его окончания. | components/ops/backup-target-form.tsx |
 | 58 | A backup is only as good as the keys that open it. Download the recovery kit and keep it off this server, then save again. | Резервная копия полезна, только если есть ключи, которые её открывают. Скачайте набор для восстановления, храните его не на этом сервере и сохраните снова. | components/ops/backup-target-form.tsx |
 | 59 | A folder inside the bucket, ending in a slash. | Папка внутри бакета, с косой чертой в конце. | components/ops/backup-target-form.tsx |

@@ -25,7 +25,7 @@ Edit `tr-03.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 03 && node .tmp/
 | 18 | Maker's warranty | Гарантия производителя | components/agenda/agenda-row.tsx |
 | 19 | Open Lending | Открыть «Одолженное» | components/agenda/agenda-row.tsx |
 | 20 | Open Schedules | Открыть «Графики» | components/agenda/agenda-row.tsx |
-| 21 | Overdue | Просрочено | components/agenda/agenda-row.tsx |
+| 21 | Overdue | Просрочка | components/agenda/agenda-row.tsx |
 | 22 | Ran out | Закончилось | components/agenda/agenda-row.tsx |
 | 23 | Ran out {day} | Закончилось {day} | components/agenda/agenda-row.tsx |
 | 24 | Reading due {day} | Показание до {day} | components/agenda/agenda-row.tsx |
@@ -66,7 +66,7 @@ Edit `tr-03.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 03 && node .tmp/
 | 59 | {0} tokens | Токенов: {0} | components/ai/call-list.tsx |
 | 60 | {0} tokens a minute | Токенов в минуту: {0} | components/ai/caps.tsx |
 | 61 | {0} tokens so far | Использовано токенов: {0} | components/ai/cap-bars.tsx |
-| 62 | {0} unknown | Неизвестно: {0} | components/ai/usage-charts.tsx |
+| 62 | {0} unknown | неизвестно: {0} | components/ai/usage-charts.tsx |
 | 63 | {0}% used | Использовано {0}% | components/ai/cap-bars.tsx |
 | 64 | {held, plural, one {# held back by Kept} other {# held back by Kept}} | {held, plural, one {# задержан Kept} few {# задержаны Kept} many {# задержано Kept} other {# задержано Kept}} | components/ai/usage-totals.tsx |
 | 65 | {name}'s terms, checked {0} | Условия: {name}, проверены {0} | components/ai/data-use-note.tsx |
@@ -85,9 +85,9 @@ Edit `tr-03.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 03 && node .tmp/
 | 78 | <0>{payer}</0>'s personal key (their account's key would have been next) | Личный ключ: <0>{payer}</0> (следующим был бы ключ аккаунта) | components/ai/call-detail.tsx |
 | 79 | <0>{who}</0> has used {0} of {1} this month. | <0>{who}</0>: израсходовано {0} из {1} в этом месяце. | components/ai/resume-sheet.tsx |
 | 80 | <0>{who}</0> has used {0} of {1} tokens this month. | <0>{who}</0>: использовано {0} из {1} токенов в этом месяце. | components/ai/resume-sheet.tsx |
-| 81 | ~{0} tokens | Токенов: ~{0} | components/ai/what-uses-ai.tsx |
+| 81 | ~{0} tokens | ~{0} токенов | components/ai/what-uses-ai.tsx |
 | 82 | ~{0} tokens each | Токенов на каждое: ~{0} | components/ai/call-detail.tsx |
-| 83 | ~{0} tokens, image included | Токенов: ~{0}, с изображением | components/ai/what-uses-ai.tsx |
+| 83 | ~{0} tokens, image included | ~{0} токенов, с изображением | components/ai/what-uses-ai.tsx |
 | 84 | 1 or more calls (each tool it uses adds one) | 1 вызов или больше (каждый используемый инструмент добавляет ещё один) | components/ai/what-uses-ai.tsx |
 | 85 | a cap or budget was reached | достигнут лимит или бюджет | components/ai/labels.ts |
 | 86 | a deleted person | удалённый пользователь | components/ai/call-detail.tsx |
@@ -187,7 +187,7 @@ Edit `tr-03.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 03 && node .tmp/
 | 180 | Enter a number. | Введите число. | components/ai/caps.tsx |
 | 181 | Enter an amount above zero. | Введите сумму больше нуля. | components/ai/resume-sheet.tsx |
 | 182 | Every call | Все вызовы | components/ai/call-list.tsx |
-| 183 | Export CSV | Экспортировать CSV | components/ai/call-list.tsx |
+| 183 | Export CSV | Экспорт CSV | components/ai/call-list.tsx |
 | 184 | Fill from {0}'s listing | Заполнить из прайс-листа ({0}) | components/ai/prices.tsx |
 | 185 | Find a location | Найти локацию | components/ai/call-filters.tsx |
 | 186 | Find a model | Найти модель | components/ai/call-filters.tsx |

@@ -184,7 +184,7 @@ Edit `tr-18.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 18 && node .tmp/
 | 177 | Make the type | Создать тип | components/registries/new-type-sheet.tsx |
 | 178 | Merge {name} into {into}? | Объединить «{name}» с «{into}»? | components/registries/type-editor.tsx |
 | 179 | Merge into {0} | Объединить с «{0}» | components/registries/registry-list.tsx |
-| 180 | Merge into… | Объединить с… | components/registries/registry-list.tsx |
+| 180 | Merge into… | Слить с… | components/registries/registry-list.tsx |
 | 181 | Merged {name} into {into} | Объединено: {name} → {into} | components/registries/type-editor.tsx |
 | 182 | Metered | Со счётчиком | components/registries/labels.ts |
 | 183 | Money | Деньги | components/registries/labels.ts |

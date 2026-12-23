@@ -138,7 +138,7 @@ Edit `tr-10.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 10 && node .tmp/
 | 131 | Installed on your phone | Установлено на телефон | components/home/checklist.tsx |
 | 132 | Invite someone | Пригласить кого-нибудь | components/home/checklist.tsx |
 | 133 | Invited someone | Приглашение отправлено | components/home/checklist.tsx |
-| 134 | iPhone doesn't let web apps appear in the Share sheet. To add a receipt from another app, save it, then use Gallery in Capture. | На iPhone веб-приложения не появляются в меню «Поделиться». Чтобы добавить чек из другого приложения, сохраните его, а затем откройте «Галерею» в разделе «Добавление». | components/home/install-sheet.tsx |
+| 134 | iPhone doesn't let web apps appear in the Share sheet. To add a receipt from another app, save it, then use Gallery in Capture. | На iPhone веб-приложения не появляются в меню «Поделиться». Чтобы добавить чек из другого приложения, сохраните его, а затем откройте «Галерею» в разделе «Съёмка». | components/home/install-sheet.tsx |
 | 135 | iPhone, iPad | iPhone, iPad | components/home/install-sheet.tsx |
 | 136 | Joined {joinedName} | Вы в локации {joinedName} | components/home/checklist.tsx |
 | 137 | Last read <0>{0} {1}</0>, {2} | Последнее показание: <0>{0} {1}</0>, {2} | components/home/quick-log.tsx |
@@ -161,7 +161,7 @@ Edit `tr-10.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 10 && node .tmp/
 | 154 | Nothing yet. What you add, move and check shows here. | Пока ничего. Здесь появится то, что вы добавите, переместите и проверите. | components/home/recent-activity.tsx |
 | 155 | On iPhone, notifications only reach Kept once it's on your Home Screen. Until then, reminders can come by email. | На iPhone уведомления приходят, только если Kept добавлен на экран «Домой». До тех пор напоминания могут приходить по почте. | components/home/install-sheet.tsx |
 | 156 | On iPhone, reminders only reach the installed app. | На iPhone напоминания приходят только в установленное приложение. | components/home/checklist.tsx |
-| 157 | Only you, nothing yet. Captures with no location land here | Только вы, пока пусто. Сюда попадают добавления без локации | components/home/location-card.tsx |
+| 157 | Only you, nothing yet. Captures with no location land here | Только вы, пока пусто. Сюда попадает всё, что добавлено без локации | components/home/location-card.tsx |
 | 158 | Open Kept from its new icon. | Откройте Kept по новому значку. | components/home/install-sheet.tsx |
 | 159 | Open Kept once while online, so this phone has your things and their meters. | Откройте Kept один раз с интернетом, чтобы на телефоне появились ваши вещи и их счётчики. | components/home/quick-log.tsx |
 | 160 | Open the browser's menu (the three dots). | Откройте меню браузера (три точки). | components/home/install-sheet.tsx |

@@ -252,7 +252,7 @@ Edit `tr-01.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 01 && node .tmp/
 | 245 | Beside the page from 1280 px, inside it on a narrower window. Phones always show it inside the page. | Сбоку от страницы от 1280 px, внутри неё — в более узком окне. На телефонах всегда внутри страницы. | components/display-prefs.tsx |
 | 246 | Box checks | Проверка коробок | components/app-shell.tsx |
 | 247 | Can't scan it? | Не сканируется? | components/totp-setup.tsx |
-| 248 | Capture | Добавление | components/app-shell.tsx |
+| 248 | Capture | Съёмка | components/app-shell.tsx |
 | 249 | Centered | По центру | components/display-prefs.tsx |
 | 250 | Change email | Изменить почту | components/change-email.tsx |
 | 251 | Change your email | Изменить почту | components/change-email.tsx |

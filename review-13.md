@@ -107,7 +107,7 @@ Edit `tr-13.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 13 && node .tmp/
 | 100 | Repairs resolved, {year}: {0} | Завершено ремонтов, {year}: {0} | components/insights/insights-screen.tsx |
 | 101 | Running cost per month, {currency} | Затраты на содержание по месяцам, {currency} | components/insights/insights-screen.tsx |
 | 102 | Running cost per month. Arrow keys move between months and categories. | Затраты на содержание по месяцам. Стрелки переключают месяцы и категории. | components/insights/insights-screen.tsx |
-| 103 | See all on Expiring | Открыть «Истекающее» | components/insights/insights-screen.tsx |
+| 103 | See all on Expiring | Открыть «Истекает» | components/insights/insights-screen.tsx |
 | 104 | See all vehicles ({0} more) | Показать весь транспорт (ещё {0}) | components/insights/insights-screen.tsx |
 | 105 | Service & parts | Обслуживание и запчасти | components/insights/insights-screen.tsx |
 | 106 | Spending on things | Траты на вещи | components/insights/insights-screen.tsx |

@@ -14,7 +14,7 @@ Edit `tr-05.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 05 && node .tmp/
 | 7 | Hold steady, fill the frame, original kept | Держите ровно, заполните кадр, оригинал сохранится | components/capture/capture-screen.tsx |
 | 8 | How to allow it | Как разрешить | components/capture/file-fallback.tsx |
 | 9 | In Try Kept no AI runs: every room photo gives the same sample results. | В демо Kept ИИ не работает: любое фото комнаты даёт одни и те же примерные результаты. | components/capture/room-tray.tsx |
-| 10 | In your own Kept, Capture opens the camera here. Photos you pick stay in this tab. | В вашем собственном Kept раздел «Добавление» открывает здесь камеру. Выбранные фото остаются в этой вкладке. | components/capture/file-fallback.tsx |
+| 10 | In your own Kept, Capture opens the camera here. Photos you pick stay in this tab. | В вашем собственном Kept раздел «Съёмка» открывает здесь камеру. Выбранные фото остаются в этой вкладке. | components/capture/file-fallback.tsx |
 | 11 | iPhone: Settings › Safari › Camera › Allow, then reopen Kept. | iPhone: Настройки › Safari › Камера › Разрешить, затем снова откройте Kept. | components/capture/file-fallback.tsx |
 | 12 | Keep | Сохранить | components/capture/shared-sheet.tsx |
 | 13 | Keep as | Сохранить как | components/capture/shared-sheet.tsx |

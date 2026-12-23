@@ -30,7 +30,7 @@ Edit `tr-02.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 02 && node .tmp/
 | 23 | Go to Home | На главную | components/not-found.tsx |
 | 24 | helm install printed this command with your names. The code is printed once: after a container restart add <0>--previous</0>; if the pod has been replaced, issue a new code. | helm install вывела эту команду с вашими названиями. Код выводится один раз: после перезапуска контейнера добавьте <0>--previous</0>; если под заменён, выпустите новый код. | components/setup-code-help.tsx |
 | 25 | Help | Справка | components/app-shell.tsx |
-| 26 | Hide <0>{personal}</0> | Скрыть <0>{personal}</0> | components/hide-personal.tsx |
+| 26 | Hide <0>{personal}</0> | Скрыть локацию «<0>{personal}</0>» | components/hide-personal.tsx |
 | 27 | Highlights | Новинки | components/whats-new-card.tsx |
 | 28 | Home | Главная | components/app-shell.tsx |
 | 29 | How dates, numbers and money are written. The words stay in your language. | Как записываются даты, числа и деньги. Слова остаются на вашем языке. | components/display-prefs.tsx |
