@@ -600,3 +600,8 @@ Terms now in GLOSSARY.
 - **Print the place** (tick box) → «Печатать место».
 - **A to Z** → «От А до Я», as before.
 - The one-time link wording now also in batch 02 (email change) and batch 25 (invite link).
+
+### Russian in the code: built-in names, assistant keywords, catalogue word test. APPROVED 2026-12-23
+
+- Battery platform → «Аккумулятор» (reviewer's wording); Storage / RAM → «Встроенная память» / «Оперативная память».
+- select.test.ts was run without the server's database setup; CI runs it the normal way.

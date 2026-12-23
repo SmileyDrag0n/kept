@@ -457,3 +457,4 @@ the strings come from. Translated from English, not from Ukrainian.
 | new ones go / taken out | «Новые отсеки» / «Убираются» + «Снизу», «Сверху», «Слева», «Справа» | Batch 28. |
 | Write / Preview (Markdown) | «Правка» / «Предпросмотр» | Batch 28. |
 | Admin alerts | «Оповещения администратора» | Batch 28. |
+| built-in types and fields | Console → игровая приставка; Car → машина; Storage / RAM → **встроенная** / **оперативная память**; Battery platform → **аккумулятор**; Combination → кодовая комбинация | In `builtin-names.ts`. |
