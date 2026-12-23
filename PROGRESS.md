@@ -337,3 +337,88 @@ No review changes. Terms below now in GLOSSARY.
 - **labels**: roll → «рулон»; sheet template → «шаблон листа»; correction → «поправка»; batch →
   «партия»; blank label → «пустая этикетка»; Copies → «Копии».
 - Quoted, check when their msgids come: «Добавить в происшествие», «Выбрать», «Деньги», «Да».
+
+### Batch 14: labels (rest) + lending + the mailbox (start). APPROVED 2026-12-22
+
+No review changes; the reminder keeps «вы». Terms below now in GLOSSARY. Not committed yet (user: commit when necessary, not every batch).
+
+271/271. Shape check clean; the label maker lines carry {separator}. Uncertain, for the reviewer:
+- **printing**: Label maker → «Ленточный принтер»; Printed OK? → «Всё распечаталось?», Yes, printed OK →
+  «Да, распечаталось»; Label stock → «Тип этикеток»; Prints → «Что печатается»; pending labels →
+  «ожидающие этикетки»; unclaimed (blank labels) → «неприсвоенные».
+- **printer editor**: across / down → «по горизонтали / по вертикали» (about twice as long: check at 375 px).
+- **lending**: With {who} → «У кого: {who}»; From {who} → «Взято у: {who}»; due → «вернуть до»; Came back →
+  «Возвращено»; Has from us → «Взято у нас»; Lent to us → «Одолжено нам»; Mark lost → «Отметить потерянным».
+- **# days overdue** → «Просрочено на # дней»; Due today → «Срок сегодня» (also schedules and vehicles).
+- **polite reminder** (sent to a friend): «Здравствуйте, …», with «вы», and no gendered verb.
+- **mailbox**: Mailbox → «почтовый ящик»; Draft receipt → «Черновик чека»; Security → «Безопасность».
+- Quoted: «Всё распечаталось?», «Распечатать ожидающие этикетки», «Входящие», «Безопасность».
+
+### Batch 15: value and exchange rates + moving + notifications (start). APPROVED 2026-12-22
+
+The inventory report is «инвентарь» everywhere; batch 07's «с PDF-описью» became «с PDF-инвентарём». Terms below now in GLOSSARY. Not committed yet.
+
+280/280. Shape check clean. Uncertain, for the reviewer:
+- **value**: valuation → «оценка»; rate → «курс»; Applies from → «Действует с»; "latest of # valuations" →
+  «последняя из # оценок».
+- **moving**: box states «Упаковано» / «В пути» / «Распаковано» (neuter, as the dashboard line says);
+  contents sheet → «опись»; Packing up / Going to → «Откуда переезжаете» / «Куда переезжаете»; room it
+  goes to → «комната назначения»; Mark all in transit → «Все «В пути»».
+- **notifications**: notification centre → «центр уведомлений»; digest → «сводка»; quiet hours → «тихие
+  часы»; calendar feed → «подписка на календарь»; Push column → «Push», elsewhere «push-уведомления»;
+  Overdue loans → «Просроченные возвраты»; ntfy topic → «тема».
+- **"{who} joined {where}"** → «{who} теперь в локации «{where}»», left → «больше не в локации».
+- **Inventory of {name}** → «Инвентарь: {name}»: match it to the report's own title when that comes.
+- Quoted: «Упаковано», «В пути», «В Kept», «Все локации», «Да».
+
+### Batch 16: notifications (rest) + backups and server status + Paperless. APPROVED 2026-12-23
+
+Review: snapshot is «снапшот». Terms below now in GLOSSARY. Not committed yet.
+
+278/278. Shape check clean. Uncertain, for the reviewer:
+- **backups**: Backups → «Резервные копии» (section, quoted), the process «резервное копирование»;
+  snapshot → «снапшот» (user; «снимок» already means a small photo in batch 12); repository → «репозиторий»; restore drill → «проверка восстановления»; target →
+  «место хранения»; bucket → «бакет»; endpoint → «эндпоинт»; worker → «фоновый процесс»; dump → «дамп».
+- **Daily / Weekly / Monthly** (how many copies are kept, three narrow fields) → «Дневные» / «Недельные» /
+  «Месячные»: check at 375 px.
+- **Source collision, msgid "Set"**: the bulk edit button, and a password's state beside "Not set".
+  Written «Задать», which fits the button; the state only shows when the server sets the password.
+  Fifth upstream note.
+- **msgid "Run now"**: the button, and the kind of a run started by hand. «Запустить сейчас» in both.
+- **Settings → System → Backups** is Home Assistant's own menu: «Настройки → Система → Резервное копирование», checked against its Russian translation (demo.home-assistant.io).
+- **Paperless**: link / unlink → «привязать» / «отвязать»; "My Profile" keeps the English in brackets.
+- Quoted: «Резервные копии», «Проверить».
+
+### Batch 17: Paperless (end) + document names + places, furniture and racks. APPROVED 2026-12-23
+
+No review changes; Spot stays «Место». Terms below now in GLOSSARY. Not committed yet.
+
+278/278. Shape check clean. Uncertain, for the reviewer:
+- **furniture**: Shelving unit → «Стеллаж»; Cube shelf → «Стеллаж с ячейками»; Cube → «Ячейка»; Chest of
+  drawers → «Комод»; Bookcase → «Книжный шкаф»; Closet → «Шкаф»; compartment → «отсек».
+- **Spot** (a kind of place) → «Место», the same word as "place": «Комната или место».
+- **racks**: rails → «направляющие»; Front / Rear → «Спереди» / «Сзади»; Seen from → «Вид»; Faces →
+  «Сторона»; free unit → «свободный юнит»; Place it / Put down → «Поставить».
+- **"will lose sight of it / them"** → «больше не увидит эту вещь / эти вещи»: the two words are built in.
+- **conflict buttons**: Keep mine / Keep theirs → «Оставить моё» / «Оставить чужое».
+- **Sort Unplaced** → «Разобрать «Без места»».
+- **Display button** (short): Last seen → «Видели».
+- **Tile sizes**: «Мелкий» / «Средний» / «Крупный».
+- Trash: a place is «убрать в корзину», as for things.
+
+### Batch 18: places (end) + readings + types, fields, brands and place kinds. APPROVED 2026-12-23
+
+"Number" is «Число» in both places (user), batch 15's file changed too. Terms below now in GLOSSARY.
+
+280/280. Shape check clean. Uncertain, for the reviewer:
+- **kind, twice**: a place's kind stays «тип места»; a field's kind (text, number, date) is written «тип
+  поля» here, not «вид». msgid "New kind" is both, so «Новый тип» fits both.
+- **Source collision, msgid "Number"**: a field's kind, and the box number in a move (approved in batch
+  15 as «Номер»). Proposed: «Число». Sixth upstream note.
+- **types**: capabilities → «свойства»; inherit → «наследовать»; Customise → «Настроить» (quoted);
+  Built in → «Встроенный»; Metered → «Со счётчиком»; Serialized → «С серийным номером»; Identity →
+  «Название и значок»; Make plain → «Сделать обычным»; Policy → «Правило» (as the history line).
+- **readings**: Fits → «Сходится»; It's right → «Всё верно»; Kept as proof → «Сохранено как подтверждение».
+- **choices** → «варианты»; vendor field kind → «Магазин или сервис»; Untitled → «Без названия», as Unnamed.
+- **Things by {name}** (a brand) → «Вещи бренда: {name}».
+- Quoted: «Настроить», «Добавить сюда», «Входящие».

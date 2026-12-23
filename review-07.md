@@ -75,7 +75,7 @@ Edit `tr-07.txt` (index|Russian), then `node .tmp/ru/tr2out.mjs 07 && node .tmp/
 | 68 | Waiting | Ожидание | components/export/labels.ts |
 | 69 | What goes in | Что входит | components/export/export-sheet.tsx |
 | 70 | with secrets | с секретами | components/export/export-list.tsx |
-| 71 | with the inventory PDF | с PDF-описью | components/export/export-sheet.tsx |
+| 71 | with the inventory PDF | с PDF-инвентарём | components/export/export-sheet.tsx |
 | 72 | you're no longer an owner or admin there | вы больше не владелец и не администратор там | components/export/labels.ts |
 | 73 | ,  | , | components/filters/strip.tsx |
 | 74 | (changed) | (изменено) | components/filters/views.tsx |

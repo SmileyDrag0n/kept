@@ -354,3 +354,38 @@ the strings come from. Translated from English, not from Ukrainian.
 | label webhook | **вебхук этикеток**; receiver → **получатель**; sample → образец; header → заголовок; signature → подпись | Batch 13. |
 | labels and printing | roll → рулон; sheet template → **шаблон листа**; correction → **поправка**; calibration → калибровка; batch → **партия**; blank label → **пустая этикетка**; copies → копии; margin → поле; gap → промежуток | Batch 13. |
 | quoted in text | «Добавить в происшествие», «Выбрать», «Деньги» | Keep the buttons identical. Batch 13. |
+| printing, confirming | Printed OK? → **«Всё распечаталось?»**; Yes, printed OK → «Да, распечаталось»; No, print again → «Нет, распечатать снова»; pending labels → **ожидающие этикетки**; unclaimed → неприсвоенные | Batch 14. |
+| label types | label maker → **ленточный принтер**; label printer → принтер этикеток; label stock → тип этикеток; across / down → по горизонтали / по вертикали | Check the long ones at 375 px. Batch 14. |
+| lending lines | With {who} → **«У кого: {who}»**; From {who} → **«Взято у: {who}»**; Lent to → «Кому одолжено: {who}»; due → **вернуть до**; came back → возвращено; Has from us → «Взято у нас»; Lent to us → «Одолжено нам» | The name stays nominative. Batch 14. |
+| overdue / due | «Просрочено на # дней»; «Срок через # дней»; Due today → «Срок сегодня»; due date (loan) → срок возврата | Batch 14. |
+| polite reminder | «вы», no gendered verb | A text the user sends to a friend. Batch 14 review. |
+| mailbox | **почтовый ящик**; draft receipt → черновик чека; Security (TLS) → «Безопасность»; host → хост | Batch 14. |
+| quoted in text | «Всё распечаталось?», «Распечатать ожидающие этикетки», «Входящие», «Безопасность» | Keep the buttons identical. Batch 14. |
+| inventory (the report) | **инвентарь** | «опись» is only the moving box's contents sheet. Batch 15 review. |
+| value and rates | valuation → **оценка**; exchange rate → **курс**; applies from → действует с | Batch 15. |
+| moving, states | «Упаковано» / «В пути» / «Распаковано» (neuter); Packing up → «Откуда переезжаете»; Going to → «Куда переезжаете»; room it goes to → комната назначения | Batch 15. |
+| notifications | notification centre → **центр уведомлений**; digest → **сводка**; quiet hours → **тихие часы**; calendar feed → **подписка на календарь**; push → push-уведомления, column «Push»; overdue loan → просроченный возврат; ntfy topic → тема; signing secret → секрет подписи | Batch 15. |
+| joined / left a location | «{who} теперь в локации «{where}»» / «{who} больше не в локации «{where}»» | No gendered verb. Batch 15. |
+| quoted in text | «Упаковано», «В пути», «В Kept», «Все локации» | Batch 15. |
+| snapshot (backup) | **снапшот** | Not «снимок»: that is a small photo (batch 12). User, batch 16. |
+| backups | the section Backups → **«Резервные копии»**; the process → резервное копирование; repository → репозиторий; restore drill → **проверка восстановления**; target → **место хранения**; bucket → бакет; endpoint → эндпоинт; worker → фоновый процесс; dump → дамп; run → запуск | Batch 16. |
+| Daily / Weekly / Monthly (copies kept) | «Дневные» / «Недельные» / «Месячные» | Three narrow fields. Batch 16. |
+| Failed jobs | **неудачные задания** | Batch 16. |
+| Home Assistant's backup menu | «Настройки → Система → Резервное копирование» | From Home Assistant's own Russian. Batch 16. |
+| msgid "Set" | «Задать» | A button, and a password's state; upstream note for the PR. Batch 16. |
+| Paperless | link → привязать; unlink → отвязать; copy into Kept → скопировать в Kept | Batch 16. |
+| quoted in text | «Резервные копии», «Проверить» (Test) | Batch 16. |
+| furniture | shelving unit → **стеллаж**; cube shelf → стеллаж с ячейками; cube → **ячейка**; chest of drawers → комод; bookcase → книжный шкаф; closet → шкаф; compartment → **отсек** | Batch 17. |
+| Spot (kind of place) | **место** | Same word as "place"; «Комната или место». Batch 17 review. |
+| rack parts | rails → **направляющие**; front / rear → **спереди / сзади**; full / half depth → на всю глубину / на полглубины; place it, put down → «Поставить»; take off → снять с юнита | Batch 17. |
+| Keep mine / Keep theirs | «Оставить моё» / «Оставить чужое» | Batch 17. |
+| Sort Unplaced | «Разобрать «Без места»» | Batch 17. |
+| move to trash | **убрать в корзину** | Things and places. Batch 17. |
+| tile sizes | «Мелкий» / «Средний» / «Крупный» | Batch 17. |
+| Fold all / Open all | «Свернуть все» / «Развернуть все» | Batch 17. |
+| kind (of a field) | **тип поля** | Text, number, date… A place's kind is «тип места». Batch 18. |
+| msgid "Number" | **«Число»** | A field's kind, and a moving box's number; upstream note for the PR. User, batch 18. |
+| types | capabilities → **свойства**; inherit → наследовать; Customise → **«Настроить»**; built in → **встроенный**; metered → со счётчиком; serialized → с серийным номером; consumable → расходник; choices → варианты; field group → группа полей | Batch 18. |
+| Make secret / Make plain / Policy | «Сделать секретным» / «Сделать обычным» / **«Правило»** | Batch 18. |
+| Fits (a reading) / It's right | «Сходится» / «Всё верно» | Batch 18. |
+| Untitled, Unnamed | «Без названия» | Batch 18. |
