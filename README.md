@@ -12,7 +12,11 @@ Working files for the Russian web catalogue. The code and the catalogue itself a
 | `out-NN.json` | The same, keyed by message (made by `tr2out.mjs`) |
 | `review-NN.md` | English and Russian side by side, for review |
 
-All 28 batches are translated and reviewed: 7,436 messages.
+All 28 batches are translated and reviewed: 7,438 messages. The web app's pull request is
+[keptinventory/kept#793](https://github.com/keptinventory/kept/pull/793).
+
+Still in English for a Russian reader: emails, reminders, PDF reports, the Home Assistant app and
+the docs. Use the terms in `GLOSSARY.md` there too, so every part of Kept says the same.
 
 ## Set up
 
@@ -26,6 +30,8 @@ The scripts expect to be in `.tmp/ru` and to be run from the repo root. They nee
 else.
 
 ## Translate a batch
+
+How the web batches were done, and how a later one would be:
 
 1. Say which batch you are taking, so nobody else does it too.
 2. Read it: `node .tmp/ru/show.mjs 27`, or part of it: `node .tmp/ru/show.mjs 27 0-140`.

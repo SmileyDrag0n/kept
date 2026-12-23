@@ -463,3 +463,4 @@ the strings come from. Translated from English, not from Ukrainian.
 | Export CSV / Merge into… (header buttons) | «Экспорт CSV» / «Слить с…» | Short, so the page title fits. |
 | AI assistant | **«ИИ-помощник»** | Replaces «ИИ-ассистент» (batch 23). |
 | floor (covering) | **пол**; floor (storey) → этаж | «Изменён пол: …, Дерево → Плитка». |
+| Filters (the button above a list) | **«Фильтр»**, singular | Three buttons share one row at 375 px; the audit spec checks it. |

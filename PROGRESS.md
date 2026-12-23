@@ -408,7 +408,7 @@ No review changes; Spot stays «Место». Terms below now in GLOSSARY.
 
 ### Batch 18: places (end) + readings + types, fields, brands and place kinds. APPROVED 2026-12-23
 
-"Number" is «Число» in both places (user), batch 15's file changed too. Terms below now in GLOSSARY.
+"Number" is «Число» in both places (chosen in review), batch 15's file changed too. Terms below now in GLOSSARY.
 
 280/280. Shape check clean. Uncertain, for the reviewer:
 - **kind, twice**: a place's kind stays «тип места»; a field's kind (text, number, date) is written «тип
@@ -425,7 +425,7 @@ No review changes; Spot stays «Место». Terms below now in GLOSSARY.
 
 ### Batch 19: types (end) + insurance report, claim pack, inventory PDF + scanner, label claims, scan sessions. APPROVED 2026-12-23
 
-"Target" is «Куда» in both places (user), batch 16's file changed too. Terms below now in GLOSSARY.
+"Target" is «Куда» in both places (chosen in review), batch 16's file changed too. Terms below now in GLOSSARY.
 
 280/280. Shape check clean. Uncertain, for the reviewer:
 - **Target**: the scan session's button and the backup form's field share one msgid, approved in batch 16
@@ -446,7 +446,7 @@ No review changes; Spot stays «Место». Terms below now in GLOSSARY.
 
 ### Batch 20: scan sessions (end) + schedules + search + logging a service + share links + the table view. APPROVED 2026-12-23
 
-Unsnooze is «Не откладывать» (user), not «Снять откладывание» as below. Terms now in GLOSSARY.
+Unsnooze is «Не откладывать» (chosen in review), not «Снять откладывание» as below. Terms now in GLOSSARY.
 
 264/264. Shape check clean. Uncertain, for the reviewer:
 - **Complete / Done (schedules)**: the button stays «Готово», so its title is «Готово: {0}»; the state and
@@ -557,7 +557,7 @@ Terms now in GLOSSARY.
 
 ### Batch 26: the app's pages, second part: server settings and alerts, users, invites and members, sessions, two-factor, trash, labels, help. APPROVED 2026-12-23
 
-"Welcome, {name}" is «Добро пожаловать, {name}» (user), not «Здравствуйте» as below. Terms now in GLOSSARY.
+"Welcome, {name}" is «Добро пожаловать, {name}» (chosen in review), not «Здравствуйте» as below. Terms now in GLOSSARY.
 
 280/280. Shape check clean. Uncertain, for the reviewer:
 - **Alerts resolve** → «закроет это оповещение»; Resolved → «Закрыто» (a claim's Resolved stays «Решено»).
