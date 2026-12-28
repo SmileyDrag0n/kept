@@ -1,0 +1,17 @@
+---
+title: 'Интеграции: импорт, уведомления, вход и ИИ'
+sidebar:
+  label: Интеграции
+description: 'Интеграции Kept на своём сервере: импорт из Homebox и LubeLogger, CSV, приём почты, ntfy, Telegram, Apprise, OIDC, OpenAI, Anthropic, Ollama, MCP.'
+---
+
+import IntegrationList from '../../../components/landing/IntegrationList.astro';
+import { Image } from 'astro:assets';
+import integrations from '../../../assets/landing/kept-integrations.webp';
+
+Что Kept принимает, кого уведомляет, как в него входят и с чем он работает.
+Каждой интеграции — одна запись со ссылкой на страницу о настройке. Всё это уже есть в Kept.
+
+<Image src={integrations} alt="Kept в центре, связан в обе стороны с Home Assistant и Paperless-ngx; импорт из Homebox, LubeLogger и таблиц; уведомления через ntfy, Telegram, Slack, Discord, Matrix, Signal, почту и вебхуки; MCP-сервер Kept для Claude и ChatGPT; модели ИИ от OpenAI, Anthropic, Gemini, Groq, OpenRouter и Ollama" widths={[800, 1600]} sizes="(min-width: 50rem) 48rem, 100vw" loading="eager" />
+
+<IntegrationList />

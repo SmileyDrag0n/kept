@@ -1,0 +1,147 @@
+---
+title: Домашний инвентарь на своём сервере
+description: "Домашний инвентарь с открытым кодом на вашем сервере: где лежат вещи, что это и чему подходит срок. 3D-план, QR-этикетки, гарантии, приложение, работающее офлайн."
+template: splash
+hero:
+  title: Домашний инвентарь на своём сервере
+  tagline: Где что лежит. Что это. Чему подходит срок.
+  actions:
+    - text: Установить
+      link: /ru/install/
+      variant: primary
+    - text: Попробовать Kept
+      link: /ru/try/kept/
+      variant: secondary
+    - text: Попробовать 3D-план
+      link: /ru/try/map/
+      variant: secondary
+    - text: GitHub
+      link: https://github.com/keptinventory/kept
+      variant: minimal
+      icon: github
+---
+
+import Section from '../../../components/landing/Section.astro';
+import Cards from '../../../components/landing/Cards.astro';
+import Opened from '../../../components/landing/Opened.astro';
+import Integrations from '../../../components/landing/Integrations.astro';
+import HomeAssistantButton from '../../../components/HomeAssistantButton.astro';
+import Gallery from '../../../components/landing/Gallery.astro';
+import LoopClip from '../../../components/landing/LoopClip.astro';
+import clipDarkMp4 from '../../../assets/clips/map-add-tv-short-dark.mp4?url';
+import clipDarkPoster from '../../../assets/clips/map-add-tv-short-dark-poster.webp?url';
+import clipDarkWebm from '../../../assets/clips/map-add-tv-short-dark.webm?url';
+import clipMp4 from '../../../assets/clips/map-add-tv-short.mp4?url';
+import clipPoster from '../../../assets/clips/map-add-tv-short-poster.webp?url';
+import clipWebm from '../../../assets/clips/map-add-tv-short.webm?url';
+
+<Section title="Поставьте телевизор на план" id="map-clip" split>
+  <Fragment slot="lede">Выберите телевизор. Фигура определится по типу.</Fragment>
+  <LoopClip
+    light={{ webm: clipWebm, mp4: clipMp4, poster: clipPoster }}
+    dark={{ webm: clipDarkWebm, mp4: clipDarkMp4, poster: clipDarkPoster }}
+    width={960}
+    height={514}
+    label="Телевизор ставят на план в демо Kept: гостиная, «Расстановка», телевизор Samsung из списка, его карточка с надписью «Фигура: Телевизор, по типу», затем «Готово»."
+    pause="Приостановить видео"
+    play="Воспроизвести видео"
+  />
+</Section>
+
+<Section eyebrow="Загляните в Kept" title="Один инвентарь на компьютере и телефоне" id="opened" split>
+  <Fragment slot="points">
+    <li><span><strong>Главная:</strong> сразу видно, что ждёт вас.</span></li>
+    <li><span><strong>Локации:</strong> комнаты, полки, коробки. У каждой свой план.</span></li>
+    <li><span><strong>Телефон:</strong> съёмка, сканирование, поиск. Даже офлайн.</span></li>
+  </Fragment>
+  <Opened
+    desktopAlt="Главная Kept на компьютере: «С чего начать», плитки «Ждёт вас» от просрочки до того, что давно не видели, локации с миниатюрами планов, быстрые действия и аналитика"
+    phoneAlt="Главная Kept на телефоне: «С чего начать», плитки «Ждёт вас» и быстрые действия, под ними панель вкладок с кнопкой «Съёмка»"
+  />
+</Section>
+
+<Section eyebrow="Возможности" title="Что умеет домашний инвентарь" id="features">
+  <Cards
+    compact
+    heading="h3"
+    items={[
+      { icon: 'map', title: '3D-план', body: 'Этажи, комнаты, мебель. Метки на том, что ждёт вас.', href: '/ru/users/location-map/' },
+      { icon: 'places', title: 'Комнаты и коробки', body: 'Места внутри мест. Переместите коробку, и всё в ней переместится тоже.', href: '/ru/users/everyday-use/#locations-rooms-and-boxes' },
+      { icon: 'qrcode', title: 'QR-этикетки', body: 'Короткий ID у каждой вещи. Отсканируйте коробку и увидите, что внутри.', href: '/ru/users/everyday-use/#short-ids-and-labels' },
+      { icon: 'schedule', title: 'Гарантии и обслуживание', body: 'По дате или показанию счётчика. По порядку: что раньше закончится.', href: '/ru/users/everyday-use/#reminders-and-notifications' },
+      { icon: 'phone', title: 'Приложение, даже офлайн', body: 'Съёмка, сканирование и поиск без связи. Синхронизация потом.', href: '/ru/users/phone-app/' },
+      { icon: 'insurance', title: 'Отчёты для страховой', body: 'Фото, серийные номера, чеки. PDF и пакет для страховой.', href: '/ru/users/everyday-use/#reports-the-inventory-insurance-and-claims' },
+      { icon: 'lending', title: 'Одолженное', body: 'Кому одолжено и когда вернут. Тем, кто берёт, аккаунт не нужен.', href: '/ru/users/lending/' },
+      { icon: 'moving', title: 'Переезд', body: 'Коробки с номерами: видно, что в пути, распаковка по скану.', href: '/ru/users/moving/' },
+      { icon: 'tool', title: 'Наборы и передачи', body: 'Одолжите коробку со всем содержимым. Каждая вещь возвращается отдельно.', href: '/ru/users/kits/' },
+    ]}
+  />
+  <details class="kd-more">
+    <summary>Ещё пять</summary>
+    <Cards
+      compact
+      heading="h3"
+      items={[
+        { icon: 'vehicle', title: 'Транспорт и техника', body: 'Показания, обслуживание, топливо, расходы.', href: '/ru/users/everyday-use/#vehicles-and-machines' },
+        { icon: 'stock', title: 'Расходники и запасы', body: 'Минимум для каждой вещи. Kept сообщит, когда останется мало.', href: '/ru/users/everyday-use/#vehicles-and-machines' },
+        { icon: 'condition', title: 'Акты осмотра', body: 'Заезд и выезд, комната за комнатой. С фото.', href: '/ru/users/everyday-use/#condition-reports-renting' },
+        { icon: 'insights', title: 'Аналитика', body: 'Траты по годам, стоимость по местам. Никаких оценок наугад.', href: '/ru/users/everyday-use/#insights' },
+        { icon: 'language', title: 'На вашем языке', body: 'العربية, Deutsch, English, Español, Français, Italiano, Polski, Русский, Українська, Tiếng Việt, 简体中文.', href: '/ru/users/first-run/#6-language-and-theme' },
+      ]}
+    />
+  </details>
+  <p><a href="/ru/users/features/">Все возможности →</a></p>
+</Section>
+
+<Section eyebrow="Интеграции" title="Что подключается к Kept" id="integrations">
+  <Integrations />
+  <p class="kd-ha-row"><HomeAssistantButton /></p>
+</Section>
+
+<Section eyebrow="Осмотритесь" title="Экраны" id="screens">
+  <Gallery
+    label="Экраны Kept из демо"
+    items={[
+      { name: 'claude-mcp', title: 'Claude через MCP', caption: 'Попросите Claude добавить вещь. Она окажется в нужной комнате, с брендом, моделью и серийным номером.', alt: 'Claude Code: «Add my TV to the Living room: Samsung QE55Q80C, serial number 0B7H3CJT500123» и ответ, что телевизор добавлен в Kept: Home › Living room' },
+      { name: 'place', title: 'Комната', caption: 'Кухня: что в ней есть, что списано и её документы.', alt: 'Кухня в Kept: батарейки AA, огнетушитель и старый чайник с отметкой «Списано»' },
+      { name: 'search-phone', title: 'Поиск', caption: 'Достаточно части названия. У каждой находки видно место, вплоть до коробки.', alt: 'Поиск «cable» на телефоне: коробка с кабелями и кабель HDMI, у каждого тип, путь и этикетка' },
+      { name: 'capture-phone', title: 'Съёмка', caption: 'Одно фото на вещь, сразу в выбранное место. Название можно дать позже.', alt: 'Экран съёмки на телефоне, камера наведена на коробку с этикеткой на полках в гараже' },
+      { name: 'inbox', title: 'Входящие', caption: 'Что ждёт решения: черновики, чек без валюты, странное показание счётчика.', alt: '«Входящие» в Kept: показание счётчика машины меньше прошлого и варианты, что с этим сделать' },
+      { name: 'labels', title: 'Этикетки', caption: 'Вещи без напечатанной этикетки. Ваши листы этикеток, с просмотром перед печатью.', alt: 'Печать этикеток: шесть вещей локации Home без напечатанной этикетки на листе A4 на 24 штуки, на каждой QR-код, название, место и короткий ID' },
+      { name: 'expiring', title: 'Истекает', caption: 'Гарантии, страховка, договор аренды, огнетушитель. По порядку: что раньше закончится.', alt: 'Список «Истекает»: скоро закончится страховка дома, затем гарантии, огнетушитель и договор аренды' },
+      { name: 'vehicles', title: 'Транспорт', caption: 'Последнее показание, следующее обслуживание, срок лицензии, расход топлива.', alt: '«Транспорт»: машина, генератор и вторая машина с показаниями счётчиков и ближайшими сроками' },
+      { name: 'lending', title: 'Одолженное', caption: 'Что вы одолжили и кому. Что взяли сами. Что просрочено.', alt: '«Одолженное»: дрель, которую должны были вернуть два дня назад, и взятая на время лестница' },
+      { name: 'assistant', title: 'Помощник', caption: 'Спросите, где что-то лежит. В ответе видно, что он нашёл; изменения ждут вашего подтверждения.', alt: 'Помощник отвечает, где кабель HDMI, со ссылками на кабель и его коробку, и предлагает подтвердить перемещение' },
+      { name: 'connections', title: 'Подключения', caption: 'Токены для ИИ-приложений и скриптов, каждый только для выбранных локаций. Вебхуки.', alt: 'Настройки «Подключения»: два личных токена, одно подключённое приложение и вебхуки' },
+      { name: 'track', title: 'Что отслеживать', caption: 'Для каждой локации: «Основное», «Дом» или «Полный». А дальше каждый раздел отдельно.', alt: 'Настройки «Что отслеживать»: выбран вариант «Дом», его разделы включены' },
+    ]}
+  />
+</Section>
+
+<Section eyebrow="Всё у вас" title="Открытый код, ваш сервер, ваши данные" id="trust">
+  <Cards
+    compact
+    heading="h3"
+    items={[
+      { icon: 'license', title: 'Открытый код', body: 'AGPL-3.0. Код и выпуски на GitHub.', href: 'https://github.com/keptinventory/kept' },
+      { icon: 'server', title: 'На своём сервере', body: 'Один контейнер и Postgres. Проверено на 1 ГБ и 1 ядре.', href: '/ru/install/hardware/' },
+      { icon: 'private', title: 'Без телеметрии', body: 'ИИ по желанию. Ваш провайдер или никакого.', href: '/ru/admin/security-model/#что-покидает-сервер' },
+      { icon: 'signature', title: 'Подписанные выпуски', body: 'Подписи cosign и SBOM.', href: '/ru/admin/verify-release/' },
+      { icon: 'backup', title: 'Ночные резервные копии', body: 'Зашифрованы, через restic. Диск, S3 или SFTP.', href: '/ru/admin/backups/' },
+      { icon: 'book', title: 'Читается и без Kept', body: 'Веб-страницы и таблицы в каждой копии.', href: '/ru/admin/read-with-restic/' },
+    ]}
+  />
+</Section>
+
+<Section eyebrow="Куда дальше" title="С чего начать">
+  <Cards
+    compact
+    columns={4}
+    items={[
+      { icon: 'people', title: 'Использовать Kept', body: 'Установка, первый вход, повседневные дела.', href: '/ru/users/first-run/' },
+      { icon: 'server', title: 'Управлять сервером Kept', body: 'Настройки, обновления, набор для восстановления.', href: '/ru/reference/configuration/' },
+      { icon: 'code', title: 'Разрабатывать для Kept', body: 'Архитектура, API, MCP, синхронизация.', href: '/ru/developers/architecture/' },
+      { icon: 'tool', title: 'Развивать Kept', body: 'Выпуски, подписи, разбор обращений, решения.', href: '/ru/maintainers/releasing/' },
+    ]}
+  />
+</Section>

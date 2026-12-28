@@ -1,0 +1,295 @@
+---
+title: Установка Kept
+description: Выберите, как запускать Kept — через Docker Compose, в Kubernetes, из исходного кода или как приложение Home Assistant, — и выполните шаги этого способа с проверкой после каждого.
+sidebar:
+  order: 0
+  label: Начните здесь
+---
+
+import { Aside, Code, Steps } from '@astrojs/starlight/components';
+import HomeAssistantButton from '../../../../components/HomeAssistantButton.astro';
+import InstallPath from '../../../../components/install/InstallPath.astro';
+import InstallPicker from '../../../../components/install/InstallPicker.astro';
+import Need from '../../../../components/install/Need.astro';
+import See from '../../../../components/install/See.astro';
+import { commands, printed } from '../../../../components/install/commands';
+
+Выберите, как запускать Kept, и выполните шаги этого способа. Для каждого в этом разделе есть
+подробное руководство: ссылка на него — в конце шагов.
+
+<InstallPicker>
+<InstallPath id="compose">
+
+<Need>
+Docker с плагином Compose и терминал. Проверено на 1 ГБ оперативной памяти и одном ядре
+процессора; Kept и его база данных занимают из них около 200–400 МБ
+([что проверяли](/ru/install/hardware/)).
+</Need>
+
+<Steps>
+
+1. **Скачайте `compose.yaml`** в отдельную папку: Kept и его база данных в одном файле. Копировать
+   репозиторий и придумывать пароли не нужно.
+
+   <Code code={commands.compose.download} lang="sh" />
+
+2. **Создайте `.env`.** `init` спросит адрес, по которому вы будете открывать Kept, например
+   `http://kept.home.arpa:8080`. Лучше взять имя, а не IP-адрес: он будет на напечатанных этикетках.
+
+   <Code code={commands.compose.init} lang="sh" />
+
+   <See>
+   <Code code={printed.init} lang="text" />
+   </See>
+
+3. **Запустите Kept.** Сначала запустится база данных, затем два одноразовых сервиса создадут её
+   учётные записи и применят миграции, и после этого Kept запустится на порту 8080.
+
+   <Code code={commands.compose.start} lang="sh" />
+
+   <See>
+   По этому адресу откроется страница Kept **Введите код настройки**.
+   </See>
+
+4. **Настройте Kept.** Введите код, который показал `init`, и создайте первый аккаунт: он станет
+   администратором сервера.
+
+5. **Сохраните ключи.** Выведите набор для восстановления и храните его не на этом сервере, а,
+   например, в менеджере паролей. Секретные значения восстановятся из резервной копии только с этими
+   ключами.
+
+   <Code code={commands.compose.recoveryKit} lang="sh" />
+
+   <See>
+   Текст, который начинается с `KEPT RECOVERY KIT`.
+   </See>
+
+</Steps>
+
+<Aside title="Windows">
+В PowerShell вводите `curl.exe` там, где в шагах написано `curl`, а `mkdir kept` и `cd kept`
+выполняйте по отдельности. Или выполните все шаги в WSL.
+</Aside>
+
+Каждый шаг подробно, с Caddy для HTTPS и Ollama для локального ИИ:
+[Установка через Docker Compose](/ru/install/compose/).
+
+</InstallPath>
+<InstallPath id="kubernetes">
+
+<Aside type="caution" title="Ещё не проверено на настоящем кластере">
+Чарт собирается и проверяется при каждой проверке кода, и каждый выпуск публикует его вместе с
+образом, но на настоящий кластер его ещё не устанавливали. Считайте первую установку пробной.
+</Aside>
+
+<Need>
+Кластер Kubernetes, например k3s, `kubectl` и `helm`, а также терминал. Чарт запрашивает 384 МиБ
+памяти для Kept (не больше 1 ГиБ) и 256 МиБ для встроенного Postgres (не больше 512 МиБ).
+</Need>
+
+<Steps>
+
+1. **Создайте секреты.** Сам чарт секреты не создаёт: пароли учётных записей базы данных и
+   суперпользователя встроенного Postgres берутся из секретов, которые вы делаете заранее.
+
+   <Code code={commands.kubernetes.secrets} lang="sh" />
+
+2. **Установите чарт**, указав в `publicUrl` адрес, по которому будут открывать Kept. Не добавляйте
+   `--wait` к первой установке: миграции выполняются после неё.
+
+   <Code code={commands.kubernetes.install} lang="sh" />
+
+   <See>
+   Первая строка сообщения, которое выводит Helm:
+
+   <Code code={printed.helmInstalled} lang="text" />
+   </See>
+
+3. **Найдите код настройки.** Kept выводит его один раз, при первом запуске.
+
+   <Code code={commands.kubernetes.setupCode} lang="sh" />
+
+   <See>
+   <Code code={printed.setupCode} lang="text" />
+   </See>
+
+   Откройте адрес, введите код и создайте первый аккаунт: он станет администратором сервера.
+
+4. **Сохраните ключи.** Сохраните набор для восстановления и храните его вне кластера.
+
+   <Code code={commands.kubernetes.recoveryKit} lang="sh" />
+
+   <See>
+   Файл `kept-recovery-kit.txt`, который начинается с `KEPT RECOVERY KIT`.
+   </See>
+
+5. **Проверьте установку.** `helm test` запрашивает у запущенного Kept `/readyz` и `/version`.
+
+   <Code code={commands.kubernetes.test} lang="sh" />
+
+</Steps>
+
+В Windows выполняйте эти команды в WSL. Параметры, необязательные секреты и что запускает чарт:
+[Установка в Kubernetes через Helm](/ru/install/kubernetes/).
+
+</InstallPath>
+<InstallPath id="source">
+
+<Need>
+Git, Docker с плагином Compose и терминал. Kept работает так же, как с Docker Compose, но на вашем
+собственном образе.
+</Need>
+
+<Steps>
+
+1. **Скачайте код.**
+
+   <Code code={commands.source.clone} lang="sh" />
+
+2. **Соберите образ** с тегом `kept:local`.
+
+   <Code code={commands.source.build} lang="sh" />
+
+3. **Создайте `.env`.** Укажите в нём свой образ для `compose.yaml`, затем запустите `init`. Он
+   найдёт `.env`, спросит, обновить ли его (ответьте `Y`), а затем спросит адрес, по которому вы
+   будете открывать Kept.
+
+   <Code code={commands.source.init} lang="sh" />
+
+   <See>
+   <Code code={printed.initUpdated} lang="text" />
+   </See>
+
+4. **Запустите Kept** и откройте адрес.
+
+   <Code code={commands.compose.start} lang="sh" />
+
+   <See>
+   Страница Kept **Введите код настройки**. Введите код, который показал `init`, и создайте первый
+   аккаунт: он станет администратором сервера.
+   </See>
+
+5. **Сохраните ключи.** Выведите набор для восстановления и храните его не на этом сервере.
+
+   <Code code={commands.compose.recoveryKit} lang="sh" />
+
+   <See>
+   Текст, который начинается с `KEPT RECOVERY KIT`.
+   </See>
+
+</Steps>
+
+В Windows выполняйте эти команды в WSL. `compose.yaml` здесь тот же, что и в выпуске; подробно о нём:
+[Установка через Docker Compose](/ru/install/compose/).
+
+</InstallPath>
+<InstallPath id="home-assistant">
+
+<Need>
+Home Assistant OS с Supervisor 2026.10.4 или новее: приложениям нужен Supervisor, поэтому Home
+Assistant Container и Core не подойдут. Устройство `aarch64` или `amd64`, например Raspberry Pi 4
+или 5 с 64-битной системой или мини-ПК. 4 ГБ памяти; 2 ГБ хватит, если других приложений мало.
+Терминал не нужен.
+</Need>
+
+<Steps>
+
+1. **Добавьте репозиторий Kept.** Кнопка откроет ваш Home Assistant с уже заполненным адресом. Или
+   откройте **Настройки → Приложения → Установить приложение → ⋮ → Репозитории** и добавьте
+   `https://github.com/keptinventory/kept`.
+
+   <HomeAssistantButton />
+
+2. **Установите и запустите.** Найдите **Kept** в магазине приложений, нажмите **Установить**, затем
+   **Запустить**.
+
+   <See>
+   На вкладке **Журнал** этого приложения — адрес Kept и код настройки:
+
+   <Code code={printed.homeAssistant} lang="text" />
+
+   <Code code={printed.setupCode} lang="text" />
+   </See>
+
+3. **Нажмите «Открыть веб-интерфейс».** Kept откроется внутри Home Assistant; он есть и на боковой
+   панели.
+
+   <See>
+   Администратор Home Assistant увидит **Создайте первый аккаунт**, без кода. Остальные увидят
+   **Введите код настройки** и введут код с вкладки **Журнал**.
+   </See>
+
+</Steps>
+
+Адрес Kept, HTTPS и резервные копии:
+[Установка как приложение Home Assistant](/ru/install/home-assistant/).
+
+</InstallPath>
+</InstallPicker>
+
+## Что-то не работает?
+
+- **Контейнер постоянно перезапускается.** Посмотрите его журнал: `docker compose logs kept`. Перед
+  запуском Kept проверяет свои настройки и останавливается, назвав одной строкой первую проблему,
+  например `kept: invalid environment: KEPT_PUBLIC_URL` (запустите `docker compose run --rm init`).
+  Если `docker compose up -d` останавливается на `bootstrap`, причину покажет
+  `docker compose logs bootstrap`. Если памяти меньше 1 ГБ, её может не хватить на резервную копию,
+  и Docker перезапустит Kept ([что ему нужно](/ru/install/hardware/)).
+  [Подробнее](/ru/admin/troubleshooting/#kept-завершается-при-запуске-с-kept-invalid-environment--или-другой-строкой-kept)
+- **Порт занят.** Kept использует порт 8080 на сервере. Запустите `docker compose run --rm init` ещё
+  раз и укажите адрес `http://` со свободным портом: `init` запишет адрес и порт
+  (`KEPT_HTTP_PORT`) в `.env`. Затем выполните `docker compose up -d`. В приложении Home Assistant
+  измените порт в разделе **Конфигурация → Сеть** и укажите такой же в поле **Адрес Kept**.
+  [Подробнее](/ru/install/compose/#1-создайте-env)
+- **Permission denied.** Kept работает от имени пользователя 10001 с файловой системой только для
+  чтения, поэтому папка, которую вы в него монтируете, например для резервных копий, должна
+  принадлежать uid 10001. `init` создаёт `.env` в папке, из которой запущен: запускайте его в своей
+  папке.
+  [Подробнее](/ru/admin/troubleshooting/#резервные-копии-не-создаются-или-пришло-оповещение-копий-не-было-больше-36-часов)
+- **На других устройствах не открывается.** `localhost` открывается только на этом компьютере.
+  Возьмите имя, которое смогут найти другие устройства: задайте его в DNS роутера или в файле hosts
+  каждого устройства — и снова запустите `init` с этим именем. Если Kept пишет «Этот Kept настроен
+  на *адрес*. Откройте его там.», откройте его точно по этому адресу или добавьте второй адрес в
+  `KEPT_EXTRA_ADDRESSES` ([несколько адресов](/ru/install/home-network/#несколько-адресов)).
+  [Подробнее](/ru/admin/troubleshooting/#этот-kept-настроен-на--или-the-request-did-not-come-from-this-site)
+- **Обратный прокси отвечает 502.** Kept отвечает по обычному HTTP на порту 8080: укажите в прокси
+  `http://`, а не `https://`, и этот порт ([за обратным прокси](/ru/install/reverse-proxy/)). Kept
+  запускается только после того, как завершится `migrate`; если он завершился с ошибкой, причину
+  покажет `docker compose logs migrate`.
+  [Подробнее](/ru/admin/troubleshooting/#kept-не-запускается-после-обновления-а-migrate-завершился-с-ошибкой)
+
+Обо всём остальном: [Устранение неполадок](/ru/admin/troubleshooting/).
+
+## Что дальше
+
+- **HTTPS** нужен для камеры, установки приложения, push-уведомлений и геопозиции.
+  [Kept по HTTPS](/ru/install/https/) или [Kept в домашней сети](/ru/install/home-network/) — что
+  работает и без него.
+- **Помощник:** спрашивайте обычными словами, со своим провайдером ИИ; Kept работает и без него.
+  [Провайдеры ИИ](/ru/users/ai-providers/) и [Подключение ИИ-клиента (MCP)](/ru/users/mcp-clients/).
+- **Резервные копии:** каждую ночь и с шифрованием, в папку, S3 или SFTP.
+  [Резервные копии](/ru/admin/backups/).
+- **Почта:** сброс пароля, приглашения и напоминания по почте, с `KEPT_SMTP_URL` и
+  `KEPT_SMTP_FROM`. [Почта, push-уведомления и подписка на календарь](/ru/admin/notifications/).
+- **Home Assistant:** интеграция выводит то, чему подходит срок, на панели и в автоматизации.
+  [Home Assistant](/ru/users/home-assistant/).
+
+## Обновления
+
+- **Docker Compose:** укажите новый выпуск в `KEPT_IMAGE` в файле `.env`, затем:
+
+  <Code code={commands.compose.update} lang="sh" />
+
+  Если выпуск меняет `compose.yaml`, об этом сказано в примечаниях к нему: скачайте новый файл поверх
+  своего.
+- **Из исходного кода:**
+
+  <Code code={commands.source.update} lang="sh" />
+
+- **Kubernetes:** каждый выпуск публикует чарт той же версии, а его миграции выполняются в Job до
+  того, как новая версия начнёт работать.
+- **Home Assistant:** Home Assistant сам предложит обновление. В окне обновления включите
+  **Создать резервную копию**.
+
+Если задано место для резервных копий, перед миграцией Kept делает снапшот.
+[Обновление и откат](/ru/admin/upgrades/).
