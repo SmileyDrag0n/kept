@@ -103,7 +103,7 @@ una ubicación las activa en **Configuración de ubicación → Qué seguir**
   lo establezca](/es/install/home-network/#permanecer-en-tu-red); una instancia de Kept en [más de una
   dirección](/es/install/home-network/#más-de-una-dirección), como un nombre de LAN y un nombre de
   Tailscale.
-- **Idiomas**: alemán, árabe (de derecha a izquierda), chino simplificado, español, francés, inglés, italiano, polaco, ucraniano
+- **Idiomas**: alemán, árabe (de derecha a izquierda), chino simplificado, español, francés, inglés, italiano, polaco, ruso, ucraniano
   y vietnamita; escribe para encontrar el tuyo en el selector, y elige una región aparte del idioma
   para las fechas, los números y los importes (inglés con `10.11.2026` y `1.234,50` para Alemania),
   guardada en tu cuenta para que los correos, los recordatorios y los PDF la sigan; o elige un

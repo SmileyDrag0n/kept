@@ -2,11 +2,11 @@
  * The shape library (#171): every shape the location map can draw, read at build time from the
  * catalogue itself (@kept/shared's MAP_MODELS, SHAPE_GROUP and SHAPE_WORDS), so the page can't go
  * stale. Names are the app's English ones (try-map/strings.ts, kept in step with the catalogues);
- * Polish and Chinese have no shape words of their own in the catalogue, so their words are the
- * app's name for the shape (try-map/langs/pl.ts, zh.ts), which is what a reader types to find it;
- * the pictures are cells of the picker's sprite (apps/web/src/map/thumbs/), and a drawn shape
- * whose catalogue entry has no height gets the height it is drawn at, measured when the sprite
- * was rendered.
+ * Polish, Russian and Chinese have no shape words of their own in the catalogue, so their words
+ * are the app's name for the shape (try-map/langs/pl.ts, ru.ts, zh.ts), which is what a reader
+ * types to find it; the pictures are cells of the picker's sprite (apps/web/src/map/thumbs/), and
+ * a drawn shape whose catalogue entry has no height gets the height it is drawn at, measured when
+ * the sprite was rendered.
  */
 import {
   MAP_MODEL_KEYS,
@@ -20,11 +20,12 @@ import {
 } from '@kept/shared';
 import { THUMB_CELLS, THUMB_HEIGHTS_CM } from '../../../../web/src/map/thumbs/sprite';
 import pl from '../try-map/langs/pl';
+import ru from '../try-map/langs/ru';
 import zh from '../try-map/langs/zh';
 import { GROUP_NAMES, MODEL_NAMES } from '../try-map/strings';
 
 /** A language the library lists words in: the catalogue's, and those from the app's names. */
-export type LibraryLang = ShapeLang | 'pl' | 'zh';
+export type LibraryLang = ShapeLang | 'pl' | 'ru' | 'zh';
 
 export type LibraryShape = {
   key: MapModelKey;
@@ -52,6 +53,7 @@ const LANGS: readonly { lang: ShapeLang; label: string }[] = [
 ];
 const FROM_NAMES = [
   { lang: 'pl', label: 'Polish', models: pl.models },
+  { lang: 'ru', label: 'Russian', models: ru.models },
   { lang: 'zh', label: 'Simplified Chinese', models: zh.models },
 ] as const;
 

@@ -130,7 +130,7 @@ najwyżej 20 takich kont.
 **Ustawienia → Ja → Wyświetlanie** zawiera ustawienia wyświetlania na tym urządzeniu, stosowane,
 zanim strona się narysuje:
 
-- **Język**: العربية, Deutsch, English, Español, Français, Italiano, Polski, Українська, Tiếng Việt lub 简体中文.
+- **Język**: العربية, Deutsch, English, Español, Français, Italiano, Polski, Русский, Українська, Tiếng Việt lub 简体中文.
   Otwórz listę albo zacznij pisać, żeby znaleźć język: po jego własnej nazwie, nazwie po angielsku
   albo w języku, którego używasz, a drobne literówki nie przeszkadzają (`german`, `deutsch` i
   `francais` – wszystkie działają). Arabski układa całą aplikację od prawej do lewej. Strony

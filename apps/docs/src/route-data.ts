@@ -95,6 +95,7 @@ const OG_LOCALES: Record<string, string> = {
   fr: 'fr_FR',
   it: 'it_IT',
   pl: 'pl_PL',
+  ru: 'ru_RU',
   uk: 'uk_UA',
   vi: 'vi_VN',
   zh: 'zh_CN',

@@ -114,7 +114,7 @@ a location turns them on in **Location settings → What to track**
   network over plain http, [sign-ins as long as the admin sets](/install/home-network/#staying-on-your-network);
   one Kept on [more than one address](/install/home-network/#more-than-one-address), such as a LAN
   name and a Tailscale name.
-- **Languages**: Arabic (right to left), English, French, German, Italian, Polish, Simplified Chinese,
+- **Languages**: Arabic (right to left), English, French, German, Italian, Polish, Russian, Simplified Chinese,
   Spanish, Ukrainian and Vietnamese; type to find yours in the picker, and pick a region apart from
   the language for dates, numbers and money (English with `10.11.2026` and `1.234,50` for Germany), kept on your
   account so emails, reminders and PDFs follow it; or choose a date format. Amounts and other numbers are read as

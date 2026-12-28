@@ -14,7 +14,7 @@ import {
   type ShapeGroup,
 } from '@kept/shared';
 
-export type Lang = 'ar' | 'de' | 'en' | 'es' | 'fr' | 'it' | 'pl' | 'uk' | 'vi' | 'zh';
+export type Lang = 'ar' | 'de' | 'en' | 'es' | 'fr' | 'it' | 'pl' | 'ru' | 'uk' | 'vi' | 'zh';
 /** The languages with a file in langs/. */
 export type OtherLang = Exclude<Lang, 'en' | 'ar'>;
 /** English, then Arabic. */
@@ -772,6 +772,7 @@ const PACKS: Record<OtherLang, () => Promise<{ default: Pack }>> = {
   fr: () => import('./langs/fr'),
   it: () => import('./langs/it'),
   pl: () => import('./langs/pl'),
+  ru: () => import('./langs/ru'),
   uk: () => import('./langs/uk'),
   vi: () => import('./langs/vi'),
   zh: () => import('./langs/zh'),

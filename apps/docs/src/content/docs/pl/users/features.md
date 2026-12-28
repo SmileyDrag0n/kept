@@ -134,7 +134,7 @@ modułu.
   jeden Kept pod [więcej niż jednym adresem](/pl/install/home-network/#więcej-niż-jeden-adres), np.
   nazwą w sieci LAN i nazwą w Tailscale.
 - **Języki**: angielski, arabski (od prawej do lewej), chiński uproszczony, francuski, hiszpański,
-  niemiecki, polski, ukraiński, wietnamski i włoski; zacznij pisać, żeby znaleźć swój w wyborze języka, i
+  niemiecki, polski, rosyjski, ukraiński, wietnamski i włoski; zacznij pisać, żeby znaleźć swój w wyborze języka, i
   wybierz region niezależnie od języka dla dat, liczb i kwot (angielski z `10.11.2026` i
   `1.234,50` dla Niemiec), zapisany na Twoim koncie, żeby e-maile, przypomnienia i pliki PDF się do
   niego stosowały; albo wybierz format daty. Kwoty i inne liczby są odczytywane tak, jak zapisuje je

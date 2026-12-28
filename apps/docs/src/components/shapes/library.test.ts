@@ -37,7 +37,17 @@ describe('the shape library (#171)', () => {
 
   it('lists the words in each language', () => {
     const ups = all.find((s) => s.key === 'ups');
-    expect(ups?.words.map((w) => w.lang)).toEqual(['ar', 'de', 'en', 'es', 'fr', 'it', 'uk', 'vi']);
+    expect(ups?.words.map((w) => w.lang)).toEqual([
+      'ar',
+      'de',
+      'en',
+      'es',
+      'fr',
+      'it',
+      'ru',
+      'uk',
+      'vi',
+    ]);
     expect(ups?.words.find((w) => w.lang === 'de')?.words).toContain('usv');
     // A language with no words of its own is left out, not shown empty.
     for (const s of all) for (const w of s.words) expect(w.words.length, s.key).toBeGreaterThan(0);
@@ -55,12 +65,17 @@ describe('the shape library (#171)', () => {
     expect(withZh.length).toBeGreaterThan(all.length / 2);
   });
 
-  it('lists the Polish name as the Polish word, between Italian and Ukrainian', () => {
+  it('lists the Polish and Russian names as their words, between Italian and Ukrainian', () => {
     const dishwasher = all.find((s) => s.key === 'dishwasher');
     expect(dishwasher?.words.find((w) => w.lang === 'pl')).toEqual({
       lang: 'pl',
       label: 'Polish',
       words: ['Zmywarka'],
+    });
+    expect(dishwasher?.words.find((w) => w.lang === 'ru')).toEqual({
+      lang: 'ru',
+      label: 'Russian',
+      words: ['Посудомоечная машина'],
     });
     const langs = dishwasher?.words.map((w) => w.lang) ?? [];
     expect(langs).toEqual([...langs].sort());

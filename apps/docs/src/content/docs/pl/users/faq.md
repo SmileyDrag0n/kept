@@ -117,7 +117,7 @@ odzyskiwania. Zobacz [odczyt inwentarza samym restic](/pl/admin/read-with-restic
 ## Jakimi językami mówi?
 
 Angielski, arabski (układ od prawej do lewej), chiński uproszczony, francuski, hiszpański,
-niemiecki, polski, ukraiński, wietnamski i włoski, wybierane na każdym urządzeniu osobno. Zobacz
+niemiecki, polski, rosyjski, ukraiński, wietnamski i włoski, wybierane na każdym urządzeniu osobno. Zobacz
 [język i motyw](/pl/users/first-run/#6-język-i-motyw).
 
 ## Na jakiej licencji jest udostępniany?

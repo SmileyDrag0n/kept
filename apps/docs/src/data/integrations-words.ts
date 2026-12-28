@@ -14,6 +14,7 @@ export const groupNames: Record<string, Record<OtherLang, string>> = {
     fr: 'Faire entrer des objets',
     it: 'Portare dentro gli oggetti',
     pl: 'Dodawanie przedmiotów',
+    ru: 'Как добавить вещи',
     uk: 'Додати речі',
     vi: 'Đưa đồ vật vào',
     zh: '导入物品',
@@ -24,6 +25,7 @@ export const groupNames: Record<string, Record<OtherLang, string>> = {
     fr: 'Être prévenu',
     it: 'Ricevere avvisi',
     pl: 'Powiadomienia',
+    ru: 'Уведомления',
     uk: 'Сповіщення',
     vi: 'Nhận thông báo',
     zh: '接收通知',
@@ -34,6 +36,7 @@ export const groupNames: Record<string, Record<OtherLang, string>> = {
     fr: 'Connexion',
     it: 'Accesso',
     pl: 'Logowanie',
+    ru: 'Вход',
     uk: 'Вхід',
     vi: 'Đăng nhập',
     zh: '登录',
@@ -44,6 +47,7 @@ export const groupNames: Record<string, Record<OtherLang, string>> = {
     fr: 'IA et automatisation',
     it: 'IA e automazione',
     pl: 'AI i automatyzacja',
+    ru: 'ИИ и автоматизация',
     uk: 'ШІ й автоматизація',
     vi: 'AI và tự động hóa',
     zh: 'AI 与自动化',
@@ -54,6 +58,7 @@ export const groupNames: Record<string, Record<OtherLang, string>> = {
     fr: 'Partager et imprimer',
     it: 'Condividere e stampare',
     pl: 'Udostępnianie i druk',
+    ru: 'Доступ и печать',
     uk: 'Спільний доступ і друк',
     vi: 'Chia sẻ và in',
     zh: '分享与打印',
@@ -86,6 +91,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'CSV',
       'Import z arkusza kalkulacyjnego (CSV)',
       'Jeden przedmiot w wierszu. Dopasuj kolumny, sprawdź, potem zaimportuj.',
+    ],
+    ru: [
+      'CSV',
+      'Импорт таблицы (CSV)',
+      'Одна вещь в строке. Сопоставьте столбцы, проверьте и импортируйте.',
     ],
     uk: [
       'CSV',
@@ -125,6 +135,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Import z Homebox',
       'Jego eksport ZIP, razem z plikami. Stare etykiety Homebox nadal się skanują.',
     ],
+    ru: [
+      'Homebox',
+      'Импорт из Homebox',
+      'Его ZIP-архив экспорта, вместе с файлами. Старые этикетки Homebox по-прежнему сканируются.',
+    ],
     uk: [
       'Homebox',
       'Імпорт із Homebox',
@@ -162,6 +177,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'LubeLogger',
       'Import z LubeLoggera',
       'Historia tankowań, serwisów i licznika pojazdu. Jeden plik CSV naraz.',
+    ],
+    ru: [
+      'LubeLogger',
+      'Импорт из LubeLogger',
+      'История топлива, обслуживания и одометра машины. По одному CSV за раз.',
     ],
     uk: [
       'LubeLogger',
@@ -201,6 +221,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Import z innego Kept',
       'Lokalizacja wyeksportowana z jednego Kept i zaimportowana do drugiego.',
     ],
+    ru: [
+      'Другой Kept',
+      'Импорт из другого Kept',
+      'Локация, экспортированная из одного Kept и импортированная в другой.',
+    ],
     uk: [
       'Інший Kept',
       'Імпорт з іншого Kept',
@@ -238,6 +263,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Kody kreskowe',
       'Wyszukiwanie po kodzie kreskowym produktu',
       'Nazwa z Open Food Facts, Open Products Facts lub Open Beauty Facts. Wyłączone, dopóki administrator tego nie włączy.',
+    ],
+    ru: [
+      'Штрихкоды',
+      'Поиск товара по штрихкоду',
+      'Названия из Open Food Facts, Open Products Facts или Open Beauty Facts. Выключено, пока администратор не включит.',
     ],
     uk: [
       'Штрихкоди',
@@ -281,6 +311,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Dodawanie aparatem',
       'Jedno zdjęcie na przedmiot, od razu do pomieszczenia lub pudełka. Nazwy nadasz później.',
     ],
+    ru: [
+      'Камера',
+      'Съёмка камерой',
+      'Одно фото на вещь, сразу в комнату или коробку. Название можно дать позже.',
+    ],
     uk: [
       'Камера',
       'Знімання камерою',
@@ -318,6 +353,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Poczta przychodząca',
       'Poczta przychodząca (IMAP)',
       'Folder w skrzynce, którą już masz. Paragony, które tam trafią, stają się szkicami.',
+    ],
+    ru: [
+      'Приём почты',
+      'Приём почты (IMAP)',
+      'Папка в почтовом ящике, который у вас уже есть. Пришедшие чеки становятся черновиками.',
     ],
     uk: [
       'Вхідна пошта',
@@ -361,6 +401,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Dokumenty z Paperless-ngx',
       'Połącz przedmiot z jego paragonami i instrukcjami w Paperless. Skopiuj dokument, gdy chcesz go zachować.',
     ],
+    ru: [
+      'Paperless-ngx',
+      'Документы из Paperless-ngx',
+      'Свяжите вещь с её чеками и инструкциями в Paperless. А то, что хотите сохранить, скопируйте в Kept.',
+    ],
     uk: [
       'Paperless-ngx',
       'Документи Paperless-ngx',
@@ -402,6 +447,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Webhook etykiet',
       'Drukuj etykiety własną usługą',
       'Drukuj wysyła etykietę pod Twój adres, na przykład do mostka drukarki albo n8n, a nie do przeglądarki.',
+    ],
+    ru: [
+      'Вебхук этикеток',
+      'Печать этикеток через ваш сервис',
+      'При печати этикетка отправляется не в браузер, а на ваш адрес, например сервису печати или в n8n.',
     ],
     uk: [
       'Вебхук етикеток',
@@ -445,6 +495,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Paragony i etykiety odczytane przez AI',
       'Gdy AI jest włączone: zakup, marka, model i numer seryjny. Akceptujesz Ty.',
     ],
+    ru: [
+      'Чтение чеков',
+      'Чеки и этикетки читает ИИ',
+      'С включённым ИИ: покупка, бренд, модель и серийный номер. Принимаете их вы.',
+    ],
     uk: [
       'Читання чеків',
       'Чеки й етикетки, прочитані ШІ',
@@ -487,6 +542,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Powiadomienia e-mail (SMTP)',
       'Przypomnienia i codzienne podsumowanie. Przez Twój własny serwer SMTP.',
     ],
+    ru: [
+      'Почта',
+      'Уведомления по почте (SMTP)',
+      'Напоминания и ежедневная сводка. Через ваш SMTP-сервер.',
+    ],
     uk: [
       'Email',
       'Сповіщення електронною поштою (SMTP)',
@@ -525,6 +585,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Powiadomienia web push',
       'Na telefonie i komputerze. Bez kluczy do konfigurowania.',
     ],
+    ru: [
+      'Web push',
+      'Push-уведомления в браузере',
+      'На телефоне и компьютере. Ключи настраивать не нужно.',
+    ],
     uk: [
       'Web push',
       'Web push-сповіщення',
@@ -555,6 +620,7 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Powiadomienia ntfy',
       'ntfy.sh albo Twój serwer, w wybranym przez Ciebie temacie.',
     ],
+    ru: ['ntfy', 'Уведомления через ntfy', 'ntfy.sh или ваш сервер, в теме, которую вы выберете.'],
     uk: ['ntfy', 'Сповіщення ntfy', 'ntfy.sh або ваш власний сервер, на обрану вами тему.'],
     vi: ['ntfy', 'Thông báo ntfy', 'ntfy.sh hoặc máy chủ của riêng bạn, theo chủ đề bạn chọn.'],
     zh: ['ntfy', 'ntfy 通知', 'ntfy.sh 或你自己的服务器，主题由你选择。'],
@@ -565,6 +631,7 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
     fr: ['Telegram', 'Notifications Telegram', 'Votre propre bot, vers votre conversation.'],
     it: ['Telegram', 'Notifiche Telegram', 'Un tuo bot, nella tua chat.'],
     pl: ['Telegram', 'Powiadomienia w Telegramie', 'Twój własny bot, w Twoim czacie.'],
+    ru: ['Telegram', 'Уведомления в Telegram', 'Ваш бот пишет в ваш чат.'],
     uk: ['Telegram', 'Сповіщення в Telegram', 'Ваш власний бот, у ваш чат.'],
     vi: [
       'Telegram',
@@ -598,6 +665,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Apprise',
       'Apprise: Discord, Slack, Matrix, Signal',
       'Discord, Slack, Matrix, Signal i więcej. Przez serwer Apprise, który sam uruchamiasz.',
+    ],
+    ru: [
+      'Apprise',
+      'Apprise: Discord, Slack, Matrix, Signal',
+      'Discord, Slack, Matrix, Signal и другие. Через сервер Apprise, который вы запускаете.',
     ],
     uk: [
       'Apprise',
@@ -641,6 +713,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Kanał kalendarza (iCal)',
       'Prywatny link iCal. Co ma termin, czego zaczyna brakować.',
     ],
+    ru: [
+      'Подписка на календарь',
+      'Подписка на календарь (iCal)',
+      'Личная ссылка iCal. Чему подходит срок и что заканчивается.',
+    ],
     uk: [
       'Стрічка календаря',
       'Стрічка календаря (iCal)',
@@ -659,6 +736,7 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
     fr: ['Clés d’accès', '', 'Le téléphone ou l’ordinateur que vous déverrouillez déjà.'],
     it: ['Passkey', '', 'Il telefono o il portatile che sblocchi già.'],
     pl: ['Klucze dostępu', '', 'Telefon albo laptop, który i tak odblokowujesz.'],
+    ru: ['Ключи доступа', '', 'Телефон или ноутбук, который вы и так разблокируете.'],
     uk: ['Ключі доступу', '', 'Телефон або ноутбук, який ви й так розблоковуєте.'],
     vi: ['Khóa truy cập', '', 'Điện thoại hoặc laptop mà bạn vốn đã mở khóa.'],
     zh: ['通行密钥', '', '用你平时就会解锁的手机或笔记本电脑登录。'],
@@ -688,6 +766,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Dwa składniki',
       'Uwierzytelnianie dwuskładnikowe',
       'Aplikacja uwierzytelniająca albo klucz dostępu. Lokalizacja może tego wymagać.',
+    ],
+    ru: [
+      '2FA',
+      'Двухфакторная аутентификация',
+      'Приложение-аутентификатор или ключ доступа. Локация может её требовать.',
     ],
     uk: [
       'Двофакторна',
@@ -727,6 +810,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Jednokrotne logowanie OIDC',
       'Twój własny dostawca tożsamości. Nowe osoby nadal potrzebują zaproszenia albo dozwolonej domeny.',
     ],
+    ru: [
+      'OIDC',
+      'Единый вход через OIDC',
+      'Ваш провайдер входа. Новым людям всё равно нужно приглашение или разрешённый домен.',
+    ],
     uk: [
       'OIDC',
       'Єдиний вхід OIDC',
@@ -765,6 +853,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Logowanie przez Google',
       'Dla zaproszonych osób i kont, które je połączyły. Nigdy otwarta rejestracja.',
     ],
+    ru: [
+      'Google',
+      'Вход через Google',
+      'Для приглашённых и для аккаунтов, которые его привязали. Открытой регистрации не бывает.',
+    ],
     uk: [
       'Google',
       'Вхід через Google',
@@ -802,6 +895,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Dostawcy AI',
       'Dostawcy AI: OpenAI, Anthropic, Google, Groq, OpenRouter',
       'Albo dowolny serwer zgodny z OpenAI. Twój klucz albo żaden.',
+    ],
+    ru: [
+      'Провайдеры ИИ',
+      'Провайдеры ИИ: OpenAI, Anthropic, Google, Groq, OpenRouter',
+      'Или любой сервер, совместимый с OpenAI. Ваш ключ или никакого.',
     ],
     uk: [
       'Постачальники ШІ',
@@ -845,6 +943,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Ollama (lokalna AI)',
       'Lokalny model na Twojej maszynie. Profil ollama w compose.full.yaml.',
     ],
+    ru: [
+      'Ollama',
+      'Ollama (локальный ИИ)',
+      'Локальная модель на вашем компьютере. Профиль ollama в compose.full.yaml.',
+    ],
     uk: [
       'Ollama',
       'Ollama (локальний ШІ)',
@@ -887,6 +990,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Asystent AI',
       'Zapytaj, gdzie coś jest. Odpowiedzi wskazują przedmioty; zmiany czekają na Ciebie.',
     ],
+    ru: [
+      'Помощник',
+      'Помощник с ИИ',
+      'Спросите, где что-то лежит. В ответах есть ссылки на вещи; изменения ждут вашего подтверждения.',
+    ],
     uk: [
       'Помічник',
       'Помічник ШІ',
@@ -925,6 +1033,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       '',
       'Claude i inne aplikacje AI. Token osobisty albo OAuth, ograniczony do wybranych lokalizacji.',
     ],
+    ru: [
+      'MCP-сервер',
+      '',
+      'Claude и другие ИИ-приложения. Личный токен или OAuth, только для выбранных локаций.',
+    ],
     uk: [
       'Сервер MCP',
       '',
@@ -943,6 +1056,7 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
     fr: ['API HTTP', 'API HTTP (OpenAPI)', 'Documentée avec OpenAPI. Pour vos propres scripts.'],
     it: ['API HTTP', 'API HTTP (OpenAPI)', 'Documentata con OpenAPI. Per i tuoi script.'],
     pl: ['HTTP API', 'HTTP API (OpenAPI)', 'Opisane w OpenAPI. Dla Twoich własnych skryptów.'],
+    ru: ['HTTP API', 'HTTP API (OpenAPI)', 'Описан в OpenAPI. Для ваших скриптов.'],
     uk: ['HTTP API', 'HTTP API (OpenAPI)', 'Описаний в OpenAPI. Для ваших власних скриптів.'],
     vi: [
       'HTTP API',
@@ -976,6 +1090,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Aplikacja Home Assistant',
       '',
       'Instalowana ze sklepu aplikacji Home Assistant. Na pasku bocznym i w kopiach zapasowych Home Assistant.',
+    ],
+    ru: [
+      'Приложение Home Assistant',
+      '',
+      'Устанавливается из магазина приложений Home Assistant. Есть на боковой панели и в резервных копиях Home Assistant.',
     ],
     uk: [
       'Застосунок Home Assistant',
@@ -1019,6 +1138,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Integracja z Home Assistant',
       'Po terminie, z terminem i wygasające dla każdej lokalizacji, następny serwis każdego pojazdu. Odczyty licznika wracają do Kept.',
     ],
+    ru: [
+      'Home Assistant',
+      'Интеграция с Home Assistant',
+      'Просроченное, ближайшие сроки и то, что истекает, по локациям; следующее обслуживание каждой машины. Показания одометра передаются обратно.',
+    ],
     uk: [
       'Home Assistant',
       'Інтеграція з Home Assistant',
@@ -1060,6 +1184,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Pulpity',
       'Pulpity: Homepage, Glance, Homarr',
       'To, co wymaga Twojej uwagi, jako widżety. Jedno wywołanie, token tylko do odczytu.',
+    ],
+    ru: [
+      'Панели',
+      'Панели: Homepage, Glance, Homarr',
+      'То, что ждёт вас, в виджете. Один запрос, токен только для чтения.',
     ],
     uk: [
       'Дашборди',
@@ -1103,6 +1232,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       '',
       'Podpisane żądania POST do Twoich własnych skryptów. Przypomnienia i zmiany w lokalizacji.',
     ],
+    ru: [
+      'Вебхуки',
+      '',
+      'Подписанные запросы POST вашим скриптам. Напоминания и изменения в локации.',
+    ],
     uk: ['Вебхуки', '', 'Підписані POST-запити до ваших скриптів. Нагадування та зміни в локації.'],
     vi: [
       'Webhook',
@@ -1136,6 +1270,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Etykiety QR',
       'Etykiety i kody QR',
       'Arkusze A4, Letter (układ Avery 5160), rolki do drukarek etykiet, taśma do etykieciarek.',
+    ],
+    ru: [
+      'QR-этикетки',
+      'Этикетки и QR-коды',
+      'Листы A4 и Letter (как Avery 5160), рулоны для принтеров этикеток, ленты для ручных принтеров.',
     ],
     uk: [
       'QR-етикетки',
@@ -1179,6 +1318,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Linki tylko do odczytu',
       'Pudełko, pomieszczenie albo wyszukiwanie. Dla osób bez konta.',
     ],
+    ru: [
+      'Ссылки для доступа',
+      'Ссылки только для просмотра',
+      'Коробка, комната или поиск. Для тех, у кого нет аккаунта.',
+    ],
     uk: [
       'Посилання для спільного доступу',
       'Посилання для спільного доступу лише для читання',
@@ -1216,6 +1360,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Raporty PDF',
       'Raporty spisu i dla ubezpieczyciela (PDF)',
       'Wysyłane e-mailem, gdy są gotowe. Spis także co tydzień lub co miesiąc.',
+    ],
+    ru: [
+      'Отчёты в PDF',
+      'Отчёты для учёта и страховой (PDF)',
+      'Приходят на почту, когда готовы. Инвентарь — ещё и каждую неделю или месяц.',
     ],
     uk: [
       'PDF-звіти',
@@ -1255,6 +1404,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Pakiet dla ubezpieczyciela',
       'Jeden plik ZIP dla ubezpieczyciela: raport, paragony, zdjęcia, numery seryjne.',
     ],
+    ru: [
+      'Пакет для страховой',
+      'Пакет документов для страховой',
+      'Один ZIP-архив для страховой: отчёт, чеки, фото, серийные номера.',
+    ],
     uk: [
       'Пакет для страхової вимоги',
       'Пакет документів для страхової вимоги',
@@ -1288,6 +1442,11 @@ export const itemRows: Record<string, Record<OtherLang, Row>> = {
       'Eksport',
       'Eksport lokalizacji',
       'Cała lokalizacja w pliku ZIP. Z kopią do przeglądania bez Kept.',
+    ],
+    ru: [
+      'Экспорт',
+      'Экспорт локации',
+      'Вся локация в ZIP-архиве. С копией, которую можно прочитать без Kept.',
     ],
     uk: ['Експорт', 'Експорт локації', 'Уся локація в ZIP. З копією, яку можна читати без Kept.'],
     vi: [
